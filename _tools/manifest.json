@@ -237,20 +237,20 @@
     "Release-Reference": {
       "kind": "source",
       "path": "ROLLING_RELEASE.md",
-      "commit": "1cccb18b090dac731695373fafe29f61652f6eec",
-      "sha256": "d35e976c083e8dfcf9506535ef1f158e5ab794c7af76a619c2c3f99b16c8e441"
+      "commit": "6988499b84e6049c7f544e4a8eff2769f58563a3",
+      "sha256": "061fc820d0c36c598ac95b2f214c583d4c89a3805bb451e42e0a68dc71b1d6ae"
     },
     "Releases": {
       "kind": "site",
       "path": "releases.html",
-      "commit": "a432977d14b4d812f389a110ee3f50bd9d5497a6",
-      "sha256": "174c1ab43950214ec87d40d026d39b34333aaf22786465d8f0c7dba9e29712a8"
+      "commit": "72e3dd6575c0ff602cf087e1c7b812428984c2b8",
+      "sha256": "03d456ed7c9eb7e4c9815b4439e9a2d338bd67ec286c547977c6e3761082b761"
     },
     "Repository-Guide": {
       "kind": "source",
       "path": "README.md",
-      "commit": "1cccb18b090dac731695373fafe29f61652f6eec",
-      "sha256": "a855ca09a47da874d96090f45cd1d926f1d639fbb395babe14157c67c4ced2f0"
+      "commit": "6988499b84e6049c7f544e4a8eff2769f58563a3",
+      "sha256": "e8987117b3b3d7bab162510e8cde1643a95c530212f2cf7ed468305d51e43df2"
     },
     "RetroAchievements": {
       "kind": "site",
@@ -341,7 +341,7 @@
     "repository": "NathanNeurotic/Open-PS2-Loader.wiki",
     "commit": "40e375508a8b9271cc5500e40ae07653a88d32ba"
   },
-  "migration_source_commit": "1cccb18b090dac731695373fafe29f61652f6eec",
-  "migration_site_commit": "a432977d14b4d812f389a110ee3f50bd9d5497a6",
+  "migration_source_commit": "6988499b84e6049c7f544e4a8eff2769f58563a3",
+  "migration_site_commit": "72e3dd6575c0ff602cf087e1c7b812428984c2b8",
   "migration_ledger_ref": "rebuild/main"
 }

@@ -103,4 +103,4 @@ game launch, save/VMC and IGR paths before declaring migration parity.
 
 ---
 
-Source: [ROLLING_RELEASE.md @ 1cccb18b090d](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/ROLLING_RELEASE.md).
+Source: [ROLLING_RELEASE.md @ 6988499b84e6](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/ROLLING_RELEASE.md).

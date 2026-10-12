@@ -4,6 +4,10 @@
   <a href="#"><img width="400" height="92" alt="AI-Assisted-Software-Lovers-Only" src="https://github.com/user-attachments/assets/71335775-9fe3-4507-ac2c-caa851abb24c" /></a>
 </p>
 
+> **Our daughter project: [RIPPS2](https://github.com/akilluminati47/RIPPS2) by Akilluminati47.** It is a PS2-inspired front end with a [web-theme beta](https://akilluminati47.github.io/RIPPS2/) available now. A custom OPL theme and `RIPPS2.elf` are planned next; the project is still alpha, but we recommend it as an alternative with features intended to be on par with RiptOPL.
+
+> **ps2build C++ edition.** This repository is RiptOPL's C++ edition on ps2build, built in collaboration with **[techwritescode](https://git.techwritescode.dev/techwritescode/PSUManager)**.
+
 ## Community Contributors
 
 A heartfelt thank you to developers who have contributed pull requests directly to this fork. Anyone who opens a pull request against RiptOPL is featured here at the top of the README in recognition of their support for the project and solidarity with its maintainer:
@@ -21,7 +25,7 @@ A heartfelt thank you to developers who have contributed pull requests directly 
 
 # RiptOPL
 
-> **C++ / ps2build transition:** This repository is the migration home of RiptOPL. It uses **one SDK: ps2build**, with **Korium**, **RetroAchievements** and **IncebtIon** release editions. GCC builds release kits; GCC and LLVM are both validated in CI. Channel links become available after deliberate publication; until then use the workflow artifacts. See the [release contract](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference), [migration checkpoint](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/docs/MIGRATION-CHECKPOINT-2026-10-12.md), [parity ledger](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/docs/UPSTREAM-PARITY-2026-10-12.md) and [wiki](https://github.com/NathanNeurotic/RiptOPL/wiki). Imported production guides do not establish feature or hardware parity for the new SDK.
+> **C++ / ps2build transition:** This repository is the migration home of RiptOPL. It uses **one SDK: ps2build**, with **Korium**, **RetroAchievements** and **IncebtIon** release editions. GCC builds release kits; GCC and LLVM are both validated in CI. Channel links become available after deliberate publication; until then use the workflow artifacts. See the [release contract](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference), [migration checkpoint](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/docs/MIGRATION-CHECKPOINT-2026-10-12.md), [parity ledger](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/docs/UPSTREAM-PARITY-2026-10-12.md) and [wiki](https://github.com/NathanNeurotic/RiptOPL/wiki). Imported production guides do not establish feature or hardware parity for the new SDK.
 
 **An opinionated [Open PS2 Loader](https://github.com/ps2homebrew/Open-PS2-Loader) fork — aiming to be the "definitive build."**
 <br>
@@ -36,7 +40,7 @@ Review the LICENSE file for further details.<br><br>
 [![RetroAchievements](https://img.shields.io/badge/Release-RetroAchievements-skyblue)](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra)
 [![IncebtIon](https://img.shields.io/badge/Release-IncebtIon-skyblue)](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion)
 
-[![License](https://img.shields.io/github/license/NathanNeurotic/RiptOPL?style=flat&labelColor=navy&color=skyblue&logo=opensourceinitiative&logoColor=white&label=License)](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/LICENSE)
+[![License](https://img.shields.io/github/license/NathanNeurotic/RiptOPL?style=flat&labelColor=navy&color=skyblue&logo=opensourceinitiative&logoColor=white&label=License)](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/LICENSE)
 ![Written in C++](https://img.shields.io/badge/Written%20in-C%2B%2B-skyblue?style=flat&logo=cplusplus&logoColor=white&labelColor=navy)
 ![Platform](https://img.shields.io/badge/Platform-PlayStation%202-skyblue?style=flat&logo=playstation2&logoColor=white&labelColor=navy)
 ![Toolchain](https://img.shields.io/badge/SDK-ps2build-skyblue?style=flat&logo=llvm&logoColor=white&labelColor=navy)
@@ -101,7 +105,7 @@ Actions artifacts. See [release channels and packaging](https://github.com/Natha
 
 Imported feature and hardware documentation describes production behavior and
 still needs parity validation on this C++/ps2build migration. The newer RA browser,
-client and ORBIT integration remain in the [parity ledger](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/docs/UPSTREAM-PARITY-2026-10-12.md).
+client and ORBIT integration remain in the [parity ledger](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/docs/UPSTREAM-PARITY-2026-10-12.md).
 
 ## Quick Start
 
@@ -113,7 +117,7 @@ client and ORBIT integration remain in the [parity ledger](https://github.com/Na
 
 ### Minimal startup path
 
-1. Extract the normal installable archive. Copy `APPS/APP_RIPTOPL/` to your device's `APPS/` directory, or import `APP_RIPTOPL.psu` with a PS2 save manager to install that app on a memory card. The supplied app uses `-OFFICIALROLLING` when that build is available; the labelled ELF folders provide [other build choices](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference#which-build-should-i-use).
+1. Extract the archive for your edition: Korium, RetroAchievements, or IncebtIon. Copy the supplied app folder under `APPS/` to your device, or import its matching `.psu` with a PS2 save manager. See the [download contract](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference#download-contract) for the three ps2build release channels and their contents.
 2. Copy `ART/` to the device's artwork directory. For Neutrino, copy the complete `neutrino/` folder to `mc0:/neutrino/` or `mc1:/neutrino/`. Install the `POPS/` and `EMBER/` companions for PS1 as described in [PS1 games](#ps1-games-two-cores-one-list). The PSU contains the app files only.
 3. Prepare your game's source: `CD/` or `DVD/` for folder-based PS2 libraries, HDLoader partitions for APA, or `games.csv` for HTTP. See [How to use](#how-to-use).
 4. In **Settings → Game Sources**, enable the device and its start mode. For a network source, set **Network Connectivity** to **Manual** or **Auto** and pick the **Protocol** under it, then enter your server's settings in **Network**.
@@ -477,8 +481,8 @@ MMCE Settings*) sends a switch-to-bootcard command as the reset happens.
 | Start | Main menu |
 | Select | Refresh the current list |
 
-Cross and Circle follow the **Select button** setting, except in the settings screens, where Cross is
-always OK and Circle always Cancel. Holding **Triangle + Cross at boot** forces the menu to 480p
+Cross and Circle follow the configured **Select Button** setting, including in the settings screens.
+Holding **Triangle + Cross at boot** forces the menu to 480p
 progressive as a recovery path for a display that cannot sync the saved video mode; **Triangle +
 Circle** forces Auto (the region's interlaced mode) for a TV that can't take 480p.
 
@@ -600,7 +604,7 @@ Sources**. For PS2, 48-bit LBA internal HDDs are supported. The HDD can be forma
 
 - APA partitioning with PFS filesystem (up to 2TB)
 	- RiptOPL mounts an existing data partition. A usable `hdd_partition` selection in `__common/OPL/conf_hdd.cfg` takes priority, followed by existing `+OPL`, then `__common/OPL/`. No partition is created, resized or formatted. `+OPL` uses its root for support folders; `__common` uses `OPL/`.
-	- **Table protection:** RiptOPL is a game loader, not a partition manager. It writes only inside PFS partitions (settings, art, VCD and Ember renames) and never to the APA partition table: its driver refuses formatting and creating, deleting or renaming partitions, and raw sector writes. So HDL games can't be deleted or renamed from RiptOPL, and neither can one-game `PP.*` PS1 installs; use a PC tool. If a disk reports **code 402** (or "Formatted: NO" elsewhere), **do not format it** — your games are almost certainly still there. See **[docs/APA-SAFETY.md](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety)** and the PC recovery tool in [`tools/pc/apa-recovery`](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/tools/pc/apa-recovery/README.md).
+	- **Table protection:** RiptOPL is a game loader, not a partition manager. It writes only inside PFS partitions (settings, art, VCD and Ember renames) and never to the APA partition table: its driver refuses formatting and creating, deleting or renaming partitions, and raw sector writes. So HDL games can't be deleted or renamed from RiptOPL, and neither can one-game `PP.*` PS1 installs; use a PC tool. If a disk reports **code 402** (or "Formatted: NO" elsewhere), **do not format it** — your games are almost certainly still there. See **[docs/APA-SAFETY.md](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety)** and the PC recovery tool in [`tools/pc/apa-recovery`](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/tools/pc/apa-recovery/README.md).
 	- **4Kn drives** (4096-byte *logical* sectors) are refused: every PS2 driver counts in 512-byte sectors. 512e drives (4K physical, 512 logical, nearly every modern disk) work normally.
 - MBR partitioning (up to 2TB) or GPT partitioning (capacities above the MBR limit, subject to the driver and tested hardware) with the exFAT filesystem
 	- Enable **BDM HDD** in **Game Sources**. The exFAT HDD then mounts through the Block Device Manager (BDMAssault / "BDMA") into the shared `massN:` namespace — the same path as USB/MX4SIO — and appears as an **HDD (exFAT)** games list with the HDD icon.
@@ -757,7 +761,7 @@ To run OPL, you need an entry point for running PS2 titles. You can use everythi
 
 ## Some notes for DEVS
 
-Use [ps2build](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/docs/PS2BUILD-MIGRATION.md) for this C++ source tree. The legacy
+Use [ps2build](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/docs/PS2BUILD-MIGRATION.md) for this C++ source tree. The legacy
 Makefile and container instructions belong to the production C lineage and are
 not supported here. Run assets and matching audio-package setup, then
 `python tools/build_edition.py korium`, `ra` or `incebtion`; see the complete
@@ -769,7 +773,7 @@ The internal special-disc parameter table now lives in `src/core/xparam.cpp`.
 
 ## OPL Archive
 
-Successful archive uploads preserve rolling builds on MEGA under run-specific folders (`RiptOPL/Rolling/<version>/run_<number>/`). Uploads depend on publishing success and configured credentials; superseded or failed runs may have no archive. The archive includes installable packages, source and build metadata; VARIANTS and DEBUG bundles are excluded. You can access it by clicking the MEGA badge at the top of this readme or visiting the [MEGA Rolling Archive](https://mega.nz/folder/74pRHKRB#9SLDkrkvZAbeKO4Qvxg9LQ).
+The [MEGA Rolling Archive](https://mega.nz/folder/74pRHKRB#9SLDkrkvZAbeKO4Qvxg9LQ) preserves historical production builds. The C++ migration publishes its three ps2build editions through the GitHub release channels described above; automatic MEGA archival has not been migrated.
 
 ## Frequent Issues
 
@@ -805,7 +809,7 @@ go early after the time is up goes straight back.
 The drive answered, but its APA partition table can't be read. This is almost always the table's
 first sectors only — every partition, and every game, is normally still on the disk. **Do not
 format or initialize it.** Connect it to a PC and follow **[docs/APA-SAFETY.md](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety)**,
-which uses [`tools/pc/apa-recovery/apa_recover.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/tools/pc/apa-recovery/README.md) to check and, when safe,
+which uses [`tools/pc/apa-recovery/apa_recover.py`](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/tools/pc/apa-recovery/README.md) to check and, when safe,
 rebuild just that table.
 
 ### A drive shows code 500 and never appears
@@ -845,6 +849,7 @@ RiptOPL is intended to work with these maintained companion tools:
 - **[udpfs-server](https://github.com/YouKnow-sys/udpfs-server)** by **[YouKnow-sys](https://github.com/YouKnow-sys)** — the same idea **from a phone**: an Android app that shares folders and disk images to the PS2 over **UDPFS**, found by broadcast so there is no server address to type in on the console. Works over a router or a direct cable. Built on **[udpfsd](https://github.com/pcm720/udpfsd)** by **[pcm720](https://github.com/pcm720)**; MIT licensed. An `android-udpfs-server.url` shortcut ships in installable packages.
 - **[OrbitPS2 Manager](https://github.com/Luden02/OrbitPS2-Manager)** by **[Luden](https://github.com/Luden02)** — cross-platform PC library manager for importing discs, artwork/screenshots, ZSO compression, per-game settings and VMC management.
 - **[LUNA](https://github.com/dnunezx/LUNA)** by **[darkladark](https://github.com/dnunezx)** — *Lightweight Unified Neutrino Access*, a visual PS2 loader built on NHDDL and Neutrino, and our **#1 recommended alternative** if RiptOPL is more loader than you need. darkladark also contributes to RiptOPL: its Collection cover-art screen came from LUNA (#733).
+- **[RIPPS2](https://github.com/akilluminati47/RIPPS2)** by **Akilluminati47** — our daughter project: a PS2-inspired front end with a **web-theme beta** at **[akilluminati47.github.io/RIPPS2](https://akilluminati47.github.io/RIPPS2/)**. A custom OPL theme and `RIPPS2.elf` are planned next; the project is still alpha, but we recommend it as an alternative with features intended to be on par with RiptOPL.
 - **[OPL PS1 AIO Converter GUI](https://github.com/shaanhomebrew-cloud/OPL-PS1-AIO-Converter-GUI)** by **[shaan](https://github.com/shaanhomebrew-cloud)** — Windows all-in-one PS1/POPStarter preparation tool for converting BIN/CUE backups to VCDs and installing them to USB, MX4SIO, MMCE, iLink, exFAT HDD, SMB and APA internal HDD.
 - **[xeRAbora](https://github.com/hacan359/xerabora)** by **[hacan359](https://github.com/hacan359)** — the PC client for **RetroAchievements** on real PS2 hardware. Required client: **[v0.1.0-alpha.10](https://github.com/hacan359/xerabora/releases/tag/v0.1.0-alpha.10)**. RiptOPL's RA build is paired with and requires **xeRAbora v0.1.0-alpha.10** (which added console pointer-chain resolution and memory bounds safety). xeRAbora runs rcheevos, talks to the RetroAchievements servers and unlocks the achievements. It also builds the per-game watch list the console needs. Shipped as a shortcut inside `RIPTOPL-RetroAchievements-*.zip`; MIT licensed. RiptOPL’s RA stabilization on real hardware was driven by **[oMrRexD](https://github.com/oMrRexD)**, whose PRs #702–#705 fixed the ee_core stack squeeze, MMCE DEV9 path, cold-launch networking and settings placement.
 - **[OPL HTTP PC server](https://github.com/Docmine17/Open-PS2-Loader-HTTP)** by **[Docmine17](https://github.com/Docmine17)** — the PC side of RiptOPL’s **HTTP** protocol: a small static HTTP server with byte-range support that serves your `games.csv` catalog and streams the ISOs themselves. RiptOPL works with it **unmodified** — no new API, no catalog conversion, no changed folder layout — with host conformance checks against the upstream server. PS2 hardware validation is still pending.
@@ -912,7 +917,7 @@ With special and sincere thanks to:
 - **[techwritescode](https://git.techwritescode.dev/techwritescode/PSUManager)** — for
   **PSUManager**, whose CC0 core documents the PS2 save container format and independently
   validates the `APP_RIPTOPL.psu` and `APP_RIPTOPL-RA.psu` release saves. Its unmodified
-  core and license are preserved in [third_party/PSUManager](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/third_party/PSUManager/README.md).
+  core and license are preserved in [third_party/PSUManager](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/third_party/PSUManager/README.md).
 - **eliminator1403** — for dedicated **testing, bug reports, and real-hardware feedback** that
   has repeatedly caught issues and shaped fixes across this fork. Invaluable QA.
 - **Berion** — for the artwork and theme design that has shaped how OPL *looks* for years.
@@ -927,7 +932,7 @@ With special and sincere thanks to:
 ### The wider Open PS2 Loader team
 
 RiptOPL inherits the work of everyone who built Open PS2 Loader over the years. They are
-credited in full in [CREDITS](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/CREDITS), and named here so this fork never obscures whose
+credited in full in [CREDITS](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/CREDITS), and named here so this fork never obscures whose
 work it is built on:
 
 - **Core developers** — Ifcaro, volca, jimmikaelkael, polo35, izdubar, hominem.te.esse and
@@ -950,7 +955,7 @@ work it is built on:
 
 Enormous thanks to the testers who run rolling builds on real consoles and file the
 reports that shape the fixes — **eliminator1403, lucaslmgv, AndrewBento, AcidReach, bodvenomz,
-nuno6573, zackcage6 and Blade1984**.
+nuno6573, zackcage6, Blade1984 and Aislinn🏳️‍⚧️**.
 
 ### The name (this fork)
 
@@ -970,4 +975,4 @@ because that upstream work is open for everyone to learn from.
 
 ---
 
-Source: [README.md @ 1cccb18b090d](https://github.com/NathanNeurotic/RiptOPL/blob/1cccb18b090dac731695373fafe29f61652f6eec/README.md).
+Source: [README.md @ 6988499b84e6](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/README.md).

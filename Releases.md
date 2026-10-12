@@ -2,7 +2,7 @@
 
 **ps2build C\+\+ migration**
 
-This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/codex/sdk-llvm-parity/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
+This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/6988499b84e6049c7f544e4a8eff2769f58563a3/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
 
 # Releases and packages
 
@@ -66,4 +66,4 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ a432977d14b4](https://github.com/NathanNeurotic/RiptOPL/blob/a432977d14b4d812f389a110ee3f50bd9d5497a6/releases.html).
+Source: [releases.html @ 72e3dd6575c0](https://github.com/NathanNeurotic/RiptOPL/blob/72e3dd6575c0ff602cf087e1c7b812428984c2b8/releases.html).
