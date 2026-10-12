@@ -111,7 +111,7 @@ power or reset button.
 
 PS1 titles are a separate case again: they run under POPSTARTER or Ember, each of which has its own
 independent IGR behaviour built into that binary. RiptOPL's hook is not involved. See
-[VCD.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Reference).
+[VCD.md](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference).
 
 ---
 
@@ -172,11 +172,11 @@ in normal play can trigger IGR by accident. Set **Mode 6 — Disable IGR** for t
 
 ## See also
 
-* [CONTROLS.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls-Reference) — the full button reference
-* [NEUTRINO.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino-Reference) — the alternative core, which has no IGR
-* [VCD.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Reference) — PS1 titles and their own IGR behaviour
+* [CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference) — the full button reference
+* [NEUTRINO.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference) — the alternative core, which has no IGR
+* [VCD.md](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference) — PS1 titles and their own IGR behaviour
 
-**Related guide:** [In Game Reset](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset).
+**Related guide:** [In Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset).
 
 ---
 

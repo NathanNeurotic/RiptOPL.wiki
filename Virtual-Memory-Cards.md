@@ -69,7 +69,7 @@ Return to Game Settings and save. The VMC assignment is written to the per-game 
 
 **Or let the first launch do it**
 
-With [Settings → Game Launching → Create VMC on First Launch](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Settings#game-launching) on (it is off
+With [Settings → Game Launching → Create VMC on First Launch](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#game-launching) on (it is off
 by default), launching a PS2 game with nothing in VMC slot 1 does these steps for you: it creates an 8 MB card on the
 game's own device, named as the VMC screen would suggest (every disc of a multi-disc game shares one), assigns it to
 slot 1 and saves the game's config before the game starts. An existing card with that name is reused, and Back during
@@ -111,7 +111,7 @@ Before deleting, resizing or recreating any card that may contain saves, back up
 
 Separate an actual creation failure (format/write error, unfinished progress or missing file) from a completed card that receives a layout warning. Check the destination path, free space, device connection and whether the share is writable. A full console restart can clear a stuck creation session, but does not change a file's on-disk fragmentation.
 
-Report the card size, selected game core, filesystem, exact error and stage, and whether the same unchanged card works after a full restart. For Neutrino, record a fragment-budget or file-open failure separately from a native single-fragment warning. See [the bug-report checklist](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Troubleshooting#report-details); include VMC and PADEMU state.
+Report the card size, selected game core, filesystem, exact error and stage, and whether the same unchanged card works after a full restart. For Neutrino, record a fragment-budget or file-open failure separately from a native single-fragment warning. See [the bug-report checklist](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting#report-details); include VMC and PADEMU state.
 
 <a name="fragmentation"></a>
 
@@ -135,7 +135,7 @@ Back up an existing VMC before changing its allocation or recreating it. Modify/
 
 **Neutrino:** its BDM mapping can use multiple extents, with a shared 64-fragment budget across the game and memory-card files in the bundled runtime. A native OPL contiguity warning and a Neutrino fragment-budget failure are different checks. Record the selected core and the exact point where the error appears.
 
-For a creation failure, record the error text/code, whether progress completed, whether the file remains, PS2 model, RiptOPL version, loader/device, FAT32/exFAT/APA filesystem, changed settings, VMC and PADEMU state. Include whether the same card works after a retry or only until reboot. See [VMC troubleshooting](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Troubleshooting#vmc-errors).
+For a creation failure, record the error text/code, whether progress completed, whether the file remains, PS2 model, RiptOPL version, loader/device, FAT32/exFAT/APA filesystem, changed settings, VMC and PADEMU state. Include whether the same card works after a retry or only until reboot. See [VMC troubleshooting](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting#vmc-errors).
 
 <a name="access-errors"></a>
 
@@ -153,11 +153,11 @@ Answering **Yes** tells OPL to fall back to the physical Memory Card in that slo
 
 ## VMC with the Neutrino core
 
-When a game is launched via [Neutrino](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino), VMC images are passed differently. Instead of the IOP mcemu module, Neutrino receives a `-mc0=<path>` and/or `-mc1=<path>` argument pointing at the `.bin` file. RiptOPL builds these arguments from the same per-game `$VMC_0` / `$VMC_1` config keys — so if you have assigned a VMC via Game Settings it will be handed to Neutrino automatically on launch.
+When a game is launched via [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino), VMC images are passed differently. Instead of the IOP mcemu module, Neutrino receives a `-mc0=<path>` and/or `-mc1=<path>` argument pointing at the `.bin` file. RiptOPL builds these arguments from the same per-game `$VMC_0` / `$VMC_1` config keys — so if you have assigned a VMC via Game Settings it will be handed to Neutrino automatically on launch.
 
 - **USB, MX4SIO, exFAT HDD (BDM), and MMCE** — VMC is passed to Neutrino via a `-mcN=` argument and is supported on the normal Neutrino launch path.
 - **iLink** — the same `-mcN=massN:…` path is emitted, but the post-2692 iLink launch correction still needs hardware retest, so the complete launch-and-save path is not yet claimed as proven.
-- **UDPBD and UDPFS** — the network-backed path is emitted. For UDPFS the card is a file under the PC server's shared folder (`VMC/<name>.bin`) and the server must **not** run in read-only mode, or saves fail; consult the [Neutrino page](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino) for the current hardware-validation status of each network backend.
+- **UDPBD and UDPFS** — the network-backed path is emitted. For UDPFS the card is a file under the PC server's shared folder (`VMC/<name>.bin`) and the server must **not** run in read-only mode, or saves fail; consult the [Neutrino page](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) for the current hardware-validation status of each network backend.
 - **SMB** — not supported for Neutrino VMC (SMB transport is separate from BDM).
 - **Internal HDD (APA)** — not possible: Neutrino has no APA/pfs backing store to open the `.bin` from (the game itself streams from raw APA via `-bsd=ata -bsdfs=hdl`), and a VMC must live on the same device as the game (Neutrino loads exactly one backing-store driver per launch). The game boots with whatever card is physically present, and OPL shows a warning that the configured VMC was dropped. The OPL core honors the same VMC on HDD normally.
 
@@ -200,4 +200,4 @@ Yes. Because the Name field is free-form, you can type the same filename for mul
 ---
 
 Source: [vmc.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/vmc.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/vmc.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/vmc.html).

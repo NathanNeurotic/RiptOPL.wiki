@@ -7,7 +7,7 @@ says what exists, and the console streams the ISO itself with plain HTTP byte ra
 asks for sectors. The server must satisfy the client profile: no transfer encoding, no content
 encoding other than identity, no multipart responses, exact `Content-Range` and `Content-Length`
 for range reads, and complete response bodies. Check it with the
-[conformance tool](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP-Conformance).
+[conformance tool](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Conformance).
 
 Use HTTP only on a trusted, isolated local network. It provides no encryption or server/content
 authentication; range and length validation detect malformed responses, not substituted game data.
@@ -221,9 +221,9 @@ then reports a disc error. It will not sit there reconnecting forever.
 - **[Docmine17](https://github.com/Docmine17)** — the HTTP design, the byte-range reader this port
   follows, and the PC server.
 
-**Detailed reference:** [HTTP reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP-Reference).
+**Detailed reference:** [HTTP reference](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Reference).
 
 ---
 
 Source: [http.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/http.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/http.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/http.html).

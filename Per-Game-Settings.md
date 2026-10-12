@@ -43,7 +43,7 @@ The **Loader Core** picker selects which engine launches this title:
 | Value | Description |
 | --- | --- |
 | `<OPL>` | Pin this title to OPL's built-in EE core. |
-| `Neutrino` | Hand the game off to an external `neutrino.elf`. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino). |
+| `Neutrino` | Hand the game off to an external `neutrino.elf`. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). |
 | `Default` | Make no per-game choice — follow the global **Settings → Game Launching → Default Loader Core** value. This is what a title shows while it has no saved `$CoreLoader` key, so it is the state every game starts in. |
 
 Config key: `$CoreLoader` — no key is written while the picker reads **Default**.
@@ -83,7 +83,7 @@ Core is Neutrino. They are greyed under `<OPL>`.
   that are not block-backed — MMCE, UDPFS, APA HDD and VCD entries. `hdl` and `bd`
   are expert options: `bd` treats the whole block device as the disc, so it only fits a device (or a
   UDPBD server) holding a single raw ISO, and it is refused before launch on a drive that never reported its
-  device number (see [Launch arguments](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#launch-args)). Leave *Auto* for a normal
+  device number (see [Launch arguments](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#launch-args)). Leave *Auto* for a normal
   FAT/exFAT device with games in `DVD/`. Config key: `$NeutrinoBsdfs`.
 
 | Picker value | Neutrino flag emitted | Notes |
@@ -96,7 +96,7 @@ Core is Neutrino. They are greyed under `<OPL>`.
 | 1080i x3 | `-gsm=1080ix3` | Force 1080i — the community "1080p impression" setting |
 | Default | *(nothing per-game)* | Removes `$NeutrinoVideo` entirely, so the title follows the global **Settings → Game Launching → Neutrino Defaults → Neutrino Video** value |
 
-See [Neutrino Core §5](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#neutrino-video) for the same table with the global
+See [Neutrino Core §5](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#neutrino-video) for the same table with the global
 default explained.
 
 **i Manual -gsm wins**
@@ -127,7 +127,7 @@ audio plays correctly. The screen shows the default ticked. Untick it and save t
 | 3 | Unhook Syscalls | Removes OPL's syscall hooks after the game boots. Required for a small number of titles that patch or inspect syscalls themselves. | OPL \+ Neutrino (`-gc`) |
 | 4 | Skip Videos | Applies a zero file size to PSS video files and also skips Bink (.BIK) videos, preventing hangs on games that stall waiting for FMV playback. | **OPL core only** — greyed under Neutrino |
 | 5 | Emulate DVD-DL | Emulates a dual-layer DVD. Necessary for a handful of titles that check the disc layer-break position. | OPL \+ Neutrino (`-gc`) |
-| 6 | Disable IGR | Disables the [In-Game Reset (IGR)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset) hook. Use when IGR interferes with a game's own reset handling. | **OPL core only** — greyed under Neutrino |
+| 6 | Disable IGR | Disables the [In-Game Reset (IGR)](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset) hook. Use when IGR interferes with a game's own reset handling. | **OPL core only** — greyed under Neutrino |
 | 7 | Neutrino only — fix games that overrun an IOP buffer (`-gc=7`) | Passes `-gc=7` to Neutrino, which applies an IOP-side fix for games that overrun an IOP buffer. Has no effect at all under the OPL core. | **Neutrino only** — greyed under OPL |
 
 **i How -gc is built for Neutrino**
@@ -171,7 +171,7 @@ For each slot you can:
 
 VMC works with both the OPL core and Neutrino. Under Neutrino, OPL passes the VMC paths as
 `-mc0=<path>` / `-mc1=<path>` arguments. Config keys:
-`$VMC_0` (slot 1), `$VMC_1` (slot 2). See [VMC](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Virtual-Memory-Cards) for full
+`$VMC_0` (slot 1), `$VMC_1` (slot 2). See [VMC](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards) for full
 details on creating and managing VMC images.
 
 **i VMC and Neutrino: spaced names**
@@ -192,7 +192,7 @@ Neutrino core only the **PS2RD Cheat Image** row is greyed — Neutrino has no c
 In **Select Game Cheats** mode the cheats you pick are remembered for that game, by name, and are already
 ticked the next time it launches, on either core.
 
-For the cheat file format and a full how-to, see [Cheats](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Cheats) and the
+For the cheat file format and a full how-to, see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats) and the
 [POPStarter cheats reference](https://nathanneurotic.github.io/POPSLoader/cheats.html).
 
 <a name="gsm"></a>
@@ -207,7 +207,7 @@ If the game's Loader Core is set to Neutrino, opening Configure GSM displays the
 *"This setting is not used with the Neutrino core."* Use the **Neutrino Video** picker on the
 Game Settings screen instead.
 
-The GSM screen is covered in full on the [GSM Video Modes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM) page: the Settings Mode
+The GSM screen is covered in full on the [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM) page: the Settings Mode
 (Global / Per Game / Per Game \+ Global), all 30 modes, the three-step confirmation on 1080p, Emulate FIELD
 Flipping, and how to recover a game that loses the picture.
 
@@ -223,9 +223,9 @@ If the game's Loader Core is set to Neutrino, opening Controller Emulation displ
 
 DualSense / DualShock 5 (USB) support is off in the default builds, but you do not have to build it
 yourself: each release flavour also ships a ready-made `-ds5.ELF` loader as its own named
-download. See the [Releases](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Releases) page.
+download. See the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
 
-The PADEMU screen is covered in full on the [PADEMU](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU) page: USB and Bluetooth
+The PADEMU screen is covered in full on the [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU) page: USB and Bluetooth
 modes, per-port emulation and vibration, multitap, and the fake-DS3 workaround.
 
 <a name="osd-language"></a>
@@ -269,7 +269,7 @@ Neutrino, so the Loader Core selector is pinned to `Default` and locked on any P
 entry: the choice is inert and no `$CoreLoader` key is written. For POPSTARTER-specific
 settings (IGR hotkeys, multi-disc, cheats), see the
 [POPStarter docs](https://nathanneurotic.github.io/POPSLoader/); for Ember, see
-[Ember — the second PS1 core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#ember). An Ember row's Triangle menu has its own
+[Ember — the second PS1 core](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#ember). An Ember row's Triangle menu has its own
 **Ember Game Settings** entry for that game's Ember Timing, Dithering, Shading and Controller,
 written to the game's `settings.txt` as soon as you press OK.
 
@@ -352,4 +352,4 @@ on the same drive.
 ---
 
 Source: [per-game-settings.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/per-game-settings.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/per-game-settings.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

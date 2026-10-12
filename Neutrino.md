@@ -7,7 +7,7 @@ RiptOPL can hand any individual game to an **external [Neutrino](https://github.
 **Neutrino is created by [rickgaiser](https://github.com/rickgaiser)** — a
 *"Small, Fast and Modular PS2 Device Emulator"*. The
 release package bundles the official latest build as a ready-to-use `neutrino/` folder
-under its **AFL-3.0** licence; see [Credits](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Credits#special-thanks) for the full
+under its **AFL-3.0** licence; see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits#special-thanks) for the full
 attribution. Report *launching* problems to us and genuine Neutrino bugs upstream.
 
 **These features are specific to RiptOPL**
@@ -58,7 +58,7 @@ case-sensitive. The other old choices load as *\<not set\>*.
 
 ### Network boot exception
 
-The [UDPBD / UDPFS](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot) feature ships its **own bundled Neutrino** — a drag-and-drop `neutrino/` folder (`neutrino.elf` plus `config/` and `modules/`) in the release zip, pre-populated with the UDPFS config. Per-game Neutrino use still needs you to supply `neutrino.elf` at the paths above.
+The [UDPBD / UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) feature ships its **own bundled Neutrino** — a drag-and-drop `neutrino/` folder (`neutrino.elf` plus `config/` and `modules/`) in the release zip, pre-populated with the UDPFS config. Per-game Neutrino use still needs you to supply `neutrino.elf` at the paths above.
 
 <a name="per-game-core"></a>
 
@@ -87,7 +87,7 @@ Save. The selection is written as `$CoreLoader` in that game's `.cfg` file.
 | Internal ATA (BDM block device) | Yes |
 | Internal HDD (APA partition → HDL) | Yes |
 | MMCE (SD2PSX / MemCard PRO2) | Yes |
-| UDPBD / UDPFS (network block device) | Yes — and **required**; no OPL core backend exists for these (see [Network Boot](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot)). Both work on a real PS2; the UDPBD test (2026-09-26) used every Neutrino setting at its default. |
+| UDPBD / UDPFS (network block device) | Yes — and **required**; no OPL core backend exists for these (see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)). Both work on a real PS2; the UDPBD test (2026-09-26) used every Neutrino setting at its default. |
 | SMB / Ethernet | No — falls back to `<OPL>` |
 | USB Extreme split images (`.ul`) | No — falls back to `<OPL>` |
 | Compressed ISO (`.zso`) | No — falls back to `<OPL>` |
@@ -112,7 +112,7 @@ Unsupported sources fall back to the `<OPL>` core automatically with an on-scree
 
 **PS1 games are a separate path**
 
-PlayStation 1 titles always boot through their own core — **POPSTARTER.ELF** for `*.VCD`, **ember.elf** for Ember titles — never OPL's core and never Neutrino. The Loader Core selector is locked and has no effect for PS1 games. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games).
+PlayStation 1 titles always boot through their own core — **POPSTARTER.ELF** for `*.VCD`, **ember.elf** for Ember titles — never OPL's core and never Neutrino. The Loader Core selector is locked and has no effect for PS1 games. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
 <a name="neutrino-device"></a>
 
@@ -178,7 +178,7 @@ OPL always builds the **mandatory Neutrino arguments** automatically from the ga
 | `-logo` | Only when **PS2 Logo** is enabled |
 | `-gsm=<mode>` | Only when a **Neutrino Video** mode resolves — the per-game picker, or the global **Settings → Game Launching → Neutrino Defaults → Neutrino Video** default when the per-game picker is “Default” (see §5) |
 | `-mc0=<path>` / `-mc1=<path>` | Only when a per-game VMC is configured for that slot |
-| `-cfg=riptopl-cheats` | Only when cheats are on for the game and at least one code is enabled. The codes are written to `riptopl-cheats.toml` first (see [Cheats](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Cheats#neutrino)). It goes after your own options; Neutrino keeps only the last `-cfg`, so a `-cfg=` you forward still loads, through that file's `depends`. |
+| `-cfg=riptopl-cheats` | Only when cheats are on for the game and at least one code is enabled. The codes are written to `riptopl-cheats.toml` first (see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino)). It goes after your own options; Neutrino keeps only the last `-cfg`, so a `-cfg=` you forward still loads, through that file's `depends`. |
 
 <a name="extra-args"></a>
 
@@ -287,8 +287,8 @@ The per-game settings screen adapts to the **Loader Core** chosen for each title
 - **Compat Modes 4 (Skip Videos) and 6 (Disable IGR)** are greyed — these are OPL ee-core features with no Neutrino equivalent. OPL never forwards them.
 - **Mode 7** is available (Neutrino-only; see above).
 - The **Configure GSM**, **Controller Emulation** and **OSD Settings** screens show a "not used with the Neutrino core" message instead of dead controls. Use the Neutrino Video picker for video forcing.
-- **Cheat Settings** works on both cores; only its **PS2RD Cheat Image** row is greyed, because Neutrino has no cheat-image support. See [Cheats with the Neutrino core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Cheats#neutrino).
-- **VMC** and the rest of **Game Settings** remain fully available — VMC is passed to Neutrino as `-mc0`/`-mc1` arguments on BDM devices (USB/iLink/MX4SIO/exFAT HDD/UDPBD), MMCE and UDPFS. The one exception is **APA HDD**: Neutrino has no APA/pfs backing store to open the `.bin` from, so the game boots *without* the VMC and OPL shows a warning (the OPL core honors the same card normally). See [VMC with the Neutrino core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Virtual-Memory-Cards#neutrino-vmc).
+- **Cheat Settings** works on both cores; only its **PS2RD Cheat Image** row is greyed, because Neutrino has no cheat-image support. See [Cheats with the Neutrino core](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino).
+- **VMC** and the rest of **Game Settings** remain fully available — VMC is passed to Neutrino as `-mc0`/`-mc1` arguments on BDM devices (USB/iLink/MX4SIO/exFAT HDD/UDPBD), MMCE and UDPFS. The one exception is **APA HDD**: Neutrino has no APA/pfs backing store to open the `.bin` from, so the game boots *without* the VMC and OPL shows a warning (the OPL core honors the same card normally). See [VMC with the Neutrino core](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#neutrino-vmc).
 - **UDPBD / UDPFS games** have no OPL core backend, so the Loader Core selector is locked to Neutrino for them and cannot be changed.
 
 ### When Loader Core \= \<OPL\>
@@ -297,7 +297,7 @@ The screen is unchanged from classic OPL. The Neutrino Launch Args field and Neu
 
 **What does Neutrino actually honor from OPL's per-game settings?**
 
-Neutrino honors: the storage backend \+ image path (`-bsd` / `-dvd`, automatic), the compat mode subset that maps to `-gc` (Modes 1/2/3/5/7), VMC via `-mc0`/`-mc1` (BDM/MMCE/UDPFS — not APA HDD), `-logo` (PS2 logo), `-dbc` (debug colors), the Neutrino Video picker (`-gsm`; per-game with a global default in Settings), the free-text **Neutrino Launch Args** field, and PS2RD cheats (handed over in `riptopl-cheats.toml`; see [Cheats](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Cheats#neutrino)). It does **not** honor: the PS2RD Cheat Image (`.img`), OPL GSM (OPL patches the GS registers), IGR (OPL's in-game reset hook), PADEMU (OPL's USB gamepad emulation), or OSD Language — all are OPL-embedded-core features with no Neutrino equivalent.
+Neutrino honors: the storage backend \+ image path (`-bsd` / `-dvd`, automatic), the compat mode subset that maps to `-gc` (Modes 1/2/3/5/7), VMC via `-mc0`/`-mc1` (BDM/MMCE/UDPFS — not APA HDD), `-logo` (PS2 logo), `-dbc` (debug colors), the Neutrino Video picker (`-gsm`; per-game with a global default in Settings), the free-text **Neutrino Launch Args** field, and PS2RD cheats (handed over in `riptopl-cheats.toml`; see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino)). It does **not** honor: the PS2RD Cheat Image (`.img`), OPL GSM (OPL patches the GS registers), IGR (OPL's in-game reset hook), PADEMU (OPL's USB gamepad emulation), or OSD Language — all are OPL-embedded-core features with no Neutrino equivalent.
 
 
 
@@ -307,21 +307,21 @@ Neutrino honors: the storage backend \+ image path (`-bsd` / `-dvd`, automatic),
 
 UDPBD and UDPFS stream games from a PC over the LAN as network block devices. The block protocols (UDPBD and UDPFS-Image) share the BDM block tab — labelled **UDPBD Games** or **UDPFSBD Games** depending on which one is active — while UDPFS-Files is a separate filesystem device with its own **UDPFS Games** tab. Only one can be active per boot anyway (a single NIC), so the two never appear side by side. Either list carries covers and per-game settings. Because there is no OPL cdvdman backend for network block devices, these games **always and only launch via Neutrino** — OPL forces the Neutrino core automatically, and if `neutrino.elf` is missing it warns and returns to the menu (there is no `<OPL>` fallback).
 
-Full setup, server instructions, and the UDPBD vs UDPFS protocol comparison are on the [Network Boot](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot) page.
+Full setup, server instructions, and the UDPBD vs UDPFS protocol comparison are on the [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) page.
 
-- [Network Boot UDPBD \& UDPFS setup, server requirements, static IP](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot)
-
-
-
-- [Per-game Settings Every per-game option explained](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings)
+- [Network Boot UDPBD \& UDPFS setup, server requirements, static IP](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
-- [VMC Virtual memory cards — works under Neutrino too](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Virtual-Memory-Cards)
+- [Per-game Settings Every per-game option explained](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings)
 
 
 
-- [PS1 Games (VCD) Separate path — always POPSTARTER, never Neutrino](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games)
+- [VMC Virtual memory cards — works under Neutrino too](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards)
+
+
+
+- [PS1 Games (VCD) Separate path — always POPSTARTER, never Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games)
 
 <a name="automatic-install-check"></a>
 
@@ -331,9 +331,9 @@ An ELF alone is not a complete Neutrino installation. The resolver checks for `c
 
 If manual selection works but automatic lookup fails, report the exact loader revision, active game device, custom path and folder tree. Do not conclude that slot 2 is unsupported from that symptom alone.
 
-**Detailed reference:** [Neutrino reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino-Reference).
+**Detailed reference:** [Neutrino reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference).
 
 ---
 
 Source: [neutrino.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/neutrino.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/neutrino.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

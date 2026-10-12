@@ -10,8 +10,8 @@ The PS2RD cheat engine is an **OPL core feature**. When a game's Loader Core is 
 **Neutrino**, opening **Cheat Settings** shows a notice that the feature is not used with the
 Neutrino core, and no cheat options are presented; the cheat engine does not run
 — Neutrino manages the game environment itself. If you need cheats for a title, leave its Loader
-Core on **OPL** (the default). See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino) and
-[Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings) for details.
+Core on **OPL** (the default). See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) and
+[Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings) for details.
 
 <a name="cht-files"></a>
 
@@ -224,7 +224,7 @@ rewritten every time and is safe to delete.
 - If the folder will not take the file (a read-only share, a full card), RiptOPL asks before launching
   without cheats. Auto Loading launches without them.
 - The **PS2RD Cheat Image** (`.img`) is OPL-core only and is greyed for a Neutrino game.
-- **Show Launch Arguments** (see [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#show-args)) shows the
+- **Show Launch Arguments** (see [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#show-args)) shows the
   `-cfg` before you launch.
 
 <a name="ps2rd-image"></a>
@@ -292,17 +292,17 @@ if the source is set to Global). The relevant config keys are:
 
 ## Related pages
 
-- [Per-game Settings Full walk-through of every per-title option panel](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings)
+- [Per-game Settings Full walk-through of every per-title option panel](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings)
 
 
 
-- [Neutrino Core Why cheats are greyed under Neutrino](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino)
+- [Neutrino Core Why cheats are greyed under Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)
 
 
 
-- [VMC Virtual Memory Cards — another per-game feature](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Virtual-Memory-Cards)
+- [VMC Virtual Memory Cards — another per-game feature](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards)
 
 ---
 
 Source: [cheats.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/cheats.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/cheats.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/cheats.html).

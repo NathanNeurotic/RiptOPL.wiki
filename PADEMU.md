@@ -4,13 +4,13 @@ PADEMU lets a DualShock 3 or DualShock 4 stand in for a PS2 controller. The game
 PS2 pad; PADEMU translates for it. Connect over USB or Bluetooth, on either pad port, with optional vibration
 and multitap emulation.
 
-PADEMU is the work of **belek666** — see [Credits \& Sources](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Credits).
+PADEMU is the work of **belek666** — see [Credits \& Sources](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits).
 
 **PADEMU is an OPL-core feature**
 
 It is not available under Neutrino. Opening the PADEMU screen for a title whose Loader Core is Neutrino shows
 *"This setting is not used with the Neutrino core."* If you need PADEMU for a game, that game has to
-launch on the OPL core. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino).
+launch on the OPL core. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 
 PADEMU is compiled in by default, so stock builds have it.
 
@@ -21,7 +21,7 @@ PADEMU is compiled in by default, so stock builds have it.
 PADEMU is configured per game: Triangle on a title → **Controller Emulation**. The first row, **Settings
 Mode**, chooses between **Global** (follow the defaults set in *Settings → Controller Settings →
 Controller Emulation*) and **Per Game**
-(this title's own settings). See [Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings).
+(this title's own settings). See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings).
 
 | Option | What it does |
 | --- | --- |
@@ -69,7 +69,7 @@ already hardware-proven.
 CI produces a ready-made DualSense loader as a separate named asset for each SDK flavour — look for the
 `-ds5.ELF` downloads on the release. They are built best-effort: if that build fails for a given
 run, the asset is skipped for that run rather than holding up the release, so it will not always be present.
-See [Releases](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Releases).
+See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 
 <a name="troubleshooting"></a>
 
@@ -85,7 +85,7 @@ connected (USB vs BT).
 **No vibration.** Vibration is per port and only becomes available once that port's Emulation is on.
 Confirm the port is right, then that vibration is enabled on it. This is separate from the menu's own
 **Controller Vibration in Menus** setting, which is about the RiptOPL browser rather than the game — see
-[Controls](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls#rumble).
+[Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls#rumble).
 
 **A Bluetooth controller will not pair.** Confirm the adapter is one PADEMU supports and is plugged into
 the console, then try **Fake DS3 Workaround** if the controller is not a genuine Sony unit.
@@ -93,9 +93,9 @@ the console, then try **Fake DS3 Workaround** if the controller is not a genuine
 **Multitap options are greyed out.** Multitap Emulator On Port only becomes available once Multitap
 Emulation itself is on.
 
-**Detailed reference:** [PADEMU reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU-Reference).
+**Detailed reference:** [PADEMU reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU-Reference).
 
 ---
 
 Source: [pademu.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/pademu.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/pademu.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/pademu.html).

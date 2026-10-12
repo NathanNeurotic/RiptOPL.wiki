@@ -24,7 +24,7 @@ RIPTOPL-LANGS-*.zip
 
 It contains the `.lng` language files and the non-Latin fonts some of them need. To install:
 
-1. Download `RIPTOPL-LANGS-*.zip` from the [release](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Releases).
+1. Download `RIPTOPL-LANGS-*.zip` from the [release](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 2. Extract it.
 3. Copy the files into the `LNG/` folder on the device you boot RiptOPL from.
 
@@ -76,7 +76,7 @@ Two different things are called "language" in RiptOPL:
 | Setting | What it changes |
 | --- | --- |
 | **Language** (*Settings → Interface*) | The language of **RiptOPL's own menus**. This page. |
-| **OSD Settings** (Triangle on a game, or Game Launching → OSD Defaults) | The language, TV aspect and video mode **written into EEPROM as a game boots** — it changes what the *game* sees, not what RiptOPL shows. OPL core only; not available under Neutrino. See [Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings). |
+| **OSD Settings** (Triangle on a game, or Game Launching → OSD Defaults) | The language, TV aspect and video mode **written into EEPROM as a game boots** — it changes what the *game* sees, not what RiptOPL shows. OPL core only; not available under Neutrino. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings). |
 
 <a name="troubleshooting"></a>
 
@@ -99,9 +99,9 @@ appearing blank, and a language pack from an older build will not have RiptOPL's
 *wrong* text rather than falling back to English. If translated strings look mismatched or nonsensical,
 download the language pack that goes with your build.
 
-**Detailed reference:** [Language maintenance](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Language-Maintenance).
+**Detailed reference:** [Language maintenance](https://github.com/NathanNeurotic/RiptOPL/wiki/Language-Maintenance).
 
 ---
 
 Source: [languages.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/languages.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/languages.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/languages.html).

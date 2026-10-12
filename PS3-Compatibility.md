@@ -40,9 +40,9 @@ units are not backward compatible.
 
 On a qualifying PS3, RiptOPL supports the same three storage backends it does on a real PS2:
 
-- **USB** — FAT32 or exFAT USB mass storage. Works with any entry point (ODE, Swap Magic, CFW). See [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/USB-MX4SIO-and-iLink).
-- **SMB** — Games streamed over a network share. Works with any entry point. See [SMB (network share)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/SMB).
-- **HDD** — Internal PS3 hard drive (APA partition scheme, same format as a real PS2 HDD). **CFW with Cobra is required** — ODE and optical-disc entry points do not expose the HDD to the PS2 environment. See [Internal HDD](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD).
+- **USB** — FAT32 or exFAT USB mass storage. Works with any entry point (ODE, Swap Magic, CFW). See [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink).
+- **SMB** — Games streamed over a network share. Works with any entry point. See [SMB (network share)](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB).
+- **HDD** — Internal PS3 hard drive (APA partition scheme, same format as a real PS2 HDD). **CFW with Cobra is required** — ODE and optical-disc entry points do not expose the HDD to the PS2 environment. See [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD).
 
 **MMCE, MX4SIO, iLink, UDPBD, UDPFS on PS3**
 
@@ -98,4 +98,4 @@ from the PlayStation Store, or RPCS3 on a PC).
 ---
 
 Source: [ps3-bc.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/ps3-bc.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/ps3-bc.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps3-bc.html).

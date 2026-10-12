@@ -19,8 +19,8 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 from markdownify import MarkdownConverter
 
-REPO = "https://github.com/NathanNeurotic/Open-PS2-Loader"
-SITE = "https://nathanneurotic.github.io/Open-PS2-Loader/"
+REPO = "https://github.com/NathanNeurotic/RiptOPL"
+SITE = "https://nathanneurotic.github.io/RiptOPL/"
 WIKI = REPO + "/wiki/"
 ROOT = Path(__file__).resolve().parent.parent
 MD = MarkdownIt("commonmark", {"html": True}).enable("table")
@@ -61,6 +61,7 @@ SITE_GROUPS = {
         ("favourites", "Favorites", "Favorites"),
         ("themes", "Themes", "Theme engine"),
         ("languages", "Languages", "Languages"),
+        ("unicode-titles", "Unicode-Game-Titles", "Unicode and Japanese game titles"),
     ],
     "Help and reference": [
         ("troubleshooting", "Troubleshooting", "Troubleshooting"),
@@ -136,7 +137,7 @@ def rewrite_url(url, kind, origin, sha, image=False):
     if path in DOCS and not image:
         return WIKI + DOCS[path][0] + query + fragment
     if image:
-        return f"https://raw.githubusercontent.com/NathanNeurotic/Open-PS2-Loader/{sha}/{quote(path, safe='/')}" + query + fragment
+        return f"https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/{sha}/{quote(path, safe='/')}" + query + fragment
     return source_url(kind, path, sha) + query + fragment
 
 
@@ -342,9 +343,9 @@ Use Python 3.10 or newer, Git, and three separate sibling directories. The sourc
 site checkouts must be clean. Existing working copies are also accepted by the builder.
 
 ```sh
-git clone --depth 1 --single-branch --branch rebuild/main https://github.com/NathanNeurotic/Open-PS2-Loader.git source
-git clone --depth 1 --single-branch --branch gh-pages https://github.com/NathanNeurotic/Open-PS2-Loader.git site
-git clone https://github.com/NathanNeurotic/Open-PS2-Loader.wiki.git wiki
+git clone --depth 1 --single-branch --branch rebuild/main https://github.com/NathanNeurotic/RiptOPL.git source
+git clone --depth 1 --single-branch --branch gh-pages https://github.com/NathanNeurotic/RiptOPL.git site
+git clone https://github.com/NathanNeurotic/RiptOPL.wiki.git wiki
 cd wiki
 python -m venv .venv
 ```

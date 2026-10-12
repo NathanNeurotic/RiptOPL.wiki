@@ -640,7 +640,7 @@ both between the two screenshots of the info page.
 For a complete, working reference, open the bundled `<OPL>` and `<Coverflow>` themes and the
 `misc/conf_theme_OPL.cfg` / `misc/theme_coverflow.cfg` sources in the repository.
 
-**Related guide:** [Themes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes).
+**Related guide:** [Themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes).
 
 ---
 

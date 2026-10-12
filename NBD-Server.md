@@ -184,21 +184,21 @@ The lwNBD source is vendored from [github.com/bignaux/lwNBD](https://github.com/
 
 ## Related pages
 
-- [Internal HDD APA/PFS \& exFAT (BDMA) setup](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD)
+- [Internal HDD APA/PFS \& exFAT (BDMA) setup](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD)
 
 
 
-- [Network Boot Stream games over LAN via UDPBD/UDPFS](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot)
+- [Network Boot Stream games over LAN via UDPBD/UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
-- [SMB Share a PC folder as a game source](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/SMB)
+- [SMB Share a PC folder as a game source](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)
 
 
 
-- [Settings Reference All settings including Write Operations](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Settings)
+- [Settings Reference All settings including Write Operations](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings)
 
 ---
 
 Source: [nbd.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/nbd.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/nbd.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/nbd.html).

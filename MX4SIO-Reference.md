@@ -68,7 +68,7 @@ For a controlled hardware check:
 Until that A/B test is reported, this is a source- and build-validated fix with hardware
 confirmation still pending.
 
-**Related guide:** [USB MX4SIO and iLink](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/USB-MX4SIO-and-iLink).
+**Related guide:** [USB MX4SIO and iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink).
 
 ---
 

@@ -4,7 +4,7 @@ Load PS2 (and PS1) games directly from a shared folder on a Windows PC, Linux Sa
 
 **SMB and Network Boot share the same adapter**
 
-The PS2 has one Ethernet port and one network driver. **SMB (ETH) and Network Boot (UDPBD/UDPFS) are mutually exclusive** — selecting one in **Game Sources** excludes the others. If you switch, you must save and restart for the change to take effect. See [Network Boot](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot) for the UDPBD/UDPFS alternative.
+The PS2 has one Ethernet port and one network driver. **SMB (ETH) and Network Boot (UDPBD/UDPFS) are mutually exclusive** — selecting one in **Game Sources** excludes the others. If you switch, you must save and restart for the change to take effect. See [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) for the UDPBD/UDPFS alternative.
 
 <a name="requirements"></a>
 
@@ -126,7 +126,7 @@ The **Network** page stores the *how*: protocol, address and credentials. **Game
 | Row | Values | What it does |
 | --- | --- | --- |
 | **Network Connectivity** (Game Sources) | Off / Manual / Auto | The network *start mode*, using the same three options as every other device. **Off** loads no network transport at all. **Manual** registers the **ETH Games** tab and connects when you navigate into it — boot stays fast and you only pay the connection cost on entry. **Auto** brings the stack up during startup instead. |
-| **Protocol** (Game Sources, under Network Connectivity, and Network) | SMB / UDPFS / UDPBD / HTTP | Which transport owns the single Ethernet adapter. One setting shown on both pages. **SMB** is the network-share client documented on this page; UDPFS and UDPBD select Network Boot instead — see [Network Boot](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot). |
+| **Protocol** (Game Sources, under Network Connectivity, and Network) | SMB / UDPFS / UDPBD / HTTP | Which transport owns the single Ethernet adapter. One setting shown on both pages. **SMB** is the network-share client documented on this page; UDPFS and UDPBD select Network Boot instead — see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot). |
 | **SMB Version** (Network) | SMBv1 / SMB2 | Which SMB dialect to speak. **SMBv1** is the default. Live only while **Protocol** is SMB, and greyed out otherwise — but the value is kept, so detouring through UDPFS and back does not silently reset you to SMBv1. See [SMB Version](#smb-version) below. |
 | **Access** (Network) | Files / IMG | Only meaningful for UDPFS. Under **SMB** it is locked to **Files** and greyed out; under UDPBD it is locked to **IMG**. You never need to touch it for an SMB setup. |
 
@@ -206,7 +206,7 @@ The screen shows what those files already contain, or says none were found. **Im
 
 The **SMB Version** setting governs OPL's own browsing and its in-game reader. It does not reach POPSTARTER: the module set OPL checks for on the memory card is the SMBv1 one (`smbman.irx`), and POPSTARTER reads its own `SMBCONFIG.DAT`, not OPL's dialect choice. So a PS1 VCD launched over SMB still needs a server that answers **SMBv1**, even if you have set OPL to SMB2 for PS2 games. If your server is SMB2-only, PS2 games over SMB will work and PS1 VCDs over SMB will not.
 
-For deeper PS1 coverage — cover art by PS1 disc ID, the four **PS2/PS1 Game Display** modes, and BDMA module equipping for block devices — see [PS1 Games (VCD)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games).
+For deeper PS1 coverage — cover art by PS1 disc ID, the four **PS2/PS1 Game Display** modes, and BDMA module equipping for block devices — see [PS1 Games (VCD)](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
 **Does the BDMA exFAT equip apply to SMB?**
 
@@ -225,7 +225,7 @@ The PS2's DEV9 expansion bay contains the Ethernet adapter (SMAP). There is only
 
 To switch from SMB to Network Boot (or vice versa), go to **Game Sources**, change the **Protocol** row, save, and restart OPL. You do not need to change any hardware.
 
-The two approaches serve different use cases: SMB lets any device on the LAN (NAS, always-on PC, server) host your library with no special server software beyond a standard file share; Network Boot via UDPBD/UDPFS requires a dedicated server process running on a PC during play but streams the disc image at block-device level (Neutrino handles the disc emulation, not OPL's loader core). See [Network Boot (UDPBD/UDPFS)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot) for details.
+The two approaches serve different use cases: SMB lets any device on the LAN (NAS, always-on PC, server) host your library with no special server software beyond a standard file share; Network Boot via UDPBD/UDPFS requires a dedicated server process running on a PC during play but streams the disc image at block-device level (Neutrino handles the disc emulation, not OPL's loader core). See [Network Boot (UDPBD/UDPFS)](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) for details.
 
 <a name="troubleshooting-smb"></a>
 
@@ -283,21 +283,21 @@ The `eth_prefix` key (set via **Settings → General \& System → ETH Prefix Pa
 
 ## See also
 
-- [Network Boot UDPBD \& UDPFS — block-level streaming via Neutrino](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot)
+- [Network Boot UDPBD \& UDPFS — block-level streaming via Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
-- [PS1 Games (VCD) PS1 view, POPSTARTER config, BDMA equip](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games)
+- [PS1 Games (VCD) PS1 view, POPSTARTER config, BDMA equip](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games)
 
 
 
-- [Neutrino Core External loader core — per-game device \& args](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino)
+- [Neutrino Core External loader core — per-game device \& args](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)
 
 
 
-- [NBD Server Expose the internal HDD to a PC over the network](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/NBD-Server)
+- [NBD Server Expose the internal HDD to a PC over the network](https://github.com/NathanNeurotic/RiptOPL/wiki/NBD-Server)
 
 ---
 
 Source: [smb.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/smb.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/smb.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/smb.html).

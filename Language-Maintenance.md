@@ -99,7 +99,7 @@ Fork-added strings are the labels in `lng_tmpl/_base.yml` that upstream doesn't 
 see which are still English-only in a given language, run `make languages` and look for
 `untranslated` entries in `lng_src/<Language>.yml` after the overlay step.
 
-**Related guide:** [Languages](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Languages).
+**Related guide:** [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages).
 
 ---
 

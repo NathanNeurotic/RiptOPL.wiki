@@ -30,7 +30,7 @@ The per-game page's first row, **Settings Mode** (stored as `$GSMSource`), decid
 
 **Per Game \+ Global** is the option to reach for when you want one game to differ from your global setup
 in a single respect — a different video mode, say — while still tracking your global choices for everything
-else. See [Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings).
+else. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings).
 
 <a name="options"></a>
 
@@ -124,7 +124,7 @@ games are affected, check both.
 
 That is the global Video Mode setting. Hold **Triangle \+ Cross while RiptOPL boots** to force the menu to
 480p progressive, or **Triangle \+ Circle** to force Auto (interlaced) on a TV that can't take 480p. See
-[Controls](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls#at-boot).
+[Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls#at-boot).
 
 <a name="looks-wrong"></a>
 
@@ -145,11 +145,11 @@ tend to be poor GSM candidates; try a less aggressive mode or leave GSM off for 
 **Neutrino** does not use OPL's GSM. It has its own forced video mode handling, and the per-game
 **Neutrino GSM Compatibility** option is the equivalent field-flipping fix — "for games that shake or tear
 under a forced Neutrino video mode". Set it there rather than on the GSM page when the Loader Core is
-Neutrino. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino).
+Neutrino. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 
 **PS1 titles** run under POPSTARTER or Ember and do not use OPL's GSM either. Modes 6 and 7 in the list
 above are named "PS1 NTSC/PAL" because of the raster they produce, not because they apply to PS1 games. See
-[PS1 Games](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games).
+[PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
 <a name="not-gsm"></a>
 
@@ -172,7 +172,7 @@ forwards `GSM1080P=1` on to `ee_core/Makefile`.
 So every shipped build has mode 29 and the list is a consistent 30 entries across published flavours.
 Building with `GSM1080P=0` drops it and shortens the list.
 
-In-game screenshots (IGS) require GSM to be enabled — see [In-Game Reset](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset#igs).
+In-game screenshots (IGS) require GSM to be enabled — see [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#igs).
 
 | File | Role |
 | --- | --- |
@@ -180,9 +180,9 @@ In-game screenshots (IGS) require GSM to be enabled — see [In-Game Reset](http
 | `src/guigame.c` | The GSM settings page, the mode list, and the 1080p confirmation gate |
 | `src/dialogs.c` | The six GSM dialog rows |
 
-**Detailed reference:** [GSM reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM-Reference).
+**Detailed reference:** [GSM reference](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM-Reference).
 
 ---
 
 Source: [gsm.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/gsm.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/gsm.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/gsm.html).

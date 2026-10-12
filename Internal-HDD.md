@@ -81,7 +81,7 @@ The `pfs0:` prefix above refers to the mounted OPL data partition — in practic
 ### Installing games (HDL-Dump / NBD)
 
 OPL does not install games itself — you install them from a PC using **HDL-Dump** over the network (via OPL's
-built-in [NBD server](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/NBD-Server)). The typical workflow:
+built-in [NBD server](https://github.com/NathanNeurotic/RiptOPL/wiki/NBD-Server)). The typical workflow:
 
 ### Start the NBD server on the PS2
 
@@ -92,7 +92,7 @@ is ready. OPL must have a configured IP address (static or DHCP).
 
 On Linux: `sudo nbd-client 192.168.x.x /dev/nbd1` (load the `nbd` kernel module first with
 `sudo modprobe nbd`). On Windows, use the NBD client of your choice. The drive appears as a raw block
-device to the OS. See the [NBD Server](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/NBD-Server) page for full client instructions.
+device to the OS. See the [NBD Server](https://github.com/NathanNeurotic/RiptOPL/wiki/NBD-Server) page for full client instructions.
 
 ### Inject the game with HDL-Dump
 
@@ -113,7 +113,7 @@ In **Game Sources**, set **HDD (APA) Start Mode** to Manual or Auto. On the next
 
 No — RiptOPL (like all recent OPL builds) uses the NBD server protocol. The older HDL server is gone. HDL-Dump
 still works perfectly; only the transport has changed from HDL's proprietary protocol to the open NBD standard.
-See the [NBD Server](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/NBD-Server) page for details.
+See the [NBD Server](https://github.com/NathanNeurotic/RiptOPL/wiki/NBD-Server) page for details.
 
 
 
@@ -138,7 +138,7 @@ Ember uses a separate exact namespace: **`__.EMBER`** or
 `EMBER/ember.elf`, `EMBER/bios.bin`, and `EMBER/games/`. RiptOPL scans
 these partitions even when the drive has no POPSTARTER partitions, mounts them on `pfs1:`
 for listing, then remounts the selected one read/write on `pfs0:` and hands that live mount
-to Ember. See [PS1 Games](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games) for the display-mode and launch workflow.
+to Ember. See [PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) for the display-mode and launch workflow.
 
 <a name="exfat-bdm"></a>
 
@@ -254,7 +254,7 @@ If you turn that toggle **Off** to manage the equip yourself, they appear on the
 **BDMA Source** to **Internal HDD** (the source identifies your drive by its `ata` driver and
 reads its `POPS/usbd.irx.ata` \+ `POPS/usbhdfsd.irx.ata`).
 
-See [PS1 Games (VCD) — exFAT BDMA equip](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#bdma) for the complete walkthrough,
+See [PS1 Games (VCD) — exFAT BDMA equip](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#bdma) for the complete walkthrough,
 including the BDMA Source setting.
 
 <a name="disk-safety"></a>
@@ -267,7 +267,7 @@ you may know from older OPL builds:
 
 - **No Delete on the HDD, and no Rename for PS2 games.** Both edited APA partition headers, so
   the menu no longer offers them. Manage the HDLoader library from a PC with HDL-Dump over
-  [NBD](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/NBD-Server).
+  [NBD](https://github.com/NathanNeurotic/RiptOPL/wiki/NBD-Server).
 - **A one-game `PP.*` PS1 install can't be renamed**, because it is its own APA partition;
   RiptOPL says so and changes nothing. Loose VCDs in `__.POPS*` and Ember titles still rename:
   that is a file write inside their partition.
@@ -320,7 +320,7 @@ It backs up the first 4 MB, rewrites only the table's root (LBA 0–7), then re-
 checks it with the same rules the PS2 driver applies. It refuses GPT hybrids, a chain broken in the
 middle, and anything else it cannot verify.
 
-[docs/APA-SAFETY.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/APA-Safety)
+[docs/APA-SAFETY.md](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety)
 lists every protection and what none of them can cover: other software (wLaunchELF, HDD-OSD, PC tools)
 uses its own driver, and a failing drive fails regardless. None of these protections has been through a
 hardware power-cut test yet.
@@ -351,8 +351,8 @@ hardware power-cut test yet.
   both a USB drive and the exFAT HDD connected, they each occupy a separate `massN` slot.
 - Network boot (UDPBD / UDPFS) is mutually exclusive with SMB, but is independent of the local HDD — you can use
   HDD and network boot at the same time.
-- On PS3 Backward Compatible units, HDD mode requires CFW with Cobra. See [PS3 BC](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS3-Compatibility).
-- ZSO compressed images are supported on exFAT HDD exactly as on USB. See [ZSO Format](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/ZSO).
+- On PS3 Backward Compatible units, HDD mode requires CFW with Cobra. See [PS3 BC](https://github.com/NathanNeurotic/RiptOPL/wiki/PS3-Compatibility).
+- ZSO compressed images are supported on exFAT HDD exactly as on USB. See [ZSO Format](https://github.com/NathanNeurotic/RiptOPL/wiki/ZSO).
 
 <a name="guide-exfat-storage-setup-benefits-and-limits"></a>
 
@@ -394,11 +394,11 @@ The internal exFAT HDD mounts into the shared `massN:` namespace. `mass0:` does 
 
 - **PC file management:** copy images and artwork as ordinary files rather than installing each PS2 game into an HDLoader partition. exFAT supports individual files larger than FAT32's 4 GiB limit.
 - **Large-disk partitioning:** GPT removes MBR's conventional addressing limit. exFAT alone does not remove that limit from an MBR disk.
-- **Game compatibility still depends on the core:** native OPL supports ISO, ZSO and UL layouts; Neutrino uses ISO. Changing the filesystem does not resolve every game's compatibility settings. See [Neutrino](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino).
+- **Game compatibility still depends on the core:** native OPL supports ISO, ZSO and UL layouts; Neutrino uses ISO. Changing the filesystem does not resolve every game's compatibility settings. See [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 - **Fragmentation still matters:** native OPL shares a bounded 64-entry fragment table across image parts. Neutrino's BDM mapping budget includes the ISO and VMCs together. Copy files sequentially with adequate free space; a fresh copy can help, but deleting and recopying is not guaranteed to make a file contiguous.
-- **VMCs have additional write constraints:** native OPL's FAT32/exFAT VMC backing must be contiguous. Neutrino supports multiple extents within its shared budget. Back up cards containing saves before attempting repairs. See [VMC creation and recovery](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Virtual-Memory-Cards).
+- **VMCs have additional write constraints:** native OPL's FAT32/exFAT VMC backing must be contiguous. Neutrino supports multiple extents within its shared budget. Back up cards containing saves before attempting repairs. See [VMC creation and recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards).
 - **Booting and loading games are different:** support for an exFAT game disk does not make that disk a FreeHDBoot/APA boot installation. Launch RiptOPL using an available boot method, then use its BDM list.
-- **PS1 uses a separate runtime:** place VCDs in `POPS/` and use the matching BDMA exFAT setup for POPSTARTER. PS2 exFAT support alone does not install that runtime. See [VCD setup](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games).
+- **PS1 uses a separate runtime:** place VCDs in `POPS/` and use the matching BDMA exFAT setup for POPSTARTER. PS2 exFAT support alone does not install that runtime. See [VCD setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
 <a name="guide-apa-jail-apapfs-and-exfat-on-the-same-disk"></a>
 
@@ -438,7 +438,7 @@ This depends on the exFAT volume mounting successfully. If it is not available d
 
 RiptOPL is not an APA-Jail partition manager. Its APA driver refuses partition-table modifications, and the ATA BDM write fence protects the first 128 MiB of an APA disk. Those guards do not validate every possible hybrid layout or make an overlapping partition safe. Back up valuable data, use the layout's own maintenance tools, and do not convert an installed APA-Jail disk to GPT or reformat it to fix an empty list.
 
-For missing games, check the **exFAT BDM list**, its transport/start settings and prefix first. For missing settings, check which home was selected and whether an APA Custom Settings Path is present. **Code 402 is not an instruction to format.** See [APA safety and recovery](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/APA-Safety).
+For missing games, check the **exFAT BDM list**, its transport/start settings and prefix first. For missing settings, check which home was selected and whether an APA Custom Settings Path is present. **Code 402 is not an instruction to format.** See [APA safety and recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety).
 
 <a name="guide-hdd-detected-but-games-missing"></a>
 
@@ -454,9 +454,9 @@ Check the game list and path before changing the disk:
 
 The fixes in [PR #894](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/894) address a stale live BDM prefix after settings changes and an ATA readiness probe after the existing startup settle. Host tests demonstrate those defects and their fixes; they do not establish that either was the cause of every reported empty list, or replace a same-console test.
 
-**Detailed reference:** [APA hard disk safety and code 402](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/APA-Safety).
+**Detailed reference:** [APA hard disk safety and code 402](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety).
 
 ---
 
 Source: [hdd.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/hdd.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/hdd.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/hdd.html).

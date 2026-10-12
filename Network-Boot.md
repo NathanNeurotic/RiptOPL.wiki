@@ -1,6 +1,6 @@
 # Network Boot (SMB / UDP)
 
-UDPFS and UDPBD stream PS2 games from a PC and require Neutrino. Set **Network Connectivity** (Off / Manual / Auto) in **Game Sources** and choose the **Protocol** indented under it (the same row is on the **Network** page). The picker contains SMB / UDPFS / UDPBD / HTTP. SMB and [HTTP](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP) use OPL's own core; HTTP has separate setup and limits.
+UDPFS and UDPBD stream PS2 games from a PC and require Neutrino. Set **Network Connectivity** (Off / Manual / Auto) in **Game Sources** and choose the **Protocol** indented under it (the same row is on the **Network** page). The picker contains SMB / UDPFS / UDPBD / HTTP. SMB and [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) use OPL's own core; HTTP has separate setup and limits.
 
 **Four rows, Off by default**
 
@@ -26,11 +26,11 @@ PC-side server. Pick a protocol only when you have those pieces in place. Local 
 | **SMB** | SMBv1 or SMB2 (Network → SMB Version; default SMBv1) | a mounted file share | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / Samba | OPL's **own** core (not Neutrino) |
 | **UDPFS** | UDPRDMA | a games source served over UDP — a **filesystem** (`udpfs:`, loose ISOs) or a **block device** (`massN:`, disk image), set by **Access** below | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended, PC) / [udpfs-server](https://github.com/YouKnow-sys/udpfs-server) (Android) / `udpfsd` | Neutrino only |
 | **UDPBD** | SUDPBDv2 | a served disk image mounted as `massN:` | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / `udpbd-server` | Neutrino only |
-| **HTTP** | HTTP byte ranges | games.csv catalog and ISO streams | Server meeting the [client profile](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP) | OPL core; hardware validation pending |
+| **HTTP** | HTTP byte ranges | games.csv catalog and ISO streams | Server meeting the [client profile](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) | OPL core; hardware validation pending |
 
 **POPS UDPFS and Ember network libraries**
 
-RiptOPL’s UDPFS/UDPBD pages currently enumerate Ember folders. **POPSTARTER can read VCDs over UDPFS** using [Okeanos’s BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases): USB is tried first, then the same VCD path is read from the server. Other POPS files remain on USB. See [manual setup, supplied files and credits](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#pops-udpfs). This separate driver survives POPSTARTER’s IOP reset; automatic network VCD enumeration/equip remains a separate integration step. UDPBD is outside this driver’s scope.
+RiptOPL’s UDPFS/UDPBD pages currently enumerate Ember folders. **POPSTARTER can read VCDs over UDPFS** using [Okeanos’s BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases): USB is tried first, then the same VCD path is read from the server. Other POPS files remain on USB. See [manual setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). This separate driver survives POPSTARTER’s IOP reset; automatic network VCD enumeration/equip remains a separate integration step. UDPBD is outside this driver’s scope.
 
 **Apply and retry without leaving the page**
 
@@ -206,7 +206,7 @@ the RiptOPL source tree into your `neutrino/config/` folder.
   if `neutrino.elf` is not found at launch, RiptOPL warns and returns to the menu. The
   UDPFS feature ships its **own bundled Neutrino** (a ready-to-use `neutrino/` folder in
   the release zip, pre-populated with the UDPFS config). See [Neutrino
-  Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino). *(SMB needs no Neutrino — it uses OPL's own core.)*
+  Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). *(SMB needs no Neutrino — it uses OPL's own core.)*
 - **Neutrino reads its own IP from a toml, not from OPL.** When a UDPFS game boots, control hands
   to the external Neutrino, which reads the toml for the active mode — **Files** uses the stock
   `config/bsd-udpfs.toml`; **IMG** uses the bundled `config/bsd-udpfsbd.toml`.
@@ -290,7 +290,7 @@ on the UDPFS **Files** tab the row stays editable, but the launch forces Neutrin
 menu; it does not attempt an OPL-core fallback.
 
 **SMB is different:** it is served by OPL's own core, needs no Neutrino, and behaves like the
-classic OPL network share. See [SMB (network share)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/SMB).
+classic OPL network share. See [SMB (network share)](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB).
 
 **Per-game settings still work**
 
@@ -298,8 +298,8 @@ UDPFS games support the full per-game settings screen in its Neutrino-aware mode
 compat modes 1/2/3/5 (mapped to `-gc`), mode 7 (fix IOP buffer overrun,
 `-gc=7`), the Neutrino Video picker (`-gsm`), VMC, and free-text
 Neutrino Launch Args. OPL-core-only panels (GSM, Cheats, PADEMU, OSD Language) show a
-"not used with the Neutrino core" notice. See [Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings)
-and [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino) for details.
+"not used with the Neutrino core" notice. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings)
+and [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) for details.
 
 <a name="single-nic"></a>
 
@@ -392,11 +392,11 @@ in IMG mode, only standard ISO images work.
 | UDPFS IMG game fails but Files works (or vice-versa) | For IMG: `bsd-udpfsbd.toml` missing from the Neutrino config folder, or the server is in the wrong mode for the Access you selected. (Switching Files ↔ IMG also needs an OPL restart.) | Use the bundled Neutrino folder from the RiptOPL release (it contains `config/bsd-udpfsbd.toml` pre-injected). If you installed Neutrino manually, copy `neutrino/bsd-udpfsbd.toml` from the RiptOPL source into `neutrino/config/`. Make sure the server runs with `-bdpath` for IMG (block) or `-fsroot` for Files (filesystem), and that you restarted OPL after switching Access. |
 | Existing UDPBD setup stopped working after updating | The **Protocol** row is set to something other than **UDPBD** (UDPBD is wire-incompatible with UDPFS, so a UDPFS pick won't talk to `udpbd-server`). | Set **Network → Protocol** back to **UDPBD** (with **Network Connectivity** on **Manual** or **Auto**) and keep running the same `udpbd-server` on the PC — a config saved as UDPBD is preserved as-is, never migrated. (Alternatively, switch to **UDPFS** and run `udpfsd` instead — but that is a different protocol and server.) |
 
-For further reading see [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino) (per-game settings,
-launch args) and [SMB (network share)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/SMB) (the SMB protocol in depth, which uses
+For further reading see [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) (per-game settings,
+launch args) and [SMB (network share)](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB) (the SMB protocol in depth, which uses
 the OPL built-in core and does not require Neutrino).
 
 ---
 
 Source: [network-boot.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/network-boot.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/network-boot.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

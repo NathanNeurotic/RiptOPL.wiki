@@ -88,7 +88,7 @@ connected (USB vs BT).
 **No vibration.** Vibration is per port and only becomes available once that port's Emulation is on.
 Confirm the port is right, then that vibration is enabled on it. Note this is separate from the
 menu's own **Rumble** setting, which is about the RiptOPL browser rather than the game — see
-[CONTROLS.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls-Reference#rumble).
+[CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference#rumble).
 
 **A Bluetooth controller will not pair.** Confirm the adapter is one PADEMU supports and is plugged
 into the console, then try **Fake DS3 Workaround** if the controller is not a genuine Sony unit.
@@ -100,10 +100,10 @@ Emulation itself is on.
 
 ## See also
 
-* [CONTROLS.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls-Reference) — the menu's own button map and the Rumble setting
-* [NEUTRINO.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino-Reference) — the core PADEMU does not work under
+* [CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference) — the menu's own button map and the Rumble setting
+* [NEUTRINO.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference) — the core PADEMU does not work under
 
-**Related guide:** [PADEMU](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU).
+**Related guide:** [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU).
 
 ---
 

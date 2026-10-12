@@ -117,7 +117,7 @@ MMCE-hosted ELF with an APA-HDD game are no longer torn down merely because the 
 Typed BDM aliases are normalized by the mounted driver's real identity (`massN:` may be USB,
 MX4SIO, ATA, iLink, or a network block transport). They search the devices mounted now and load
 only the one named driver, briefly, when no device of that family is present; `massN:` is that exact
-slot. [NEUTRINO.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino-Reference#custom-paths-and-cross-device-launches) has the full rules, which
+slot. [NEUTRINO.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#custom-paths-and-cross-device-launches) has the full rules, which
 are shared. APA `hdd:/...` / `hdd0:/...` paths resolve only through the already-selected live OPL
 data-home partition; RiptOPL does not mount an arbitrary APA partition just because a custom ELF
 path names one.
@@ -373,10 +373,10 @@ Work down this ladder; each step isolates a different stage (from the #154 foren
 - The Loader Core, GSM, Cheats, PADEMU and similar per-game options do not apply to PS1
   games (POPSTARTER ignores them).
 
-See also **[NEUTRINO.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino-Reference)** for the separate PS2 external-core loader, and
-**[../ROLLING_RELEASE.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Release-Reference)** for what the builds contain.
+See also **[NEUTRINO.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference)** for the separate PS2 external-core loader, and
+**[../ROLLING_RELEASE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference)** for what the builds contain.
 
-**Related guide:** [PS1 Games](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games).
+**Related guide:** [PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
 ---
 

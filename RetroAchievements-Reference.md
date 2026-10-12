@@ -408,7 +408,7 @@ Adapted from hacan359/Open-PS2-Loader commit `531aad4584d65d1779b744739b81402150
 view and mixed view, existing POPStarter resolver, and filename-based game settings.
 Choose the existing USB driver mode in Settings > PS emulation: **FAT32** for
 FAT32, **exFAT** for exFAT, or **Ask** to choose on each launch. The exFAT driver
-pair and memory-card preparation follow the existing [VCD setup](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Reference).
+pair and memory-card preparation follow the existing [VCD setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference).
 
 Select **RA: check game support** once for the USB VCD, then launch it normally.
 The support check hashes the executable named by the image's `SYSTEM.CNF`, with
@@ -470,7 +470,7 @@ missing directory to EPERM/no errno retain the POPS-only compatibility behavior.
 This hardens discovery but does not establish the cause of Vapor's non-listing
 report. A permanently failing driver still needs a new refresh/device event.
 
-**Related guide:** [RetroAchievements](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/RetroAchievements).
+**Related guide:** [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
 
 ---
 

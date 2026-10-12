@@ -67,7 +67,7 @@ IGR Path there.
 
 If you use MMCE cards, **IGR Bootcard Slot(s)** (*Settings → Game Sources → MMCE Settings*) additionally sends a
 "switch to bootcard" command to slot 0, slot 1, both, or neither as the reset happens, so the card is already
-back on its boot image by the time the next thing loads. See [MMCE](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/MMCE).
+back on its boot image by the time the next thing loads. See [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE).
 
 <a name="limitations"></a>
 
@@ -87,7 +87,7 @@ logos on some titles. The console power button still works.
 A few games handle input in a way the hook disturbs. Per-game compatibility **Mode 6 — Disable IGR**
 turns the hook off for that title. If a game misbehaves in a way that started when you launched it through
 RiptOPL, this is the mode to try — at the cost of losing IGR for that game. See
-[Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings).
+[Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings).
 
 Fewer games should need it now. IGR used to watch the pad from a **VBLANK interrupt handler**, and merely
 registering one black-screened some games (Fatal Fury: Battle Archives Volume 2), whatever the handler did. It now
@@ -102,11 +102,11 @@ there.
 
 This is a property of that loader, not a RiptOPL limitation, and it is why **Mode 6 is greyed out**
 whenever the Loader Core is set to Neutrino — there is no hook there to disable. To leave a Neutrino-launched
-game, use the console's power or reset button. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino).
+game, use the console's power or reset button. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 
 PS1 titles are a separate case again: they run under POPSTARTER or Ember, each of which has its own
 independent IGR behaviour built into that binary. RiptOPL's hook is not involved. See
-[PS1 Games](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games) and the sister
+[PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) and the sister
 [POPStarter docs](https://nathanneurotic.github.io/POPSLoader/).
 
 <a name="igs"></a>
@@ -130,13 +130,13 @@ Two conditions gate it, and both catch people out:
 The rolling release also publishes an IGS-enabled loader. Inside `RIPTOPL-VARIANTS-*.zip`, the
 variants named `-extra1` are built with `EXTRA_FEATURES=1`, which turns IGS on; they
 come in `pademu0`/`pademu1` and optional `-ds5` flavours. Building from
-source with `make IGS=1` works too. See [Releases](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Releases).
+source with `make IGS=1` works too. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 
 **RetroAchievements and IGS are mutually exclusive**
 
 The RA loader (`RIPTOPL-RetroAchievements-*.zip`) is deliberately built without `EXTRA_FEATURES`:
 GSM 1080p plus IGS and RA will not both fit in the console's `ram84` region. You can have
-achievements or in-game screenshots, not both. See [RetroAchievements](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/RetroAchievements).
+achievements or in-game screenshots, not both. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
 
 <a name="troubleshooting"></a>
 
@@ -172,9 +172,9 @@ normal play can trigger IGR by accident. Set **Mode 6 — Disable IGR** for that
 | `ee_core/src/igs_api.c` | Screenshot capture and BMP writing |
 | `include/iosupport.h` | `COMPAT_MODE_6` — the Disable IGR flag |
 
-**Detailed reference:** [In-game reset reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/IGR-Reference).
+**Detailed reference:** [In-game reset reference](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference).
 
 ---
 
 Source: [igr.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/igr.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/igr.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/igr.html).

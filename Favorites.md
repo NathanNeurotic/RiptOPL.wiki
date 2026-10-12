@@ -136,7 +136,7 @@ portrait; a PS1 jewel case and an app box are square. On the mixed shelf every r
 at the size its *own* media uses, instead of one shape being stretched onto all three — so
 PS1 and app covers stay square beside portrait PS2 covers. Themes size the three boxes with the
 `favsMain`, `vcdMain` and `appsMain` families; see
-[Block families](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes#block-families).
+[Block families](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#block-families).
 
 <a name="theme-support"></a>
 
@@ -152,7 +152,7 @@ favorite with the page's own `favsMain` element. Each brings its own geometry, c
 placeholder. Only the cover is redirected — the background, the texts and the list itself stay on
 `favsMain`, so nothing moves as you scroll.
 
-For full details on element families and texture slots, see the [Theme Engine](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes) reference.
+For full details on element families and texture slots, see the [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes) reference.
 
 **What happens to a favorite when a device is not connected?**
 
@@ -170,7 +170,7 @@ Yes. PS1 titles shown on a device page can be starred with R3 just like PS2 game
 L3 opens the PS1 page; in **Mixed** mode, L3 cycles to the PS1-only view. In **PS1** mode, the PS1 list is
 already shown and L3 is disabled. They appear in Favorites and launch through the same row-specific core: POPSTARTER for VCD rows, Ember for
 CUE/game-folder rows. UDPFS and UDPBD can contribute Ember favorites but never POPSTARTER rows. See
-[PS1 Games](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games) for how the PS1 view works.
+[PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) for how the PS1 view works.
 
 
 
@@ -183,4 +183,4 @@ because the launch path proxies to the source device entry with all its settings
 ---
 
 Source: [favourites.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/favourites.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/favourites.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/favourites.html).

@@ -10,7 +10,7 @@ into a device (SD2PSX or MemCard PRO2) sitting in the PS2's memory-card slot. Th
 Both SD2PSX and MemCard PRO2 appear in OPL as MMCE devices (the bbsan2k protocol). **MX4SIO** is a different
 SD-in-memory-card-slot adapter that uses a separate OPL driver and mounts into the BDM `massN:`
 namespace alongside USB. If your adapter does not expose the MMCE protocol, see the
-[USB / MX4SIO / iLink](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/USB-MX4SIO-and-iLink) page instead.
+[USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) page instead.
 
 <a name="quick-start"></a>
 
@@ -173,7 +173,7 @@ timeout error rather than a freeze.
 MMCE supports PS1 games exactly like USB. Place `*.VCD` files and `POPSTARTER.ELF`
 in the `POPS/` folder on the SD card. **PS2/PS1 Game Display** controls whether MMCE shows
 separate PS2 / PS1 views, a combined list, or one locked type; L3 is available only in **Both (L3)**
-and **Mixed**. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games) for the full setup walkthrough and cover-art
+and **Mixed**. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) for the full setup walkthrough and cover-art
 fallback chain.
 
 MMCE is also a supported BDMA source for the exFAT POPSTARTER equip (BDMA Mode → **MMCE (exFAT)**),
@@ -183,7 +183,7 @@ meaning POPSTARTER can read BDMA module files from the MMCE card when you use an
 
 ## Neutrino on MMCE
 
-Per-game [Neutrino](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino) is fully supported for games stored on MMCE. Copy the
+Per-game [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) is fully supported for games stored on MMCE. Copy the
 **complete** bundled `neutrino/` folder to the MMCE game device, not just
 `neutrino.elf`. With a blank MMCE Prefix Path, use
 `mmce0:/neutrino/` or `mmce1:/neutrino/`. If you use a prefix such as
@@ -204,13 +204,13 @@ With **Neutrino Path** left at *\<not set\>*, RiptOPL checks the active game's
 prefix and bare device root, then `mc0:`/`mc1:`, so a copy on the MMCE game
 device is found first. To use one specific copy, set Neutrino Path to its full path, for example
 `mmce0:/neutrino/neutrino.elf`; it is tried before the automatic lookup. See
-[Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#neutrino-device).
+[Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#neutrino-device).
 
 **USBExtreme (.ul) and ZSO on MMCE**
 
 USBExtreme multi-chunk format (`ul.*`) and ZSO compressed images are both supported on MMCE, subject
 to the same rules as USB. ZSO is only compatible with OPL's built-in core — Neutrino cannot launch ZSO files.
-See [ZSO Format](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/ZSO) for details.
+See [ZSO Format](https://github.com/NathanNeurotic/RiptOPL/wiki/ZSO) for details.
 
 <a name="notes"></a>
 
@@ -229,7 +229,7 @@ See [ZSO Format](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/ZSO) for
   BDM devices during config discovery, so an MMCE-resident config is found reliably.
 - MMCE is **not** MX4SIO. If your adapter uses the MX4SIO driver (rather than the bbsan2k MMCE protocol),
   it mounts as `massN:` via BDM — enable it with the USB/MX4SIO toggle in Game Sources, not the
-  MMCE Start Mode. See [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/USB-MX4SIO-and-iLink).
+  MMCE Start Mode. See [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink).
 
 **What is the MMCE protocol and how does it differ from MX4SIO?**
 
@@ -254,4 +254,4 @@ save.
 ---
 
 Source: [mmce.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/mmce.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/mmce.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/mmce.html).

@@ -45,14 +45,14 @@ every menu keep the standard layout.
 | **Up / Down** | Move through the list | Switch device page |
 | **Left / Right** | Switch device page | Move through the carousel |
 
-Every other button is unchanged. See [Coverflow](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Coverflow).
+Every other button is unchanged. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow).
 
 <a name="button-notes"></a>
 
 ### Notes on individual buttons
 
 **Triangle** adapts to what is selected. On a PS2 title it opens
-[per-game settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings); on a PS1 title it opens the VCD menu, which offers
+[per-game settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings); on a PS1 title it opens the VCD menu, which offers
 **Global PS Emulation Settings** (straight to the global PS emulation settings page, because the PS2
 per-game options do not apply to PS1 games) and **Rename**; on an entry in Apps it opens the app menu.
 Folder rows have no settings screen, so Triangle does nothing on them.
@@ -61,14 +61,14 @@ Folder rows have no settings screen, so Triangle does nothing on them.
 size field is intentionally left blank rather than computed.
 
 **R3** does nothing when Favorites is disabled — it never writes silently. On the
-[Favorites](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Favorites) page itself, R3 removes the selected entry.
+[Favorites](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites) page itself, R3 removes the selected entry.
 
 **Select / Refresh** is also the retry for a device page that failed to populate — a network share that
 was not up when RiptOPL started, for example. A USB, MX4SIO, iLink, UDPBD or BDM HDD page whose `CD`
 and `DVD` folders both fail to open says so once, naming where it looked and the error number (for
 example `mass0:` and `5`). It is not retried in the background, so nothing else waits
 behind it; press Select on that page to scan it again. See
-[Troubleshooting](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Troubleshooting#ps2-folders-unreadable) for what the number means.
+[Troubleshooting](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting#ps2-folders-unreadable) for what the number means.
 
 <a name="menus"></a>
 
@@ -114,7 +114,7 @@ for confirm and back. Changing the browser's Select Button setting changes these
 | **Configured confirm button** | OK |
 | **Configured cancel/back button** | Back to the Settings index, keeping changes in RAM |
 
-See the [Settings Reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Settings) for what each screen contains.
+See the [Settings Reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings) for what each screen contains.
 
 <a name="keyboard"></a>
 
@@ -152,7 +152,7 @@ These work inside a running game. Hold all four shoulder buttons, then press the
 
 The console's own power button also works: **one press** powers off, **two presses** reset.
 
-This is [In-Game Reset](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset). It does not apply under the Neutrino core, and it can be
+This is [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset). It does not apply under the Neutrino core, and it can be
 turned off per game with compatibility Mode 6\. Full detail, including the limitations, is on that page.
 
 <a name="at-boot"></a>
@@ -171,7 +171,7 @@ turned off per game with compatibility Mode 6\. Full detail, including the limit
 
 Hold **Start** while RiptOPL boots and it does not read your settings file at all, starting from
 built-in defaults instead. This is the recovery path for a configuration that hangs or crashes the loader on
-startup. See [Troubleshooting](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Troubleshooting).
+startup. See [Troubleshooting](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting).
 
 **Your settings are ignored, not erased — but do not save**
 
@@ -193,7 +193,7 @@ It forces **480p specifically, not Auto** — Auto resolves to the region-defaul
 exactly what some upscalers fail to sync, so it would leave you no better off. And it affects **the RiptOPL
 menu only**, not games; a game that loses the picture needs its GSM override changed instead. Your display
 and cable must be able to do 480p progressive (component, VGA, or a capable HDMI adapter) for this to help.
-See [Troubleshooting](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Troubleshooting).
+See [Troubleshooting](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting).
 
 <a name="boot-interlaced"></a>
 
@@ -232,11 +232,11 @@ available and the setting does nothing. Third-party pads and most adapters vary 
 vibration support correctly.
 
 This is menu rumble only, and is independent of in-game vibration, which is the game's business (or
-[PADEMU](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU)'s, when emulating a pad).
+[PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU)'s, when emulating a pad).
 
-**Detailed reference:** [Controls reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls-Reference).
+**Detailed reference:** [Controls reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference).
 
 ---
 
 Source: [controls.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/controls.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/controls.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/controls.html).

@@ -1,4 +1,4 @@
-![RiptOPL](https://nathanneurotic.github.io/Open-PS2-Loader/assets/riptopl.png)
+![RiptOPL](https://nathanneurotic.github.io/RiptOPL/assets/riptopl.png)
 
 # RiptOPL Documentation
 
@@ -10,7 +10,7 @@ PS1 POPSTARTER \+ EMBER
 UDPBD \& UDPFS
 APA \& EXFAT
 
-[Launch your first game](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Getting-Started)
+[Launch your first game](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started)
 [Browse the full reference](#sections)
 
 **New to OPL? Read this first**
@@ -23,7 +23,7 @@ defaults and extra features layered on top. RiptOPL's master settings use `setti
 Favorites import from uOPL/wOPL is **one-way**: the next write saves RiptOPL's own `OFAV`
 format to `favourites.bin`, which those loaders cannot read back. Keep an original copy if
 you use them too. The settings home follows boot-directory discovery or **Custom Settings Path**;
-do not assume it is always `mc0:/OPL/`. The [**Getting Started**](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Getting-Started) guide walks you through your first game;
+do not assume it is always `mc0:/OPL/`. The [**Getting Started**](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started) guide walks you through your first game;
 the sections below are the deep reference. For the canonical project, see
 [ps2homebrew/Open-PS2-Loader](https://github.com/ps2homebrew/Open-PS2-Loader).
 
@@ -31,12 +31,12 @@ the sections below are the deep reference. For the canonical project, see
 
 **Featured Alternative: LUNA**
 
-[![LUNA logo](https://nathanneurotic.github.io/Open-PS2-Loader/assets/luna-logo.png)](https://github.com/dnunezx/LUNA "Visit LUNA on GitHub (Lightweight Unified Neutrino Access)")
+[![LUNA logo](https://nathanneurotic.github.io/RiptOPL/assets/luna-logo.png)](https://github.com/dnunezx/LUNA "Visit LUNA on GitHub (Lightweight Unified Neutrino Access)")
 
 **[LUNA](https://github.com/dnunezx/LUNA)** (*Lightweight Unified Neutrino Access*) by
 **[darkladark](https://github.com/dnunezx)** is a visual loader built on NHDDL and Neutrino for
 **lightweight, customized Neutrino gameplay**. If RiptOPL is more loader than you need, start there.
-darkladark also contributes to RiptOPL itself; see [Credits](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Credits#darkladark).
+darkladark also contributes to RiptOPL itself; see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits#darkladark).
 
 <a name="ripps2"></a>
 
@@ -69,7 +69,7 @@ A **ps2build C\+\+ edition** is planned in collaboration with
 - **PS1 games — two cores, flexible display** — **POPSTARTER** (`*.VCD`) and
   **Ember** (`*.cue`) share one PS1 library, while **PS2/PS1 Game Display** offers
   separate L3 views, a combined Mixed list with filters, or a locked PS2/PS1 list. UDPFS and UDPBD
-  currently enumerate Ember; [POPS UDPFS](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#pops-udpfs) uses Okeanos’s separate USB-first BDMA driver; APA HDD supports `__.EMBER` and `__.EMBER0`–`9`.
+  currently enumerate Ember; [POPS UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs) uses Okeanos’s separate USB-first BDMA driver; APA HDD supports `__.EMBER` and `__.EMBER0`–`9`.
 - **Category settings layout** — organised category pages (Game Sources, General \& System, Network, Interface, Game Launching, PS Emulation Settings, Controller Settings, Audio Settings) instead of one flat list.
 - **Ready-to-use defaults** — widescreen, cover art, notifications and the PS2 logo are on out of the box, while sound effects, boot sound and music start off; storage devices ship off by default until enabled under Game Sources.
 
@@ -79,87 +79,87 @@ A **ps2build C\+\+ edition** is planned in collaboration with
 
 Jump straight in, or use the search box up top to find any device, setting, or theme key instantly.
 
-- [Getting Started First game, end-to-end](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Getting-Started)
+- [Getting Started First game, end-to-end](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started)
 
 
 
-- [USB / MX4SIO / iLink FAT32 \& exFAT mass devices](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/USB-MX4SIO-and-iLink)
+- [USB / MX4SIO / iLink FAT32 \& exFAT mass devices](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink)
 
 
 
-- [MMCE SD2PSX / MemCard PRO2](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/MMCE)
+- [MMCE SD2PSX / MemCard PRO2](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE)
 
 
 
-- [SMB Network share](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/SMB)
+- [SMB Network share](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)
 
 
 
-- [Internal HDD APA/PFS \& exFAT (BDMA)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD)
+- [Internal HDD APA/PFS \& exFAT (BDMA)](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD)
 
 
 
-- [Network Boot UDPBD \& UDPFS](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot)
+- [Network Boot UDPBD \& UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
-- [PS1 Games POPSTARTER \+ Ember](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games)
+- [PS1 Games POPSTARTER \+ Ember](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games)
 
 
 
-- [Neutrino Core Device \+ Args pickers](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino)
+- [Neutrino Core Device \+ Args pickers](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)
 
 
 
-- [Coverflow The default theme](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Coverflow)
+- [Coverflow The default theme](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow)
 
 
 
-- [HTTP ISO catalog and range streaming; development feature](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP)
+- [HTTP ISO catalog and range streaming; development feature](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP)
 
 
 
-- [RetroAchievements RA build and xeRAbora; hardware validation pending](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/RetroAchievements)
+- [RetroAchievements RA build and xeRAbora; hardware validation pending](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)
 
 
 
-- [Favorites R3 to star · four L3 views](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Favorites)
+- [Favorites R3 to star · four L3 views](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites)
 
 
 
-- [Theme Engine Author your own themes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes)
+- [Theme Engine Author your own themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes)
 
 
 
-- [Languages Install and pick a UI language](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Languages)
+- [Languages Install and pick a UI language](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages)
 
 
 
-- [PADEMU DualShock 3/4 emulation](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU)
+- [PADEMU DualShock 3/4 emulation](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU)
 
 
 
-- [Apps Launch your homebrew ELFs](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Apps)
+- [Apps Launch your homebrew ELFs](https://github.com/NathanNeurotic/RiptOPL/wiki/Apps)
 
 
 
-- [GSM Video Modes Force 480p/720p/1080i](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM)
+- [GSM Video Modes Force 480p/720p/1080i](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM)
 
 
 
-- [In-Game Reset Quit a game from the pad](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset)
+- [In-Game Reset Quit a game from the pad](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset)
 
 
 
-- [Controls Every button, in one place](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls)
+- [Controls Every button, in one place](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls)
 
 
 
-- [Settings Reference Every menu \& option](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Settings)
+- [Settings Reference Every menu \& option](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings)
 
 
 
-- [Fork Feature Gaps What other PS2 projects have that RiptOPL doesn't yet](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Fork-Feature-Gaps)
+- [Fork Feature Gaps What other PS2 projects have that RiptOPL doesn't yet](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Feature-Gaps)
 
 <a name="ecosystem"></a>
 
@@ -194,9 +194,9 @@ is a downstream "agglomeration" fork that brings those features together with op
 support, with a separate master settings filename and shared support files (favorites migration is one-way). It is a labor of love, **not** a replacement for upstream — please support the
 canonical project.
 
-**Detailed reference:** [Complete repository guide](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Repository-Guide).
+**Detailed reference:** [Complete repository guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Repository-Guide).
 
 ---
 
 Source: [index.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/index.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/index.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

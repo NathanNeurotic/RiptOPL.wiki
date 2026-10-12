@@ -3,7 +3,7 @@
 Menu behaviours that are configured from *Settings* but need more than a one-line description:
 folder browsing, the parental lock, and the audio system.
 
-For the button map, see [CONTROLS.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls-Reference).
+For the button map, see [CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference).
 
 ---
 
@@ -117,16 +117,16 @@ The two built-in themes use effects embedded in the ELF and read nothing from th
 supplying only some of the eight falls back to the built-in sound for the rest.
 
 Sound effects, the boot sound, and background music each have their own on/off switch and their own
-volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Theme-Engine-Reference) for packaging audio with a theme.
+volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference) for packaging audio with a theme.
 
 ---
 
 ## See also
 
-* [CONTROLS.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls-Reference) — the button map, including menu rumble
-* [THEME_ENGINE.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Theme-Engine-Reference) — theme-supplied audio
+* [CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference) — the button map, including menu rumble
+* [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference) — theme-supplied audio
 
-**Related guide:** [Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Settings).
+**Related guide:** [Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings).
 
 ---
 

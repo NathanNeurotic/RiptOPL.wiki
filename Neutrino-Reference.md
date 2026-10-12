@@ -156,7 +156,7 @@ Unsupported cases fall back to the `<OPL>` core automatically with an on-screen 
 
 > **PS1 games are a separate path.** PlayStation 1 titles (`*.VCD`, shown according to the shared
 > **PS2/PS1 Game Display** setting) always boot through **POPSTARTER.ELF** — never OPL's core and never Neutrino
-> — so the per-game Loader Core selector is locked/inert for them. See **[VCD.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Reference)**.
+> — so the per-game Loader Core selector is locked/inert for them. See **[VCD.md](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference)**.
 
 ## 3. Launch arguments
 
@@ -281,7 +281,7 @@ For the full list of flags Neutrino accepts, see the
 
 RiptOPL streams games from a PC over the LAN, chosen with the **Game Sources → Network
 Connectivity** row (**Off** / Manual / Auto) plus the **Protocol** selector — **SMB / UDPFS /
-UDPBD / HTTP** — shown indented under it and on **Network** (one setting, both places). HTTP uses OPL’s core and has its own [guide](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP-Reference). **UDPFS** is the modern
+UDPBD / HTTP** — shown indented under it and on **Network** (one setting, both places). HTTP uses OPL’s core and has its own [guide](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Reference). **UDPFS** is the modern
 network-boot protocol (Rick Gaiser's **UDPRDMA** transport); **UDPBD** is the older SUDPBDv2 protocol,
 kept for users still running the `udpbd-server`. Both appear in OPL as their own games list — with
 covers and per-game settings — and boot via the external Neutrino core. **SMB** uses
@@ -297,7 +297,7 @@ reading, so an SMBv1-only server (including the bundled PS2-Servers tool) will l
 | **SMB** | SMBv1 (default) or SMB2 — **Network → SMB Version** | a mounted file share | OPL's *own* core (not Neutrino) | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / Samba |
 | **UDPFS** | UDPRDMA | a games source served over UDP (see **UDPFS Access** below) | Neutrino only | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended, PC) / [udpfs-server](https://github.com/YouKnow-sys/udpfs-server) (Android) / [`udpfsd`](https://github.com/pcm720/udpfsd) |
 | **UDPBD** | SUDPBDv2 | a served disk image mounted as `massN:` | Neutrino only | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / [`udpbd-server`](https://github.com/israpps/udpbd-server) |
-| **HTTP** | HTTP byte ranges | a `games.csv` catalog and ISO streams | OPL's own core | [Docmine17's server](https://github.com/Docmine17/Open-PS2-Loader-HTTP) or a server meeting the [HTTP profile](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP-Reference) |
+| **HTTP** | HTTP byte ranges | a `games.csv` catalog and ISO streams | OPL's own core | [Docmine17's server](https://github.com/Docmine17/Open-PS2-Loader-HTTP) or a server meeting the [HTTP profile](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Reference) |
 
 > **SMB3 is reserved, not offered.** The dialect enum has a slot for it, but packet signing isn't
 > implemented, so the picker deliberately stops at SMB2. The bundled PS2-Servers SMB server speaks
@@ -489,7 +489,7 @@ Rules that follow from Neutrino's design (verified against `rickgaiser/neutrino`
   rather than read from the card file. Both are Neutrino-side behaviors, not OPL's; prefer slot 1
   and 8 MB cards for predictable results.
 
-**Related guide:** [Neutrino](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino).
+**Related guide:** [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 
 ---
 

@@ -118,7 +118,7 @@ some games are affected.
 
 If the **menu itself** has no picture, that is not GSM — that is the global video mode setting. Hold
 **Triangle + Cross while RiptOPL boots** to force the menu to 480p progressive, or **Triangle +
-Circle** to force Auto (interlaced) on a TV that can't take 480p. See [CONTROLS.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls-Reference).
+Circle** to force Auto (interlaced) on a TV that can't take 480p. See [CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference).
 
 ### The game runs but looks wrong
 
@@ -137,11 +137,11 @@ Those tend to be poor GSM candidates; try a less aggressive mode or leave GSM of
 **Neutrino** does not use OPL's GSM. It has its own forced video mode handling, and the per-game
 **Neutrino GSM Compatibility** option is the equivalent field-flipping fix — "for games that shake or
 tear under a forced Neutrino video mode". Set it there rather than on the GSM page when the Loader
-Core is Neutrino. See [NEUTRINO.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino-Reference).
+Core is Neutrino. See [NEUTRINO.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference).
 
 **PS1 titles** run under POPSTARTER or Ember and do not use OPL's GSM either. Modes 6 and 7 in the
 list above are named "PS1 NTSC/PAL" because of the raster they produce, not because they apply to PS1
-games. See [VCD.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Reference).
+games. See [VCD.md](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference).
 
 ---
 
@@ -164,7 +164,7 @@ actually tests — to the EE build, and forwards `GSM1080P=1` on to `ee_core/Mak
 So every shipped build has mode 29 and the list is a consistent 30 entries across published flavours.
 Building with `GSM1080P=0` drops it and shortens the list.
 
-`In-game screenshots (IGS) require GSM to be enabled` — see [IGR.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/IGR-Reference#in-game-screenshots-igs).
+`In-game screenshots (IGS) require GSM to be enabled` — see [IGR.md](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference#in-game-screenshots-igs).
 
 | File | Role |
 |---|---|
@@ -174,11 +174,11 @@ Building with `GSM1080P=0` drops it and shortens the list.
 
 ## See also
 
-* [CONTROLS.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls-Reference) — the boot recovery combo for a menu with no picture
-* [IGR.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/IGR-Reference) — in-game screenshots depend on GSM
-* [NEUTRINO.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino-Reference) — the alternative core's own video handling
+* [CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference) — the boot recovery combo for a menu with no picture
+* [IGR.md](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference) — in-game screenshots depend on GSM
+* [NEUTRINO.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference) — the alternative core's own video handling
 
-**Related guide:** [GSM](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM).
+**Related guide:** [GSM](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM).
 
 ---
 

@@ -70,7 +70,7 @@ interlaced mode. Once visible, select a suitable mode under **Interface**, save,
 
 Changing the video mode can't strand you this way: keeping a new mode takes a **hold** of Accept
 (about 2 seconds, until the bar fills), and Back or 10 seconds without an answer restores the previous
-mode. See [Keeping a new video mode](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls#keep-video-mode).
+mode. See [Keeping a new video mode](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls#keep-video-mode).
 
 <a name="game-video"></a>
 
@@ -87,7 +87,7 @@ defaults too. Retry with the game's normal output before adding overrides again.
 **Code 402:** the HDD answered, but its APA partition table can't be read. wLaunchELF shows the same
 disk as **"Connected: YES / Formatted: NO"**. Your games are almost certainly still on it.
 **Do not format it.** Stop using the disk, then follow the recovery steps under
-[Internal HDD — Disk safety and code 402](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD#disk-safety). Code **401** means the
+[Internal HDD — Disk safety and code 402](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD#disk-safety). Code **401** means the
 drive did not answer at all.
 
 **Code 500:** a drive was not mounted because its sectors are not 512 bytes, as on a 4Kn drive.
@@ -244,7 +244,7 @@ POPSTARTER's built-in path handles ordinary USB FAT32; the other supported block
 
 **i UDPFS / UDPBD are Ember-only PS1 pages**
 
-The network-page scanner currently enumerates Ember. For POPSTARTER VCD reads over UDPFS, use [Okeanos’s BDM-UDPFS Assault setup](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#pops-udpfs): install the matching memory-card pair, keep other POPS files and configs on USB, and check uppercase `.VCD` paths and the server subnet. This pair does not support UDPBD. Automatic network VCD enumeration/equip is a separate integration step.
+The network-page scanner currently enumerates Ember. For POPSTARTER VCD reads over UDPFS, use [Okeanos’s BDM-UDPFS Assault setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs): install the matching memory-card pair, keep other POPS files and configs on USB, and check uppercase `.VCD` paths and the server subnet. This pair does not support UDPBD. Automatic network VCD enumeration/equip is a separate integration step.
 
 **i Favorites always has four views**
 
@@ -257,7 +257,7 @@ shelf you last left it on.
 ## Quick-reference button combos
 
 Boot combos only. For every button RiptOPL responds to — the game list, menus, and the in-game
-[In-Game Reset](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset) combinations — see [Controls](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls).
+[In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset) combinations — see [Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls).
 
 | Problem | Boot combo | Effect |
 | --- | --- | --- |
@@ -270,31 +270,31 @@ Boot combos only. For every button RiptOPL responds to — the game list, menus,
 
 ## More help
 
-- [PS1 Games (VCD) Full setup guide for POPSTARTER and BDMA](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games)
+- [PS1 Games (VCD) Full setup guide for POPSTARTER and BDMA](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games)
 
 
 
-- [Neutrino Core Troubleshoot Neutrino launch failures](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino)
+- [Neutrino Core Troubleshoot Neutrino launch failures](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)
 
 
 
-- [Network Boot UDPBD / UDPFS setup and common errors](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot)
+- [Network Boot UDPBD / UDPFS setup and common errors](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
-- [GSM Video Modes Game launches but the screen goes black?](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM)
+- [GSM Video Modes Game launches but the screen goes black?](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM)
 
 
 
-- [In-Game Reset Cannot quit a game from the pad?](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset)
+- [In-Game Reset Cannot quit a game from the pad?](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset)
 
 
 
-- [Controls Every button, plus the 480p boot recovery combo](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls)
+- [Controls Every button, plus the 480p boot recovery combo](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls)
 
 
 
-- [Settings Reference Every option explained](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Settings)
+- [Settings Reference Every option explained](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings)
 
 
 
@@ -311,7 +311,7 @@ Boot combos only. For every button RiptOPL responds to — the game list, menus,
 1. Back up any existing card. Record the exact error text and whether it appears during creation, after progress finishes, or during launch.
 2. Check that the game's device has a writable `VMC/` directory and enough space. For network cards, verify the server/share allows writes.
 3. Use the current rolling release before comparing MMCE behavior; its unsupported-query fix does not prove that a USB card is contiguous.
-4. Record the core (OPL or Neutrino), transport and filesystem. Native BDM VMC needs contiguous storage; Neutrino's game and card mappings share a fragment budget. See [VMC layout checks](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Virtual-Memory-Cards#fragmentation).
+4. Record the core (OPL or Neutrino), transport and filesystem. Native BDM VMC needs contiguous storage; Neutrino's game and card mappings share a fragment budget. See [VMC layout checks](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#fragmentation).
 5. If retrying changes the result, include the before/after error, card filename and whether reboot brings it back. Avoid recreating a card containing the only copy of your saves.
 
 <a name="report-details"></a>
@@ -360,7 +360,7 @@ English is built in. Other menu languages need the matching `lang_*.lng` files a
 
 ## Neutrino worked, then returned to OSDSYS
 
-Follow [the complete Neutrino installation and path guide](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino). RiptOPL may remain in `APPS/`; moving its own folder to the card root is not a general fix. An explicit Neutrino path must point to an ELF accompanied by its complete installation.
+Follow [the complete Neutrino installation and path guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). RiptOPL may remain in `APPS/`; moving its own folder to the card root is not a general fix. An explicit Neutrino path must point to an ELF accompanied by its complete installation.
 
 Record the exact build, game, game device, Neutrino installation path/version, selected core, VMC state and forced video setting. Include any displayed error and whether failure occurs before or after Neutrino takes control. Compare with forced video off and physical memory cards only after recording the original settings. A reset alone cannot distinguish an ELF handoff problem, runtime module failure, game incompatibility or unsupported launch option.
 
@@ -387,4 +387,4 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 ---
 
 Source: [troubleshooting.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/troubleshooting.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/troubleshooting.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

@@ -3,7 +3,7 @@
 Every settings screen in RiptOPL, in the order the loader shows them. Each table lists the
 rows exactly as they are labelled on screen, with their values and what they do. Rows that open another
 screen are marked **\[sub-screen\]**. Per-game options are on the
-[Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings) page.
+[Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings) page.
 
 **Where settings live**
 
@@ -64,30 +64,30 @@ sizes are on [General \& System](#general-settings).
 | Option | Values | Description |
 | --- | --- | --- |
 | Default Menu | BDM Games / ETH Games / HDD Games / Apps / MMCE / Favorites | Which tab is shown first on boot. Default *Apps*. *ETH Games* means the network: it opens whichever page the chosen *Protocol* puts its games on (the UDPFS or HTTP page, or for UDPBD / UDPFS IMG the network drive's page if it has attached by the time the menu appears). |
-| HDD (APA) Start Mode | Off / Manual / Auto | OPL's native APA/PFS HDD mode. Coexists with *Internal HDD (exFAT)*: one shared `ata_bd` stack serves both, and each drive is matched by its partition layout at mount time (APA is refused on an MBR/GPT/exFAT disk). See [Internal HDD](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD). |
-| MMCE Start Mode | Off / Manual / Auto | Startup mode for MMCE (SD2PSX / MemCard PRO2) game loading. See [MMCE](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/MMCE). |
+| HDD (APA) Start Mode | Off / Manual / Auto | OPL's native APA/PFS HDD mode. Coexists with *Internal HDD (exFAT)*: one shared `ata_bd` stack serves both, and each drive is matched by its partition layout at mount time (APA is refused on an MBR/GPT/exFAT disk). See [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD). |
+| MMCE Start Mode | Off / Manual / Auto | Startup mode for MMCE (SD2PSX / MemCard PRO2) game loading. See [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE). |
 | MMCE Settings | \[sub-screen\] | Slot, IGR bootcard, GameID and timing options for MMCE. See [MMCE Settings](#mmce-settings) below. |
 | BDM Devices Start Mode | Off / Manual / Auto | Startup mode for the Block Device Manager, which serves the four rows below. *Auto* starts immediately; *Manual* waits until you open the tab; *Off* registers no mass-device tab at all. |
-| Internal HDD (exFAT) | Off / On | The internal HDD formatted exFAT (MBR or GPT), mounted through BDM as an **HDD Games** tab. See [Internal HDD](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD#exfat-bdm). |
-| USB | Off / On | The USB mass-storage driver. See [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/USB-MX4SIO-and-iLink). |
+| Internal HDD (exFAT) | Off / On | The internal HDD formatted exFAT (MBR or GPT), mounted through BDM as an **HDD Games** tab. See [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD#exfat-bdm). |
+| USB | Off / On | The USB mass-storage driver. See [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink). |
 | MX4SIO | Off / On | The MX4SIO SD-card adapter driver. |
 | iLink | Off / On | The iLink (IEEE 1394\) mass-storage driver. |
 | Network Connectivity | Off / Manual / Auto | Whether and when the network stack starts. *Off* (the default) leaves the network adapter alone; *Manual* waits until you open the tab; *Auto* starts immediately. What it connects to is the *Protocol* row below it. |
 | Protocol | SMB / UDPFS / UDPBD / HTTP | Indented under Network Connectivity. The same setting as [Network → Protocol](#network-settings): changing it on either page changes both. Greyed while Connectivity is *Off*; the protocol you chose is kept and comes back when you turn Connectivity on again. *Access* (Files / IMG) stays on the Network page. |
-| Applications Page Start Mode | Off / Manual / Auto | Startup mode for the Apps tab. See [Apps](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Apps). |
-| Favorites Page Start Mode | Off / Manual / Auto | Startup mode for the Favorites tab. *Off* hides the tab. See [Favorites](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Favorites). |
+| Applications Page Start Mode | Off / Manual / Auto | Startup mode for the Apps tab. See [Apps](https://github.com/NathanNeurotic/RiptOPL/wiki/Apps). |
+| Favorites Page Start Mode | Off / Manual / Auto | Startup mode for the Favorites tab. *Off* hides the tab. See [Favorites](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites). |
 
 <a name="mmce-settings"></a>
 
 ### MMCE Settings
 
 Opened from **MMCE Settings** on Game Sources. Settings for SD2PSX / MemCard PRO2 adapters; see
-[MMCE](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/MMCE) for full detail.
+[MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE) for full detail.
 
 | Option | Values | Description |
 | --- | --- | --- |
 | MMCE Slot | 0 / 1 / Auto | Which memory-card slot the MMCE adapter is in. |
-| IGR Bootcard Slot(s) | NONE / 0 / 1 / BOTH | Slot(s) sent the "switch to bootcard" command on an in-game reset. See [In-Game Reset](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset). |
+| IGR Bootcard Slot(s) | NONE / 0 / 1 / BOTH | Slot(s) sent the "switch to bootcard" command on an in-game reset. See [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset). |
 | Send GameID on Launch | Off / On | Sends the Game ID to the MMCE adapter when a game launches, for adapters that switch memory-card profiles by game. |
 | Wait cycles after /ACK low | 0–5 | Extra wait cycles after the /ACK signal goes low. Lower values may improve performance but can make some adapters unstable. |
 | Use timeout alarms | OFF / ON | MMCE timeout alarms. Off may help performance, but a timeout then freezes instead of failing cleanly. |
@@ -106,14 +106,14 @@ cache sizes.
 | Auto Start | 0–9 (seconds) | Launches the last played game after this many seconds. Shown only when *Remember Last Played Game* is on; 0 disables the countdown. |
 | Browse Folders in Game List | Off / On | Shows subfolders of `CD/` and `DVD/` as browsable entries. Off by default, and **not supported on every device**; see [Folder browsing](#folder-browsing). |
 | Language | *installed languages* | UI language. The same setting as on [Interface](#display-settings). |
-| IGR Path | text (path) | An ELF to boot after an in-game reset, instead of exiting to the PS2 browser; give it RiptOPL's own ELF to come back to RiptOPL. Keep it on the memory card (`mc0:`/`mc1:`) or a FAT32 USB drive (`mass:/…`): the post-reset loader cannot reach MMCE, so for MMCE chain through a memory-card loader such as PS2BBL. A USB path needs `USBD.IRX` and `USBHDFSD.IRX` in the card's `SYS-CONF` folder; if they are missing, RiptOPL offers to copy them the first time you launch a game on the OPL core from the menu (Auto Loading launches can't ask), and without them the reset drops to the PS2 browser. See [In-Game Reset](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/In-Game-Reset#where-reset-goes). |
+| IGR Path | text (path) | An ELF to boot after an in-game reset, instead of exiting to the PS2 browser; give it RiptOPL's own ELF to come back to RiptOPL. Keep it on the memory card (`mc0:`/`mc1:`) or a FAT32 USB drive (`mass:/…`): the post-reset loader cannot reach MMCE, so for MMCE chain through a memory-card loader such as PS2BBL. A USB path needs `USBD.IRX` and `USBHDFSD.IRX` in the card's `SYS-CONF` folder; if they are missing, RiptOPL offers to copy them the first time you launch a game on the OPL core from the menu (Auto Loading launches can't ask), and without them the reset drops to the PS2 browser. See [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#where-reset-goes). |
 | Custom Settings Path | text (path) | Saves settings to a folder you choose, for example `mass0:/OPL`. Blank uses the folder RiptOPL booted from. The device is loaded on demand, so it need not be mounted when you type the path. |
-| GSM Defaults (All Games) | \[sub-screen\] | The global GSM video settings every game inherits unless it sets its own. Also on Interface and Game Launching. See [GSM Video Modes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM). |
-| Write Operations | Off / On | Allows RiptOPL to rename and delete titles and create VMC images. On by default. It never allows edits to an APA partition table; see [Disk safety](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD#disk-safety). |
+| GSM Defaults (All Games) | \[sub-screen\] | The global GSM video settings every game inherits unless it sets its own. Also on Interface and Game Launching. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
+| Write Operations | Off / On | Allows RiptOPL to rename and delete titles and create VMC images. On by default. It never allows edits to an APA partition table; see [Disk safety](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD#disk-safety). |
 | Parental Lock Password | text (password) | Blank disables the lock. See [Parental lock](#parental-lock) below. |
 | Debug Colors | Off / On | Coloured debug overlays, for developers. Off by default. |
-| BDM Prefix Path | text (path) | Subfolder that holds the OPL folder tree on BDM devices (USB, MX4SIO, iLink, exFAT HDD), instead of the drive root. See [BDM Prefix](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/USB-MX4SIO-and-iLink#prefix). |
-| ETH Prefix Path | text (path) | The same for an SMB share. See [SMB](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/SMB). |
+| BDM Prefix Path | text (path) | Subfolder that holds the OPL folder tree on BDM devices (USB, MX4SIO, iLink, exFAT HDD), instead of the drive root. See [BDM Prefix](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink#prefix). |
+| ETH Prefix Path | text (path) | The same for an SMB share. See [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB). |
 | HDD Spindown | 0–20 (minutes) | Spins the internal HDD down after this many idle minutes. 0 disables it. Default 20\. |
 | Cache Game List (HDD APA) | Off / On | Caches the APA HDD game list to speed up later scans. Off by default. |
 | BDM Cache | 0–32 | Read-ahead cache size in sectors for BDM devices. Default 16\. Larger values can smooth streaming but use more IOP RAM. |
@@ -137,7 +137,7 @@ the list as browsable entries instead of the loader flattening everything into o
 - Folder rows sort to the **top** of the list, ahead of games, and are drawn with a trailing
   `/`. Within each group, entries sort by title.
 - **Select** opens a folder; the **cancel** button goes back up a level. (Which face button that is
-  depends on your Select button setting — see [Controls](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls).)
+  depends on your Select button setting — see [Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls).)
 - A folder row has no info page and no per-game settings, so Square and Triangle do nothing on one.
 
 **Supported devices only**
@@ -202,9 +202,9 @@ hidden.
 
 | Option | Values | Description |
 | --- | --- | --- |
-| Protocol | SMB / UDPFS / UDPBD / HTTP | Also shown, indented under Network Connectivity, on [Game Sources](#game-sources); it is one setting. Only one protocol can own the network adapter in a session. First activation can start live; changing an already loaded protocol needs a restart. UDPFS and UDPBD need a static PS2 IP. See [Network Boot](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot) and [HTTP](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP). |
+| Protocol | SMB / UDPFS / UDPBD / HTTP | Also shown, indented under Network Connectivity, on [Game Sources](#game-sources); it is one setting. Only one protocol can own the network adapter in a session. First activation can start live; changing an already loaded protocol needs a restart. UDPFS and UDPBD need a static PS2 IP. See [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) and [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP). |
 | Access | Files / IMG | *Files* serves loose ISOs from a folder (`-bsd=udpfs`); *IMG* serves a disk image as a block device (`-bsd=udpfsbd`). Only UDPFS lets you choose: SMB and HTTP lock it to *Files*, UDPBD to *IMG*. |
-| SMB Version | SMBv1 / SMB2 | Which SMB dialect to speak. *SMBv1* is the default. Greyed unless *Protocol* is SMB, but the value is kept. Applies to browsing and in-game reading, from the next boot. See [SMB](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/SMB). |
+| SMB Version | SMBv1 / SMB2 | Which SMB dialect to speak. *SMBv1* is the default. Greyed unless *Protocol* is SMB, but the value is kept. Applies to browsing and in-game reading, from the next boot. See [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB). |
 | Advanced Options | Off / On | Makes *Ethernet Link Mode* and the SMB *Port* editable. On by default in RiptOPL. |
 | Ethernet Link Mode | Auto / 100Mbit Full-duplex / 100Mbit Half-duplex / 10Mbit Full-duplex / 10Mbit Half-duplex | Forces a link speed and duplex. *Auto* negotiates. |
 | IP Address Type | Static / DHCP | How the PS2 gets its address. **UDPBD and UDPFS require Static**: they do not use the SMB stack, so DHCP is never resolved for them. While either is the Protocol, this row is locked to Static with the address fields enabled; your DHCP choice is kept as the SMB/HTTP preference and comes back when you switch protocol. |
@@ -232,13 +232,13 @@ hidden.
 
 Shown only when **Protocol** is HTTP: **HTTP server** (IP), **HTTP port** (default 1100),
 **HTTP base path** (default `/`) and **Test HTTP server**. They are separate from the SMB
-fields, so pointing HTTP elsewhere never changes SMB. See [HTTP](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/HTTP).
+fields, so pointing HTTP elsewhere never changes SMB. See [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP).
 
 <a name="network-retroachievements"></a>
 
 ### RetroAchievements
 
-In the [RetroAchievements](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/RetroAchievements) build only, this page ends with
+In the [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements) build only, this page ends with
 **RetroAchievements telemetry** and **RetroAchievements badges**. They are shown whatever the
 Protocol is: telemetry uses the network driver the game launch loads, not the menu's.
 
@@ -273,16 +273,16 @@ How the menu looks: game display, theme, artwork, colours, language, and screen 
 
 | Option | Values | Description |
 | --- | --- | --- |
-| PS2/PS1 Game Display | Both (L3) / Mixed / PS2 / PS1 | *Both (L3)* keeps separate PS2 and PS1 pages toggled with L3. *Mixed* combines them and L3 cycles Mixed / PS2 / PS1. *PS2* or *PS1* shows only that type and fully disables L3. APPS and Favorites use their own rules. See [PS1 Games](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games). |
+| PS2/PS1 Game Display | Both (L3) / Mixed / PS2 / PS1 | *Both (L3)* keeps separate PS2 and PS1 pages toggled with L3. *Mixed* combines them and L3 cycles Mixed / PS2 / PS1. *PS2* or *PS1* shows only that type and fully disables L3. APPS and Favorites use their own rules. See [PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games). |
 | Applications Display | Mixed / Apps / PS1ELF (L3) | *Mixed* shows every ELF in one APPS list with L3 disabled. *Apps / PS1ELF (L3)* moves titles containing `[PS1]` to a second L3 page; launch behaviour is unchanged. |
 | Show \[PS1\]/\[PS2\] Labels | Off / On | Starts each disc-game row with `[PS1]` or `[PS2]`, which helps in the *Mixed* view. Off by default. Display only: names, sorting, renames and favourites are unchanged, and app and folder rows are never labelled. |
-| Video Mode | Auto / PAL / NTSC / … | Output mode for the **menu**. *Auto* follows the console. The two *FLICKER-FREE* entries at the end of the list send the same 480i/576i signal but read both fields from the same lines, so thin lines and font edges stop strobing on a CRT — at the cost of half the vertical detail. After a change, **hold** Accept to keep the new mode; a tap does nothing, and Back or 10 seconds restores the old one (see [Keeping a new video mode](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls#keep-video-mode)). Games use GSM instead; see [GSM Video Modes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM). |
-| Theme | *installed themes* | Active theme. The default is *Coverflow*. Themes are read from `THM/` on each device. See [Theme Engine](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes). |
+| Video Mode | Auto / PAL / NTSC / … | Output mode for the **menu**. *Auto* follows the console. The two *FLICKER-FREE* entries at the end of the list send the same 480i/576i signal but read both fields from the same lines, so thin lines and font edges stop strobing on a CRT — at the cost of half the vertical detail. After a change, **hold** Accept to keep the new mode; a tap does nothing, and Back or 10 seconds restores the old one (see [Keeping a new video mode](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls#keep-video-mode)). Games use GSM instead; see [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
+| Theme | *installed themes* | Active theme. The default is *Coverflow*. Themes are read from `THM/` on each device. See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes). |
 | Coverflow Settings | \[sub-screen\] | See [Coverflow Settings](#coverflow-settings). |
 | Artwork Settings | \[sub-screen\] | See [Artwork Settings](#artwork-settings). |
 | Colors | \[sub-screen\] | See [Colors](#colors-settings). |
 | VCD Games List Settings | \[sub-screen\] | How the PS1 list is shown. See [VCD Games List Settings](#vcd-list-settings). |
-| Language | *installed languages* | UI language. English is built in. The other 33 ship as `lang_*.lng` files in `RIPTOPL-LANGS-*.zip`; each one placed in an `LNG/` folder is added to the list. See [Languages](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Languages). |
+| Language | *installed languages* | UI language. English is built in. The other 33 ship as `lang_*.lng` files in `RIPTOPL-LANGS-*.zip`; each one placed in an `LNG/` folder is added to the list. See [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages). |
 | Notifications | Off / On | Brief on-screen notices when a config, theme or language file loads, or a partition mounts. On by default. |
 | Sort Games Alphabetically | Off / On | Sorts game lists by title. Off lists games in the order they are found. On by default. |
 | Automatic Refresh | Off / On | Re-scans for newly connected devices and adds their games without a manual refresh. Off by default. |
@@ -291,7 +291,7 @@ How the menu looks: game display, theme, artwork, colours, language, and screen 
 | V-POS | −300–300 | Vertical screen offset. |
 | Overscan | 0–100 | Shrinks the drawn area inward to compensate for overscan. |
 | Show GameID Barcode (Pixel FX) | On (All) / On (POPSTARTER only) / On (PS2 only) / Off | Draws a game-ID barcode as a game launches, read by Pixel FX / RetroGEM / PS2Digital devices to switch profiles, for PS2 games, PS1 VCDs or both. Its PS1 half is the same setting as *RetroGEM Game ID* on PS Emulation Settings. |
-| GSM Defaults (All Games) | \[sub-screen\] | The global GSM settings. See [GSM Video Modes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM). |
+| GSM Defaults (All Games) | \[sub-screen\] | The global GSM settings. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 
 **i Remembered L3 views**
 
@@ -307,7 +307,7 @@ the display pickers above no longer allow is discarded, not forced.
 
 ### Coverflow Settings
 
-Tunable live while the Coverflow theme is active. See [Coverflow](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Coverflow) for full detail.
+Tunable live while the Coverflow theme is active. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow) for full detail.
 
 | Option | Values | Description |
 | --- | --- | --- |
@@ -325,7 +325,7 @@ Tunable live while the Coverflow theme is active. See [Coverflow](https://github
 | Cover Art | Off / On | Loads cover art. When off, no art images are loaded even if present. On by default. |
 | Disc Artwork | Off / On | Shows the theme's disc art: every image keyed on the `ICO` suffix (`<ID>_ICO` in `ART/`), including the theme's own placeholder for it. Turn it off to hide the disc while keeping covers and backgrounds. On by default. |
 | Background Art | Off / On | Shows a game's background image (`<ID>_BG` in `ART/`) when the theme uses one. On by default. |
-| 3D Save Icons | Off / On | Shows a save icon where the theme has a spot for it (both built-in themes do). PS2 titles use the assigned VMC first, then memory cards. PS1 titles read the 2D save icon from POPSTARTER's SLOT0.VMC/SLOT1.VMC or Ember's MC1.vmc/MC2.vmc in the game's save folder; those cards appear after the emulator creates them. Off by default. Themes place it with the [SaveIcon element](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes#saveicon). |
+| 3D Save Icons | Off / On | Shows a save icon where the theme has a spot for it (both built-in themes do). PS2 titles use the assigned VMC first, then memory cards. PS1 titles read the 2D save icon from POPSTARTER's SLOT0.VMC/SLOT1.VMC or Ember's MC1.vmc/MC2.vmc in the game's save folder; those cards appear after the emulator creates them. Off by default. Themes place it with the [SaveIcon element](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#saveicon). |
 | Cover Art .tar Archive | Off / On | Also reads art from an `ART/art.tar` archive alongside the loose image files. Off by default. |
 | Art Delay | 0 (Instant) / 2 (Fast) / 5 (Medium) / 8 (Standard) | How many frames the cursor must rest on a title before its art starts loading. *0*, the default, loads straight away; a higher value skips art for titles you scroll past. |
 
@@ -352,11 +352,11 @@ What happens as a game starts, and the global defaults per-game settings fall ba
 | Option | Values | Description |
 | --- | --- | --- |
 | PS2 Logo | Off / On | Shows the PS2 logo before a game, when the disc logo is valid and matches the console's region. On by default. |
-| Create VMC on First Launch | Off / On | Launching a PS2 game with nothing in VMC slot 1 creates an 8 MB card on the game's own device, named as the VMC screen suggests (every disc of a multi-disc game shares one), assigns it and saves it before the game starts. An existing card of that name is reused; Back during creation cancels the launch. Skips PS1 and app rows, HTTP, and the internal APA HDD under Neutrino. Off by default, because it moves those games' saves off the physical card. See [Virtual Memory Cards](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Virtual-Memory-Cards#assigning). |
-| Default Loader Core | \<OPL\> / Neutrino | Global default only for sources that support both cores. *\<OPL\>* (the default) is the native core; *Neutrino* chains the external `neutrino.elf`. UDPFS / UDPBD always use Neutrino; SMB / HTTP always use \<OPL\>. A per-game choice overrides the global default only where that source supports both. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino). |
+| Create VMC on First Launch | Off / On | Launching a PS2 game with nothing in VMC slot 1 creates an 8 MB card on the game's own device, named as the VMC screen suggests (every disc of a multi-disc game shares one), assigns it and saves it before the game starts. An existing card of that name is reused; Back during creation cancels the launch. Skips PS1 and app rows, HTTP, and the internal APA HDD under Neutrino. Off by default, because it moves those games' saves off the physical card. See [Virtual Memory Cards](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#assigning). |
+| Default Loader Core | \<OPL\> / Neutrino | Global default only for sources that support both cores. *\<OPL\>* (the default) is the native core; *Neutrino* chains the external `neutrino.elf`. UDPFS / UDPBD always use Neutrino; SMB / HTTP always use \<OPL\>. A per-game choice overrides the global default only where that source supports both. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). |
 | Neutrino Defaults | \[sub-screen\] | The global Neutrino settings. See [Neutrino Defaults](#neutrino-defaults). |
 | OSD Defaults | \[sub-screen\] | The global [OSD Settings](#osd-settings): the console language, screen size and video mode handed to games that do not set their own. |
-| GSM Defaults (All Games) | \[sub-screen\] | The global GSM settings. See [GSM Video Modes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM). |
+| GSM Defaults (All Games) | \[sub-screen\] | The global GSM settings. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 
 <a name="neutrino-defaults"></a>
 
@@ -366,12 +366,12 @@ Opened from Game Launching. Games whose per-game pickers are *Default* follow th
 
 | Option | Values | Description |
 | --- | --- | --- |
-| Neutrino Path | text (full path) | Where `neutrino.elf` is. *\<not set\>* (the default) looks on the active game's device, then `mc0:`/`mc1:`; a path you set is tried first, on any device, and falls back the same way when it is unavailable. Device aliases such as `usb:/`, `ata:/`, `mmce:/`, `hdd:/` and `smb:/` are accepted. For MMCE \+ GameID switching, keep Neutrino on `mmceN:` (or the MMCE Prefix Path), not the same slot's `mcN:`. Replaces the old *Neutrino Device* picker. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#neutrino-device). |
+| Neutrino Path | text (full path) | Where `neutrino.elf` is. *\<not set\>* (the default) looks on the active game's device, then `mc0:`/`mc1:`; a path you set is tried first, on any device, and falls back the same way when it is unavailable. Device aliases such as `usb:/`, `ata:/`, `mmce:/`, `hdd:/` and `smb:/` are accepted. For MMCE \+ GameID switching, keep Neutrino on `mmceN:` (or the MMCE Prefix Path), not the same slot's `mcN:`. Replaces the old *Neutrino Device* picker. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#neutrino-device). |
 | Neutrino Video | Off / 240p / 480p / 1080i x1 / 1080i x2 / 1080i x3 | Default Neutrino `-gsm` video mode for games whose per-game picker is *Default*. Off by default. |
 | Neutrino GSM Compatibility | Off / Type 1 (GSM/OPL) / Type 2 / Type 3 | Field-flipping fix for games that shake or tear under a forced Neutrino video mode: the `:c` half of `-gsm`. Greyed until a Neutrino Video mode is set. Off by default. |
-| Auto Boot ELF (-elf) | Off / On | Passes the game's boot ELF to Neutrino, for example `-elf=cdrom0:\SLUS_123.45;1`, so Neutrino can find a per-title config. On by default; a Boot ELF you set in the arguments takes precedence. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#launch-args). |
-| Show Launch Arguments | Off / On | Just before a Neutrino launch hands over, shows every argument Neutrino will receive. **Accept** launches; **Back** stays in the menu. Auto Loading never asks. Off by default. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#show-args). |
-| Neutrino Advanced Arguments | \[sub-screen\] | The structured global Neutrino arguments editor. These apply to every Neutrino game; per-game arguments add on top. Prefix a flag with `$` to disable it without deleting it. See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino). |
+| Auto Boot ELF (-elf) | Off / On | Passes the game's boot ELF to Neutrino, for example `-elf=cdrom0:\SLUS_123.45;1`, so Neutrino can find a per-title config. On by default; a Boot ELF you set in the arguments takes precedence. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#launch-args). |
+| Show Launch Arguments | Off / On | Just before a Neutrino launch hands over, shows every argument Neutrino will receive. **Accept** launches; **Back** stays in the menu. Auto Loading never asks. Off by default. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#show-args). |
+| Neutrino Advanced Arguments | \[sub-screen\] | The structured global Neutrino arguments editor. These apply to every Neutrino game; per-game arguments add on top. Prefix a flag with `$` to disable it without deleting it. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). |
 
 **Neutrino Path spellings and upgrades**
 
@@ -379,7 +379,7 @@ The editor takes the whole path and scrolls, so there is no 31-character limit a
 aliases (`usb:/`, `ata:/`, `mx4sio:/`, `ilink:/`) search
 every mounted device of that family; `mass0:/` means exactly that slot. An old
 *Memory Card* or *HDD (APA)* picker choice becomes the matching path when you upgrade.
-The full rules are in [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#neutrino-device).
+The full rules are in [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#neutrino-device).
 
 
 
@@ -389,7 +389,7 @@ The full rules are in [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2
 
 The PS2 system configuration a game sees as it boots: its language, screen size and video mode. Open it
 globally from **OSD Defaults** above, or for one game from **OSD Settings** in the Triangle menu.
-This is an OPL core feature. See [Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings#osd-language).
+This is an OPL core feature. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings#osd-language).
 
 | Option | Values | Description |
 | --- | --- | --- |
@@ -404,7 +404,7 @@ This is an OPL core feature. See [Per-game Settings](https://github.com/NathanNe
 ## PS Emulation Settings
 
 PS1 games: both cores (POPSTARTER and Ember), the PS1 list, and the BDMA driver equip. See
-[PS1 Games](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games).
+[PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
 | Option | Values | Description |
 | --- | --- | --- |
@@ -414,7 +414,7 @@ PS1 games: both cores (POPSTARTER and Ember), the PS1 list, and the BDMA driver 
 | Ember Timing | Default / Auto / NTSC / PAL | Ember's timing standard, written to the same `settings.txt`. |
 | Ember Dithering | Default / On / Off | Ember's dithering, written to the same `settings.txt`. |
 | Ember Shading | Default / 15-bit / 24-bit (experimental) | Ember's colour depth, written to the same `settings.txt`. 24-bit is experimental and can cause issues in some games. |
-| Ember Controller | Default / Auto / Analog / D2A | Ember's controller mode, written to the same `settings.txt`. Usually best set per game with **Triangle → Ember Game Settings**, which overrides this row. For all five Ember rows, *Default* leaves a hand-written value alone, and changing a row back to *Default* removes it. See [Ember](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#ember). |
+| Ember Controller | Default / Auto / Analog / D2A | Ember's controller mode, written to the same `settings.txt`. Usually best set per game with **Triangle → Ember Game Settings**, which overrides this row. For all five Ember rows, *Default* leaves a hand-written value alone, and changing a row back to *Default* removes it. See [Ember](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#ember). |
 | VCD Games List Settings | \[sub-screen\] | See [below](#vcd-list-settings). |
 | POPSTARTER Network Settings | \[sub-screen\] | POPSTARTER's own network files, needed for PS1 over SMB. See [POPSTARTER Network Settings](#pops-network-settings). |
 | VCD BDMA Apply on Launch | Off / On | On by default. Launching a PS1 VCD then equips its matching exFAT driver on the memory card first, and *BDMA Source* and *BDMA Mode* are hidden. Turn it off to manage those yourself. |
@@ -445,7 +445,7 @@ Opened from PS Emulation Settings or Interface.
 | Analog X-Axis Sensitivity | Off / Low / Medium / High | How readily the left stick moves the cursor horizontally. *Off* stops the stick navigating on that axis. Default Low. |
 | Analog Y-Axis Sensitivity | Off / Low / Medium / High | The same for the vertical axis. |
 | Controller Vibration in Menus | Off / On | A short vibration when moving the cursor, confirming or going back. Needs a DualShock in analog mode. On by default. |
-| Controller Emulation | \[sub-screen\] | The global **Pad Emulator Settings**: DualShock 3/4 over USB or Bluetooth, multitap emulation, per-port emulation and vibration, pairing, and the Fake DS3 workaround. See [PADEMU](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU). |
+| Controller Emulation | \[sub-screen\] | The global **Pad Emulator Settings**: DualShock 3/4 over USB or Bluetooth, multitap emulation, per-port emulation and vibration, pairing, and the Fake DS3 workaround. See [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU). |
 | Controller Macros | \[sub-screen\] | The global **Pad Macro Settings**: analog slow-down per stick, axis invert, and turbo button speed. |
 
 <a name="audio-settings"></a>
@@ -498,24 +498,24 @@ other rate, such as 16 kHz, plays no music at all; the menu carries on silently
 
 The two built-in themes use effects embedded in the ELF and read nothing from the card. A disk theme
 supplying only some of the eight falls back to the built-in sound for the rest. See
-[Theme Engine](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes).
+[Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes).
 
 <a name="per-game-reference"></a>
 
 ## Per-game Settings (quick reference)
 
 Press **Triangle** on a game to open its menu. Each screen is documented in full on the
-[Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings) page.
+[Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings) page.
 
-- **Game Settings** — Loader Core, DMA Mode, Game ID, Custom ELF, compatibility Modes 1–7, and the Neutrino overrides (Neutrino Launch Args, Neutrino Video, Neutrino GSM Compatibility, Neutrino Filesystem). See [Neutrino Core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino).
-- **Cheat Settings** — PS2RD Cheat Engine, its mode, and PS2RD Cheat Image. Global or per-game. See [Cheats](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Cheats).
-- **Configure GSM** — GSM Selector, forced video mode, H-POS and V-POS, Emulate FIELD Flipping. Global or per-game. OPL core only. See [GSM Video Modes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/GSM).
-- **Configure VMC** — VMC Slot 1 and Slot 2 assignment, image creation and deletion, and keeping a physical card in a slot. See [VMC](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Virtual-Memory-Cards).
-- **Controller Emulation** and **Controller Macros** — per-game pad emulation and macros. See [PADEMU](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU).
+- **Game Settings** — Loader Core, DMA Mode, Game ID, Custom ELF, compatibility Modes 1–7, and the Neutrino overrides (Neutrino Launch Args, Neutrino Video, Neutrino GSM Compatibility, Neutrino Filesystem). See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
+- **Cheat Settings** — PS2RD Cheat Engine, its mode, and PS2RD Cheat Image. Global or per-game. See [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats).
+- **Configure GSM** — GSM Selector, forced video mode, H-POS and V-POS, Emulate FIELD Flipping. Global or per-game. OPL core only. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM).
+- **Configure VMC** — VMC Slot 1 and Slot 2 assignment, image creation and deletion, and keeping a physical card in a slot. See [VMC](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards).
+- **Controller Emulation** and **Controller Macros** — per-game pad emulation and macros. See [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU).
 - **OSD Settings** — OSD language, screen size and video mode. See [OSD Settings](#osd-settings) above.
 - **Save Changes**, **Test Changes** and **Remove Settings** — save this game's settings, launch with them unsaved, or delete them.
-- On a PS1 title the menu is shorter: **Global PS Emulation Settings**, **Ember Game Settings** (Ember titles only: this game's Ember Timing, Dithering, Shading and Controller, written to its `settings.txt` when you press OK) and **Rename**. See [Ember](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#ember).
-- **Rename** and **Delete** — only with *Write Operations* on, and never for PS2 games on the internal HDD. See [Disk safety](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD#disk-safety).
+- On a PS1 title the menu is shorter: **Global PS Emulation Settings**, **Ember Game Settings** (Ember titles only: this game's Ember Timing, Dithering, Shading and Controller, written to its `settings.txt` when you press OK) and **Rename**. See [Ember](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#ember).
+- **Rename** and **Delete** — only with *Write Operations* on, and never for PS2 games on the internal HDD. See [Disk safety](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD#disk-safety).
 
 **Which settings are greyed out under the Neutrino core?**
 
@@ -526,13 +526,13 @@ Controller Macros screens. Cheat Settings stays: Neutrino runs cheats too, and o
 Image row is greyed. Modes 1/2/3/5 stay active because they map
 directly to Neutrino's `-gc=` flag. Mode 7 is Neutrino-only and is available (passes
 `-gc=7` to Neutrino). DMA Mode, Game ID, Custom ELF, and VMC settings remain active regardless
-of core. See [Per-game Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Per-Game-Settings).
+of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings).
 
-**Detailed reference:** [Folders, parental lock and audio](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Interface-Behaviors).
+**Detailed reference:** [Folders, parental lock and audio](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors).
 
-**Startup behavior:** [Autolaunch and global settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Autolaunch).
+**Startup behavior:** [Autolaunch and global settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Autolaunch).
 
 ---
 
 Source: [settings.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/settings.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/settings.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

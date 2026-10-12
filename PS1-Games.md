@@ -43,7 +43,7 @@ covers, favorites, and per-game settings — rather than separate device tabs.
 
 **POPS UDPFS and Ember network libraries**
 
-**UDPFS Files** now lists uppercase `POPS/*.VCD` alongside Ember titles and prepares POPSTARTER launches with [Okeanos's BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases). POPS UDPFS Network Settings writes matching runtime configs to every connected USB volume; automatic BDMA equip installs the UDPFS driver pair on the memory card. See [setup, supplied files and credits](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#pops-udpfs). The new VCD handoff awaits console validation. UDPBD and UDPFS IMG remain Ember-only.
+**UDPFS Files** now lists uppercase `POPS/*.VCD` alongside Ember titles and prepares POPSTARTER launches with [Okeanos's BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases). POPS UDPFS Network Settings writes matching runtime configs to every connected USB volume; automatic BDMA equip installs the UDPFS driver pair on the memory card. See [setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). The new VCD handoff awaits console validation. UDPBD and UDPFS IMG remain Ember-only.
 
 <a name="default-game-view"></a>
 
@@ -107,7 +107,7 @@ RiptOPL looks for `POPSTARTER.ELF` in a fixed order:
 1. **Settings → PS Emulation Settings → POPSTARTER.ELF Path**, when it is set. It is a full
    path on any device, for example `mmce0:/POPS/POPSTARTER.ELF` or
    `usb:/POPS/POPSTARTER.ELF`; the device aliases are the ones listed for the
-   [Neutrino Path](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino#neutrino-device). The editor takes the whole path.
+   [Neutrino Path](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#neutrino-device). The editor takes the whole path.
 2. The VCD's own device: its `POPS/POPSTARTER.ELF`. For an APA HDD VCD this is
    `hdd0:__common/POPS/POPSTARTER.ELF`.
 3. `mc0:/POPS/POPSTARTER.ELF`, then `mc1:/POPS/POPSTARTER.ELF`.
@@ -292,7 +292,7 @@ default) that is the game's own device; with it **Off**, whichever device you se
 **BDMA Source**. RiptOPL also pre-checks your boot device's `POPS/` folder — and the
 folder holding a custom `POPSTARTER.ELF`, if you set one — ahead of either. The release
 `POPS/` folder includes what ships with the build; check the
-[Releases](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Releases) page for details.
+[Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page for details.
 For iLink the loose source pair is `usbd.irx.ilink` \+
 `usbhdfsd.irx.ilink`. RiptOPL removes only the `.ilink` suffix when it
 copies them to the card as `usbd.irx` \+ `usbhdfsd.irx`.
@@ -375,7 +375,7 @@ PS1 games on an SMB share need POPSTARTER's own network config
 modules. Edit those files from **POPSTARTER Network Settings**, on **Settings → PS Emulation
 Settings** or **Settings → Network**. The screen shows what the files on the memory card already
 contain, can import both from the connected share's `POPS` folder, and writes back only what you
-change. On a first setup, with neither file on the card, saving the SMB values writes `IPCONFIG.DAT` too, as DHCP unless a complete static IP is entered. See [POPSTARTER Network Settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Settings#pops-network-settings).
+change. On a first setup, with neither file on the card, saving the SMB values writes `IPCONFIG.DAT` too, as DHCP unless a complete static IP is entered. See [POPSTARTER Network Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#pops-network-settings).
 
 The SMB modules themselves ship in the release's `POPS/` folder — copy them to
 `mc?:/POPSTARTER/`. If they are missing, an SMB VCD launch warns you rather than
@@ -397,7 +397,7 @@ The internal HDD supports PS1 games through two paths that coexist:
   **HDD (exFAT)** BDMA mode so POPSTARTER can read back off the exFAT volume at launch time.
 
 For the full HDD setup guide, including the APA/exFAT layout and how to enable BDM HDD, see
-[Internal HDD (APA \& exFAT)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD).
+[Internal HDD (APA \& exFAT)](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD).
 
 <a name="limitations"></a>
 
@@ -447,9 +447,9 @@ re-documented here:
 
 **Artwork Settings ? 3D Save Icons** also displays PS1 save artwork, using the card's 2D icon. POPSTARTER cards are `SLOT0.VMC`/`SLOT1.VMC` in the VCD's accompanying save folder; Ember cards are `MC1.vmc`/`MC2.vmc` inside the listed game folder. Launch the game and create a save first. These emulator cards are separate from the PS2 `VMC/<name>.bin` assignments.
 
-**Detailed reference:** [PS1/VCD reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Reference).
+**Detailed reference:** [PS1/VCD reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference).
 
 ---
 
 Source: [ps1-vcd.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/ps1-vcd.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/ps1-vcd.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).

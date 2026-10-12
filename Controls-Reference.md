@@ -55,7 +55,7 @@ nothing on them.
 the size field is intentionally left blank rather than computed.
 
 **R3** does nothing when Favorites is disabled — it never writes silently. On the Favorites page
-itself, R3 removes the selected entry. See [the Favorites docs](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Favorites).
+itself, R3 removes the selected entry. See [the Favorites docs](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites).
 
 **Select / Refresh** is also the retry for a device page that failed to populate — a network share
 that was not up when RiptOPL started, for example. A USB, MX4SIO, iLink, UDPBD or BDM HDD page whose
@@ -140,7 +140,7 @@ These work inside a running game. Hold all four shoulder buttons, then press the
 The console's own power button also works: **one press** powers off, **two presses** reset.
 
 This is In-Game Reset. It does not apply under the Neutrino core, and it can be turned off per game
-with compatibility Mode 6. Full detail, including the limitations, is in [IGR.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/IGR-Reference).
+with compatibility Mode 6. Full detail, including the limitations, is in [IGR.md](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference).
 
 ---
 
@@ -204,18 +204,18 @@ available and the setting does nothing. Third-party pads and most adapters vary 
 report vibration support correctly.
 
 This is menu rumble only, and is independent of in-game vibration, which is the game's business (or
-[PADEMU](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU-Reference)'s, when emulating a pad).
+[PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU-Reference)'s, when emulating a pad).
 
 ---
 
 ## See also
 
-* [IGR.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/IGR-Reference) — In-Game Reset in full
-* [PADEMU.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PADEMU-Reference) — using a DualShock 3/4 in games
-* [INTERFACE.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Interface-Behaviors) — folder browsing, parental lock, audio
-* [THEME_ENGINE.md](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Theme-Engine-Reference) — themes can relabel on-screen button prompts
+* [IGR.md](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference) — In-Game Reset in full
+* [PADEMU.md](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU-Reference) — using a DualShock 3/4 in games
+* [INTERFACE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors) — folder browsing, parental lock, audio
+* [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference) — themes can relabel on-screen button prompts
 
-**Related guide:** [Controls](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Controls).
+**Related guide:** [Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls).
 
 ---
 

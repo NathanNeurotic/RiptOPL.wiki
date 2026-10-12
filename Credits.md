@@ -156,7 +156,7 @@ cover-art screen to RiptOPL's renderer. Thank you for sharing your work with us.
 
 **Okeanos — POPS UDPFS / BDM-UDPFS Assault**
 
-**[BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases)** by **[Okeanos](https://github.com/Okeanos86)** — POPSTARTER-specific BDMA drivers with read-only UDPFS fallback for VCDs, based on israpps' BDM Assault. Credits also belong to krHACKen (POPSTARTER), rickgaiser (UDPFS/UDPRDMA), pcm720 (udpfsd), and the PS2SDK contributors. See [POPS UDPFS setup](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#pops-udpfs) and the bundled upstream notices.
+**[BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases)** by **[Okeanos](https://github.com/Okeanos86)** — POPSTARTER-specific BDMA drivers with read-only UDPFS fallback for VCDs, based on israpps' BDM Assault. Credits also belong to krHACKen (POPSTARTER), rickgaiser (UDPFS/UDPRDMA), pcm720 (udpfsd), and the PS2SDK contributors. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs) and the bundled upstream notices.
 
 **saildot4k — BDMA-ATA / exFAT HDD**
 
@@ -309,7 +309,7 @@ The `*.cue` path runs through **Ember**, Gageformer's independent PS1 emulator f
 PS2. It does not use POPS and does not depend on your console's firmware — but it does need
 **your own PS1 BIOS**, which you supply as `EMBER/bios.bin`. No BIOS and no game data
 are distributed with Ember or with RiptOPL. See [Ember — the second PS1
-core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#ember).
+core](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#ember).
 
 <a name="license"></a>
 
@@ -334,4 +334,4 @@ is where the community's energy should go for long-term development.
 ---
 
 Source: [credits.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/credits.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/credits.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).

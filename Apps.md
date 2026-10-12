@@ -83,10 +83,10 @@ Device prefixes:
 
 | Prefix | Device |
 | --- | --- |
-| `mass:` | USB, MX4SIO, iLink, exFAT HDD — any [BDM device](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/USB-MX4SIO-and-iLink) |
-| `mmce0:` / `mmce1:` | [MMCE](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/MMCE) (SD2PSX, MemCard PRO2) |
+| `mass:` | USB, MX4SIO, iLink, exFAT HDD — any [BDM device](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) |
+| `mmce0:` / `mmce1:` | [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE) (SD2PSX, MemCard PRO2) |
 | `mc0:` / `mc1:` | Memory card |
-| `hdd0:` / `pfs0:` | [APA HDD](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD) |
+| `hdd0:` / `pfs0:` | [APA HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) |
 
 With this method the ELFs do **not** have to live in `APPS/` — though keeping them there
 still makes a setup easier to manage.
@@ -113,7 +113,7 @@ prefix* — it is not searched as an extra location.
 
 ## Launching an app: the REBOOT IOP? prompt
 
-Launching an ordinary app ELF, from Apps or from an app in [Favorites](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Favorites), first
+Launching an ordinary app ELF, from Apps or from an app in [Favorites](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites), first
 asks **REBOOT IOP?**:
 
 | Button | Result |
@@ -141,7 +141,7 @@ gets the HDD cleanup before it starts, whichever answer you give.
 
 Apps use the same `ART/` folder as games, on the device the app itself lives on. The lookup key
 is the app's **ELF filename** rather than a game ID, so an app booting `MYAPP.ELF` looks for
-`MYAPP`-keyed art. The suffix convention is unchanged — see [Coverflow](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Coverflow)
+`MYAPP`-keyed art. The suffix convention is unchanged — see [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow)
 for the naming.
 
 An app box is **square**, where a PS2 case is portrait — 184×184 against 184×256 on the built-in theme —
@@ -174,4 +174,4 @@ positions the other entries rely on. Remove the extra line yourself if you do no
 ---
 
 Source: [apps.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/apps.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/apps.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/apps.html).

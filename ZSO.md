@@ -6,10 +6,10 @@ Support was added in OPL 1.2.0 and works across all storage backends that use OP
 
 **Neutrino does not support ZSO**
 
-If a game is configured to launch via the [Neutrino core](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Neutrino) but its image is a
+If a game is configured to launch via the [Neutrino core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) but its image is a
 `.zso` file, OPL shows an on-screen warning. For most backends (USB, MX4SIO, iLink, MMCE,
 SMB, and the internal HDD) it then falls back to its own built-in core and the game still launches —
-just via the OPL core instead of Neutrino. **Exception:** for games sourced from [UDPBD or UDPFS](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot)
+just via the OPL core instead of Neutrino. **Exception:** for games sourced from [UDPBD or UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 the launch is aborted entirely rather than falling back, because those network transports have no
 built-in OPL core — Neutrino is their only launch path. To use Neutrino for a game on any backend you
 must first decompress the image back to `.iso` (see below).
@@ -103,14 +103,14 @@ launch and:
 
 - Displays a brief on-screen warning.
 - For USB, MX4SIO, iLink, MMCE, SMB, and the internal HDD: overrides the core selection back to the built-in OPL core for that launch.
-- Launches the game normally using OPL — **except** for [UDPBD/UDPFS](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Network-Boot) games, where the launch is cancelled instead, since those transports have no built-in OPL core to fall back to.
+- Launches the game normally using OPL — **except** for [UDPBD/UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) games, where the launch is cancelled instead, since those transports have no built-in OPL core to fall back to.
 
 The per-game Neutrino setting is not permanently changed — it will still show as enabled next
 time you open per-game settings. To use Neutrino for the game permanently, decompress the image
 to ISO first (see [above](#decompress)), then copy the `.iso` in place of
 the `.zso`.
 
-The same fallback applies on the [internal HDD](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD): a ZSO partition that has
+The same fallback applies on the [internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD): a ZSO partition that has
 Neutrino selected will fall back to OPL with a warning.
 
 <a name="quick-reference"></a>
@@ -146,4 +146,4 @@ entry.
 ---
 
 Source: [zso.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/zso.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/zso.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/zso.html).

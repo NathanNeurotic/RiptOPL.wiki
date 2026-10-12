@@ -589,7 +589,7 @@ while a Coverflow theme is active). They apply to *any* Coverflow theme and are 
 
 The per-theme horizontal nudge `coverflow_cover_offset` is the one Coverflow knob that *does*
 live in the theme (a global key — see §3). For the in-menu walkthrough of these settings, see
-[Coverflow](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Coverflow).
+[Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow).
 
 <a name="saveicon"></a>
 
@@ -624,7 +624,7 @@ main19:
 Both built-in themes place one: `<OPL>` above the cover and `<Coverflow>` under the
 centre cover, and both between the two screenshots of the info page.
 
-For a PS1 row, the same element draws the card's 2D icon rather than a PS2 3D model. It reads POPSTARTER's `SLOT0.VMC`/`SLOT1.VMC` in the VCD save folder or Ember's `MC1.vmc`/`MC2.vmc` in the game folder. No icon is expected before a save exists. See [PS1 save icons](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games#save-icons).
+For a PS1 row, the same element draws the card's 2D icon rather than a PS2 3D model. It reads POPSTARTER's `SLOT0.VMC`/`SLOT1.VMC` in the VCD save folder or Ember's `MC1.vmc`/`MC2.vmc` in the game folder. No icon is expected before a save exists. See [PS1 save icons](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#save-icons).
 
 <a name="coordinates"></a>
 
@@ -922,19 +922,19 @@ info15:
 
 ## See also
 
-- [Coverflow The default theme \& its live settings](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Coverflow)
+- [Coverflow The default theme \& its live settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow)
 
 
 
-- [PS1 / PS1 view Where the vcdMain family is used](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games)
+- [PS1 / PS1 view Where the vcdMain family is used](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games)
 
 
 
-- [Favorites The favsMain/favsInfo family](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Favorites)
+- [Favorites The favsMain/favsInfo family](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites)
 
 
 
-- [Settings Reference Selecting \& applying a theme](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Settings)
+- [Settings Reference Selecting \& applying a theme](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings)
 
 
 
@@ -948,9 +948,9 @@ For UDPFS Files mode, place game artwork in the share's `ART/` directory using t
 
 This resolves the directory spelling, not every filename's case. Match the game startup ID and expected suffix exactly on case-sensitive shares. An interrupted directory index is discarded so ordinary file lookup can continue. If artwork remains missing, verify that the server shares the intended root, the files are present and readable, and the same files load from another device. Include the RiptOPL commit and server version in the report.
 
-**Detailed reference:** [Theme engine: full authoring reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Theme-Engine-Reference).
+**Detailed reference:** [Theme engine: full authoring reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference).
 
 ---
 
 Source: [themes.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/themes.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/themes.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

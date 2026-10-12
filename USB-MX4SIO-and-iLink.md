@@ -38,7 +38,7 @@ Enable toggle in Game Sources: **MX4SIO → On/Off**.
 
 MX4SIO mounts the SD card directly as a FAT32/exFAT block device (games in `DVD/` and
 `CD/` folders). MMCE (SD2PSX, MemCard PRO2) emulates a memory card and also carries an OPL game
-volume — they use different IOP drivers and separate enable toggles. See [MMCE](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/MMCE).
+volume — they use different IOP drivers and separate enable toggles. See [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE).
 
 ### iLink (IEEE 1394 / FireWire)
 
@@ -56,7 +56,7 @@ native OPL, Neutrino, and POPSTARTER failed at their reset/handoff boundaries. T
 corrects a confirmed Neutrino handoff mismatch by auto-emitting `-qb` with
 `-bsd=ilink`; hardware retest must still prove whether that was the complete cause.
 POPSTARTER's loose `.ilink` equip is present but unconfirmed, and native OPL remains under investigation. See
-[the iLink isolation notes](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Troubleshooting#ilink-handoff-status).
+[the iLink isolation notes](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting#ilink-handoff-status).
 
 <a name="filesystems"></a>
 
@@ -64,7 +64,7 @@ POPSTARTER's loose `.ilink` equip is present but unconfirmed, and native OPL rem
 
 All three transports support **FAT32** and **exFAT**, both on an **MBR** partition table. GPT
 is not supported for BDM mass devices (GPT *is* supported for the exFAT internal HDD — see
-[Internal HDD](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Internal-HDD)).
+[Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD)).
 
 | Filesystem | Max file size | Max volume size | Notes |
 | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ EMBER/      Ember PS1 emulator, BIOS, settings, and game folders
 
 Put your `*.VCD` files in the `POPS/` folder. **PS2/PS1 Game Display** can show
 separate PS2 / PS1 pages, a combined list, or one locked type; L3 is available only in **Both (L3)**
-and **Mixed**. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/PS1-Games) for the full setup — you will
+and **Mixed**. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) for the full setup — you will
 also need POPSTARTER on the same device. For iLink, keep the loose
 `usbd.irx.ilink` \+ `usbhdfsd.irx.ilink` pair in that `POPS/`
 folder; RiptOPL strips `.ilink` only when copying the pair to the memory card and launches
@@ -151,7 +151,7 @@ all games regardless of size. If your drive is FAT32, use USBExtreme for any gam
 - Use **OPLUtil** or **USBUtil** on PC to split an ISO into USBExtreme format.
 - The split `ul.*` files and `ul.cfg` belong at the configured library prefix, not inside `DVD/`.
 - OPL detects USBExtreme sets automatically — no extra setting needed.
-- ZSO (compressed ISO) is also supported on both FAT32 and exFAT. See [ZSO Format](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/ZSO).
+- ZSO (compressed ISO) is also supported on both FAT32 and exFAT. See [ZSO Format](https://github.com/NathanNeurotic/RiptOPL/wiki/ZSO).
 
 <a name="device-settings"></a>
 
@@ -248,9 +248,9 @@ iLink is only available on larger PS2 models. Slim PS2 (PS2 Slim / 7000x and lat
 iLink port. If your model has the port, make sure **iLink** is enabled in Game Sources and the drive
 is SBP-2 compliant.
 
-**Detailed reference:** [MX4SIO launch reference](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/MX4SIO-Reference).
+**Detailed reference:** [MX4SIO launch reference](https://github.com/NathanNeurotic/RiptOPL/wiki/MX4SIO-Reference).
 
 ---
 
 Source: [usb.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/usb.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/usb.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/usb.html).

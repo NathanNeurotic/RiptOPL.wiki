@@ -46,7 +46,7 @@ is drawn from the block for its *own* media kind rather than one shape being str
 all three. The cover **width** stays uniform so carousel spacing does not move; only the height
 follows each row's aspect, and every cover stands on a common bottom edge, so portrait and square covers
 share one baseline and their reflections start together. See
-[Block families](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes#block-families) for the full resolution rules.
+[Block families](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#block-families) for the full resolution rules.
 
 <a name="coverflow-settings"></a>
 
@@ -96,7 +96,7 @@ have for stock OPL, uOPL, or wOPL works with RiptOPL's Coverflow carousel withou
 
 You can create your own theme that uses the `type=Coverflow` element — custom
 background, fonts, colors, and overlay art, with the same live settings above. See
-[Theme Engine](https://github.com/NathanNeurotic/Open-PS2-Loader/wiki/Themes) for the full authoring reference, including:
+[Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes) for the full authoring reference, including:
 
 - The `type=Coverflow` element properties (`default`, `overlay`,
   `overlay2`, `reflection`, `width`/`height`,
@@ -136,4 +136,4 @@ not appear in the Coverflow Settings menu.
 ---
 
 Source: [coverflow.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/coverflow.html).
-[Read on the documentation website](https://nathanneurotic.github.io/Open-PS2-Loader/coverflow.html).
+[Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).
