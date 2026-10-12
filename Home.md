@@ -1,4 +1,4 @@
-> **Migration status:** This is the complete production wiki import for the C++/ps2build transition. Imported hardware claims describe the original tested production builds. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/codex/sdk-llvm-parity/docs/UPSTREAM-PARITY-2026-10-12.md) for this repository's verified state. Release editions: **Korium, RetroAchievements, IncebtIon**, all using ps2build.
+> **Migration status:** This is the complete production wiki import for the C++/ps2build transition. Imported hardware claims describe the original tested production builds. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/rebuild/main/docs/UPSTREAM-PARITY-2026-10-12.md) for this repository's verified state. Release editions: **Korium, RetroAchievements, IncebtIon**, all using ps2build.
 
 ![RiptOPL](https://nathanneurotic.github.io/RiptOPL/assets/riptopl.png)
 
@@ -12,7 +12,7 @@ settings and troubleshooting guides close by.
 
 **Already running:** [Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings) · [Per-game settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings) · [Troubleshooting](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting) · [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 
-The [documentation website](https://nathanneurotic.github.io/RiptOPL/), [repository documentation](https://github.com/NathanNeurotic/Open-PS2-Loader/tree/rebuild/main/docs),
+The [documentation website](https://nathanneurotic.github.io/RiptOPL/), [repository documentation](https://github.com/NathanNeurotic/RiptOPL/tree/rebuild/main/docs),
 and this wiki offer complementary ways to read the project guides. The wiki includes
 the website's task guides and the repository's detailed references. Language support
 and translation maintenance are covered under [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages).
