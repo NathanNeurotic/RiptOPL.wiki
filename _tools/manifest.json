@@ -208,13 +208,21 @@
       "kind": "site",
       "path": "ps1-vcd.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "16fcbed0498fb57b97632254ac74b456274650c069d7b16ea13d70b00d3ab1d7"
+      "sha256": "2e1485ee223bc2438c377f9ddb375e33e22a9d280af9f57a3d112763ba4c6a3e",
+      "pops_update": {
+        "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
+        "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
+      }
     },
     "PS1-Reference": {
       "kind": "source",
       "path": "docs/VCD.md",
       "commit": "679582deddf5d0a997ee6ab4c7b786246d3ea00c",
-      "sha256": "79aef22654c02dd56038a65536edc7a1398e12fa219894e85d6c5bda8b149317"
+      "sha256": "f75e0f3a20f0f3468285d817c2373634e14408d2603114b2cefbdd960b05625d",
+      "pops_update": {
+        "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
+        "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
+      }
     },
     "PS3-Compatibility": {
       "kind": "site",
@@ -232,7 +240,11 @@
       "kind": "site",
       "path": "index.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "2a517260b51cb1fb825470825c71d3519b627f8a8ae01cb2ac456b422026e5b5"
+      "sha256": "18e2cb098c7633350298a0099d5b965cfa476da5cfff68116128c0bf7661206c",
+      "pops_update": {
+        "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
+        "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
+      }
     },
     "Release-Reference": {
       "kind": "source",
@@ -292,7 +304,11 @@
       "kind": "site",
       "path": "troubleshooting.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "ef2fe4cb43794b70efbb444597b0a761aa7286fe2ccfddc2f70784bc647564cd"
+      "sha256": "68e88fcfe520cde456a6ec464c30c250bc12a019793dcb638692a66b9cc3f547",
+      "pops_update": {
+        "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
+        "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
+      }
     },
     "USB-MX4SIO-and-iLink": {
       "kind": "site",
@@ -310,7 +326,7 @@
       "kind": "wiki",
       "path": null,
       "commit": null,
-      "sha256": "07b66288124861a4c9d59e9f8340d5fd64d09be365c7f478c247511e1820815b"
+      "sha256": "1e0b3cb9e4ad955f8c60f43a43818f934224bd62a52ca6dc7cbd19883bd6c33b"
     },
     "ZSO": {
       "kind": "site",
@@ -343,5 +359,18 @@
   },
   "migration_source_commit": "6988499b84e6049c7f544e4a8eff2769f58563a3",
   "migration_site_commit": "72e3dd6575c0ff602cf087e1c7b812428984c2b8",
-  "migration_ledger_ref": "rebuild/main"
+  "migration_ledger_ref": "rebuild/main",
+  "partial_updates": [
+    {
+      "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
+      "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1",
+      "pages": [
+        "PS1-Games",
+        "PS1-Reference",
+        "Project-Overview",
+        "Troubleshooting"
+      ],
+      "scope": "pops-sections"
+    }
+  ]
 }

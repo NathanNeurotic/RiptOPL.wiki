@@ -242,9 +242,14 @@ POPSTARTER's built-in path handles ordinary USB FAT32; the other supported block
 - If the PS1 list still appears empty, confirm the `*.VCD` files are in a `POPS/` folder at the device root (USB / MMCE / MX4SIO / iLink / SMB) or, for the internal APA HDD, inside the correct `__.POPS` / `__.POPS0`–`__.POPS9` partitions. Files in any other location are not scanned.
 - For exFAT HDD, confirm **Internal HDD (exFAT)** is enabled in **Game Sources** and that the HDD has mounted — the game list should show an **HDD Games** entry. VCDs on the exFAT HDD live in `massN:/POPS/`.
 
-**i UDPFS / UDPBD are Ember-only PS1 pages**
+**i POPS UDPFS launch preparation**
 
-The network-page scanner currently enumerates Ember. For POPSTARTER VCD reads over UDPFS, use [Okeanos’s BDM-UDPFS Assault setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs): install the matching memory-card pair, keep other POPS files and configs on USB, and check uppercase `.VCD` paths and the server subnet. This pair does not support UDPBD. Automatic network VCD enumeration/equip is a separate integration step.
+UDPFS Files lists uppercase `POPS/*.VCD` with Ember titles. For POPSTARTER, follow
+[BDM-UDPFS Assault setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs): keep non-VCD POPS runtime files
+on USB, save matching valid network configs on every connected USB volume, and equip the matching
+memory-card driver pair. A missing dummy USB VCD is not an error; absent VCDs fall back to the server.
+The launch refuses an unready driver pair or the known USB-only RA module before teardown.
+UDPBD and UDPFS IMG remain Ember-only. The C\+\+ handoff still needs physical-console acceptance.
 
 **i Favorites always has four views**
 
@@ -388,3 +393,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 Source: [troubleshooting.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).
+
+POPS UDPFS section update: [C++ source @ 4157d5a23eb5](https://github.com/NathanNeurotic/RiptOPL/blob/4157d5a23eb51d377635188b811b74883e927e41/docs/VCD.md) and [Pages @ fdda817f7cd4](https://github.com/NathanNeurotic/RiptOPL/tree/fdda817f7cd4f98864d8ee5138bdf1e20827a1f1). Other content retains its imported source reference above.

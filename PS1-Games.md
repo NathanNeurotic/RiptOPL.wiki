@@ -194,8 +194,8 @@ for the controller, and 24-bit shading can cause issues. Earlier builds labelled
 ### Device support
 
 Ember titles are supported on **USB, MX4SIO, iLink, exFAT-ATA, MMCE, SMB, APA/PFS HDD,
-UDPFS and UDPBD**. Ordinary device pages merge Ember folders with their POPSTARTER rows; the two
-UDP network pages are Ember-only. A device with no `EMBER/` library simply contributes no
+UDPFS and UDPBD**. UDPFS Files merges Ember folders with uppercase POPSTARTER VCD rows.
+UDPBD and UDPFS IMG remain Ember-only. A device with no `EMBER/` library simply contributes no
 Ember rows, and every ordinary device's POPSTARTER library lists exactly as before.
 
 <a name="file-layout"></a>
@@ -261,11 +261,17 @@ device does not change that runtime USB requirement.
 
 With **VCD BDMA Apply on Launch** enabled, RiptOPL equips the `.udpfs` pair on the memory
 card and hands POPSTARTER its usual `mass:/POPS/XX.<name>.ELF` selector. With automatic
-equip disabled, select **BDMA Mode → UDPFS** and equip the pair manually. Existing BDMA
-equip failures remain best-effort warnings, so inspect the installed pair if a launch fails.
+equip disabled, select **BDMA Mode → UDPFS** and equip the pair manually. The launch
+checks the installed pair and refuses to tear down RiptOPL if neither
+the recorded pair nor a manually installed matching pair is ready.
+No dummy USB VCD is required: the missing VCD triggers network fallback.
 USB VCDs take precedence over the server when both contain the same path. UDPBD and UDPFS
 IMG remain Ember-only. The new RiptOPL VCD handoff is implemented and host-tested; physical
 console validation is still pending, and POPS UDPFS RetroAchievements integration is unavailable.
+If any connected USB volume contains RiptOPL's USB-only RA `POPS/MODULE_9.IRX`,
+launch is refused. Back up and remove that module before retrying a clean POPS
+UDPFS launch. Unreadable modules also prevent handoff; user-owned modules are
+left untouched. This check does not delete files or add POPS RA support.
 
 Credit goes to **Okeanos** for BDM-UDPFS Assault, **israpps** for the original BDM Assault,
 **krHACKen** for POPSTARTER, **rickgaiser** for Neutrino/UDPFS/UDPRDMA, **pcm720** for `udpfsd`,
@@ -453,3 +459,5 @@ re-documented here:
 
 Source: [ps1-vcd.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/ps1-vcd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).
+
+POPS UDPFS section update: [C++ source @ 4157d5a23eb5](https://github.com/NathanNeurotic/RiptOPL/blob/4157d5a23eb51d377635188b811b74883e927e41/docs/VCD.md) and [Pages @ fdda817f7cd4](https://github.com/NathanNeurotic/RiptOPL/tree/fdda817f7cd4f98864d8ee5138bdf1e20827a1f1). Other content retains its imported source reference above.

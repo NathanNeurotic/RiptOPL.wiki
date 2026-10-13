@@ -18,6 +18,24 @@ published as user guides; links to those files remain links to the source reposi
 
 ## Rebuild
 
+During the C++ migration, refresh only guides whose source port is complete.
+The full builder retains production source mappings, and rebuilding every guide
+from older migration Markdown can erase newer imported documentation.
+`_tools/update_selected.py` preserves unrelated pages and their original pins,
+records the new per-page source commits, and validates the complete Wiki's links.
+For the merged POPS UDPFS port, use clean sibling checkouts:
+
+```sh
+python _tools/update_selected.py --source ../RiptOPL --site ../RiptOPL-site --pages Project-Overview PS1-Games PS1-Reference Troubleshooting --pops-only
+```
+
+Review the generated diff before committing. This helper writes only the Wiki
+checkout and does not push or deploy anything. The manifest's complete-import
+pins remain historical; `partial_updates` and each page's footer identify newer
+selected updates. `--pops-only` also preserves unrelated sections within each
+selected guide and retains their original source footer. Preserve the imported RA guide until its source/runtime port
+is complete.
+
 Use Python 3.10 or newer, Git, and three separate sibling directories. The source and
 site checkouts must be clean. Existing working copies are also accepted by the builder.
 
