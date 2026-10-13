@@ -254,8 +254,8 @@ UDPBD and UDPFS IMG remain Ember-only. The C\+\+ handoff still needs physical-co
 **i Favorites always has four views**
 
 Press L3 on Favorites to cycle **PS2 → PS1 → ELF → All in One**. This independent ring is not
-pinned or disabled by PS2/PS1 Game Display. The page opens on PS2 and then comes back to whichever
-shelf you last left it on.
+pinned or disabled by PS2/PS1 Game Display. Fresh configurations open on All in One;
+an existing valid saved shelf is preserved, and Favorites returns to that remembered shelf.
 
 <a name="quick-reference"></a>
 
@@ -395,3 +395,5 @@ Source: [troubleshooting.html @ 0a6143cd8956](https://github.com/NathanNeurotic/
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).
 
 POPS UDPFS section update: [C++ source @ 4157d5a23eb5](https://github.com/NathanNeurotic/RiptOPL/blob/4157d5a23eb51d377635188b811b74883e927e41/docs/VCD.md) and [Pages @ fdda817f7cd4](https://github.com/NathanNeurotic/RiptOPL/tree/fdda817f7cd4f98864d8ee5138bdf1e20827a1f1). Other content retains its imported source reference above.
+
+Favorites section update: [C++ source @ 2959b7a5077b](https://github.com/NathanNeurotic/RiptOPL/blob/2959b7a5077b6a16a0dca981813cdd1fdf1c793d/src/core/config.cpp) and [Pages @ b686bebddd83](https://github.com/NathanNeurotic/RiptOPL/tree/b686bebddd83e39d506dd58d3c77cce2861c2de9). Other content retains its imported source reference above.

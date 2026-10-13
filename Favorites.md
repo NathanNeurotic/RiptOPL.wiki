@@ -107,7 +107,8 @@ to disk. Enable the tab first.
 ## PS2, PS1, ELF, and All in One views
 
 Favorites keeps its own independent L3 ring. It is not pinned by the shared
-**PS2/PS1 Game Display** setting. The page opens on **PS2**; press **L3** to cycle:
+**PS2/PS1 Game Display** setting. Fresh configurations open on **All in One**;
+an existing valid saved shelf is preserved. Press **L3** to cycle through:
 
 1. **PS2** — PS2 disc favorites only.
 2. **PS1** — POPSTARTER and Ember favorites together.
@@ -121,7 +122,7 @@ available regardless of how ordinary device game pages are displayed.
 **Where you leave it is where you come back**
 
 The shelf you
-were last on is **remembered across reboots**, so Favorites only opens on PS2 until you move it.
+were last on is **remembered across reboots**, including a valid shelf saved by an older version.
 The same applies to every page L3 does something on — each device page and the APPS split side keep
 their own position. Pressing L3 never writes to storage: a position rides along with a write that
 already happens — **launching a game, or saving settings** — so toggling and then powering off
@@ -184,3 +185,5 @@ because the launch path proxies to the source device entry with all its settings
 
 Source: [favourites.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/favourites.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/favourites.html).
+
+Favorites section update: [C++ source @ 2959b7a5077b](https://github.com/NathanNeurotic/RiptOPL/blob/2959b7a5077b6a16a0dca981813cdd1fdf1c793d/src/core/config.cpp) and [Pages @ b686bebddd83](https://github.com/NathanNeurotic/RiptOPL/tree/b686bebddd83e39d506dd58d3c77cce2861c2de9). Other content retains its imported source reference above.

@@ -29,11 +29,20 @@ For the merged POPS UDPFS port, use clean sibling checkouts:
 python _tools/update_selected.py --source ../RiptOPL --site ../RiptOPL-site --pages Project-Overview PS1-Games PS1-Reference Troubleshooting --pops-only
 ```
 
+For the merged Favorites default/remembered-shelf port, refresh only those
+paragraphs in the two affected guides:
+
+```sh
+python _tools/update_selected.py --source ../RiptOPL --site ../RiptOPL-site --pages Favorites Troubleshooting --favorites-only
+```
+
 Review the generated diff before committing. This helper writes only the Wiki
 checkout and does not push or deploy anything. The manifest's complete-import
 pins remain historical; `partial_updates` and each page's footer identify newer
 selected updates. `--pops-only` also preserves unrelated sections within each
-selected guide and retains their original source footer. Preserve the imported RA guide until its source/runtime port
+selected guide and retains their original source footer. `--favorites-only`
+does the same for Favorites view guidance. Scoped updates preserve each other's
+provenance footers when either is repeated. Preserve the imported RA guide until its source/runtime port
 is complete.
 
 Use Python 3.10 or newer, Git, and three separate sibling directories. The source and

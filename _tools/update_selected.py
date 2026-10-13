@@ -37,12 +37,31 @@ def update_pops(page, original, generated):
     return result.replace('**i UDPFS / UDPBD are Ember-only PS1 pages**', '**i POPS UDPFS launch preparation**')
 
 
+def update_favorites(page, original, generated):
+    if page == 'Favorites':
+        ranges = [
+            ('Favorites keeps its own independent L3 ring.', '\n1. '),
+            ('**Where you leave it is where you come back**', '**Covers in All in One keep their own shape**'),
+        ]
+    elif page == 'Troubleshooting':
+        ranges = [('Press L3 on Favorites to cycle', '\n\n')]
+    else:
+        raise ValueError(f'No scoped Favorites update for {page}')
+    for start, end in ranges:
+        first, last = section(original, start, end)
+        new_first, new_last = section(generated, start, end)
+        original = original[:first] + generated[new_first:new_last] + original[last:]
+    return original
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', required=True, type=Path)
     parser.add_argument('--site', required=True, type=Path)
     parser.add_argument('--pages', required=True, nargs='+')
-    parser.add_argument('--pops-only', action='store_true', help='Preserve content outside the POPS sections and retain its original source pins')
+    scopes = parser.add_mutually_exclusive_group()
+    scopes.add_argument('--pops-only', action='store_true', help='Preserve content outside the POPS sections and retain its original source pins')
+    scopes.add_argument('--favorites-only', action='store_true', help='Update only Favorites view/remembered-shelf guidance and retain other imported content')
     args = parser.parse_args()
     source, site = args.source.resolve(), args.site.resolve()
     for path in (source, site):
@@ -77,12 +96,22 @@ def main():
         text += f'\n---\n\nSource: [{origin} @ {sha[:12]}]({build.source_url(kind, origin, sha)}).\n'
         if kind == 'site':
             text += f'[Read on the documentation website]({build.SITE}{origin}).\n'
-        if args.pops_only:
-            text = update_pops(page, before[page], text)
-            footer = f'\nPOPS UDPFS section update: [C++ source @ {source_sha[:12]}]({build.REPO}/blob/{source_sha}/docs/VCD.md) and [Pages @ {site_sha[:12]}]({build.REPO}/tree/{site_sha}). Other content retains its imported source reference above.\n'
+        if args.pops_only or args.favorites_only:
+            if args.pops_only:
+                text = update_pops(page, before[page], text)
+                label, reference, key = 'POPS UDPFS', 'docs/VCD.md', 'pops_update'
+            else:
+                text = update_favorites(page, before[page], text)
+                label, reference, key = 'Favorites', 'src/core/config.cpp', 'favorites_update'
+            footer = f'\n{label} section update: [C++ source @ {source_sha[:12]}]({build.REPO}/blob/{source_sha}/{reference}) and [Pages @ {site_sha[:12]}]({build.REPO}/tree/{site_sha}). Other content retains its imported source reference above.\n'
             # Replace the prior scoped footer on repeated updates.
-            text = text.split('\nPOPS UDPFS section update:', 1)[0].rstrip() + '\n' + footer
-            entry['pops_update'] = {'source_commit': source_sha, 'site_commit': site_sha}
+            marker = f'\n{label} section update:'
+            if marker in text:
+                first = text.index(marker)
+                last = text.find('\n', first + 1)
+                text = text[:first] + (text[last:] if last >= 0 else '')
+            text = text.rstrip() + '\n' + footer
+            entry[key] = {'source_commit': source_sha, 'site_commit': site_sha}
         else:
             entry['commit'] = sha
         pages[page] = text
@@ -99,7 +128,7 @@ def main():
     manifest['internal_links_checked'] = checked
     update = {
         'source_commit': source_sha, 'site_commit': site_sha, 'pages': selected,
-        'scope': 'pops-sections' if args.pops_only else 'complete-pages',
+        'scope': 'pops-sections' if args.pops_only else 'favorites-sections' if args.favorites_only else 'complete-pages',
     }
     history = manifest.setdefault('partial_updates', [])
     if not history or history[-1] != update:

@@ -64,7 +64,11 @@
       "kind": "site",
       "path": "favourites.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "04874017e89650123fa30ca8873a8fb5153053afc546c29458d8d58d49866eb0"
+      "sha256": "bce8339bb039144cd0bbb7de5a7e6c88a75ef7a1ee732a7da180947dd5cc0a63",
+      "favorites_update": {
+        "source_commit": "2959b7a5077b6a16a0dca981813cdd1fdf1c793d",
+        "site_commit": "b686bebddd83e39d506dd58d3c77cce2861c2de9"
+      }
     },
     "Fork-Feature-Gaps": {
       "kind": "site",
@@ -304,10 +308,14 @@
       "kind": "site",
       "path": "troubleshooting.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "68e88fcfe520cde456a6ec464c30c250bc12a019793dcb638692a66b9cc3f547",
+      "sha256": "a1e2357f3e758cc83ccba262f3e6b0d28208ad758fe84bb94c161c4a3ee8b5a1",
       "pops_update": {
         "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
         "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
+      },
+      "favorites_update": {
+        "source_commit": "2959b7a5077b6a16a0dca981813cdd1fdf1c793d",
+        "site_commit": "b686bebddd83e39d506dd58d3c77cce2861c2de9"
       }
     },
     "USB-MX4SIO-and-iLink": {
@@ -326,7 +334,7 @@
       "kind": "wiki",
       "path": null,
       "commit": null,
-      "sha256": "1e0b3cb9e4ad955f8c60f43a43818f934224bd62a52ca6dc7cbd19883bd6c33b"
+      "sha256": "2854dbeda43dfe6abc570b56a191f12fd681d627cbaaa7fdda89a44b4f52b3f4"
     },
     "ZSO": {
       "kind": "site",
@@ -371,6 +379,15 @@
         "Troubleshooting"
       ],
       "scope": "pops-sections"
+    },
+    {
+      "source_commit": "2959b7a5077b6a16a0dca981813cdd1fdf1c793d",
+      "site_commit": "b686bebddd83e39d506dd58d3c77cce2861c2de9",
+      "pages": [
+        "Favorites",
+        "Troubleshooting"
+      ],
+      "scope": "favorites-sections"
     }
   ]
 }
