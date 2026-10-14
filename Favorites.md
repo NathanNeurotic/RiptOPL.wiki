@@ -69,10 +69,9 @@ automatically on first boot and carry your starred games over. Your favorites wi
 versioned `OFAV` format on the next write. That OFAV format is RiptOPL's own — uOPL and wOPL cannot read it back, so the carry-over is one-way only.
 
 The on-disk format uses an `OFAV` magic header, a version number, and an explicit record count,
-followed by one record per favorite. Every field is written as an explicit scalar (no raw struct dumps), and the
-reader validates the header, version, record count, and every text-length field before accepting a file — a
-corrupt or truncated `favourites.bin` is rejected cleanly rather than causing a crash or out-of-bounds
-read.
+followed by one record per favorite. The reader checks the complete bounded file, including text terminators,
+trailing data and successful reads and close. A salvageable prefix may still appear, but an incomplete or
+unreadable list cannot be silently saved over.
 
 | Field | Value / limit |
 | --- | --- |
@@ -82,6 +81,28 @@ read.
 | Maximum favorites | 512 entries |
 | Maximum title length | 255 characters \+ NUL (256 bytes) |
 | Import from uOPL / wOPL | Automatic, read-only (one-way carry-over) |
+
+<a name="storage-recovery"></a>
+
+### Saving and recovering Favorites
+
+Each edit first writes `favourites.bin.new`, closes it and reads it back. Only after that copy
+matches does RiptOPL rewrite and verify `favourites.bin`. A failed primary write keeps the recovery
+copy. If the device has too little free space for staging, the edit fails and the old list stays intact;
+free space before retrying.
+
+A complete readable primary always wins, including a list edited on a PC or a valid empty OFAV list.
+If the primary is missing or structurally incomplete, a complete native OFAV recovery copy can supply the
+list. Before another edit, RiptOPL restores and verifies that copy as the primary. Unknown versions,
+oversized files and read or allocation failures keep edits blocked, even if recovery entries can be shown.
+
+**Keep both files after a storage error**
+
+Copy `favourites.bin` and `favourites.bin.new` elsewhere before attempting manual
+recovery. Do not delete an unreadable primary just to make an edit succeed. Readback checks file contents;
+it does not prove that physical media has flushed writes or guarantee survival of a power cut.
+See the [storage reference](https://github.com/NathanNeurotic/RiptOPL/blob/9a868e82aef3a4846e8659b1aa3977ea6dfb61b1/docs/FAVORITES-STORAGE.md)
+for the precedence and recovery rules.
 
 <a name="device-settings"></a>
 
@@ -187,3 +208,5 @@ Source: [favourites.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/favourites.html).
 
 Favorites section update: [C++ source @ 2959b7a5077b](https://github.com/NathanNeurotic/RiptOPL/blob/2959b7a5077b6a16a0dca981813cdd1fdf1c793d/src/core/config.cpp) and [Pages @ b686bebddd83](https://github.com/NathanNeurotic/RiptOPL/tree/b686bebddd83e39d506dd58d3c77cce2861c2de9). Other content retains its imported source reference above.
+
+Favorites storage section update: [C++ source @ 9a868e82aef3](https://github.com/NathanNeurotic/RiptOPL/blob/9a868e82aef3a4846e8659b1aa3977ea6dfb61b1/docs/FAVORITES-STORAGE.md) and [Pages @ 44b6291cfdb3](https://github.com/NathanNeurotic/RiptOPL/tree/44b6291cfdb39aa464741f2c8b39cfc27f9a77c8). Other content retains its imported source reference above.

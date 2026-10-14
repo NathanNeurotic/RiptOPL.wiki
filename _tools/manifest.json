@@ -64,10 +64,14 @@
       "kind": "site",
       "path": "favourites.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "bce8339bb039144cd0bbb7de5a7e6c88a75ef7a1ee732a7da180947dd5cc0a63",
+      "sha256": "e09bb540a9cf1da4a66b1c20c3194f814da105c08861b52f66d52a6408d241a8",
       "favorites_update": {
         "source_commit": "2959b7a5077b6a16a0dca981813cdd1fdf1c793d",
         "site_commit": "b686bebddd83e39d506dd58d3c77cce2861c2de9"
+      },
+      "favorites_storage_update": {
+        "source_commit": "9a868e82aef3a4846e8659b1aa3977ea6dfb61b1",
+        "site_commit": "44b6291cfdb39aa464741f2c8b39cfc27f9a77c8"
       }
     },
     "Fork-Feature-Gaps": {
@@ -346,7 +350,7 @@
       "kind": "wiki",
       "path": null,
       "commit": null,
-      "sha256": "7773d21dd106645bb130a1c7fdc284b7125185350cba7b17bd80eaf92cb6f876"
+      "sha256": "98ffb3a041ffe7917465a19b8c218a2f5a353d045f862113a05131fe7ef0fab4"
     },
     "ZSO": {
       "kind": "site",
@@ -436,6 +440,22 @@
         "Virtual-Memory-Cards"
       ],
       "scope": "vmc-sections"
+    },
+    {
+      "source_commit": "a906290d6c845c9eaf375817ebd892e7ab2be002",
+      "site_commit": "9f7338e6277da0920f0dadd156cb812e298e7383",
+      "pages": [
+        "Favorites"
+      ],
+      "scope": "favorites-storage-sections"
+    },
+    {
+      "source_commit": "9a868e82aef3a4846e8659b1aa3977ea6dfb61b1",
+      "site_commit": "44b6291cfdb39aa464741f2c8b39cfc27f9a77c8",
+      "pages": [
+        "Favorites"
+      ],
+      "scope": "favorites-storage-sections"
     }
   ]
 }

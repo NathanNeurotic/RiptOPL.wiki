@@ -79,6 +79,17 @@ publication job or additional credential configured by this setup.
 
 ## Coverage and source revisions
 
+For Favorites staged saves and recovery, update the persistence section without
+replacing view guidance or other imported content:
+
+```sh
+python _tools/update_selected.py --source ../source --site ../site --favorites-storage-only --pages Favorites
+```
+
+This records a separate Favorites storage source/site revision and preserves
+the existing view, POPS and VMC update footers. Repeat with the same clean
+inputs to verify that generated files remain unchanged.
+
 For the VMC safety follow-ups, update only the affected sections and preserve
 other imported content and its original source pins:
 

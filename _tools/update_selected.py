@@ -54,6 +54,15 @@ def update_favorites(page, original, generated):
     return original
 
 
+def update_favorites_storage(page, original, generated):
+    if page != 'Favorites':
+        raise ValueError(f'No scoped Favorites storage update for {page}')
+    start, end = '<a name="persistence"></a>', '<a name="device-settings"></a>'
+    first, last = section(original, start, end)
+    new_first, new_last = section(generated, start, end)
+    return original[:first] + generated[new_first:new_last] + original[last:]
+
+
 def update_vmc(page, original, generated):
     if page == 'Virtual-Memory-Cards':
         ranges = [
@@ -91,6 +100,7 @@ def main():
     scopes = parser.add_mutually_exclusive_group()
     scopes.add_argument('--pops-only', action='store_true', help='Preserve content outside the POPS sections and retain its original source pins')
     scopes.add_argument('--favorites-only', action='store_true', help='Update only Favorites view/remembered-shelf guidance and retain other imported content')
+    scopes.add_argument('--favorites-storage-only', action='store_true', help='Update only Favorites persistence and staged recovery guidance')
     scopes.add_argument('--vmc-only', action='store_true', help='Update only automatic VMC, failed-format retry and VMC troubleshooting sections')
     args = parser.parse_args()
     source, site = args.source.resolve(), args.site.resolve()
@@ -126,13 +136,16 @@ def main():
         text += f'\n---\n\nSource: [{origin} @ {sha[:12]}]({build.source_url(kind, origin, sha)}).\n'
         if kind == 'site':
             text += f'[Read on the documentation website]({build.SITE}{origin}).\n'
-        if args.pops_only or args.favorites_only or args.vmc_only:
+        if args.pops_only or args.favorites_only or args.favorites_storage_only or args.vmc_only:
             if args.pops_only:
                 text = update_pops(page, before[page], text)
                 label, reference, key = 'POPS UDPFS', 'docs/VCD.md', 'pops_update'
             elif args.favorites_only:
                 text = update_favorites(page, before[page], text)
                 label, reference, key = 'Favorites', 'src/core/config.cpp', 'favorites_update'
+            elif args.favorites_storage_only:
+                text = update_favorites_storage(page, before[page], text)
+                label, reference, key = 'Favorites storage', 'docs/FAVORITES-STORAGE.md', 'favorites_storage_update'
             else:
                 text = update_vmc(page, before[page], text)
                 label, reference, key = 'VMC safety', 'docs/AUTOMATIC-VMC.md', 'vmc_update'
@@ -161,7 +174,7 @@ def main():
     manifest['internal_links_checked'] = checked
     update = {
         'source_commit': source_sha, 'site_commit': site_sha, 'pages': selected,
-        'scope': 'pops-sections' if args.pops_only else 'favorites-sections' if args.favorites_only else 'vmc-sections' if args.vmc_only else 'complete-pages',
+        'scope': 'pops-sections' if args.pops_only else 'favorites-sections' if args.favorites_only else 'favorites-storage-sections' if args.favorites_storage_only else 'vmc-sections' if args.vmc_only else 'complete-pages',
     }
     history = manifest.setdefault('partial_updates', [])
     if not history or history[-1] != update:
