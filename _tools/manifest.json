@@ -4,7 +4,7 @@
   "website_pages": 33,
   "repository_documents": 18,
   "wiki_pages": 53,
-  "internal_links_checked": 651,
+  "internal_links_checked": 656,
   "pages": {
     "APA-Recovery-Tool": {
       "kind": "source",
@@ -357,8 +357,8 @@
     "Unicode-Game-Titles": {
       "kind": "site",
       "path": "unicode-titles.html",
-      "commit": "9db11dee2cc787bd39520f4f890a6dc7c003a4aa",
-      "sha256": "8bf30258a71b37615de056ba08da972f6f0f310025aba77a9683b1f3f9461298"
+      "commit": "bf73a48e6269950f104613d62dd284cc83e8f10c",
+      "sha256": "eaaf27592f18672c30b5be0d68e444a29c1339719c54505383dc8c26e27b8b3b"
     }
   },
   "upstream_wiki": {
@@ -388,6 +388,22 @@
         "Troubleshooting"
       ],
       "scope": "favorites-sections"
+    },
+    {
+      "source_commit": "f95cf8318dfe532fe631b18f1fa60944b67f7325",
+      "site_commit": "c5043627811a4f75dba21317ca9df49455ae49dc",
+      "pages": [
+        "Unicode-Game-Titles"
+      ],
+      "scope": "complete-pages"
+    },
+    {
+      "source_commit": "cd78770555500d8020789bc8e436fcd17c2fa36e",
+      "site_commit": "bf73a48e6269950f104613d62dd284cc83e8f10c",
+      "pages": [
+        "Unicode-Game-Titles"
+      ],
+      "scope": "complete-pages"
     }
   ]
 }
