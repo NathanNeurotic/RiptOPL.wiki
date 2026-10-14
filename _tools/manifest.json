@@ -294,10 +294,10 @@
       "kind": "site",
       "path": "settings.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "cbae1ff326d1d816b37b4cf06a0b60ae8fadc77fd9c6f126a5c3cb35b5fe3040",
+      "sha256": "2e677fca850b77c6b83448271b928d3c17c8e8f7a8014a2568c321ffd5d98ae8",
       "vmc_update": {
-        "source_commit": "01affe4de6c88dfcfda68a31349941e4b644cae2",
-        "site_commit": "330f0f54594d72c3ea100a032733085df02cbf52"
+        "source_commit": "3acd135c406f324b60df8a422c112388e6b87d5f",
+        "site_commit": "5f22b6af7447eb83cbb76ea517d73ba767a04d7a"
       }
     },
     "Theme-Engine-Reference": {
@@ -316,7 +316,7 @@
       "kind": "site",
       "path": "troubleshooting.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "f71730b5a11dd86c9a67205324cd7ed309f54b01f499a2dfe974803d7edeed21",
+      "sha256": "58e913f1ecc27b758bfe4b587a4aa6db50fdbbf40440d6072b70e723c2bab78c",
       "pops_update": {
         "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
         "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
@@ -326,8 +326,8 @@
         "site_commit": "b686bebddd83e39d506dd58d3c77cce2861c2de9"
       },
       "vmc_update": {
-        "source_commit": "01affe4de6c88dfcfda68a31349941e4b644cae2",
-        "site_commit": "330f0f54594d72c3ea100a032733085df02cbf52"
+        "source_commit": "3acd135c406f324b60df8a422c112388e6b87d5f",
+        "site_commit": "5f22b6af7447eb83cbb76ea517d73ba767a04d7a"
       }
     },
     "USB-MX4SIO-and-iLink": {
@@ -340,10 +340,10 @@
       "kind": "site",
       "path": "vmc.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "f17a45c0552865352fdc66bf9cafc7f76ebd48bef7f859459ec5a98b0187b22d",
+      "sha256": "1070df1c27216c5babdffc63040179b6f886589228de543545ffce9cbad70572",
       "vmc_update": {
-        "source_commit": "01affe4de6c88dfcfda68a31349941e4b644cae2",
-        "site_commit": "330f0f54594d72c3ea100a032733085df02cbf52"
+        "source_commit": "3acd135c406f324b60df8a422c112388e6b87d5f",
+        "site_commit": "5f22b6af7447eb83cbb76ea517d73ba767a04d7a"
       }
     },
     "Wiki-Maintenance": {
@@ -456,6 +456,16 @@
         "Favorites"
       ],
       "scope": "favorites-storage-sections"
+    },
+    {
+      "source_commit": "3acd135c406f324b60df8a422c112388e6b87d5f",
+      "site_commit": "5f22b6af7447eb83cbb76ea517d73ba767a04d7a",
+      "pages": [
+        "Settings",
+        "Troubleshooting",
+        "Virtual-Memory-Cards"
+      ],
+      "scope": "vmc-sections"
     }
   ]
 }

@@ -400,4 +400,4 @@ POPS UDPFS section update: [C++ source @ 4157d5a23eb5](https://github.com/Nathan
 
 Favorites section update: [C++ source @ 2959b7a5077b](https://github.com/NathanNeurotic/RiptOPL/blob/2959b7a5077b6a16a0dca981813cdd1fdf1c793d/src/core/config.cpp) and [Pages @ b686bebddd83](https://github.com/NathanNeurotic/RiptOPL/tree/b686bebddd83e39d506dd58d3c77cce2861c2de9). Other content retains its imported source reference above.
 
-VMC safety section update: [C++ source @ 01affe4de6c8](https://github.com/NathanNeurotic/RiptOPL/blob/01affe4de6c88dfcfda68a31349941e4b644cae2/docs/AUTOMATIC-VMC.md) and [Pages @ 330f0f54594d](https://github.com/NathanNeurotic/RiptOPL/tree/330f0f54594d72c3ea100a032733085df02cbf52). Other content retains its imported source reference above.
+VMC safety section update: [C++ source @ 3acd135c406f](https://github.com/NathanNeurotic/RiptOPL/blob/3acd135c406f324b60df8a422c112388e6b87d5f/docs/AUTOMATIC-VMC.md) and [Pages @ 5f22b6af7447](https://github.com/NathanNeurotic/RiptOPL/tree/5f22b6af7447eb83cbb76ea517d73ba767a04d7a). Other content retains its imported source reference above.

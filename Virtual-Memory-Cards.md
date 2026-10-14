@@ -82,9 +82,9 @@ moves those games' saves off the physical memory card.
 
 With the VMC safety follow-ups in [PR #34](https://github.com/NathanNeurotic/RiptOPL/pull/34), a working formatter is allowed to finish even when a slow device takes more than two minutes. Back cancels the launch and requests cleanup. The menu waits up to 600 further status polls; if cleanup is still running, it stays in the menu and refuses another automatic launch while the job is busy. A blocked device call can delay a poll, so this is not a wall-clock deadline.
 
-After creation reports success, the game source must still contain the expected 8 MB image before it is assigned. A changed game row or device during the progress screen cancels continuation. PS2 Favorites resolve their owning source again after the wait.
+Before automatic reuse, and again after creation reports success, the game source must contain a readable formatted image with a complete PS2 header and matching file length and geometry. Newly created cards must also be the expected 8 MB. A changed game row or device during the progress screen cancels continuation. PS2 Favorites resolve their owning source again after the wait.
 
-The actual loader governs existing-card handling: UDPFS and UDPBD use Neutrino, SMB uses native OPL. Native OPL requires a supported card size; Neutrino receives an existing odd-size card as is. Neither path automatically reformats an existing image. These checks do not establish that a size-correct image is structurally complete.
+The actual loader governs existing-card handling: UDPFS and UDPBD use Neutrino, SMB uses native OPL. Native OPL requires a supported card size; Neutrino can reuse an existing formatted odd-size card. Neither path automatically reformats or deletes an existing image. These checks validate the header and geometry, not every filesystem entry or save.
 
 <a name="configure-vmc-screen"></a>
 
@@ -151,7 +151,7 @@ For a creation failure, record the error text/code, whether progress completed, 
 
 **An unfinished image can have the expected size**
 
-A format failure after the erase pass can leave a full-size image without completed card metadata. The current automatic size probe may reuse it on a later launch; this shared limitation is tracked in [original issue #941](https://github.com/NathanNeurotic/Open-PS2-Loader/issues/941) and [migration issue #20](https://github.com/NathanNeurotic/RiptOPL/issues/20). File length or a successful retry is not proof that formatting completed. Back up any card containing saves and keep the original failure details before attempting recovery.
+A format failure after the erase pass can leave a full-size image without completed card metadata. [PR #38](https://github.com/NathanNeurotic/RiptOPL/pull/38) makes automatic assignment check the complete header, which the formatter writes after its metadata, and matching geometry. Erased headers and seek/read/close failures refuse assignment on retry, including after restart. Invalid files remain intact for recovery; manual selection is separate. Back up any card containing saves and keep the original failure details. Header validation is not a filesystem integrity scan or proof of media flush/power-loss durability. See [original issue #941](https://github.com/NathanNeurotic/Open-PS2-Loader/issues/941) and [migration issue #20](https://github.com/NathanNeurotic/RiptOPL/issues/20) for remaining acceptance work.
 
 <a name="access-errors"></a>
 
@@ -218,4 +218,4 @@ Yes. Because the Name field is free-form, you can type the same filename for mul
 Source: [vmc.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/vmc.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/vmc.html).
 
-VMC safety section update: [C++ source @ 01affe4de6c8](https://github.com/NathanNeurotic/RiptOPL/blob/01affe4de6c88dfcfda68a31349941e4b644cae2/docs/AUTOMATIC-VMC.md) and [Pages @ 330f0f54594d](https://github.com/NathanNeurotic/RiptOPL/tree/330f0f54594d72c3ea100a032733085df02cbf52). Other content retains its imported source reference above.
+VMC safety section update: [C++ source @ 3acd135c406f](https://github.com/NathanNeurotic/RiptOPL/blob/3acd135c406f324b60df8a422c112388e6b87d5f/docs/AUTOMATIC-VMC.md) and [Pages @ 5f22b6af7447](https://github.com/NathanNeurotic/RiptOPL/tree/5f22b6af7447eb83cbb76ea517d73ba767a04d7a). Other content retains its imported source reference above.

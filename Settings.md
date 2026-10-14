@@ -537,4 +537,4 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 Source: [settings.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).
 
-VMC safety section update: [C++ source @ 01affe4de6c8](https://github.com/NathanNeurotic/RiptOPL/blob/01affe4de6c88dfcfda68a31349941e4b644cae2/docs/AUTOMATIC-VMC.md) and [Pages @ 330f0f54594d](https://github.com/NathanNeurotic/RiptOPL/tree/330f0f54594d72c3ea100a032733085df02cbf52). Other content retains its imported source reference above.
+VMC safety section update: [C++ source @ 3acd135c406f](https://github.com/NathanNeurotic/RiptOPL/blob/3acd135c406f324b60df8a422c112388e6b87d5f/docs/AUTOMATIC-VMC.md) and [Pages @ 5f22b6af7447](https://github.com/NathanNeurotic/RiptOPL/tree/5f22b6af7447eb83cbb76ea517d73ba767a04d7a). Other content retains its imported source reference above.
