@@ -4,7 +4,7 @@
   "website_pages": 33,
   "repository_documents": 18,
   "wiki_pages": 53,
-  "internal_links_checked": 656,
+  "internal_links_checked": 657,
   "pages": {
     "APA-Recovery-Tool": {
       "kind": "source",
@@ -290,7 +290,11 @@
       "kind": "site",
       "path": "settings.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "678b4df678aedb4e50413cf5a55709acc41f0cf2f45c58f5ef3144549f6e0b02"
+      "sha256": "cbae1ff326d1d816b37b4cf06a0b60ae8fadc77fd9c6f126a5c3cb35b5fe3040",
+      "vmc_update": {
+        "source_commit": "01affe4de6c88dfcfda68a31349941e4b644cae2",
+        "site_commit": "330f0f54594d72c3ea100a032733085df02cbf52"
+      }
     },
     "Theme-Engine-Reference": {
       "kind": "source",
@@ -308,7 +312,7 @@
       "kind": "site",
       "path": "troubleshooting.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "a1e2357f3e758cc83ccba262f3e6b0d28208ad758fe84bb94c161c4a3ee8b5a1",
+      "sha256": "f71730b5a11dd86c9a67205324cd7ed309f54b01f499a2dfe974803d7edeed21",
       "pops_update": {
         "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
         "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
@@ -316,6 +320,10 @@
       "favorites_update": {
         "source_commit": "2959b7a5077b6a16a0dca981813cdd1fdf1c793d",
         "site_commit": "b686bebddd83e39d506dd58d3c77cce2861c2de9"
+      },
+      "vmc_update": {
+        "source_commit": "01affe4de6c88dfcfda68a31349941e4b644cae2",
+        "site_commit": "330f0f54594d72c3ea100a032733085df02cbf52"
       }
     },
     "USB-MX4SIO-and-iLink": {
@@ -328,13 +336,17 @@
       "kind": "site",
       "path": "vmc.html",
       "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "8cc06d62f22672293d7cac26992045ddd8340cb920b3f929b3ccf29eba6330ef"
+      "sha256": "f17a45c0552865352fdc66bf9cafc7f76ebd48bef7f859459ec5a98b0187b22d",
+      "vmc_update": {
+        "source_commit": "01affe4de6c88dfcfda68a31349941e4b644cae2",
+        "site_commit": "330f0f54594d72c3ea100a032733085df02cbf52"
+      }
     },
     "Wiki-Maintenance": {
       "kind": "wiki",
       "path": null,
       "commit": null,
-      "sha256": "2854dbeda43dfe6abc570b56a191f12fd681d627cbaaa7fdda89a44b4f52b3f4"
+      "sha256": "7773d21dd106645bb130a1c7fdc284b7125185350cba7b17bd80eaf92cb6f876"
     },
     "ZSO": {
       "kind": "site",
@@ -404,6 +416,26 @@
         "Unicode-Game-Titles"
       ],
       "scope": "complete-pages"
+    },
+    {
+      "source_commit": "0ce6cc1b4c8fa0bf57af8b457dc738f045227a22",
+      "site_commit": "39e46d383f41134d5ab6e6c212df2307ef99dd31",
+      "pages": [
+        "Settings",
+        "Troubleshooting",
+        "Virtual-Memory-Cards"
+      ],
+      "scope": "vmc-sections"
+    },
+    {
+      "source_commit": "01affe4de6c88dfcfda68a31349941e4b644cae2",
+      "site_commit": "330f0f54594d72c3ea100a032733085df02cbf52",
+      "pages": [
+        "Settings",
+        "Troubleshooting",
+        "Virtual-Memory-Cards"
+      ],
+      "scope": "vmc-sections"
     }
   ]
 }

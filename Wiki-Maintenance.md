@@ -79,6 +79,18 @@ publication job or additional credential configured by this setup.
 
 ## Coverage and source revisions
 
+For the VMC safety follow-ups, update only the affected sections and preserve
+other imported content and its original source pins:
+
+```sh
+python _tools/update_selected.py --source ../source --site ../site --vmc-only --pages Virtual-Memory-Cards Settings Troubleshooting
+```
+
+The helper records VMC-specific source/site revisions, checks all Wiki links and
+anchors, and asserts that unselected pages remain unchanged. Repeating it with
+the same clean inputs must leave the generated files unchanged. This avoids
+regenerating newer imported RA guidance from an older source document.
+
 - Source: [679582deddf5](https://github.com/NathanNeurotic/Open-PS2-Loader/commit/679582deddf5d0a997ee6ab4c7b786246d3ea00c)
 - Website: [0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/commit/0a6143cd89562c78e4daf88c171f5166e10478c6)
 - All website HTML pages are included, with explicit source-to-wiki mappings.

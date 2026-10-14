@@ -54,6 +54,35 @@ def update_favorites(page, original, generated):
     return original
 
 
+def update_vmc(page, original, generated):
+    if page == 'Virtual-Memory-Cards':
+        ranges = [
+            ('<a name="automatic-creation"></a>', '<a name="configure-vmc-screen"></a>'),
+            ('<a name="failed-format-retry"></a>', '<a name="access-errors"></a>'),
+        ]
+        for start, end in ranges:
+            new_first, new_last = section(generated, start, end)
+            if start in original:
+                first, last = section(original, start, end)
+            else:
+                first = last = original.index(end)
+            original = original[:first] + generated[new_first:new_last] + original[last:]
+        return original
+    if page == 'Settings':
+        marker = '| Create VMC on First Launch |'
+        first = original.index(marker)
+        last = original.index('\n', first)
+        new_first = generated.index(marker)
+        new_last = generated.index('\n', new_first)
+        return original[:first] + generated[new_first:new_last] + original[last:]
+    if page == 'Troubleshooting':
+        start, end = '<a name="vmc-errors"></a>', '<a name="report-details"></a>'
+        first, last = section(original, start, end)
+        new_first, new_last = section(generated, start, end)
+        return original[:first] + generated[new_first:new_last] + original[last:]
+    raise ValueError(f'No scoped VMC update for {page}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', required=True, type=Path)
@@ -62,6 +91,7 @@ def main():
     scopes = parser.add_mutually_exclusive_group()
     scopes.add_argument('--pops-only', action='store_true', help='Preserve content outside the POPS sections and retain its original source pins')
     scopes.add_argument('--favorites-only', action='store_true', help='Update only Favorites view/remembered-shelf guidance and retain other imported content')
+    scopes.add_argument('--vmc-only', action='store_true', help='Update only automatic VMC, failed-format retry and VMC troubleshooting sections')
     args = parser.parse_args()
     source, site = args.source.resolve(), args.site.resolve()
     for path in (source, site):
@@ -96,13 +126,16 @@ def main():
         text += f'\n---\n\nSource: [{origin} @ {sha[:12]}]({build.source_url(kind, origin, sha)}).\n'
         if kind == 'site':
             text += f'[Read on the documentation website]({build.SITE}{origin}).\n'
-        if args.pops_only or args.favorites_only:
+        if args.pops_only or args.favorites_only or args.vmc_only:
             if args.pops_only:
                 text = update_pops(page, before[page], text)
                 label, reference, key = 'POPS UDPFS', 'docs/VCD.md', 'pops_update'
-            else:
+            elif args.favorites_only:
                 text = update_favorites(page, before[page], text)
                 label, reference, key = 'Favorites', 'src/core/config.cpp', 'favorites_update'
+            else:
+                text = update_vmc(page, before[page], text)
+                label, reference, key = 'VMC safety', 'docs/AUTOMATIC-VMC.md', 'vmc_update'
             footer = f'\n{label} section update: [C++ source @ {source_sha[:12]}]({build.REPO}/blob/{source_sha}/{reference}) and [Pages @ {site_sha[:12]}]({build.REPO}/tree/{site_sha}). Other content retains its imported source reference above.\n'
             # Replace the prior scoped footer on repeated updates.
             marker = f'\n{label} section update:'
@@ -128,7 +161,7 @@ def main():
     manifest['internal_links_checked'] = checked
     update = {
         'source_commit': source_sha, 'site_commit': site_sha, 'pages': selected,
-        'scope': 'pops-sections' if args.pops_only else 'favorites-sections' if args.favorites_only else 'complete-pages',
+        'scope': 'pops-sections' if args.pops_only else 'favorites-sections' if args.favorites_only else 'vmc-sections' if args.vmc_only else 'complete-pages',
     }
     history = manifest.setdefault('partial_updates', [])
     if not history or history[-1] != update:

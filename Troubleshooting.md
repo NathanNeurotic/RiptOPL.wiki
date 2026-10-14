@@ -313,6 +313,8 @@ Boot combos only. For every button RiptOPL responds to — the game list, menus,
 
 ## VMC creation or layout errors
 
+For first-launch automatic creation, a slow working job has no two-minute cutoff. After cancellation, stay in the menu while cleanup finishes. A failed format can leave an image with the expected file size; see [the known failed-format retry limitation](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#failed-format-retry) before treating a retry as recovery.
+
 1. Back up any existing card. Record the exact error text and whether it appears during creation, after progress finishes, or during launch.
 2. Check that the game's device has a writable `VMC/` directory and enough space. For network cards, verify the server/share allows writes.
 3. Use the current rolling release before comparing MMCE behavior; its unsupported-query fix does not prove that a USB card is contiguous.
@@ -397,3 +399,5 @@ Source: [troubleshooting.html @ 0a6143cd8956](https://github.com/NathanNeurotic/
 POPS UDPFS section update: [C++ source @ 4157d5a23eb5](https://github.com/NathanNeurotic/RiptOPL/blob/4157d5a23eb51d377635188b811b74883e927e41/docs/VCD.md) and [Pages @ fdda817f7cd4](https://github.com/NathanNeurotic/RiptOPL/tree/fdda817f7cd4f98864d8ee5138bdf1e20827a1f1). Other content retains its imported source reference above.
 
 Favorites section update: [C++ source @ 2959b7a5077b](https://github.com/NathanNeurotic/RiptOPL/blob/2959b7a5077b6a16a0dca981813cdd1fdf1c793d/src/core/config.cpp) and [Pages @ b686bebddd83](https://github.com/NathanNeurotic/RiptOPL/tree/b686bebddd83e39d506dd58d3c77cce2861c2de9). Other content retains its imported source reference above.
+
+VMC safety section update: [C++ source @ 01affe4de6c8](https://github.com/NathanNeurotic/RiptOPL/blob/01affe4de6c88dfcfda68a31349941e4b644cae2/docs/AUTOMATIC-VMC.md) and [Pages @ 330f0f54594d](https://github.com/NathanNeurotic/RiptOPL/tree/330f0f54594d72c3ea100a032733085df02cbf52). Other content retains its imported source reference above.
