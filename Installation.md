@@ -2,7 +2,7 @@
 
 **ps2build C\+\+ migration**
 
-This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
+This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
 
 # Install \& First Boot
 
@@ -259,5 +259,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ f55f93cd9089](https://github.com/NathanNeurotic/RiptOPL/blob/f55f93cd90891a00ea3fc4908ded4a0a23d13d77/install.html).
+Source: [install.html @ 856841a0d449](https://github.com/NathanNeurotic/RiptOPL/blob/856841a0d449fbe9a537c103e0f4963c900613d6/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

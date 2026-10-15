@@ -6,23 +6,23 @@ installation folder can still discover settings on another device.
 
 | Setting | Fresh default | Where to change it |
 | --- | --- | --- |
-| Menu aspect ratio | 16:9; Widescreen on | Settings ? Interface |
-| Menu video mode | Auto | Settings ? Interface |
-| Theme | Built-in `<OPL>` | Settings ? Interface ? Theme |
-| Coverflow | Optional built-in `<Coverflow>` theme | Settings ? Interface ? Theme |
-| Cover and disc artwork | On | Settings ? Interface ? Artwork Settings |
-| Notifications | On | Settings ? Interface |
-| PS2 logo | On | Settings ? Game Launching |
-| Sound effects, boot sound, background music | On; stored volume 90 | Settings ? Audio Settings |
-| Remember last played | Off | Settings ? General & System |
-| Automatic VMC creation | Off | Settings ? Game Launching |
-| GameID barcode | Off | Settings ? Interface |
+| Menu aspect ratio | 16:9; Widescreen on | Settings → Interface |
+| Menu video mode | Auto | Settings → Interface |
+| Theme | Built-in `<OPL>` | Settings → Interface → Theme |
+| Coverflow | Optional built-in `<Coverflow>` theme | Settings → Interface → Theme |
+| Cover and disc artwork | On | Settings → Interface → Artwork Settings |
+| Notifications | On | Settings → Interface |
+| PS2 logo | On | Settings → Game Launching |
+| Sound effects, boot sound, background music | On; stored volume 90 | Settings → Audio Settings |
+| Remember last played | Off | Settings → General & System |
+| Automatic VMC creation | Off | Settings → Game Launching |
+| GameID barcode | Off | Settings → Interface |
 
 Background music still needs a playable configured/default track. An enabled
 setting alone does not supply music. Storage discovery and saved configuration
 can affect the active presentation after initial defaults are applied.
 
-Select **Theme: `<Coverflow>`** under **Settings ? Interface**, apply, and save
+Select **Theme: `<Coverflow>`** under **Settings → Interface**, apply, and save
 to keep the carousel presentation. Coverflow supports both 4:3 and 16:9;
 selecting it does not toggle widescreen. Use **Widescreen: Off** for a 4:3 menu.
 The carousel starts with three covers, center scale 30, 200 ms animation and
@@ -38,10 +38,10 @@ Menu video settings do not force the same video mode in games. **Triangle + Cros
 at boot selects the explicit 480p menu-recovery override; **Triangle + Circle**
 selects Auto/interlaced recovery. Use the override suitable for the connected display.
 
-Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/src/core/settings.cpp),
-[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/src/app/settingsio.cpp),
-[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/include/themecatalog.h),
-and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/src/gfx/coverflow.cpp).
+Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/src/core/settings.cpp),
+[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/src/app/settingsio.cpp),
+[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/include/themecatalog.h),
+and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/src/gfx/coverflow.cpp).
 
 The original Open-PS2-Loader repository's newer guide describes 4:3, disabled
 audio and center scale 45. This branch retains 16:9, enabled audio and scale 30.
@@ -53,4 +53,4 @@ update does not change runtime defaults or claim complete defaults parity.
 
 ---
 
-Source: [docs/DEFAULTS.md @ b8f1d103f5d0](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/docs/DEFAULTS.md).
+Source: [docs/DEFAULTS.md @ f4988587fb5f](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/docs/DEFAULTS.md).

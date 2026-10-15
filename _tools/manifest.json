@@ -4,7 +4,7 @@
   "website_pages": 34,
   "repository_documents": 19,
   "wiki_pages": 55,
-  "internal_links_checked": 672,
+  "internal_links_checked": 671,
   "pages": {
     "APA-Recovery-Tool": {
       "kind": "source",
@@ -51,8 +51,8 @@
     "Coverflow": {
       "kind": "site",
       "path": "coverflow.html",
-      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
-      "sha256": "d7dad9191afa0cbdd9772302fc4499033e53d2cd14c07f111bba54ab61591efa"
+      "commit": "856841a0d449fbe9a537c103e0f4963c900613d6",
+      "sha256": "eb27ba7c4fb5d9a0312880ac2232de3292b50fa9cc0f7baa22dc1d40de084f0b"
     },
     "Credits": {
       "kind": "site",
@@ -137,8 +137,8 @@
     "Installation": {
       "kind": "site",
       "path": "install.html",
-      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
-      "sha256": "635378609e62161be6cc6ba0dd60e16de4a59e1f24a71a98ed50ce4d21b02e46"
+      "commit": "856841a0d449fbe9a537c103e0f4963c900613d6",
+      "sha256": "a4de2eca2d5dfff1bd6f0791d433c8e9d0b2964d4577d16e1410243c5ee9a293"
     },
     "Interface-Behaviors": {
       "kind": "source",
@@ -247,11 +247,15 @@
     "Project-Overview": {
       "kind": "site",
       "path": "index.html",
-      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
-      "sha256": "b7c6d61a6951b9d79892d28b6ad099eae78efef6b7d5f778935123aa0e95683c",
+      "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
+      "sha256": "dd8f792550d1c4a836c652a390e7b56629e52365a856eb5f5f154c80e70cf0cf",
       "pops_update": {
         "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
         "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
+      },
+      "defaults_update": {
+        "source_commit": "f4988587fb5ff9cec244673eb76f6e350bf5c7b4",
+        "site_commit": "856841a0d449fbe9a537c103e0f4963c900613d6"
       }
     },
     "Release-Reference": {
@@ -269,8 +273,8 @@
     "Repository-Guide": {
       "kind": "source",
       "path": "README.md",
-      "commit": "b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27",
-      "sha256": "584ae2ea55809240ee6ce98caee0448435ebdb5b07c2d5e18d18a200f25084b2"
+      "commit": "f4988587fb5ff9cec244673eb76f6e350bf5c7b4",
+      "sha256": "7298b4a8ebb84c8f97c89a67aac8045998a8e2e41da7ae0509fff666ac69da49"
     },
     "RetroAchievements": {
       "kind": "site",
@@ -293,18 +297,26 @@
     "Settings": {
       "kind": "site",
       "path": "settings.html",
-      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
-      "sha256": "a06127ee0691b44342369546fbc90df5cb76908be2652512c4d21cb991c14d63",
+      "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
+      "sha256": "fc904beb01f77a5857f7a98252e85113f9f9f34b69ce72ceaa03a9433b33d1d3",
       "vmc_update": {
         "source_commit": "3acd135c406f324b60df8a422c112388e6b87d5f",
         "site_commit": "5f22b6af7447eb83cbb76ea517d73ba767a04d7a"
+      },
+      "defaults_update": {
+        "source_commit": "f4988587fb5ff9cec244673eb76f6e350bf5c7b4",
+        "site_commit": "856841a0d449fbe9a537c103e0f4963c900613d6"
       }
     },
     "Theme-Engine-Reference": {
       "kind": "source",
       "path": "docs/THEME_ENGINE.md",
-      "commit": "b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27",
-      "sha256": "e8ea1550e452485e8bb1fa1b4ce7b87ebe571c400e00fbdb571a918371587729"
+      "commit": "679582deddf5d0a997ee6ab4c7b786246d3ea00c",
+      "sha256": "763385cf3c17f75d29e22e12c5b041df45ccbbdffcda41753b75f81b69b3e84e",
+      "defaults_update": {
+        "source_commit": "f4988587fb5ff9cec244673eb76f6e350bf5c7b4",
+        "site_commit": "856841a0d449fbe9a537c103e0f4963c900613d6"
+      }
     },
     "Themes": {
       "kind": "site",
@@ -379,14 +391,14 @@
     "Fresh-Start-Guide": {
       "kind": "site",
       "path": "defaults.html",
-      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
-      "sha256": "eca861ed1f5b7e43c5d70b7e6dbe93f8832526d133c12a063598a9a9006f227f"
+      "commit": "856841a0d449fbe9a537c103e0f4963c900613d6",
+      "sha256": "d90ce1623947a04efa600dd9b76ab0a90f32c135e17a026dd206882905f7d5a6"
     },
     "Fresh-Start-Defaults": {
       "kind": "source",
       "path": "docs/DEFAULTS.md",
-      "commit": "b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27",
-      "sha256": "176a8ea3c11653979607b22feef79dde2105fe7e486efe1e2e1cf0ae4cdb89a0"
+      "commit": "f4988587fb5ff9cec244673eb76f6e350bf5c7b4",
+      "sha256": "04964bb362e6c5e564880c11c9e3bdcc4800aa0fbb6d03f2c89e3db2d822d6b3"
     }
   },
   "upstream_wiki": {
@@ -493,6 +505,28 @@
         "Theme-Engine-Reference"
       ],
       "scope": "complete-pages"
+    },
+    {
+      "source_commit": "f4988587fb5ff9cec244673eb76f6e350bf5c7b4",
+      "site_commit": "856841a0d449fbe9a537c103e0f4963c900613d6",
+      "pages": [
+        "Coverflow",
+        "Fresh-Start-Defaults",
+        "Fresh-Start-Guide",
+        "Installation",
+        "Repository-Guide"
+      ],
+      "scope": "complete-pages"
+    },
+    {
+      "source_commit": "f4988587fb5ff9cec244673eb76f6e350bf5c7b4",
+      "site_commit": "856841a0d449fbe9a537c103e0f4963c900613d6",
+      "pages": [
+        "Project-Overview",
+        "Settings",
+        "Theme-Engine-Reference"
+      ],
+      "scope": "defaults-guidance-only-preserve-imports"
     }
   ]
 }
