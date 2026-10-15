@@ -1,4 +1,12 @@
+<a name="sdk-migration-status"></a>
+
+**ps2build C\+\+ migration**
+
+This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
+
 # Settings Reference
+
+For initial values and saved-setting overrides, see [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide).
 
 Every settings screen in RiptOPL, in the order the loader shows them. Each table lists the
 rows exactly as they are labelled on screen, with their values and what they do. Rows that open another
@@ -275,7 +283,8 @@ How the menu looks: game display, theme, artwork, colours, language, and screen 
 | --- | --- | --- |
 | PS2/PS1 Game Display | Both (L3) / Mixed / PS2 / PS1 | *Both (L3)* keeps separate PS2 and PS1 pages toggled with L3. *Mixed* combines them and L3 cycles Mixed / PS2 / PS1. *PS2* or *PS1* shows only that type and fully disables L3. APPS and Favorites use their own rules. See [PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games). |
 | Applications Display | Mixed / Apps / PS1ELF (L3) | *Mixed* shows every ELF in one APPS list with L3 disabled. *Apps / PS1ELF (L3)* moves titles containing `[PS1]` to a second L3 page; launch behaviour is unchanged. |
-| Show \[PS1\]/\[PS2\] Labels | Off / On | Starts each disc-game row with `[PS1]` or `[PS2]`, which helps in the *Mixed* view. Off by default. Display only: names, sorting, renames and favourites are unchanged, and app and folder rows are never labelled. |
+| Show \[PS1\]/\[PS2\] Labels | Original feature; C\+\+ port pending | Starts each disc-game row with `[PS1]` or `[PS2]`, which helps in the *Mixed* view. Off by default. Display only: names, sorting, renames and favourites are unchanged, and app and folder rows are never labelled. |
+| Show CFG Titles in Game Lists | Off / On | Available with the CFG-title port in [PR #32](https://github.com/NathanNeurotic/RiptOPL/pull/32). Shows the `Title=` line from each game's CFG instead of its file name, and sorts by it. Off by default: every list refresh then reads every game's CFG, so large SMB, MMCE and MX4SIO libraries load slower. Display only: renames, favourites, art and launching keep the file name. See [Unicode game titles](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles#cfg-titles). |
 | Video Mode | Auto / PAL / NTSC / … | Output mode for the **menu**. *Auto* follows the console. The two *FLICKER-FREE* entries at the end of the list send the same 480i/576i signal but read both fields from the same lines, so thin lines and font edges stop strobing on a CRT — at the cost of half the vertical detail. After a change, **hold** Accept to keep the new mode; a tap does nothing, and Back or 10 seconds restores the old one (see [Keeping a new video mode](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls#keep-video-mode)). Games use GSM instead; see [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 | Theme | *installed themes* | Active theme. The default is *Coverflow*. Themes are read from `THM/` on each device. See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes). |
 | Coverflow Settings | \[sub-screen\] | See [Coverflow Settings](#coverflow-settings). |
@@ -530,11 +539,7 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 **Detailed reference:** [Folders, parental lock and audio](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors).
 
-**Startup behavior:** [Autolaunch and global settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Autolaunch).
-
 ---
 
-Source: [settings.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/settings.html).
+Source: [settings.html @ f55f93cd9089](https://github.com/NathanNeurotic/RiptOPL/blob/f55f93cd90891a00ea3fc4908ded4a0a23d13d77/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).
-
-VMC safety section update: [C++ source @ 3acd135c406f](https://github.com/NathanNeurotic/RiptOPL/blob/3acd135c406f324b60df8a422c112388e6b87d5f/docs/AUTOMATIC-VMC.md) and [Pages @ 5f22b6af7447](https://github.com/NathanNeurotic/RiptOPL/tree/5f22b6af7447eb83cbb76ea517d73ba767a04d7a). Other content retains its imported source reference above.

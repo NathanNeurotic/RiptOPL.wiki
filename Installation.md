@@ -1,3 +1,9 @@
+<a name="sdk-migration-status"></a>
+
+**ps2build C\+\+ migration**
+
+This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
+
 # Install \& First Boot
 
 The RiptOPL menu and OPL core are in `RIPTOPL.ELF`. Neutrino and PS1 launching also need their companion folders. Extract the installable package, choose a loader, and copy the files needed by your source/core.
@@ -34,7 +40,7 @@ See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for the 
 **Already have RiptOPL installed?**
 
 This page is for a **first** install. To update one you already have, skip the package: the
-release carries a loose [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/Open-PS2-Loader/releases/download/rolling/RIPTOPL.ELF)
+release carries a loose [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling/RIPTOPL.ELF)
 (the `-OFFICIALROLLING` flavour) whose filename and link never change. Download it and
 overwrite the `RIPTOPL.ELF` you already have — `POPS/`, `EMBER/`,
 `neutrino/` and your settings stay where they are. Use the full package instead if you
@@ -68,7 +74,7 @@ RiptOPL requires a way to boot unsigned ELFs on the PS2. The two most common are
 
 ### 1\. Download the package
 
-Go to the [Releases page](https://github.com/NathanNeurotic/Open-PS2-Loader/releases) and grab the `rolling` development build or preserved `current-fan-favorite` snapshot. Download the unified `RIPTOPL-<version>.zip` installable package (the archive without `LANGS`, `VARIANTS`, `DEBUG`, `RetroAchievements`, or `src` in its name) and unzip it locally.
+Go to the [Releases page](https://github.com/NathanNeurotic/RiptOPL/releases) and grab the `rolling` development build or preserved `current-fan-favorite` snapshot. Download the unified `RIPTOPL-<version>.zip` installable package (the archive without `LANGS`, `VARIANTS`, `DEBUG`, `RetroAchievements`, or `src` in its name) and unzip it locally.
 
 ### 2\. Copy RIPTOPL.ELF to your boot location
 
@@ -106,6 +112,12 @@ For the **APA/PFS internal HDD**, a usable configured data partition takes prior
 
 When you enable a device mode in OPL settings and exit back to the game list, OPL automatically creates any missing folders on that device. Nothing is created on a fresh first boot, because every device ships off. You do not need to pre-create `DVD/`, `ART/`, etc. manually — just enable the device, save settings, and the directories will appear.
 
+<a name="unicode-titles"></a>
+
+## Optional: Unicode/Japanese game titles
+
+For Japanese UTF-8 game titles with English menus, a compatible RiptOPL build can load `font_CJK.ttf` from the same directory as `settings_riptopl.cfg`. Restart to enable. The font is user-supplied; read [the installation guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles) for naming, builds and memory limits.
+
 <a name="first-boot"></a>
 
 ## First boot walkthrough
@@ -128,7 +140,9 @@ Back on the main list, your games appear under the device tabs. Highlight a titl
 
 <a name="opinionated-defaults"></a>
 
-## Opinionated defaults
+## Fresh-start defaults
+
+See [the verified defaults guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide) for this C\+\+ branch. Existing saved settings override these initial values.
 
 Unlike upstream OPL — which ships with most features off and expects you to enable them — RiptOPL boots with a set of opinionated defaults that are on from the very first launch, before you have saved any settings. You can change any of them under **Settings** at any time.
 
@@ -138,15 +152,15 @@ Unlike upstream OPL — which ships with most features off and expects you to en
 | Cover Art | ON | Interface → Artwork Settings |
 | Notifications (popups) | ON | Interface |
 | PS2 Logo | ON | Game Launching |
-| Sound effects (SFX) | OFF (volume 90\) | Audio Settings |
-| Boot sound | OFF (volume 90\) | Audio Settings |
-| BGM (background music) | OFF (volume 90\) | Audio Settings |
+| Sound effects (SFX) | ON (volume 90\) | Audio Settings |
+| Boot sound | ON (volume 90\) | Audio Settings |
+| BGM (background music) | ON (volume 90\) | Audio Settings |
 | USB, iLink, MX4SIO, Internal HDD (exFAT) | OFF | Game Sources |
 | Every start mode (HDD, MMCE, BDM devices, network, Apps, Favorites) | Off | Game Sources |
 | Video mode | Auto (0) | Interface (menu only) |
-| Theme | \<Coverflow\> (built-in) | Interface |
+| Theme | \<OPL\> (built-in) | Interface |
 | Write Operations (rename, delete, VMC creation) | ON | General \& System |
-| Show GameID Barcode (Pixel FX) | On (POPSTARTER only) | Interface |
+| Show GameID Barcode (Pixel FX) | Off | Interface |
 | Network Connectivity | Off | Game Sources |
 
 **Start modes**
@@ -209,7 +223,7 @@ Only the **key** — the part before the suffix — changes with the kind of ite
 The suffix says which image it is — `_COV` is the cover, `_SCR` and
 `_SCR2` are screenshots, `_BG` a background, `_ICO` an icon. Which of them a
 given theme actually draws is up to that theme; see [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes) for authoring, and
-[Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow) for what the default theme uses.
+[Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow) for what the optional carousel theme uses.
 
 **Many small files can be slow to open**
 
@@ -245,5 +259,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/install.html).
+Source: [install.html @ f55f93cd9089](https://github.com/NathanNeurotic/RiptOPL/blob/f55f93cd90891a00ea3fc4908ded4a0a23d13d77/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

@@ -30,6 +30,7 @@ MD = MarkdownIt("commonmark", {"html": True}).enable("table")
 SITE_GROUPS = {
     "Start here": [
         ("getting-started", "Getting-Started", "Getting started"),
+        ("defaults", "Fresh-Start-Guide", "Fresh-start defaults"),
         ("install", "Installation", "Installation and first boot"),
         ("releases", "Releases", "Releases and packages"),
     ],
@@ -73,6 +74,7 @@ SITE_GROUPS = {
     ],
 }
 DOCS = {
+    "docs/DEFAULTS.md": ("Fresh-Start-Defaults", "Fresh-start defaults reference"),
     "README.md": ("Repository-Guide", "Complete repository guide"),
     "ROLLING_RELEASE.md": ("Release-Reference", "Rolling release reference"),
     "docs/APA-SAFETY.md": ("APA-Safety", "APA hard disk safety and code 402"),
@@ -93,6 +95,7 @@ DOCS = {
     "pc/apa-recovery/README.md": ("APA-Recovery-Tool", "APA recovery tool"),
 }
 PAIRS = {
+    "Fresh-Start-Guide": "docs/DEFAULTS.md",
     "Controls": "docs/CONTROLS.md", "GSM": "docs/GSM.md", "HTTP": "docs/HTTP.md",
     "In-Game-Reset": "docs/IGR.md", "Languages": "docs/LANGUAGES.md",
     "USB-MX4SIO-and-iLink": "docs/MX4SIO.md", "Neutrino": "docs/NEUTRINO.md",
@@ -208,7 +211,7 @@ def convert_site(path, sha):
     return output
 
 
-LINK = re.compile(r"(!?\[(?:[^\[\]\n]|\[[^\[\]\n]*\])*\]\()([^\s<>]+(?:\([^\n()]*\)[^\s<>]*)?)(\s+\"[^\"\n]*\")?(\))")
+LINK = re.compile(r"(!?\[(?:[^\[\]\n]|\[[^\[\]\n]*\])*\]\()((?:\\.|[^\s<>()\\]|\([^\n()]*\))+)(\s+\"[^\"\n]*\")?(\))")
 
 
 def convert_doc(path, origin, sha):

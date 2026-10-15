@@ -3,6 +3,7 @@
 **Start here**
 
 - [Getting started](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started)
+- [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide)
 - [Installation and first boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation)
 - [Releases and packages](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases)
 
@@ -49,6 +50,7 @@
 
 **Detailed references**
 
+- [Fresh-start defaults reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults)
 - [Complete repository guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Repository-Guide)
 - [Rolling release reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference)
 - [APA hard disk safety and code 402](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety)

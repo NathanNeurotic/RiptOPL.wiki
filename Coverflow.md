@@ -1,8 +1,14 @@
+<a name="sdk-migration-status"></a>
+
+**ps2build C\+\+ migration**
+
+This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
+
 # Coverflow
 
-RiptOPL's default theme — a centered cover-art carousel with an alpha-faded
+RiptOPL's optional built-in theme — a centered cover-art carousel with an alpha-faded
 reflection, animated scrolling between titles, and aspect-correct cover frames in both 4:3
-and widescreen. It is a **built-in theme**: no files to copy, active out of the box.
+and widescreen. It is a **built-in theme**: no files to copy, select it under Interface ? Theme. Fresh configurations start with \<OPL\>; see [fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide).
 
 **Built-in, not a THM folder theme**
 
@@ -10,6 +16,8 @@ and widescreen. It is a **built-in theme**: no files to copy, active out of the 
 any custom `THM/` themes you add. You can switch to a different theme in
 **Interface → Theme** and switch back at any time. The **Coverflow Settings**
 button only appears in **Interface** while a Coverflow-based theme is active.
+
+L1/R1 page navigation also animates a changed carousel selection, including wraps. An unchanged selection does not start an animation. Flat list themes retain their page behavior.
 
 <a name="how-it-works"></a>
 
@@ -135,5 +143,5 @@ not appear in the Coverflow Settings menu.
 
 ---
 
-Source: [coverflow.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/coverflow.html).
+Source: [coverflow.html @ f55f93cd9089](https://github.com/NathanNeurotic/RiptOPL/blob/f55f93cd90891a00ea3fc4908ded4a0a23d13d77/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

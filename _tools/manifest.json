@@ -1,10 +1,10 @@
 {
   "source_commit": "679582deddf5d0a997ee6ab4c7b786246d3ea00c",
   "site_commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-  "website_pages": 33,
-  "repository_documents": 18,
-  "wiki_pages": 53,
-  "internal_links_checked": 657,
+  "website_pages": 34,
+  "repository_documents": 19,
+  "wiki_pages": 55,
+  "internal_links_checked": 672,
   "pages": {
     "APA-Recovery-Tool": {
       "kind": "source",
@@ -51,8 +51,8 @@
     "Coverflow": {
       "kind": "site",
       "path": "coverflow.html",
-      "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "c5ad56417e8bd6513b8230b2b6c5c9a90f3a0ee30659b365c3aab25cb63d2e1c"
+      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
+      "sha256": "d7dad9191afa0cbdd9772302fc4499033e53d2cd14c07f111bba54ab61591efa"
     },
     "Credits": {
       "kind": "site",
@@ -120,7 +120,7 @@
       "kind": "wiki",
       "path": null,
       "commit": null,
-      "sha256": "8fa13e35419f4c367526803e4d47f0b8b8fdc00cafdfde48b0454b108947e7c2"
+      "sha256": "98f01eb2caf5744caba4902a9b1c7e9d8c211de8f4574f526f61ebf7cc51a234"
     },
     "IGR-Reference": {
       "kind": "source",
@@ -137,8 +137,8 @@
     "Installation": {
       "kind": "site",
       "path": "install.html",
-      "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "b0842494d012f4d52e60fa2fdf1a48fc932825219ada65763c7fa94afeaa91a1"
+      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
+      "sha256": "635378609e62161be6cc6ba0dd60e16de4a59e1f24a71a98ed50ce4d21b02e46"
     },
     "Interface-Behaviors": {
       "kind": "source",
@@ -247,8 +247,8 @@
     "Project-Overview": {
       "kind": "site",
       "path": "index.html",
-      "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "18e2cb098c7633350298a0099d5b965cfa476da5cfff68116128c0bf7661206c",
+      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
+      "sha256": "b7c6d61a6951b9d79892d28b6ad099eae78efef6b7d5f778935123aa0e95683c",
       "pops_update": {
         "source_commit": "4157d5a23eb51d377635188b811b74883e927e41",
         "site_commit": "fdda817f7cd4f98864d8ee5138bdf1e20827a1f1"
@@ -269,8 +269,8 @@
     "Repository-Guide": {
       "kind": "source",
       "path": "README.md",
-      "commit": "6988499b84e6049c7f544e4a8eff2769f58563a3",
-      "sha256": "e8987117b3b3d7bab162510e8cde1643a95c530212f2cf7ed468305d51e43df2"
+      "commit": "b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27",
+      "sha256": "584ae2ea55809240ee6ce98caee0448435ebdb5b07c2d5e18d18a200f25084b2"
     },
     "RetroAchievements": {
       "kind": "site",
@@ -293,8 +293,8 @@
     "Settings": {
       "kind": "site",
       "path": "settings.html",
-      "commit": "0a6143cd89562c78e4daf88c171f5166e10478c6",
-      "sha256": "2e677fca850b77c6b83448271b928d3c17c8e8f7a8014a2568c321ffd5d98ae8",
+      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
+      "sha256": "a06127ee0691b44342369546fbc90df5cb76908be2652512c4d21cb991c14d63",
       "vmc_update": {
         "source_commit": "3acd135c406f324b60df8a422c112388e6b87d5f",
         "site_commit": "5f22b6af7447eb83cbb76ea517d73ba767a04d7a"
@@ -303,8 +303,8 @@
     "Theme-Engine-Reference": {
       "kind": "source",
       "path": "docs/THEME_ENGINE.md",
-      "commit": "679582deddf5d0a997ee6ab4c7b786246d3ea00c",
-      "sha256": "1d3e25980113ebe05f4144655152dc5cdbf4d9b1ace8d15d004ae887e0b2dbe8"
+      "commit": "b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27",
+      "sha256": "e8ea1550e452485e8bb1fa1b4ce7b87ebe571c400e00fbdb571a918371587729"
     },
     "Themes": {
       "kind": "site",
@@ -368,13 +368,25 @@
       "kind": "wiki",
       "path": null,
       "commit": null,
-      "sha256": "7c37c0c0c45cf9640bb9e57147c257ab5c8098e9e949cc83de8227908146e715"
+      "sha256": "fe51c04e45e6a6c0d569f31c93905a36aa20460e62d5f35626736994efc30493"
     },
     "Unicode-Game-Titles": {
       "kind": "site",
       "path": "unicode-titles.html",
       "commit": "bf73a48e6269950f104613d62dd284cc83e8f10c",
       "sha256": "eaaf27592f18672c30b5be0d68e444a29c1339719c54505383dc8c26e27b8b3b"
+    },
+    "Fresh-Start-Guide": {
+      "kind": "site",
+      "path": "defaults.html",
+      "commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
+      "sha256": "eca861ed1f5b7e43c5d70b7e6dbe93f8832526d133c12a063598a9a9006f227f"
+    },
+    "Fresh-Start-Defaults": {
+      "kind": "source",
+      "path": "docs/DEFAULTS.md",
+      "commit": "b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27",
+      "sha256": "176a8ea3c11653979607b22feef79dde2105fe7e486efe1e2e1cf0ae4cdb89a0"
     }
   },
   "upstream_wiki": {
@@ -466,6 +478,21 @@
         "Virtual-Memory-Cards"
       ],
       "scope": "vmc-sections"
+    },
+    {
+      "source_commit": "b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27",
+      "site_commit": "f55f93cd90891a00ea3fc4908ded4a0a23d13d77",
+      "pages": [
+        "Coverflow",
+        "Fresh-Start-Defaults",
+        "Fresh-Start-Guide",
+        "Installation",
+        "Project-Overview",
+        "Repository-Guide",
+        "Settings",
+        "Theme-Engine-Reference"
+      ],
+      "scope": "complete-pages"
     }
   ]
 }

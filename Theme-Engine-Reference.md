@@ -1,7 +1,7 @@
 # OPL Theme Engine — Authoring Reference
 
 This document describes the Open PS2 Loader theme format **as implemented by the parser**
-(`src/themes.c`), so you can build your own themes. It covers every block type, property,
+([src/gfx/themes.cpp](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/src/gfx/themes.cpp)), so you can build your own themes. It covers every block type, property,
 value token, and built-in asset name the engine understands, including this fork's
 **`Coverflow`** render mode.
 
@@ -9,7 +9,9 @@ value token, and built-in asset name the engine understands, including this fork
   image/font assets.
 - Anything not supplied by the theme falls back to OPL's embedded defaults.
 - OPL also ships two built-in themes you can study as references: the default `<OPL>` theme
-  and this fork's `<Coverflow>` theme.
+  and this fork's optional `<Coverflow>` theme. Fresh configurations start with `<OPL>`;
+  choosing Coverflow does not change the menu aspect-ratio setting. See
+  [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for this C++ branch's display and audio defaults.
 
 > Quick mental model: a theme is a flat list of **elements**, each positioned on a virtual
 > **640×480** canvas. OPL scales that canvas to the real screen, and (with `scaled=1`)
@@ -233,7 +235,6 @@ Set with `type=`. Elements marked **item** redraw when you move the selection.
 | `LoadingIcon` | The animated loading spinner. |
 | `BdmIndex` | The block-device mode indicator. |
 | `Coverflow` *(item)* | **This fork:** a cover-art carousel (see §8). |
-| `SaveIcon` *(item)* | **This fork:** a PS2 game's spinning 3D save icon or a PS1 game's animated VMC icon (see §9). |
 
 Elements are drawn in the order the theme declares them, with one exception: every `ItemText` is
 moved to the end of its screen's list, so the selected item's startup filename is never painted over by
@@ -342,7 +343,7 @@ Rules worth knowing:
 RiptOPL themes are designed to load on regular/upstream OPL and degrade gracefully — one theme can
 serve both. Regular OPL's parser never aborts on fork content: keys it doesn't know (`devices=`,
 `reflection_offset`, `overlay2`, `plasma_blend_color`, the entire `favsMain*`, `vcdMain*`,
-`favsVcdMain*` and `favsAppsMain*` families…) are simply never read, and unknown element types (`Coverflow`, `SaveIcon`) are skipped without
+`favsVcdMain*` and `favsAppsMain*` families…) are simply never read, and unknown element types (`Coverflow`) are skipped without
 stopping the parse. What to expect there:
 
 - **Invisible:** all pure-key extras above — regular OPL renders the theme as if they weren't
@@ -365,26 +366,6 @@ stopping the parse. What to expect there:
 
 `Title`, `Developer`, `Description`, `Genre`, `Release`, `#Size` (the `#Size` value renders
 with a `MiB` suffix). Labels are auto-localized; override with `title=`.
-
-These fields are read from the selected game's CFG, not downloaded with its artwork.
-For PS2 games, put metadata in `CFG/<startup ID>.cfg` on the game source, for example
-`CFG/SLUS_212.07.cfg`. Keys are case-sensitive:
-
-```ini
-Title=Dragon Quest VIII
-Genre=Role-playing
-Developer=Level-5
-```
-
-`Release` and `Description` can be supplied in the same file. Missing or empty `Title`
-falls back to the library's game name for display without changing the CFG. Other
-missing metadata stays absent; `#Size` is supplied independently by the loader.
-Artwork appearing while metadata is blank therefore does not establish that the
-metadata CFG was found or contains those keys.
-
-Fresh configurations use 4:3 and Large coverflow center enlargement. Existing saved
-widescreen and coverflow settings take precedence. Center enlargement changes the
-coverflow cover size, not a theme's separate disc image dimensions or source detail.
 
 ### AttributeImage (badge chosen by value)
 
@@ -586,48 +567,7 @@ while a Coverflow theme is active). They apply to *any* Coverflow theme:
 
 ---
 
-## 9. The SaveIcon element (this fork)
-
-`type=SaveIcon` draws the selected PS2 game's own save icon — the 3D model the PS2 browser shows —
-spinning, and moving too when the icon is animated. It comes from:
-
-1. the game's **per-game VMC** (slot 1, then slot 2) when one is assigned and switched on, else
-2. the **memory cards** in the console: the newest save of that game on either card. Slot 2 is
-   skipped while MX4SIO is enabled, because that is where an MX4SIO sits.
-
-`x`/`y`/`aligned` place the element and `width`/`height` (64×64 by default) give the box the whole icon
-fits in, at every angle of its turn; `scaled=1` (the default) narrows it on a 16:9 screen like any
-image. Lighting comes from the save's own `icon.sys`.
-
-For PS1 titles, the same element displays the save's original 16×16 icon, including its one to three
-animation frames. It reads `SLOT0.VMC` then `SLOT1.VMC` from `POPS/<VCD basename>/`, or `MC1.vmc`
-then `MC2.vmc` from the listed Ember game folder. APA POPSTARTER cards live in `__common/POPS/`;
-Ember cards stay in the game's owning partition. Favourites use their source device's location.
-Ember's single-hop `SharedMC.txt` redirects are supported. The first valid active save in the
-dedicated card supplies the icon; PS1 cards have no save timestamps. Deleted saves and damaged
-card chains are ignored. PS1 icons retain their pixel art rather than acquiring a 3D spin.
-
-It draws **nothing** while the user's **3D Save Icons** setting is off (*Settings → Interface →
-Artwork Settings*, off by default), on an app row, or when the
-game has no readable save. A theme can place it unconditionally, but should not put anything under it
-that depends on it being there. The cards are read only once the cursor has rested on a game for a
-quarter of a second, on the worker that also loads cover art.
-
-```
-main19:
-	type=SaveIcon
-	x=-128
-	y=86
-	width=64
-	height=52
-```
-
-Both built-in themes place one: `<OPL>` above the cover and `<Coverflow>` under the centre cover, and
-both between the two screenshots of the info page.
-
----
-
-## 10. A note on coordinates & scaling
+## 9. A note on coordinates & scaling
 
 - All positions/sizes are authored on a **640×480** canvas; OPL scales to the active video
   mode.
@@ -644,4 +584,4 @@ For a complete, working reference, open the bundled `<OPL>` and `<Coverflow>` th
 
 ---
 
-Source: [docs/THEME_ENGINE.md @ 679582deddf5](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/679582deddf5d0a997ee6ab4c7b786246d3ea00c/docs/THEME_ENGINE.md).
+Source: [docs/THEME_ENGINE.md @ b8f1d103f5d0](https://github.com/NathanNeurotic/RiptOPL/blob/b8f1d103f5d025cb87e5f4eea71c85b3dcecfc27/docs/THEME_ENGINE.md).
