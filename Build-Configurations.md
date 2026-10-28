@@ -13,7 +13,7 @@ channel publishes `RIPTOPL-RA-VARIANTS.zip` (`pademu0`, as `RIPTOPL-RA.ELF`). Th
 publisher packs them only from builds of the released commit and SDK suite. Every channel
 also publishes `RIPTOPL-LANGS.zip`, the translations and their fonts.
 
-Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PS2BUILD-MIGRATION.md),
+Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/docs/PS2BUILD-MIGRATION.md),
 then use the existing builder:
 
 ```sh
@@ -89,4 +89,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ 53ac593cf131](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ fd6cd77588ff](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/docs/BUILD-CONFIGURATIONS.md).

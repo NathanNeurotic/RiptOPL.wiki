@@ -11,8 +11,7 @@ installation folder can still discover settings on another device.
 | Menu aspect ratio | 4:3; Widescreen off | Settings → Interface |
 | Menu video mode | Auto | Settings → Interface |
 | Theme | Built-in `<OPL>` | Settings → Interface → Theme |
-| Coverflow | Optional built-in `<Coverflow>` theme | Settings → Interface → Theme |
-| PSBBN Flow | Optional built-in `<PSBBN Flow>` theme | Settings → Interface → Theme |
+| Theme View | Default (List for `<OPL>`); Coverflow and PSBBN Flow are optional views | Settings → Interface → Theme View, or hold L3 |
 | Cover and disc artwork | On | Settings → Interface → Artwork Settings |
 | Per-game background art | Off in Korium and RetroAchievements (as the original's Korium); On in IncebtIon | Settings → Interface → Artwork Settings |
 | Notifications | On | Settings → Interface |
@@ -28,14 +27,14 @@ setting alone does not supply music. Storage discovery and saved configuration
 can affect the active presentation after initial defaults are applied.
 
 To use the widescreen/carousel presentation, select **Widescreen: On** and
-**Theme: `<Coverflow>`** under **Settings → Interface**, apply, and save.
+**Theme View: Coverflow** under **Settings → Interface** (theme `<OPL>`), apply, and save.
 Coverflow supports both 4:3 and 16:9; selecting it does not toggle widescreen.
 The carousel starts with three covers, Large center scale (45), 200 ms animation and
 side-cover dimming off. L1/R1 page moves animate only when selection changes,
 including wraps; flat list themes keep their existing page behavior.
 
-For the PSBBN Definitive Project Game Collection look, choose **Theme: `<PSBBN Flow>`** in the same
-picker, apply and save. It uses the colour picker's palette and its own fixed perspective layout and
+For the PSBBN Definitive Project Game Collection look, choose **Theme View: PSBBN Flow** on the same
+page, apply and save. It uses the colour picker's palette and its own fixed perspective layout and
 25-frame glide; the Coverflow count, scale, animation and dimming settings do not apply to it. See
 [PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#psbbn-flow) for artwork and authoring details.
 
@@ -48,10 +47,10 @@ Menu video settings do not force the same video mode in games. **Triangle \+ Cro
 at boot selects the explicit 480p menu-recovery override; **Triangle \+ Circle**
 selects Auto/interlaced recovery. Use the override suitable for the connected display.
 
-Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/src/core/settings.cpp),
-[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/src/app/settingsio.cpp),
-[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/include/themecatalog.h),
-and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/src/gfx/coverflow.cpp).
+Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/src/core/settings.cpp),
+[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/src/app/settingsio.cpp),
+[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/include/themecatalog.h),
+and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/src/gfx/coverflow.cpp).
 
 These match the original Open-PS2-Loader's fresh-start defaults (4:3, audio and
 menu rumble off, center scale 45). Saved settings are untouched, so an existing
@@ -61,5 +60,5 @@ installation keeps its own choices.
 
 ---
 
-Source: [defaults.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/defaults.html).
+Source: [defaults.html @ 0106980c85f1](https://github.com/NathanNeurotic/RiptOPL/blob/0106980c85f19cbedd1056d2f865edeee1284785/defaults.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/defaults.html).
