@@ -30,17 +30,17 @@ Every channel is a development build. Publication checks the source commit, clea
 | `RIPTOPL-src.zip` | Git's source archive of the exact built commit. |
 | `BUILD-MANIFEST.json`, `SHA256SUMS.txt` | Build identity and asset checksums. |
 
-Two channels carry extra builds, each as one folder per configuration with its own `RIPTOPL.ELF` and manifest,
+Every channel carries extra builds, built with its own theme, each as one folder per configuration with its own `RIPTOPL.ELF` and manifest,
 built from the same commit and SDK as the kit:
 
-- **Korium**: `RIPTOPL-VARIANTS.zip` with `pademu0` (pad emulation compiled out), `ds5`
+- **Korium** and **IncebtIon**: `RIPTOPL-VARIANTS.zip` with `pademu0` (pad emulation compiled out), `ds5`
   (USB DualSense), `extras` (in-game screenshots and right-to-left languages) and `extras_ds5`; and
   `RIPTOPL-DEBUG.zip` with every debug and diagnostic configuration (`dtl`, `diag`,
   `debug`, `debug_uart`, `ingame_debug`, `iopcore_debug`, `eesio_debug`,
   `ingame_debug_uart`, `iopcore_debug_uart`, `ingamediag`).
 - **RetroAchievements**: `RIPTOPL-RA-VARIANTS.zip` with `pademu0`, and the IncebtIon-theme kit as
-  `RIPTOPL-RetroAchievements-IncebtIon.zip`, `RIPTOPL-RA-IncebtIon.ELF` and
-  `APP_RIPTOPL-RA-IncebtIon.psu`. Inside that kit the app is still `APP_RIPTOPL-RA`.
+  `RIPTOPL-RetroAchievements-IncebtIon.zip`, `RIPTOPL-RA-IncebtIon.ELF`,
+  `APP_RIPTOPL-RA-IncebtIon.psu` and `RIPTOPL-RA-VARIANTS-IncebtIon.zip`. Inside that kit the app is still `APP_RIPTOPL-RA`.
 
 Standard kits never include RetroAchievements resources. No BIOS or Sony emulator file is distributed.
 
@@ -159,5 +159,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/releases.html).
+Source: [releases.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

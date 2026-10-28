@@ -12,7 +12,7 @@ built with one SDK, ps2build, into a single PS2 ELF. It is the main line of this
 GSM video-mode handling (including the forced-progressive 1080p mode), DS3/DS4 pad emulation (PADEMU), Virtual Memory Cards,
 PS2RD cheats and parental controls in one file. **In-game screenshots (IGS) and right-to-left (RTL) language support are not in
 the standard loader**; they belong to the `extras` configuration. USB DualSense support is the `ds5`
-configuration. Ready-made loaders for both are in the Korium release's `RIPTOPL-VARIANTS.zip` (see
+configuration. Ready-made loaders for both are in the Korium and IncebtIon releases' `RIPTOPL-VARIANTS.zip` (see
 [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases)). The 1080p picker is gated behind a triple confirmation, and holding **Triangle \+ Cross**
 during console boot forces 480p for the menu only, on displays and connections that accept it.
 
@@ -37,7 +37,7 @@ release notes for the exact build.
 | Edition | Tag | What it is |
 | --- | --- | --- |
 | **Korium** | [`rolling-korium`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | The standard loader with the Korium Komblete theme. Also carries `RIPTOPL-VARIANTS.zip` and `RIPTOPL-DEBUG.zip`. |
-| **IncebtIon** | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | The standard loader with the IncebtIon theme. GitHub marks it as Latest. |
+| **IncebtIon** | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | The standard loader with the IncebtIon theme. GitHub marks it as Latest. Also carries `RIPTOPL-VARIANTS.zip` and `RIPTOPL-DEBUG.zip`. |
 | **RetroAchievements** | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium with the RetroAchievements runtime, plus the same kit built with the IncebtIon theme. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). |
 
 Download your edition's install kit (`RIPTOPL-Korium.zip`, `RIPTOPL-IncebtIon.zip` or
@@ -173,7 +173,7 @@ defaults. Existing saved settings override them, and updating the ELF does not r
 | --- | --- | --- |
 | Menu aspect ratio | 4:3 (Widescreen off) | Interface |
 | Theme | \<OPL\> (built-in) | Interface |
-| Theme View | Default (List for \<OPL\>); Coverflow and PSBBN Flow are optional views | Interface, or hold L3 |
+| Theme View | Default (List for \<OPL\>); Coverflow, PSBBN Flow and Grid are optional views | Interface, or hold L3 |
 | Cover Art | On | Interface → Artwork Settings |
 | Per-game background art | Off in Korium and RetroAchievements; On in IncebtIon | Interface → Artwork Settings |
 | Notifications (popups) | On | Interface |
@@ -284,5 +284,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/install.html).
+Source: [install.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

@@ -9,7 +9,7 @@ For the Collection-style perspective fan, see [PSBBN Flow](#psbbn-flow) below.
 
 **A view of \<OPL\>, not a THM folder theme**
 
-Coverflow, PSBBN Flow and the List are three [views](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) of the built-in `<OPL>` theme. Pick one under **Settings → Interface → Theme View**, apply and save, or hold **L3** for half a second on the main page to step to the next one. The theme list shows `<OPL>` and any custom `THM/` themes; a disk theme offers the views its author declared. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view. The **Coverflow Settings** button in **Interface** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation. Fresh configurations start with `<OPL>` in the List view, a 4:3 menu and Auto video mode. Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence. Views arrived in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
+List, Coverflow, PSBBN Flow and [Grid](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#grid) are the four [views](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) of the built-in `<OPL>` theme. Pick one under **Settings → Interface → Theme View**, apply and save, or hold **L3** for half a second on the main page to step to the next one. The theme list shows `<OPL>` and any custom `THM/` themes; a disk theme offers the views its author declared. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view. The **Coverflow Settings** button in **Interface** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation. Fresh configurations start with `<OPL>` in the List view, a 4:3 menu and Auto video mode. Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence. Views arrived in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
 
 <a name="how-it-works"></a>
 
@@ -163,5 +163,5 @@ not appear in the Coverflow Settings menu.
 
 ---
 
-Source: [coverflow.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/coverflow.html).
+Source: [coverflow.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

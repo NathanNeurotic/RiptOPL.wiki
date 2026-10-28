@@ -225,7 +225,7 @@ If the game's Loader Core is set to Neutrino, opening Controller Emulation displ
 *"This setting is not used with the Neutrino core."*
 
 DualSense / DualShock 5 (USB) support is off in the default builds, but you do not have to build it
-yourself: the Korium release's `RIPTOPL-VARIANTS.zip` has `ds5` and `extras_ds5` loaders. See the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
+yourself: the Korium and IncebtIon releases' `RIPTOPL-VARIANTS.zip` has `ds5` and `extras_ds5` loaders. See the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
 
 The PADEMU screen is covered in full on the [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU) page: USB and Bluetooth
 modes, per-port emulation and vibration, multitap, and the fake-DS3 workaround.
@@ -353,5 +353,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/per-game-settings.html).
+Source: [per-game-settings.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

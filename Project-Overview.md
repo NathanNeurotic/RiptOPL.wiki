@@ -71,7 +71,7 @@ RiptOPL's **C\+\+ edition on ps2build** is built in collaboration with
 - **Coverflow view (optional)** — a centered cover-art carousel with reflection, animated scrolling, a
   configurable cover count, and aspect-correct covers in 4:3 and widescreen. Tunable live under **Coverflow Settings**.
 - **[Optional PSBBN Flow view](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow)** — darkladark's Collection-style perspective fan, with a large focal cover on the right and a diminishing tail on the left. Pick it under Theme View or hold L3; sources, artwork and launch actions are shared, and R3 remains Favorite.
-- **[Multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views)** — one theme can offer List, Coverflow and PSBBN Flow looks (Grid is reserved). Pick one under **Settings → Interface → Theme View**, or hold L3 for half a second on the main page. Idea and design: KrahJohlito. [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
+- **[Multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views)** — one theme can offer List, Coverflow, PSBBN Flow and Grid looks (Grid: covers in rows and columns, [RiptOPL #121](https://github.com/NathanNeurotic/RiptOPL/pull/121)). Pick one under **Settings → Interface → Theme View**, or hold L3 for half a second on the main page. Idea and design: KrahJohlito. [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
 - **Favorites tab** — press **R3** to star any game; a virtual Favorites page gathers starred games from
   every device. Imports an existing uOPL / wOPL `favourites.bin`.
 - **Neutrino external core (per-game)** — hand a game to an external `neutrino.elf` instead of OPL's
@@ -224,5 +224,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/index.html).
+Source: [index.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

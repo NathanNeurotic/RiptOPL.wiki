@@ -144,7 +144,7 @@ Two conditions gate it, and both catch people out:
 
 **You do not have to build it yourself**
 
-The Korium release also publishes IGS-enabled loaders. `RIPTOPL-VARIANTS.zip` has an
+The Korium and IncebtIon releases also publish IGS-enabled loaders. `RIPTOPL-VARIANTS.zip` has an
 `extras` folder (in-game screenshots and right-to-left language support) and an
 `extras_ds5` folder (the same plus USB DualSense), each with its own `RIPTOPL.ELF`
 and build manifest. Building from source:
@@ -198,5 +198,5 @@ normal play can trigger IGR by accident. Set **Mode 6 — Disable IGR** for that
 
 ---
 
-Source: [igr.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/igr.html).
+Source: [igr.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/igr.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/igr.html).

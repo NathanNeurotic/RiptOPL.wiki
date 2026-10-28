@@ -31,12 +31,12 @@ THM/
     myfont.ttf
 ```
 
-RiptOPL provides three **built-in** layouts you can study as references without copying any files:
-the List, the optional Coverflow carousel and the optional PSBBN Flow fan. They are the three [views](#views) of the built-in `<OPL>` theme. See [PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow).
-Their sources are `misc/conf_theme_OPL.cfg`, `misc/theme_coverflow.cfg` and
-`misc/theme_psbbn_flow.cfg` in the repository — the traditional layouts and PSBBN Flow authoring example are documented below.
+RiptOPL provides four **built-in** layouts you can study as references without copying any files:
+the List, the optional Coverflow carousel, the optional PSBBN Flow fan and the optional [Grid](#grid). They are the four [views](#views) of the built-in `<OPL>` theme. See [PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow).
+Their sources are `misc/conf_theme_OPL.cfg`, `misc/theme_coverflow.cfg`,
+`misc/theme_psbbn_flow.cfg` and `misc/theme_grid.cfg` in the repository — the traditional layouts and PSBBN Flow authoring example are documented below.
 
-Fresh configurations use a 4:3 menu and Auto video mode. Pick the Coverflow or PSBBN Flow view under **Settings → Interface → Theme View** (or hold L3 on the main page)
+Fresh configurations use a 4:3 menu and Auto video mode. Pick the Coverflow, PSBBN Flow or Grid view under **Settings → Interface → Theme View** (or hold L3 on the main page)
 and, if wanted, Widescreen under **Settings → Interface**, then apply and save.
 An ELF update retains saved theme and display choices. See [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation#opinionated-defaults).
 
@@ -152,7 +152,7 @@ sharing its cover cache. Give it a fourth and it gets its own.
 ### Views (multi-view themes) — *this fork*
 
 One `conf_theme.cfg` can describe several **views** of the main and info pages: `list`,
-`coverflow`, `psbbn` and `grid` (Grid is reserved; it has no element yet). The user picks a view
+`coverflow`, `psbbn` and `grid`. The user picks a view
 under **Settings → Interface → [Theme View](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#theme-view)**, or holds **L3** for half a second on the
 main page to switch to the next view the theme offers (a tap on L3 still cycles the library view). Idea and design:
 KrahJohlito. Added in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
@@ -191,7 +191,7 @@ hides a base block. The [contiguous numbering rule](#block-families) applies to 
 
 | Key | Value | Meaning |
 | --- | --- | --- |
-| `views` | comma list of `list`, `coverflow`, `psbbn`, `grid` | The views the theme offers (a bitmask inside the loader). Holding L3 always steps through them in the fixed order list, coverflow, psbbn, grid, whatever order `views=` lists them in. Absent: the theme's own view (a `PSBBNFlow` element \= psbbn, a `Coverflow` element \= coverflow, else list) plus every view it declares a `<view>.` key for. |
+| `views` | comma list of `list`, `coverflow`, `psbbn`, `grid` | The views the theme offers (a bitmask inside the loader). Holding L3 always steps through them in the fixed order list, coverflow, psbbn, grid, whatever order `views=` lists them in. Absent: the theme's own view (the first `PSBBNFlow`, `Coverflow` or `Grid` element among the base's contiguous `mainN` blocks gives psbbn, coverflow or grid, else list; `appsMain`, `vcdMain` and `favsMain` blocks do not count) plus every view it declares a `<view>.` key for. |
 | `default_view` | a view name | The view used until the user picks one, and when the user's pick is not offered. Absent, or naming a view the theme does not offer: the theme's own view if `views=` offers it, else the first offered view in the order list, coverflow, psbbn, grid. |
 | `<view>.inherit` | `0` | That view never falls back to the base blocks: it brings its whole main and info layout. |
 | `<view>.<global key>` | as the key | Overrides `use_default`, `use_real_height`, `coverflow_cover_offset` and the colour keys in that view. |
@@ -200,8 +200,8 @@ hides a base block. The [contiguous numbering rule](#block-families) applies to 
 - The user's Theme View choice is one setting for every theme (`theme_view=`). A theme that does not offer it shows its `default_view`.
 - Only the active view is built. Switching views reloads the theme, so it costs no extra memory.
 - Names stay within 47 characters; the longest prefixed key, `coverflow.favsVcdMain12_reflection_offset`, is 41\.
-- The built-in `<OPL>` theme offers List, Coverflow and PSBBN Flow. Each still lives in its own file
-  (`misc/conf_theme_OPL.cfg`, `misc/theme_coverflow.cfg`, `misc/theme_psbbn_flow.cfg`), which are good
+- The built-in `<OPL>` theme offers List, Coverflow, PSBBN Flow and Grid. Each still lives in its own file
+  (`misc/conf_theme_OPL.cfg`, `misc/theme_coverflow.cfg`, `misc/theme_psbbn_flow.cfg`, `misc/theme_grid.cfg`), which are good
   references for a view's blocks.
 
 Full reference: [THEME\_ENGINE.md, Views](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#views-multi-view-themes--this-fork).
@@ -731,7 +731,57 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/b4c23bdac8f983a4b4e3456d4036b8645cf95842/misc/theme_psbbn_flow.cfg) for the full example.
+
+<a name="grid"></a>
+
+## The Grid element
+
+Use `type=Grid` for the page's covers in rows and columns, the selected cover framed in the selected-text colour
+and the others dimmed. Left/Right step one cover; Up/Down step one row and keep the column (a short last row takes its last
+cover). Up on the top row and Down on the bottom row switch to the previous or next device page, as Up/Down do in Coverflow.
+The selected row stays in the middle of the grid where the list allows, and the grid never scrolls past its last row. A
+position counter (`12/40`) sits under the grid's lower right corner. Idea: KrahJohlito (multi-view themes).
+Added in [RiptOPL #121](https://github.com/NathanNeurotic/RiptOPL/pull/121); NOT TESTED on hardware.
+
+| Property | Grid behaviour |
+| --- | --- |
+| `x`, `y` | Centre of the whole grid; default is the screen centre. |
+| `width`, `height` | One cover; default 80 × 112\. In widescreen the cover and the column pitch narrow with the aspect correction. |
+| `<block>_rows`, `<block>_columns` | Grid shape, read from the theme's **first** `Grid` block only (navigation needs one column count): default 3 rows of 4, at most 6 columns and 4 rows, and never more than 16 covers (rows are dropped first). |
+| `<block>_spacing` | Gap between covers in pixels, from the first `Grid` block; default 16\. |
+| `pattern`, `default`, `count` | Native artwork suffix (default `COV`), missing-art asset and cache capacity, as for `Coverflow`. |
+| `overlay`, `overlay2`, overlay corners | Native frame layers, scaled with each cover. Author corners against the element's `width` / `height`. |
+| `font` | Font for the position counter. |
+
+Keep a one-row `ItemsList` in the same family for the selected title. Left/Right step covers and Up/Down step rows
+on the pages whose family has a `Grid` element (a family without one, such as `appsMain` falling back to
+`main`, uses the family it falls back to); other pages keep their own navigation.
+
+```
+main0:
+    type=Background
+    default=incebtion
+    aligned=0
+    width=DIM_INF
+    height=DIM_INF
+main1:
+    type=Grid
+    default=cover
+    rows=3
+    columns=4
+    spacing=12
+    y=250
+    width=80
+    height=111
+main2:
+    type=ItemsList
+    y=60
+    height=24
+```
+
+`rows=` written inside the block is the same key as `main1_rows` (the parser prefixes it). Full reference:
+[THEME\_ENGINE.md, Grid](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#grid); the built-in view is `misc/theme_grid.cfg`.
 
 <a name="saveicon"></a>
 
@@ -1095,5 +1145,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/themes.html).
+Source: [themes.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).
