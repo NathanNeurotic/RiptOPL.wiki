@@ -1,84 +1,84 @@
 # Neutrino reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="1-install-neutrino"></a>
 
-- [1 install neutrino](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#1-install-neutrino)
+- [1 install neutrino](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#1-install-neutrino)
 
 <a name="2-pick-the-core-per-game"></a>
 
-- [2 pick the core per game](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#2-pick-the-core-per-game)
+- [2 pick the core per game](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#2-pick-the-core-per-game)
 
 <a name="3-launch-arguments"></a>
 
-- [3 launch arguments](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#3-launch-arguments)
+- [3 launch arguments](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#3-launch-arguments)
 
 <a name="4-network-boot--the-network-protocol-selector"></a>
 
-- [4 network boot  the network protocol selector](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#4-network-boot--the-network-protocol-selector)
+- [4 network boot  the network protocol selector](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#4-network-boot--the-network-protocol-selector)
 
 <a name="5-core-aware-per-game-settings"></a>
 
-- [5 core aware per game settings](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#5-core-aware-per-game-settings)
+- [5 core aware per game settings](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#5-core-aware-per-game-settings)
 
 <a name="automatic--elf-enabled-by-default"></a>
 
-- [automatic  elf enabled by default](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#automatic--elf-enabled-by-default)
+- [automatic  elf enabled by default](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#automatic--elf-enabled-by-default)
 
 <a name="credit-and-licence"></a>
 
-- [credit and licence](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#credit-and-licence)
+- [credit and licence](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#credit-and-licence)
 
 <a name="custom-paths-and-cross-device-launches"></a>
 
-- [custom paths and cross device launches](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#custom-paths-and-cross-device-launches)
+- [custom paths and cross device launches](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#custom-paths-and-cross-device-launches)
 
 <a name="global-default-args--applies-to-every-neutrino-launch"></a>
 
-- [global default args  applies to every neutrino launch](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#global-default-args--applies-to-every-neutrino-launch)
+- [global default args  applies to every neutrino launch](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#global-default-args--applies-to-every-neutrino-launch)
 
 <a name="mmce-gameid"></a>
 
-- [mmce gameid](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#mmce-gameid)
+- [mmce gameid](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#mmce-gameid)
 
 <a name="neutrino-core-external-loader"></a>
 
-- [neutrino core external loader](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#neutrino-core-external-loader)
+- [neutrino core external loader](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#neutrino-core-external-loader)
 
 <a name="per-game-args--applies-to-one-title"></a>
 
-- [per game args  applies to one title](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#per-game-args--applies-to-one-title)
+- [per game args  applies to one title](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#per-game-args--applies-to-one-title)
 
 <a name="requirements"></a>
 
-- [requirements](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#requirements)
+- [requirements](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#requirements)
 
 <a name="udpfs-access--files-vs-image"></a>
 
-- [udpfs access  files vs image](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#udpfs-access--files-vs-image)
+- [udpfs access  files vs image](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#udpfs-access--files-vs-image)
 
 <a name="video-mode-limits"></a>
 
-- [video mode limits](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#video-mode-limits)
+- [video mode limits](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#video-mode-limits)
 
 <a name="vmc-under-neutrino--how-it-actually-works"></a>
 
-- [vmc under neutrino  how it actually works](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#vmc-under-neutrino--how-it-actually-works)
+- [vmc under neutrino  how it actually works](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#vmc-under-neutrino--how-it-actually-works)
 
 <a name="when-the-network-game-list-stays-empty"></a>
 
-- [when the network game list stays empty](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#when-the-network-game-list-stays-empty)
+- [when the network game list stays empty](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#when-the-network-game-list-stays-empty)
 
 <a name="where-neutrino-works"></a>
 
-- [where neutrino works](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md#where-neutrino-works)
+- [where neutrino works](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md#where-neutrino-works)
 
 
 **Related guide:** [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 
 ---
 
-Source: [docs/NEUTRINO.md @ 027a6c3706fe](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/NEUTRINO.md).
+Source: [docs/NEUTRINO.md @ 6472aaf88946](https://github.com/NathanNeurotic/RiptOPL/blob/6472aaf8894635b0c1f2a0dfcbbced376261a6d0/docs/NEUTRINO.md).

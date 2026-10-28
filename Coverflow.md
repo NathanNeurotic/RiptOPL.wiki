@@ -2,26 +2,20 @@
 
 # Coverflow \& PSBBN Flow
 
-Coverflow is RiptOPL's optional built-in centered carousel theme — centered cover art with an alpha-faded
+Coverflow is RiptOPL's optional built-in centered carousel view — centered cover art with an alpha-faded
 reflection, animated scrolling between titles, and aspect-correct cover frames in both 4:3
-and widescreen. It is a **built-in theme**: no theme files to copy. Choose it in the Theme picker; fresh settings use `<OPL>`.
+and widescreen. It is a **view of the built-in `<OPL>` theme**: no theme files to copy. Pick it under **Settings → Interface → Theme View**, or hold **L3** for half a second on the main page; fresh settings use the List view.
 For the Collection-style perspective fan, see [PSBBN Flow](#psbbn-flow) below.
 
-**Built-in, not a THM folder theme**
+**A view of \<OPL\>, not a THM folder theme**
 
-`<Coverflow>` is compiled into RiptOPL and appears in the theme list alongside
-any custom `THM/` themes you add. You can switch to a different theme in
-**Interface → Theme** and switch back at any time. The **Coverflow Settings**
-button in **Interface** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation.
-Fresh configurations start with `<OPL>`, a 4:3 menu and Auto video mode.
-Choose `<Coverflow>` under **Settings → Interface → Theme**, apply and save.
-Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence.
+Coverflow, PSBBN Flow and the List are three [views](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) of the built-in `<OPL>` theme. Pick one under **Settings → Interface → Theme View**, apply and save, or hold **L3** for half a second on the main page to step to the next one. The theme list shows `<OPL>` and any custom `THM/` themes; a disk theme offers the views its author declared. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view. The **Coverflow Settings** button in **Interface** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation. Fresh configurations start with `<OPL>` in the List view, a 4:3 menu and Auto video mode. Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence. Views arrived in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
 
 <a name="how-it-works"></a>
 
 ## How Coverflow works
 
-When the `<Coverflow>` theme is active, the game list view shows a row of
+When the Coverflow view is active, the game list view shows a row of
 cover-art images centred on the screen. The currently selected title sits at the centre; side
 covers fan out to the left and right. Below each cover a mirrored, alpha-faded reflection is
 drawn automatically. Scrolling left or right slides the entire carousel with a smooth animation;
@@ -58,8 +52,8 @@ share one baseline and their reflections start together. See
 
 ## PSBBN Flow
 
-Select **Settings → Interface → Theme → `<PSBBN Flow>`**, apply and save.
-The theme adapts **dnunezx / darkladark**'s LUNA Collection display from
+Select **Settings → Interface → Theme View → PSBBN Flow** (theme `<OPL>`), apply and save, or hold **L3** for half a second on the main page until it appears.
+The view adapts **dnunezx / darkladark**'s LUNA Collection display from
 [#733](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/733), as superseded by the original's
 [#977](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/977):
 a large focal cover on the right, a diminishing tail of up to six neighbors on the left,
@@ -163,11 +157,11 @@ the underlying keys and their value ranges:
 The `coverflow_cover_offset` key is a **theme-level global property** — it lives
 inside the theme's `conf_theme.cfg`, not in `settings_riptopl.cfg`. It shifts
 the entire carousel left or right (range −1024 to 1024, default 0). The built-in
-`<Coverflow>` theme sets it to `0`. If you author a custom theme and
+Coverflow view sets it to `0`. If you author a custom theme and
 need to reposition the carousel horizontally, set this in your `conf_theme.cfg` — it does
 not appear in the Coverflow Settings menu.
 
 ---
 
-Source: [coverflow.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/coverflow.html).
+Source: [coverflow.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

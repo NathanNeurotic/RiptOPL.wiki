@@ -172,7 +172,8 @@ defaults. Existing saved settings override them, and updating the ELF does not r
 | Setting | Default | Where to change |
 | --- | --- | --- |
 | Menu aspect ratio | 4:3 (Widescreen off) | Interface |
-| Theme | \<OPL\> (built-in); \<Coverflow\> and \<PSBBN Flow\> are optional built-ins | Interface |
+| Theme | \<OPL\> (built-in) | Interface |
+| Theme View | Default (List for \<OPL\>); Coverflow and PSBBN Flow are optional views | Interface, or hold L3 |
 | Cover Art | On | Interface → Artwork Settings |
 | Per-game background art | Off in Korium and RetroAchievements; On in IncebtIon | Interface → Artwork Settings |
 | Notifications (popups) | On | Interface |
@@ -283,5 +284,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/install.html).
+Source: [install.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

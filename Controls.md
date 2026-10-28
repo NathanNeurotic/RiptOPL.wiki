@@ -25,7 +25,7 @@ are given below.
 | **L1 / R1** | Previous / next page of the list; both wrap around at the ends |
 | **L2** | Jump to the first page |
 | **R2** | Jump to the last page |
-| **L3** | Cycle this page's library view (PS2 / PS1 / Both / …; All, PS2, PS1, Apps, Favorites and Recent on All Games) |
+| **L3** | Tap: cycle this page's library view (PS2 / PS1 / Both / …; All, PS2, PS1, Apps, Favorites and Recent on All Games). Hold for half a second: switch to the next [theme view](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) (List, Coverflow, PSBBN Flow) when the theme offers more than one; the tap then acts on release. |
 | **R3** | Star or un-star the selected title as a Favorite (also on All Games and Recent rows) |
 | **Start** | Open the main menu |
 | **Select** | Refresh the current device list |
@@ -251,5 +251,5 @@ This is menu rumble only, and is independent of in-game vibration, which is the 
 
 ---
 
-Source: [controls.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/controls.html).
+Source: [controls.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/controls.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/controls.html).

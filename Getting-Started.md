@@ -111,7 +111,7 @@ On a fresh install, enable your storage options under **Game Sources**:
 
 The game list refreshes and your title should now appear in the active theme. Fresh settings use
 `<OPL>`, 4:3 and Auto menu video mode. For an optional cover-art view, choose
-`<Coverflow>` or `<PSBBN Flow>` under **Settings → Interface → Theme**, apply and save.
+**Coverflow** or **PSBBN Flow** under **Settings → Interface → Theme View** (or hold L3 on the main page), apply and save.
 Enable Widescreen separately if you want 16:9. Existing saved settings override these defaults.
 
 ### 4\. Launch a test game
@@ -194,5 +194,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/getting-started.html).
+Source: [getting-started.html @ b8a3c6b0cecc](https://github.com/NathanNeurotic/RiptOPL/blob/b8a3c6b0ceccb19368de1a0d22b933aa5caec602/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).
