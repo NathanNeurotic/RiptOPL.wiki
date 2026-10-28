@@ -1,1 +1,1 @@
-[Wiki home](https://github.com/NathanNeurotic/RiptOPL/wiki/Home) · [Documentation website](https://nathanneurotic.github.io/RiptOPL/) · [Repository](https://github.com/NathanNeurotic/Open-PS2-Loader) · [Wiki maintenance](https://github.com/NathanNeurotic/RiptOPL/wiki/Wiki-Maintenance)
+[Wiki home](https://github.com/NathanNeurotic/RiptOPL/wiki/Home) · [Documentation website](https://nathanneurotic.github.io/RiptOPL/) · [Repository](https://github.com/NathanNeurotic/RiptOPL) · [Wiki maintenance](https://github.com/NathanNeurotic/RiptOPL/wiki/Wiki-Maintenance)

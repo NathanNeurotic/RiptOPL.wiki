@@ -253,5 +253,5 @@ save.
 
 ---
 
-Source: [mmce.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/mmce.html).
+Source: [mmce.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/mmce.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/mmce.html).

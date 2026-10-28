@@ -2,7 +2,7 @@
 
 This page explains how RiptOPL protects an internal APA (PS2-formatted) hard disk. It also covers what to do if a disk shows up as **"Formatted: NO"**, or RiptOPL reports **code 402**.
 
-**Short version:** RiptOPL is a game loader, not a partition manager. It writes only inside PFS partitions and never edits the APA partition table: its driver refuses formatting, creating, deleting or renaming partitions, and raw sector writes, and it never writes error records. If a disk's table is damaged anyway, your games are almost certainly still on it. **Do not format it.** Use [`pc/apa-recovery`](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Recovery-Tool).
+**Short version:** RiptOPL is a game loader, not a partition manager. It writes only inside PFS partitions and never edits the APA partition table: its driver refuses formatting, creating, deleting or renaming partitions, and raw sector writes, and it never writes error records. If a disk's table is damaged anyway, your games are almost certainly still on it. **Do not format it.** Use [`tools/pc/apa-recovery`](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Recovery-Tool).
 
 ## Why LBA 0–7 matter
 
@@ -67,7 +67,7 @@ The driver is built from ps2sdk source. The unmodified copy builds **byte-identi
 3. **Diagnose** (read-only):
 
    ```bash
-   python3 pc/apa-recovery/apa_recover.py /dev/sdX
+   python3 tools/pc/apa-recovery/apa_recover.py /dev/sdX
    ```
 
    On Windows, run as Administrator: `python apa_recover.py \\.\PhysicalDrive2`. Pick the right disk number in Disk Management; the APA disk shows as unallocated.
@@ -76,7 +76,7 @@ The driver is built from ps2sdk source. The unmodified copy builds **byte-identi
 4. **Repair**, if it says *Repairable*:
 
    ```bash
-   python3 pc/apa-recovery/apa_recover.py /dev/sdX --repair
+   python3 tools/pc/apa-recovery/apa_recover.py /dev/sdX --repair
    ```
 
    It backs up the first 4 MB, then rewrites **only** LBA 0–7:
@@ -103,4 +103,4 @@ Use a disposable APA disk with PS2 games, POPS containers, an Ember partition an
 
 ---
 
-Source: [docs/APA-SAFETY.md @ 679582deddf5](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/679582deddf5d0a997ee6ab4c7b786246d3ea00c/docs/APA-SAFETY.md).
+Source: [docs/APA-SAFETY.md @ 53ac593cf131](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/APA-SAFETY.md).

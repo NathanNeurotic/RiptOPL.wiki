@@ -68,9 +68,7 @@ Core is Neutrino. They are greyed under `<OPL>`.
 - **Neutrino Launch Args** — a button that opens the same **structured args sub-screen** as the
   global setting: named fields (Quick Boot, Working Dir, Config, Boot ELF, ATA0 / ATA0 ID / ATA1 image, plus
   a free-form Extra field) reassembled in a valid order with `--b` last. Stored in config key
-  `$NeutrinoArgs` as a single flat string (e.g. `-mt=dvd`). Each sub-field holds 31
-  visible characters; for a longer single value, edit `$NeutrinoArgs` in the `.cfg`
-  directly — OPL forwards the full value at launch. A global default is set in **Settings → Game
+  `$NeutrinoArgs` as a single flat string (e.g. `-gsm=fp2`). Each text field opens a full-value keyboard; the row is a preview. The complete saved string is limited to 255 characters, and launch preflight also checks the combined 14-entry / 256-byte budget. A global default is set in **Settings → Game
   Launching → Neutrino Advanced Arguments**; per-game args are appended after it.
 - **Neutrino Video** — structured picker for Neutrino's `-gsm` video-mode flag.
   Config key: `$NeutrinoVideo`.
@@ -93,7 +91,7 @@ Core is Neutrino. They are greyed under `<OPL>`.
 | 480p | `-gsm=fp2` | Force 480p / NTSC progressive scan |
 | 1080i x1 | `-gsm=1080ix1` | Force 1080i |
 | 1080i x2 | `-gsm=1080ix2` | Force 1080i |
-| 1080i x3 | `-gsm=1080ix3` | Force 1080i — the community "1080p impression" setting |
+| 1080i x3 | `-gsm=1080ix3` | Force 1080i — interlaced output mapping; not 1080p |
 | Default | *(nothing per-game)* | Removes `$NeutrinoVideo` entirely, so the title follows the global **Settings → Game Launching → Neutrino Defaults → Neutrino Video** value |
 
 See [Neutrino Core §5](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#neutrino-video) for the same table with the global
@@ -149,18 +147,23 @@ picker is hidden for devices that do not support DMA (USB, SMB, MMCE, etc.).
 
 ### Game ID \& Custom ELF
 
-**Game ID** (`$DNAS`) stores the hexadecimal startup ID used to look up the game in the
-OPL compatibility database. Use **Load from Disc** to read it automatically from an inserted disc, or
+**DNAS ID** (`$DNAS`) is the disc authentication ID for DNAS online games, not the startup serial used for CFG/artwork lookup. Use **Load from Disc** to read it automatically from an inserted disc, or
 type it manually. **Custom ELF** (`$AltStartup`) overrides the ELF that is executed at boot —
 useful for multi-disc sets or non-standard disc layouts. Both fields are 31 characters maximum in the
 on-screen editor.
+
+<a name="parental-lock"></a>
+
+### Per-game parental lock
+
+Set a password under General \& System → Security, then enable **Parental Lock** in the game's Compatibility settings and save. The stored `$ParentalLock=1` prompts for each PS2 launch, including Favorites and Last Played. Unlocking settings does not authorize later game launches. Test Changes checks a stored lock before applying an unsaved unlock, and saving/removing a stored lock also needs authorization. With no configured password, the saved game lock warns but is not effective. See [parental-lock behavior](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#parental-lock).
 
 <a name="vmc"></a>
 
 ## VMC — Virtual Memory Cards
 
 The **VMC** screen assigns a Virtual Memory Card image to each of the two memory-card slots for
-this title. Up to two VMCs can be active simultaneously. VMC images are `.bin` files in the
+this title. Native OPL can activate both slots; the [Neutrino runtime has slot/geometry limits](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#neutrino-vmc). HTTP, PC CARD CF and DESR DVR do not support VMCs. VMC images are `.bin` files in the
 `VMC/` folder; they can range from 8 MB to 64 MB.
 
 For each slot you can:
@@ -178,7 +181,7 @@ details on creating and managing VMC images.
 
 VMC file names with spaces work correctly — OPL passes each VMC path as a discrete argument rather
 than concatenating into a flat string. Names up to 31 characters are supported in the on-screen editor;
-longer names can be set by editing the `.cfg` file directly.
+stay within the supported editor limit rather than relying on longer hand-edited names.
 
 <a name="cheats"></a>
 
@@ -222,8 +225,7 @@ If the game's Loader Core is set to Neutrino, opening Controller Emulation displ
 *"This setting is not used with the Neutrino core."*
 
 DualSense / DualShock 5 (USB) support is off in the default builds, but you do not have to build it
-yourself: each release flavour also ships a ready-made `-ds5.ELF` loader as its own named
-download. See the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
+yourself: the Korium release's `RIPTOPL-VARIANTS.zip` has `ds5` and `extras_ds5` loaders. See the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
 
 The PADEMU screen is covered in full on the [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU) page: USB and Bluetooth
 modes, per-port emulation and vibration, multitap, and the fake-DS3 workaround.
@@ -232,8 +234,7 @@ modes, per-port emulation and vibration, multitap, and the fake-DS3 workaround.
 
 ## OSD Settings
 
-OPL can patch the OSD language, TV aspect ratio, and video output mode written into EEPROM during
-game boot via the per-game **OSD Settings** screen. This is an **OPL core feature**;
+The per-game **OSD Settings** screen overrides the language, TV aspect ratio and video configuration returned to the game. It does not rewrite the console's EEPROM. This is an **OPL core feature**;
 it is not available under Neutrino.
 
 If the game's Loader Core is set to Neutrino, opening OSD Settings displays the message
@@ -313,6 +314,7 @@ Per-game settings are stored in the game's `.cfg` file as key\=value pairs. The 
 by the per-game settings screen are:
 
 ```
+$ParentalLock     0 = Off, 1 = require password on each PS2 launch
 $Compatibility    compatibility mode bitmask (integer)
 $CoreLoader       0 = <OPL>, 1 = Neutrino
                   (key ABSENT when the picker is "Default" -> follow the global Default Loader Core)
@@ -323,7 +325,7 @@ $NeutrinoGsmComp  0=Off, 1-3=comp type (key removed when the picker is "Default"
 $NeutrinoBsdfs    0=Auto, 1=exfat, 2=hdl, 3=bd (key removed on Auto)
 $VMC_0            VMC name for slot 1
 $VMC_1            VMC name for slot 2
-$DNAS             game hexadecimal ID (for compat DB lookup)
+$DNAS             DNAS disc authentication ID (not the CFG startup serial)
 $AltStartup       override ELF path at boot
 ```
 
@@ -351,5 +353,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/per-game-settings.html).
+Source: [per-game-settings.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

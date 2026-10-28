@@ -4,14 +4,9 @@ RiptOPL ships the full PS2RD cheat engine. Drop a `.cht` file in the `CHT`
 folder, enable cheats in **Game Settings**, and choose whether OPL applies them automatically or
 shows you a selection menu before the game boots.
 
-**Neutrino and cheats**
+**Cheats depend on the runtime**
 
-The PS2RD cheat engine is an **OPL core feature**. When a game's Loader Core is set to
-**Neutrino**, opening **Cheat Settings** shows a notice that the feature is not used with the
-Neutrino core, and no cheat options are presented; the cheat engine does not run
-— Neutrino manages the game environment itself. If you need cheats for a title, leave its Loader
-Core on **OPL** (the default). See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) and
-[Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings) for details.
+Native OPL runs PS2RD itself. Standard kits bundle a post-v1.8.0 Neutrino development runtime with text-cheat support; standalone Neutrino v1.8.0 and the RA kit's pinned ORBIT v1.0.2 do not provide that support. A valid `90xxxxxx` mastercode is required. See [Neutrino cheat setup](#neutrino).
 
 <a name="cht-files"></a>
 
@@ -259,7 +254,7 @@ have OPL load and apply the `.img` file when the game next launches.
   the game still boots.
 - The image is limited to 4 KB (1 024 32-bit words). Larger files are truncated to that
   limit.
-- Like text cheats, the image patch does not apply when the game's Loader Core is set to
+- Unlike text cheats, the binary image patch does not apply when the game's Loader Core is set to
   Neutrino.
 
 **What is a PS2RD .img file?**
@@ -296,7 +291,7 @@ if the source is set to Global). The relevant config keys are:
 
 
 
-- [Neutrino Core Why cheats are greyed under Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)
+- [Neutrino Core Runtime, path and launch-argument requirements](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)
 
 
 
@@ -304,5 +299,5 @@ if the source is set to Global). The relevant config keys are:
 
 ---
 
-Source: [cheats.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/cheats.html).
+Source: [cheats.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/cheats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/cheats.html).

@@ -66,9 +66,10 @@ already hardware-proven.
 
 **You do not have to build it yourself**
 
-CI produces a ready-made DualSense loader as a separate named asset for each SDK flavour — look for the
-`-ds5.ELF` downloads on the release. They are built best-effort: if that build fails for a given
-run, the asset is skipped for that run rather than holding up the release, so it will not always be present.
+The Korium release's `RIPTOPL-VARIANTS.zip` carries a ready-made DualSense loader in its
+`ds5` folder, and `extras_ds5` adds in-game screenshots and right-to-left language
+support. Each folder holds its own `RIPTOPL.ELF` and build manifest, built from the released
+commit. The same archive's `pademu0` folder is a loader with pad emulation compiled out.
 See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 
 <a name="troubleshooting"></a>
@@ -97,5 +98,5 @@ Emulation itself is on.
 
 ---
 
-Source: [pademu.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/pademu.html).
+Source: [pademu.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/pademu.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/pademu.html).

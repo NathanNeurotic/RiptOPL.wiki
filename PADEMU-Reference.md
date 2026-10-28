@@ -1,110 +1,44 @@
-# PADEMU — DualShock 3 and 4 emulation
+# PADEMU reference
 
-**PADEMU lets a DualShock 3 or DualShock 4 stand in for a PS2 controller.** The game sees an ordinary
-PS2 pad; PADEMU translates for it. Connect over USB or Bluetooth, on either pad port, with optional
-vibration and multitap emulation.
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md).
 
-PADEMU is the work of **belek666**.
+This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
----
+<a name="before-you-start"></a>
 
-## Before you start
+- [before you start](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md#before-you-start)
 
-**PADEMU is an OPL-core feature.** It is not available under Neutrino — opening the PADEMU screen for
-a title whose Loader Core is Neutrino shows *"This setting is not used with the Neutrino core."* If
-you need PADEMU for a game, that game has to launch on the OPL core.
+<a name="dualsense-dualshock-5"></a>
 
-This also applies to UDPFS/UDPBD games and their Favourites, which always use Neutrino.
-An interactive Neutrino launch warns if the game's effective global or per-game PADEMU setting is
-enabled. Saved settings are preserved for OPL-core games. Autolaunch logs the limitation without
-waiting for a dialog.
+- [dualsense dualshock 5](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md#dualsense-dualshock-5)
 
-PADEMU is compiled in by default (`PADEMU ?= 1`), so stock builds have it.
+<a name="fake-ds3-controllers"></a>
 
----
+- [fake ds3 controllers](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md#fake-ds3-controllers)
 
-## Setting it up
+<a name="pademu--dualshock-3-and-4-emulation"></a>
 
-PADEMU is configured per game: Triangle on a title → **Controller Emulation**. The first row,
-**Settings Mode**, chooses between **Global** (follow the defaults set in *Settings → Controller
-Settings → Controller Emulation*) and **Per Game** (this
-title's own settings).
+- [pademu  dualshock 3 and 4 emulation](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md#pademu--dualshock-3-and-4-emulation)
 
-| Option | What it does |
-|---|---|
-| **Pad Emulator** | The master on/off switch for this game. Everything below is greyed out while it is off. |
-| **Pad Emulator Mode** | **DualShock3/4 USB** or **DualShock3/4 BT** (Bluetooth). |
-| **Emulation** | Enable emulation on the selected pad port. Set this per port. |
-| **Vibration** | Vibration for the selected port. Only available once that port's Emulation is on. |
-| **Multitap Emulation** | Present a multitap to the game, for titles that support more than two players. |
-| **Multitap Emulator On Port** | Which pad port the emulated multitap occupies. Only available with Multitap Emulation on. |
-| **Fake DS3 Workaround** | A compatibility shim for counterfeit DualShock 3 units. **Only shown in Bluetooth mode.** |
+<a name="see-also"></a>
 
-The port rows are per-port: select the pad port first, then set Emulation and Vibration for it.
+- [see also](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md#see-also)
 
----
+<a name="setting-it-up"></a>
 
-## USB or Bluetooth
+- [setting it up](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md#setting-it-up)
 
-**USB** (`ds34usb`) is the simpler path — plug the controller into one of the console's USB ports.
-Start here if you are not sure.
+<a name="troubleshooting"></a>
 
-**Bluetooth** (`ds34bt`) needs a compatible USB Bluetooth adapter plugged into the console. The
-controller is then paired to that adapter rather than to the console itself.
+- [troubleshooting](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md#troubleshooting)
 
-### Fake DS3 controllers
+<a name="usb-or-bluetooth"></a>
 
-Counterfeit DualShock 3 units are common, and many of them deviate from the real protocol enough to
-fail. **Fake DS3 Workaround** exists for those. It appears only when the mode is set to Bluetooth,
-so if you cannot find the option, check the mode first.
+- [usb or bluetooth](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md#usb-or-bluetooth)
 
-If a controller behaves erratically or will not connect at all, trying this toggle is cheap. It will
-not help a genuine DualShock 3, which does not need it.
-
----
-
-## DualSense (DualShock 5)
-
-DS5 over USB is supported in the code, and has been hardware-validated, but it is **off in the
-default build** (`DUALSENSE ?= 0`). The entire DS5 path is behind `#ifdef DS5_ENABLE`, so a default
-build behaves identically to the build that is already hardware-proven.
-
-**You do not have to build it yourself.** CI bundles the ready-made DualSense loaders inside the
-`RIPTOPL-VARIANTS-*.zip` release asset, alongside the other variant ELFs. The variant build is
-best-effort: if it fails for a given run, the DS5 loader may be absent from that archive rather than
-holding up the normal release.
-
----
-
-## Troubleshooting
-
-**The PADEMU screen says it is not used with this core.** The game's Loader Core is Neutrino. Change
-it to the OPL core, or accept that PADEMU is unavailable for that title.
-
-**The controller does nothing in game.** Check three things in order: **Pad Emulator** is on;
-**Emulation** is on *for the port you plugged into*; and the **Mode** matches how you actually
-connected (USB vs BT).
-
-**No vibration.** Vibration is per port and only becomes available once that port's Emulation is on.
-Confirm the port is right, then that vibration is enabled on it. Note this is separate from the
-menu's own **Rumble** setting, which is about the RiptOPL browser rather than the game — see
-[CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference#rumble).
-
-**A Bluetooth controller will not pair.** Confirm the adapter is one PADEMU supports and is plugged
-into the console, then try **Fake DS3 Workaround** if the controller is not a genuine Sony unit.
-
-**Multitap options are greyed out.** Multitap Emulator On Port only becomes available once Multitap
-Emulation itself is on.
-
----
-
-## See also
-
-* [CONTROLS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference) — the menu's own button map and the Rumble setting
-* [NEUTRINO.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference) — the core PADEMU does not work under
 
 **Related guide:** [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU).
 
 ---
 
-Source: [docs/PADEMU.md @ 679582deddf5](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/679582deddf5d0a997ee6ab4c7b786246d3ea00c/docs/PADEMU.md).
+Source: [docs/PADEMU.md @ 53ac593cf131](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PADEMU.md).

@@ -1,6 +1,6 @@
 # HTTP catalog and range conformance
 
-Phase 1 of [docs/HTTP-INTEGRATION-PLAN.md](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/679582deddf5d0a997ee6ab4c7b786246d3ea00c/docs/HTTP-INTEGRATION-PLAN.md): the contract the
+Phase 1 of [docs/HTTP-INTEGRATION-PLAN.md](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/tools/docs/HTTP-INTEGRATION-PLAN.md): the contract the
 console client must implement, written down and made executable *before* any of it is ported to C.
 
 Nothing here ships to a PlayStation 2. These are host-side tools.
@@ -17,7 +17,7 @@ Nothing here ships to a PlayStation 2. These are host-side tools.
 ## Checking the parser
 
 ```bash
-python pc/http/catalog_reference.py --selftest
+python tools/pc/http/catalog_reference.py --selftest
 ```
 
 Every fixture is parsed in three line-ending forms — LF, CRLF, and no final newline — and diffed
@@ -31,15 +31,15 @@ silently test nothing. Generating the variants means git normalisation cannot li
 is only worth something because a human agreed with it; regenerating it to make a failing test pass
 converts the contract into a description of whatever the code currently does.
 
-When the C parser in `src/httpsupport.c` exists it must agree with `expected.json` on every fixture.
+When the C parser in `src/sources/httpsupport.cpp` exists it must agree with `expected.json` on every fixture.
 If the two disagree, this directory is right and the C is wrong — unless the disagreement is
 deliberate, in which case change the fixture, the plan and the C in one commit.
 
 ## Checking a server
 
 ```bash
-python pc/http/http_conformance.py http://192.168.1.10:1100/
-python pc/http/http_conformance.py http://192.168.1.10:1100/ --iso "DVD/Game.iso" \
+python tools/pc/http/http_conformance.py http://192.168.1.10:1100/
+python tools/pc/http/http_conformance.py http://192.168.1.10:1100/ --iso "DVD/Game.iso" \
                                    --verify-against /path/to/local/Game.iso
 ```
 
@@ -71,4 +71,4 @@ not reasoned about.
 
 ---
 
-Source: [pc/http/README.md @ 679582deddf5](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/679582deddf5d0a997ee6ab4c7b786246d3ea00c/pc/http/README.md).
+Source: [tools/pc/http/README.md @ 53ac593cf131](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/tools/pc/http/README.md).

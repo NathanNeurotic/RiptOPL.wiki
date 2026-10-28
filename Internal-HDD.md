@@ -1,3 +1,9 @@
+<a name="specialized-storage"></a>
+
+**Specialized Sony hardware**
+
+[**PSX DESR DVR support**](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR) is a separate experimental read-only ISO path, awaiting real DVR tests. [**PC CARD CompactFlash**](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CARD-CompactFlash) for Japanese SCPH-10000/15000/18000 consoles awaits hardware testing. Neither feature changes the standard APA/exFAT workflows documented below.
+
 # Internal HDD (APA \& exFAT)
 
 RiptOPL supports two completely different ways to use the PS2's internal ATA/IDE hard drive: the traditional
@@ -299,7 +305,7 @@ Use a SATA/IDE adapter. If you have the space, image the whole disk first, for e
 ### Diagnose (read-only)
 
 Get `apa_recover.py` from
-[`pc/apa-recovery`](https://github.com/NathanNeurotic/Open-PS2-Loader/tree/rebuild/main/pc/apa-recovery)
+[`pc/apa-recovery`](https://github.com/NathanNeurotic/RiptOPL/tree/rebuild/main/tools/pc/apa-recovery)
 (Python 3.8 or newer, no extra packages) and run it as root:
 
 ```
@@ -336,7 +342,7 @@ hardware power-cut test yet.
 | PS2 game format | HDLoader partitions | ISO / ZSO in `DVD/` or `CD/` |
 | OPL data location | Standard folders at the OPL partition root (`pfs0:`) | Standard folders at drive root |
 | PS1 support | `__.POPS*` (POPSTARTER) and `__.EMBER*` (Ember) APA partitions | `POPS/` \+ BDMA equip, and/or `EMBER/` |
-| Fragmentation risk | None (partition-based) | Yes — add files one at a time |
+| Fragmentation risk | HDLoader game partitions use their own layout; PFS support files and VMCs have separate mapping limits | Yes — add files one at a time |
 | Tool ecosystem | HDL-Dump, pfs-shell, uLaunchELF | Any PC file manager |
 | Enable in RiptOPL | Game Sources → HDD (APA) Start Mode | Game Sources → Internal HDD (exFAT) |
 
@@ -458,5 +464,5 @@ The fixes in [PR #894](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/89
 
 ---
 
-Source: [hdd.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/hdd.html).
+Source: [hdd.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/hdd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/hdd.html).

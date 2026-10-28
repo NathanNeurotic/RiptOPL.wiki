@@ -164,25 +164,22 @@ Two settings are easy to mistake for GSM options:
 
 **Notes for builders**
 
-Two names are involved, and they are not the same thing. **`GSM1080P` is the Makefile
-variable**; it defaults to `1`, and when set the `Makefile` adds
-**`-DGSM_1080P`** — the preprocessor macro the code actually tests — to the EE build, and
-forwards `GSM1080P=1` on to `ee_core/Makefile`.
-
-So every shipped build has mode 29 and the list is a consistent 30 entries across published flavours.
-Building with `GSM1080P=0` drops it and shortens the list.
+The code tests the preprocessor macro **`GSM_1080P`**. The ps2build definition
+(`ps2.yaml`) defines it for both the loader and the EE core in the `standard` configuration and in every
+release variant, so every shipped build has mode 29 and the list is a consistent 30 entries. A custom build without
+the macro drops it and shortens the list.
 
 In-game screenshots (IGS) require GSM to be enabled — see [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#igs).
 
 | File | Role |
 | --- | --- |
 | `ee_core/src/gsm_api.c`, `gsm_engine.S`, `gsm_engine_adv.S` | The GSM engine |
-| `src/guigame.c` | The GSM settings page, the mode list, and the 1080p confirmation gate |
-| `src/dialogs.c` | The six GSM dialog rows |
+| `src/ui/guigame.cpp` | The GSM settings page, the mode list, and the 1080p confirmation gate |
+| `src/ui/dialogs.cpp` | The six GSM dialog rows |
 
 **Detailed reference:** [GSM reference](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM-Reference).
 
 ---
 
-Source: [gsm.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/gsm.html).
+Source: [gsm.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/gsm.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/gsm.html).

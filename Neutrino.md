@@ -1,3 +1,7 @@
+**PSX DVR requires a separate Neutrino installation**
+
+The [DESR DVR ISO feature](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR) cannot use ordinary bundled Neutrino; it requires pcm720's complete [`bsd-dvr` backend](https://github.com/pcm720/neutrino/tree/bsd-dvr), configured through Neutrino Path. This experimental flow remains awaiting real DESR console testing.
+
 # Neutrino Core
 
 **RiptOPL may remain inside APPS/.** Its installation folder is independent of Neutrino. Automatic card lookup expects the complete Neutrino installation at `mc0:/neutrino/` or `mc1:/neutrino/`. If Neutrino is nested in another app folder, set its full ELF path explicitly; keep its configuration and modules alongside it.
@@ -6,13 +10,13 @@ RiptOPL can hand any individual game to an **external [Neutrino](https://github.
 
 **Neutrino is created by [rickgaiser](https://github.com/rickgaiser)** — a
 *"Small, Fast and Modular PS2 Device Emulator"*. The
-release package bundles the official latest build as a ready-to-use `neutrino/` folder
+standard release package bundles the upstream development pre-release selected at publish time (or upstream latest when none is listed) as a required ready-to-use `neutrino/` folder
 under its **AFL-3.0** licence; see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits#special-thanks) for the full
 attribution. Report *launching* problems to us and genuine Neutrino bugs upstream.
 
-**These features are specific to RiptOPL**
+**RiptOPL launch controls**
 
-The **Loader Core** selector, the **Neutrino Path** setting, the structured **Launch Args** sub-screen, and the per-game **Neutrino Video** picker are all additions in this fork. They do not exist in stock OPL or wOPL.
+This guide describes RiptOPL's path resolver, per-game core selector, launch-argument editor and video picker. Other OPL forks can expose different controls and defaults.
 
 <a name="install"></a>
 
@@ -41,7 +45,7 @@ The lookup order is fixed:
 | 2 | The active game's own device: `<games prefix>/neutrino/`, then `<device root>/neutrino/`. For an APA HDD game this is the OPL data home already mounted on `pfs0:` (`+OPL` or `__common/OPL`) |
 | 3 | `mc0:` / `mc1:`: `NEUTRINO/neutrino.elf` and its lowercase / `NEUTRINO.ELF` variants |
 
-A Neutrino Path that is set but unavailable does not strand the launch: the lookup carries on to the game device and the memory cards. If none of them holds a complete install when you launch a game set to the Neutrino core, OPL shows a warning and falls back to the `<OPL>` core for that launch only.
+A Neutrino Path that is set but unavailable does not strand the launch: the lookup carries on to the game device and the memory cards. If none of them holds a complete install when you launch a game set to the Neutrino core, RiptOPL warns before using the native core where that source supports it. UDPFS, UDPBD and DESR DVR have no native fallback and return to the menu.
 
 **Upgrading with Neutrino on the APA HDD**
 
@@ -56,9 +60,11 @@ that choice now appears as the matching Neutrino Path, and until you edit it Rip
 other folder/file spellings the picker accepted, because memory cards and APA partitions are
 case-sensitive. The other old choices load as *\<not set\>*.
 
-### Network boot exception
+<a name="network-boot-exception"></a>
 
-The [UDPBD / UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) feature ships its **own bundled Neutrino** — a drag-and-drop `neutrino/` folder (`neutrino.elf` plus `config/` and `modules/`) in the release zip, pre-populated with the UDPFS config. Per-game Neutrino use still needs you to supply `neutrino.elf` at the paths above.
+### One complete runtime for local and network games
+
+The bundled `neutrino/` serves both per-game and UDPFS/UDPBD launches. Copy the whole installation to a resolver location. The RA edition instead requires its pinned ORBIT runtime; see [the RA guide](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). DESR DVR needs the separate [DVR-capable runtime](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR).
 
 <a name="per-game-core"></a>
 
@@ -70,7 +76,7 @@ Highlight a game, press **Triangle** and choose **Game Settings**.
 
 ### Set Loader Core
 
-Change **Loader Core** to **`Neutrino`**. The other option is **`<OPL>`** (the built-in core; default for every game).
+Change **Loader Core** to **`Neutrino`**. Choose **`<OPL>`** to pin the native core, or **Default** to follow the global Default Loader Core. Sources that require a particular core lock this selector.
 
 ### Save
 
@@ -94,7 +100,7 @@ Save. The selection is written as `$CoreLoader` in that game's `.cfg` file.
 
 **Revision 2692 iLink result**
 
-On an SCPH-39001, Neutrino failed from iLink in all four SDK flavours. Revision 2692 emitted the
+On an SCPH-39001, Neutrino failed from iLink in all four SDK builds of the legacy C loader (Open-PS2-Loader). Revision 2692 emitted the
 documented `-bsd=ilink` token but did not add `-qb`. RiptOPL's bridge deliberately
 preserves the mounted iLink environment, while Neutrino documents `-qb` as direct entry into
 its load environment, so that omission is a source-confirmed handoff mismatch consistent with the
@@ -192,12 +198,12 @@ On top of the auto-built arguments you can pass **extra Neutrino flags** in two 
 Arguments are space-separated. Example:
 
 ```
--mt=dvd -gsm=1
+-gsm=fp2
 ```
 
 **Editing long argument strings**
 
-Both the global Neutrino Advanced Arguments and the per-game Neutrino Launch Args open a **structured sub-screen** (see below) whose individual fields each hold up to 31 visible characters. If you need a longer value in a single field, edit `neutrino_args` (global, in `settings_riptopl.cfg`) or `$NeutrinoArgs` (per game, in the game's `.cfg`) directly — OPL reads and forwards the full string at launch. The editor preserves every field you do not touch at its full stored length, so opening and closing the dialog never truncates a hand-edited value.
+Each text row opens a full-value keyboard; its visible row is a preview. The complete saved global or per-game string must fit 255 characters. The editor refuses an overlong result. Before teardown, launch preflight checks the combined automatic, global, per-game and VMC arguments against ExecPS2's 14-entry / 256-byte budget; an interactive overflow stays in the menu rather than silently dropping flags.
 
 <a name="args-subscreen"></a>
 
@@ -220,11 +226,9 @@ Both the **global** entry (**Settings → Game Launching → Neutrino Defaults �
 
 The canonical reassembly order is: `-qb` → `-dbc` → `-logo` → `-cwd` → `-cfg` → `-elf` → `-ata0` → `-ata0id` → `-ata1` → Extra. The Extra slot also collects any flags the parser does not recognise, preserving them verbatim. `--b` and everything following it is always kept at the tail (those tokens are arguments forwarded to the booted ELF, not to Neutrino itself).
 
-**Auto-emitted flags are never typed**
+**Automatic flags and expert overrides**
 
-`-bsd`, `-dvd`, `-gc`, and `-mc0`/`-mc1` are always constructed from the game settings by OPL. Do not enter them in the Extra field or the Launch Args text box — doing so produces a duplicate that Neutrino may reject or misinterpret. Use the dedicated UI controls (compat modes, VMC slots, etc.) to set those values instead.
-
-`-dbc`, `-logo`, and `-gsm` are the exceptions: they have dedicated controls (the **Debug Colors** and **PS2 Logo** toggles in the args sub-screen, and the **Neutrino Video** picker), and if you do forward one of them yourself OPL suppresses its own auto-emitted copy so exactly one reaches Neutrino. A copy disabled with a leading `$` does not count as forwarded, so OPL still emits its own in that case.
+RiptOPL derives backend, image, compatibility and VMC arguments. Expert overrides in Extra are supported for normal backends, with per-game values after global ones; disabled `$-` tokens and `--b` tails have distinct handling. DVR refuses backend/filesystem overrides and quick boot. Use **Show Launch Arguments** and the [complete precedence reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#3-launch-arguments) before changing these values.
 
 <a name="show-args"></a>
 
@@ -256,16 +260,9 @@ When a game's Loader Core is set to **Neutrino**, a **Neutrino Video** picker ap
 
 **Global default:** the same picker also exists in **Settings** (with its GSM-comp half). Games whose per-game picker is “Default” follow it — so one global change forces e.g. `-gsm=1080ix3` for every Neutrino game. An explicit per-game value — *including Off* — overrides the global.
 
-**i The “1080p impression” trick**
+**1080i x1–x3 remain interlaced**
 
-On 1080-class displays,
-**1080i x3** (`-gsm=1080ix3`) is the community workaround for progressive-looking output —
-the same effect previously reached by launching Neutrino from PS2BBLE/OSDmenu with
-`-gsm=1080ix3`. Set it per game, or globally and leave games on “Default”. True 1080p is not
-one of Neutrino's `-gsm` modes — its option remains `1080i`. RiptOPL's native
-*OPL* core separately provides a hardware-confirmed forced-progressive 1080p GSM mode in every
-standard loader; it is guarded by a three-step confirmation, with **Triangle \+ Cross** at console
-boot changing only the menu to 480p (**Triangle \+ Circle** forces the interlaced Auto mode instead). A game video override must be changed in game settings; the display/connection must accept 480p for menu recovery.
+These presets change output mapping, not the game's rendering resolution or frame rate. x3 is not 1080p or a universal recommendation. Start with video forcing Off when diagnosing a launch. See [the scaling explanation](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting#setup-what-do-neutrinos-1080i-x1-x2-and-x3-mean) and [native OPL GSM](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM) for the separate native video options.
 
 The picker is the *default* source for `-gsm`. If you manually type `-gsm=<value>` into the **Neutrino Launch Args** field, that value wins — OPL emits only one `-gsm` argument, because Neutrino aborts on a duplicate or malformed value.
 
@@ -335,5 +332,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/neutrino.html).
+Source: [neutrino.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

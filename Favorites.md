@@ -101,7 +101,7 @@ oversized files and read or allocation failures keep edits blocked, even if reco
 Copy `favourites.bin` and `favourites.bin.new` elsewhere before attempting manual
 recovery. Do not delete an unreadable primary just to make an edit succeed. Readback checks file contents;
 it does not prove that physical media has flushed writes or guarantee survival of a power cut.
-See the [storage reference](https://github.com/NathanNeurotic/RiptOPL/blob/9a868e82aef3a4846e8659b1aa3977ea6dfb61b1/docs/FAVORITES-STORAGE.md)
+See the [storage reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage)
 for the precedence and recovery rules.
 
 <a name="device-settings"></a>
@@ -204,9 +204,5 @@ because the launch path proxies to the source device entry with all its settings
 
 ---
 
-Source: [favourites.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/favourites.html).
+Source: [favourites.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/favourites.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/favourites.html).
-
-Favorites section update: [C++ source @ 2959b7a5077b](https://github.com/NathanNeurotic/RiptOPL/blob/2959b7a5077b6a16a0dca981813cdd1fdf1c793d/src/core/config.cpp) and [Pages @ b686bebddd83](https://github.com/NathanNeurotic/RiptOPL/tree/b686bebddd83e39d506dd58d3c77cce2861c2de9). Other content retains its imported source reference above.
-
-Favorites storage section update: [C++ source @ 9a868e82aef3](https://github.com/NathanNeurotic/RiptOPL/blob/9a868e82aef3a4846e8659b1aa3977ea6dfb61b1/docs/FAVORITES-STORAGE.md) and [Pages @ 44b6291cfdb3](https://github.com/NathanNeurotic/RiptOPL/tree/44b6291cfdb39aa464741f2c8b39cfc27f9a77c8). Other content retains its imported source reference above.

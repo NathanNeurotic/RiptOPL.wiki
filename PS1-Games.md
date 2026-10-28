@@ -43,7 +43,7 @@ covers, favorites, and per-game settings — rather than separate device tabs.
 
 **POPS UDPFS and Ember network libraries**
 
-**UDPFS Files** now lists uppercase `POPS/*.VCD` alongside Ember titles and prepares POPSTARTER launches with [Okeanos's BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases). POPS UDPFS Network Settings writes matching runtime configs to every connected USB volume; automatic BDMA equip installs the UDPFS driver pair on the memory card. See [setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). The new VCD handoff awaits console validation. UDPBD and UDPFS IMG remain Ember-only.
+**UDPFS Files** lists uppercase `POPS/*.VCD` alongside Ember titles and launches them through [Okeanos's UDPFS Assault 1.0.0](https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.0), which serves every POPSTARTER file and VMC save from the server. No USB device is involved. See [setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). The VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only.
 
 <a name="default-game-view"></a>
 
@@ -95,8 +95,9 @@ apply unchanged.
 
 **iLink POPSTARTER is wired, not yet hardware-confirmed**
 
-Revision 2692 still returned POPSTARTER to wLaunchELF from iLink on an SCPH-39001 in all four SDK
-flavours, while Ember passed from the same drive. The selector and external equip documented here
+On the legacy C loader (Open-PS2-Loader), revision 2692 still returned POPSTARTER to wLaunchELF from iLink on an
+SCPH-39001 in all four of its SDK builds, while Ember passed from the same drive. RiptOPL's C\+\+ handoff has
+**NOT been tested** on iLink hardware. The selector and external equip documented here
 are present, but that test result is not a pass. Use the card-file checks below to distinguish a
 RiptOPL equip failure from a POPSTARTER/BDMA runtime failure after handoff.
 
@@ -133,7 +134,7 @@ selling, and no modifying or repackaging the build.
 **Report Ember problems to us first**
 
 The launching is ours and most issues turn out to be on our side. Please raise them on the
-[RiptOPL issue tracker](https://github.com/NathanNeurotic/Open-PS2-Loader/issues) rather
+[RiptOPL issue tracker](https://github.com/NathanNeurotic/RiptOPL/issues) rather
 than with Gageformer.
 
 ### Setting Ember up
@@ -182,20 +183,21 @@ Ember reads an optional `settings.txt`. RiptOPL can write it for you from five r
 
 **RiptOPL only touches a setting you have changed in RiptOPL.** A row left on **Default**
 leaves that key alone in every file, so a `settings.txt` written by hand keeps working
-exactly as written. A row you change is written when you launch an Ember title, on that device
-only — creating the file if it is not there, updating it in place if it is. Changing a row back to
+exactly as written. Changed per-game rows are saved on OK; global rows are applied when you launch
+an Ember title on that device, creating the file if needed and updating it in place. Changing a row back to
 **Default** removes the key again (and the file, if that key was all it held), so Ember's own
 default — or, for a game, the global row — applies. Every other line in the file is kept.
 
-Controller is the only per-game setting, on Ember's author's advice: per-game settings are meant
-for the controller, and 24-bit shading can cause issues. Earlier builds labelled Ember's
+Timing, Dithering, Shading and Controller can be overridden per game; Display Mode stays global.
+24-bit shading can cause issues in some titles. Earlier builds labelled Ember's
 `480` as "480p"; it has always been 480i, and the 480i / 480p rows now say so.
 
 ### Device support
 
 Ember titles are supported on **USB, MX4SIO, iLink, exFAT-ATA, MMCE, SMB, APA/PFS HDD,
-UDPFS and UDPBD**. UDPFS Files merges Ember folders with uppercase POPSTARTER VCD rows.
-UDPBD and UDPFS IMG remain Ember-only. A device with no `EMBER/` library simply contributes no
+UDPFS and UDPBD**. Ordinary device pages merge Ember folders with their POPSTARTER rows.
+UDPFS Files also lists uppercase `POPS/*.VCD`; UDPBD and UDPFS IMG remain Ember-only.
+A device with no `EMBER/` library simply contributes no
 Ember rows, and every ordinary device's POPSTARTER library lists exactly as before.
 
 <a name="file-layout"></a>
@@ -219,64 +221,64 @@ launched; it just won't auto-match art by ID.
 
 ## POPS UDPFS with BDM-UDPFS Assault
 
-[Okeanos's BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases/tag/Alpha)
-adds **read-only UDPFS fallback** to POPSTARTER's USB driver. USB is tried first; when a VCD
-is absent there, the driver requests the same path from the UDPFS server after POPSTARTER's
-IOP reset. This is a POPSTARTER driver, separate from Neutrino's PS2 UDPFS loader.
+RiptOPL uses [Okeanos's UDPFS Assault 1.0.0](https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.0) as its only POPSTARTER UDPFS
+BDMA driver. It serves every `mass:` request from the UDPFS server, including POPS dependencies
+and VMC writes. **USB is not required.** The older Alpha driver, which tried USB first and only
+fetched VCDs from the network, is no longer bundled or selected. The driver starts again after POPSTARTER
+resets the IOP, independently of RiptOPL's own UDPFS connection, and is separate from Neutrino's PS2 UDPFS
+loader.
 
-The included `POPS/` folder supplies these four files:
+**BDMA Mode → UDPFS** uses `POPS/usbd.irx.udpfs` (the unmodified 44,597-byte
+`udp_fs_assault.irx`) and `POPS/usbhdfsd.irx.udpfs` (the 34,508-byte
+`usbd_bd_assault.irx`). They install as `mc?:/POPSTARTER/usbd.irx` and
+`usbhdfsd.irx`. With **VCD BDMA Apply on Launch** enabled, a UDPFS game equips this pair
+automatically; a matching installed pair is not copied again, and an old Alpha pair counts as stale. With
+automatic equip disabled, equip **UDPFS** manually before launching.
 
-| Included file | Installation / purpose |
-| --- | --- |
-| `usbd.irx.udpfs` | Copy to `mc?:/POPSTARTER/usbd.irx`, removing `.udpfs` |
-| `usbhdfsd.irx.udpfs` | Copy to `mc?:/POPSTARTER/usbhdfsd.irx`, removing `.udpfs` |
-| `IPCONFIG.DAT` | USB `mass:/POPS/IPCONFIG.DAT`: PS2 IP, netmask, optional gateway |
-| `UDPFSCONFIG.DAT` | USB `mass:/POPS/UDPFSCONFIG.DAT`: UDPFS server IP; empty file enables discovery |
+Keep all support files in `POPS/` under the server's shared root (`udpfs:/POPS/` while
+RiptOPL is running). Automatic equip reads this folder only and never substitutes another device's pair. Put
+your own `POPSTARTER.ELF`, `POPS_IOX.PAK`, VCDs and other POPS dependencies there at their
+normal paths. Use uppercase `.VCD` and exact path casing on Linux servers. RiptOPL does not migrate
+existing saves.
 
-Keep your own `POPS_IOX.PAK` and other runtime POPS files on USB. The driver pair can be
-sourced from `POPS/` on any supported device, including APA HDD `__common/POPS/`.
-On the server, place the VCD at the matching path relative to the shared root, for example
-`POPS/SLUS_011.56.VCD`; the driver also accepts `POPS0/` through `POPS9/`. Use uppercase
-`.VCD`. Only VCD reads fall back to the network; other files and writes stay on USB.
-The upstream release reports testing with `udpfsd` and `udpfs_server.py`.
+| Optional file in the server's `POPS/` | Memory-card destination | Contents |
+| --- | --- | --- |
+| `IPCONFIG.DAT` | `mc?:/SYS-CONF/IPCONFIG.DAT` | PS2 IP, netmask, optional gateway |
+| `UDPFSCONFIG.DAT` | `mc?:/SYS-CONF/UDPFSCONFIG.DAT` | Server IP; absent or empty selects discovery |
 
-Edit the supplied examples for your LAN before use: `IPCONFIG.DAT` contains
-`192.168.1.10 255.255.255.0 192.168.1.1`, and `UDPFSCONFIG.DAT` contains `192.168.1.11`.
-Without a valid IP config, the driver uses PS2 `192.168.1.10/24`; without a valid same-subnet
-server address it uses broadcast discovery. The server must be on the PS2's subnet: the
-driver does not route through the gateway. These files are read from USB, not from the
-memory card and not from RiptOPL's saved network settings.
+Edit the supplied DAT examples for your LAN. Before each launch, each file is checked on its own: an
+existing copy on either memory card is kept, and a missing one is copied from the server's `POPS/`
+if supplied. This happens even when the drivers are already equipped. New files go to the card that holds
+POPSTARTER, or the first available card. Files over the upstream 120-byte limit are refused rather than
+truncated.
 
-**RiptOPL setup:** open **POPS Network Settings → POPS UDPFS Network Settings** and enter
-your PS2 IP, netmask and server IP. Server `0.0.0.0` selects broadcast discovery. Saving writes
-both files to **every connected USB volume's `POPS/` folder**, with replacement confirmation
-for existing files. This editor is separate from the SMB memory-card configuration.
+The driver reads each file from `mc0:/SYS-CONF/`, then `mc1:/SYS-CONF/`. Without
+configuration it uses PS2 `192.168.1.10/24` and server discovery. The server must be on the PS2's
+subnet: the driver does not route through the gateway. USB `mass:/POPS/` config files from the Alpha
+driver are no longer read.
 
-The **UDPFS Files** PS1/Mixed view now lists uppercase `POPS/*.VCD` alongside Ember titles.
-Launching a VCD there, or from Favorites, checks the USB config pair on every connected USB
-volume and requires matching valid values before proceeding. This explicit check is an interim
-requirement because the Alpha IRX reads runtime configs from USB `mass:/POPS/`; upstream
-itself permits missing files and falls back to defaults. Installing support files on another
-device does not change that runtime USB requirement.
+**RiptOPL setup:** open **POPSTARTER Network Settings** (on **Settings → PS Emulation
+Settings** or **Settings → Network**) and choose **POPS UDPFS Network Settings**. It edits the
+effective memory-card files, shows where they are, and asks before replacing them; server `0.0.0.0`
+selects discovery. A file on MC0 wins over its MC1 counterpart. Saving checks the original and the
+replacement and keeps a backup without relying on memory-card rename; if a restore fails, recover the
+leftover `.bak` files before saving again. The SMB POPSTARTER settings are kept separately.
 
-With **VCD BDMA Apply on Launch** enabled, RiptOPL equips the `.udpfs` pair on the memory
-card and hands POPSTARTER its usual `mass:/POPS/XX.<name>.ELF` selector. With automatic
-equip disabled, select **BDMA Mode → UDPFS** and equip the pair manually. The launch
-checks the installed pair and refuses to tear down RiptOPL if neither
-the recorded pair nor a manually installed matching pair is ready.
-No dummy USB VCD is required: the missing VCD triggers network fallback.
-USB VCDs take precedence over the server when both contain the same path. UDPBD and UDPFS
-IMG remain Ember-only. The new RiptOPL VCD handoff is implemented and host-tested; physical
-console validation is still pending, and POPS UDPFS RetroAchievements integration is unavailable.
-If any connected USB volume contains RiptOPL's USB-only RA `POPS/MODULE_9.IRX`,
-launch is refused. Back up and remove that module before retrying a clean POPS
-UDPFS launch. Unreadable modules also prevent handoff; user-owned modules are
-left untouched. This check does not delete files or add POPS RA support.
+**The server must allow writes** (`udpfsd` without `-ro`, or
+`udpfs_server.py` without `--read-only`), because VMC saves now live on the server. Keep
+backups: upstream documents that a long network interruption while saving can leave an incomplete file.
+
+The UDPFS Files PS1/Mixed view and Favorites share this launch path. If the required driver pair is
+missing or stale, RiptOPL stops before shutting anything down and says so. Ember keeps its own
+`udpfs:` backend; UDPBD and UDPFS IMG are outside this POPSTARTER feature. POPS UDPFS has no
+RetroAchievements support, so RiptOPL offers to delete a RetroAchievements module left in the server's
+`POPS/` by an earlier tracked launch. **NOT TESTED** on a real console: gameplay and
+saves have only passed host checks and target builds.
 
 Credit goes to **Okeanos** for BDM-UDPFS Assault, **israpps** for the original BDM Assault,
-**krHACKen** for POPSTARTER, **rickgaiser** for Neutrino/UDPFS/UDPRDMA, **pcm720** for `udpfsd`,
-and the **PS2SDK contributors**. The upstream release is **Alpha**. Its license and third-party
-notices accompany the drivers in `POPS/UDPFS-NOTICES/`.
+**krHACKen** for POPSTARTER, **ps2max32 / rickgaiser** for UDPFS/UDPRDMA, **pcm720** for
+`udpfsd`, **Gageformer**, and the **PS2SDK contributors**. Unmodified upstream instructions,
+license notices and verified hashes accompany the drivers in `POPS/UDPFS-NOTICES/`.
 
 <a name="bdma"></a>
 
@@ -409,6 +411,15 @@ For the full HDD setup guide, including the APA/exFAT layout and how to enable B
 
 ## Notes \& limitations
 
+**Ember list empty on internal exFAT or another BDM drive?** Older builds let a loose file such as
+`EMBER/games/readme.txt` or `.DS_Store` abort the Ember scan on FAT32 and exFAT.
+Current builds skip loose files (the original's
+[#999](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/999), checked in CI against real FAT32 and
+exFAT images). If you are on an older build, move loose files out of `EMBER/games/`; this does not
+require reformatting the disk or changing the PS2 BDM Prefix.
+
+- Ember does not provide IGR. POPSTARTER supplies its own reset behavior; neither uses
+  [RiptOPL's PS2 IGR hook](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset).
 - The PS1 view reuses the normal device pipeline, so covers, favorites, and the theme all work
   exactly as they do for disc games.
 - POPSTARTER, every loose BDMA pair (including `.ilink`), and the POPS patch file
@@ -451,13 +462,11 @@ re-documented here:
 
 ## PS1 save icons
 
-**Artwork Settings ? 3D Save Icons** also displays PS1 save artwork, using the card's 2D icon. POPSTARTER cards are `SLOT0.VMC`/`SLOT1.VMC` in the VCD's accompanying save folder; Ember cards are `MC1.vmc`/`MC2.vmc` inside the listed game folder. Launch the game and create a save first. These emulator cards are separate from the PS2 `VMC/<name>.bin` assignments.
+**Artwork Settings → 3D Save Icons** also displays PS1 save artwork, using the card's 2D icon. POPSTARTER cards are `SLOT0.VMC`/`SLOT1.VMC` in the VCD's accompanying save folder; Ember cards are `MC1.vmc`/`MC2.vmc` inside the listed game folder. Launch the game and create a save first. These emulator cards are separate from the PS2 `VMC/<name>.bin` assignments.
 
 **Detailed reference:** [PS1/VCD reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference).
 
 ---
 
-Source: [ps1-vcd.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/ps1-vcd.html).
+Source: [ps1-vcd.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/ps1-vcd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).
-
-POPS UDPFS section update: [C++ source @ 4157d5a23eb5](https://github.com/NathanNeurotic/RiptOPL/blob/4157d5a23eb51d377635188b811b74883e927e41/docs/VCD.md) and [Pages @ fdda817f7cd4](https://github.com/NathanNeurotic/RiptOPL/tree/fdda817f7cd4f98864d8ee5138bdf1e20827a1f1). Other content retains its imported source reference above.

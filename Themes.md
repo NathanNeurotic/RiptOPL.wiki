@@ -3,7 +3,7 @@
 A RiptOPL/OPL theme is a folder of images, fonts and one text file — `conf_theme.cfg` —
 that lays out the whole UI on a virtual **640×480** canvas. This page is the complete authoring
 reference: every block family, every element type, every property and value token the parser in
-`src/themes.c` actually understands, including this fork's **Coverflow** carousel and the
+`src/gfx/themes.cpp` actually understands, including this fork's **Coverflow** carousel, **PSBBN Flow** fan and the
 **two-layer overlay** system. Nothing here is invented — if a key isn't listed, the engine ignores it.
 
 **i Mental model**
@@ -31,10 +31,14 @@ THM/
     myfont.ttf
 ```
 
-RiptOPL also ships two **built-in** themes you can study as references without copying any files:
-the classic `<OPL>` theme and this fork's default `<Coverflow>` theme.
-Their sources are `misc/conf_theme_OPL.cfg` and `misc/theme_coverflow.cfg` in the
-repository — both are reproduced and annotated lower down.
+RiptOPL provides three **built-in** themes you can study as references without copying any files:
+the default `<OPL>` theme, optional `<Coverflow>` carousel and optional `<PSBBN Flow>` fan. See [PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow).
+Their sources are `misc/conf_theme_OPL.cfg`, `misc/theme_coverflow.cfg` and
+`misc/theme_psbbn_flow.cfg` in the repository — the traditional layouts and PSBBN Flow authoring example are documented below.
+
+Fresh configurations use a 4:3 menu and Auto video mode. Select `<Coverflow>` or `<PSBBN Flow>`
+and, if wanted, Widescreen under **Settings → Interface**, then apply and save.
+An ELF update retains saved theme and display choices. See [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation#opinionated-defaults).
 
 `conf_theme.cfg` is a plain key/value file with exactly two kinds of line:
 
@@ -104,7 +108,7 @@ device page under **PS2/PS1 Game Display \= Mixed**. The page as a whole still r
 
 The **cover** does not. A PS2 case is portrait, a PS1 case and an app box are square, and forcing one shape
 on all three stretches whichever kinds are not the page's own. So the cover element — the `ItemCover`
-panel, the `Coverflow` carousel — is resolved **per row, by media kind**:
+panel, the `Coverflow` carousel or `PSBBNFlow` fan — is resolved **per row, by media kind**:
 
 | Row | Cover drawn from |
 | --- | --- |
@@ -246,6 +250,7 @@ Set with `type=`. Elements marked **(item)** redraw whenever you move the select
 | `LoadingIcon` | The animated loading spinner (only one per theme). |
 | `BdmIndex` | The block-device (BDM) mode indicator — shows which mass device slot is active. |
 | `Coverflow` **(item)** | **This fork:** a centred cover-art carousel (see §9). |
+| `PSBBNFlow` **(item)** | **This fork:** Collection perspective fan with native menus and COV art. See [PSBBNFlow properties](#psbbn-flow). |
 | `SaveIcon` **(item)** | **This fork:** the selected PS2 game's own 3D save icon, spinning (see §10). Draws nothing unless the user turns on **3D Save Icons**. |
 
 Elements are drawn in the order the theme declares them, with one exception: every `ItemText`
@@ -258,6 +263,8 @@ The user can hide them with **Disc Artwork** (*Settings → Interface → Artwor
 default), and that removes the element's `default=` image as well, so plan a layout that still
 reads without them. Art keyed on any other suffix, such as `COV` covers and `BG`
 backgrounds, is unaffected; a `Background` with `pattern=ICO` is hidden too.
+
+**Logo Artwork** independently gates `LGO` images, theme placeholders and LGO decorators, including custom Coverflow patterns. It is On by default and does not control the game-launch PS2 Logo. See [Artwork Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#artwork-settings).
 
 ### Text-element extras
 
@@ -367,13 +374,13 @@ serve both. Regular OPL's parser never aborts on fork content: keys it doesn't k
 (`devices=`, `reflection_offset`, `overlay2`,
 `plasma_blend_color`, the entire `favsMain*`, `vcdMain*`, `favsVcdMain*`
 and `favsAppsMain*` families…) are
-simply never read, and unknown element types (`Coverflow`) are skipped without stopping the
+simply never read, and unknown element types (`Coverflow`, `PSBBNFlow`) are skipped without stopping the
 parse. What to expect there:
 
 - **Invisible:** all pure-key extras above — regular OPL renders the theme as if they weren't
   written.
 - **Cosmetic:** `aligned=2` renders centered; `#Size`/`#DiscType`/`#System`
-  attributes and the Coverflow carousel are silently absent.
+  attributes, the Coverflow carousel and the PSBBN Flow fan are silently absent.
 - **Ugly but harmless:** `devices=` layouts — regular OPL draws *every*
   `MenuIcon`/`HintText` block on *every* page (overlapping), and treats a
   second `ItemsList` as the apps list while still drawing it on the games screen. Per-device
@@ -388,7 +395,7 @@ parse. What to expect there:
 ## 6 · Image \& overlay properties (incl. the two-layer system)
 
 Image-type elements (`StaticImage`, `GameImage`, `Background`,
-`AttributeImage`, `ItemCover`, `Coverflow`) add these:
+`AttributeImage`, `ItemCover`, `Coverflow`, `PSBBNFlow`) add these:
 
 | Property | Type | Notes |
 | --- | --- | --- |
@@ -508,8 +515,8 @@ were removed in this fork — use the device icons and `Index_*` above.
 `type=Coverflow` (this fork) renders the game/app list as a centred cover carousel with a
 reflection and slide animation. It behaves like a `GameImage` — it uses the same `COV`
 cover cache and `overlay`/corner system — but draws 3 or 5 covers fanned out around the selection.
-The *first* `Coverflow` element the parser sees flags the theme as "Coverflow active", which
-unlocks the live **Coverflow Settings** menu.
+Either a `Coverflow` or `PSBBNFlow` element enables flow navigation on the main
+browse pages. **Coverflow Settings** tunes only the `Coverflow` renderer.
 
 ### Per-theme properties (in `conf_theme.cfg`)
 
@@ -577,8 +584,7 @@ vcdMain2:
 
 ### Global Coverflow tuning (NOT in the theme)
 
-These live in `settings_riptopl.cfg` and are exposed in the **Coverflow Settings** menu (shown
-while a Coverflow theme is active). They apply to *any* Coverflow theme and are clamped on load:
+These live in `settings_riptopl.cfg` and are exposed in **Settings → Interface → Coverflow Settings**. They can be edited before selecting a theme and affect `Coverflow` elements. PSBBN Flow uses its fixed layout and animation. They apply to *any* Coverflow theme and are clamped on load:
 
 | Config key | Values | Effect |
 | --- | --- | --- |
@@ -590,6 +596,58 @@ while a Coverflow theme is active). They apply to *any* Coverflow theme and are 
 The per-theme horizontal nudge `coverflow_cover_offset` is the one Coverflow knob that *does*
 live in the theme (a global key — see §3). For the in-menu walkthrough of these settings, see
 [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow).
+
+<a name="psbbn-flow"></a>
+
+## The PSBBNFlow element
+
+Use `type=PSBBNFlow` for the perspective fan. Keep a native `ItemsList` in the same
+family for the title row and navigation. Device, app, PS1 and Favorites families inherit
+and override slots using the usual contiguous-numbering rules. Adding either flow type
+rotates Left/Right and Up/Down on every main browse page in that theme, including pages
+with a plain list; info and settings controls keep their normal layout.
+
+| Property | PSBBNFlow behavior |
+| --- | --- |
+| `x` | Right edge of the focal square slot; default is screen width minus 37\. Negative values anchor to the right edge. |
+| `y` | Top of the focal slot; default 75\. Negative values anchor relative to the bottom edge. |
+| `width` | Focal slot size, capped to the renderer's viewport-dependent limit. Defaults to that limit. The renderer preserves portrait/square cover proportions inside the slot. |
+| `pattern`, `default`, `count` | Native artwork suffix (default `COV`), missing-art asset and cache capacity. `count` controls cache slots, not the visible tail length. |
+| `overlay`, `overlay2`, overlay corners | Native frame layers, scaled with each cover. Author corners against the element's `width` / `height`. |
+| `font` | Font for the selected-row/total counter. |
+
+The fan draws up to six neighboring covers and an outgoing foreground cover. Its blue wash,
+frame/footer, cubic 25-frame animation and distance shading belong to this renderer.
+`coverflow_count`, `coverflow_scale`, `coverflow_anim`, `coverflow_dim` and
+`coverflow_cover_offset` affect `Coverflow` only. `PSBBNFlow` fixes centered alignment and
+aspect correction, supplies no mirrored reflection, and uses `width` for the square slot;
+generic `height`, `aligned`, `scaled`, `color` and `reflection` do not change those choices.
+
+A minimal custom theme, with normal app and PS1 fallbacks:
+
+```
+main0:
+    type=Background
+    pattern=BG
+main1:
+    type=PSBBNFlow
+    default=cover
+appsMain1:
+    type=PSBBNFlow
+    default=coverapp
+vcdMain1:
+    type=PSBBNFlow
+    default=cover
+main2:
+    type=ItemsList
+    x=54
+    y=-77
+    width=450
+    height=24
+```
+
+The built-in configuration adds device text, hints, a loading icon and an info-page layout.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="saveicon"></a>
 
@@ -621,8 +679,9 @@ main19:
 	height=52
 ```
 
-Both built-in themes place one: `<OPL>` above the cover and `<Coverflow>` under the
-centre cover, and both between the two screenshots of the info page.
+The `<OPL>` and `<Coverflow>` built-ins place one: `<OPL>` above the cover and `<Coverflow>` under the
+centre cover, and both between the two screenshots of the info page. The built-in `<PSBBN Flow>`
+layout does not place a SaveIcon; custom PSBBN Flow themes can add one.
 
 For a PS1 row, the same element draws the card's 2D icon rather than a PS2 3D model. It reads POPSTARTER's `SLOT0.VMC`/`SLOT1.VMC` in the VCD save folder or Ember's `MC1.vmc`/`MC2.vmc` in the game folder. No icon is expected before a save exists. See [PS1 save icons](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#save-icons).
 
@@ -922,7 +981,7 @@ info15:
 
 ## See also
 
-- [Coverflow The default theme \& its live settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow)
+- [Coverflow \& PSBBN Flow Choose a cover-art theme and learn its controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow)
 
 
 
@@ -952,5 +1011,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/themes.html).
+Source: [themes.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

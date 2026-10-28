@@ -1,0 +1,62 @@
+# RiptOPL documentation
+
+Start with [installation and first boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation)
+and [your first game](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started).
+The [website](https://nathanneurotic.github.io/RiptOPL/) provides searchable task guides.
+Use the references below for implementation details, exact limits and contributor workflows.
+
+## Installation and troubleshooting
+
+| Task | Reference |
+| --- | --- |
+| Choose an edition, configuration or package | [Release reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference) · [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations) |
+| Test a PR artifact or collect freeze diagnostics | [Test builds](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds) |
+| Understand defaults and saved settings | [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) |
+| Diagnose setup or a failed launch | [Setup questions](https://github.com/NathanNeurotic/RiptOPL/wiki/Setup-Questions) · [Troubleshooting](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting) |
+| Separate package, core, transport and launch-stage failures | [Launch diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics) |
+| Recover a failed VMC creation | [VMC creation and recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/VMC-Recovery) · [Automatic VMC](https://github.com/NathanNeurotic/RiptOPL/wiki/Automatic-VMC) |
+| Diagnose an APA disk without formatting it | [APA safety](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety) · [Recovery tool](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Recovery-Tool) |
+
+## Sources and game cores
+
+| Topic | Reference |
+| --- | --- |
+| Game image formats | [ISO, ZSO, CHD, CSO and server decoding](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Formats-Reference) · [Compressed images](https://github.com/NathanNeurotic/RiptOPL/wiki/Compressed-Images) |
+| USB, MX4SIO and iLink | [Device setup](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) · [MX4SIO launch notes](https://github.com/NathanNeurotic/RiptOPL/wiki/MX4SIO-Reference) |
+| MMCE | [MMCE setup](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE) |
+| Internal HDD | [APA/exFAT guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) · [exFAT and APA-Jail](https://github.com/NathanNeurotic/RiptOPL/wiki/EXFAT-Reference) |
+| SMB / UDPFS / UDPBD | [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB) · [Network boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) |
+| HTTP | [HTTP profile and limits](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Reference) · [Host conformance tools](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Conformance) |
+| Neutrino | [Installation, core selection, arguments, cheats and VMC](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference) |
+| PS1 | [POPSTARTER and Ember](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference), including POPS UDPFS and device/core restrictions |
+| RetroAchievements | [RA setup and runtime limits](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements-Reference); requires its separate kit |
+| Experimental hardware | [PC CARD CF](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CARD-CF-Reference) · [PSX DESR DVR](https://github.com/NathanNeurotic/RiptOPL/wiki/DESR-DVR-Reference) |
+
+## Settings and customization
+
+- [Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference), [in-game reset](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference), [GSM video](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM-Reference) and [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU-Reference).
+- [Interface, folders and audio](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors), [theme authoring](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference), [languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Language-Maintenance), [Unicode game titles](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Titles-Reference) and [CFG titles](https://github.com/NathanNeurotic/RiptOPL/wiki/CFG-Titles).
+- [Favorites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage), [per-game parental locks](https://github.com/NathanNeurotic/RiptOPL/wiki/Parental-Lock) and [autolaunch/global settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Autolaunch).
+- [SIO2MAN compatibility](https://github.com/NathanNeurotic/RiptOPL/wiki/SIO2MAN-Compatibility) for contributors investigating VMC/pad hooks.
+- [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PS2SDK-NOTES.md): the ps2sdk defects behind every IOP module RiptOPL builds or patches, with patches for ps2sdk.
+
+## Migration and history
+
+[ps2build migration](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/PS2BUILD-MIGRATION.md), the [C++ conversion plan](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/CPP-CONVERSION-PLAN.md) and the
+[parity ledger](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/UPSTREAM-PARITY-2026-10-12.md) record how RiptOPL tracks Open-PS2-Loader.
+[Fork-gap status: 2026-10-28](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/FORK-GAP-STATUS-2026-10-28.md) is the current summary: parity with the
+legacy edition, fixes landed in both, the RIPPS2 audit and port plan, and the open hardware checks.
+[Learning across PS2 loader projects](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Collaboration) says what evidence a candidate from
+another fork needs before it is ported, and [Maintaining documentation](https://github.com/NathanNeurotic/RiptOPL/wiki/Maintaining-Docs) says
+where each page of the website, wiki and these references is edited and how the wiki is rebuilt.
+
+Integration plans, dated audits and community-report handoffs are engineering history. Their old
+DONE/pending states, branches and package names describe that baseline; they are not current
+installation instructions. Historical records: [gap ledger](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/DOCUMENTATION-GAPS.md),
+[community reports](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/COMMUNITY_REPORTS_HANDOFF_2026-10-02.md), [contributor roadmap](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/TECH_CONTRIBUTOR_ROADMAP_2026-10-03.md),
+[Ember plan](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/EMBER-INTEGRATION-PLAN.md), [HTTP plan](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/HTTP-INTEGRATION-PLAN.md),
+[RA plan](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/RETROACHIEVEMENTS-INTEGRATION-PLAN.md), [VMC audit](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/VMC-AUDIT-2026-10-08.md) and [legacy changelog](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/OLD_DETAILED_CHANGELOG).
+
+---
+
+Source: [docs/README.md @ 53ac593cf131](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/README.md).

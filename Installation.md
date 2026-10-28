@@ -1,9 +1,3 @@
-<a name="sdk-migration-status"></a>
-
-**ps2build C\+\+ migration**
-
-This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
-
 # Install \& First Boot
 
 The RiptOPL menu and OPL core are in `RIPTOPL.ELF`. Neutrino and PS1 launching also need their companion folders. Extract the installable package, choose a loader, and copy the files needed by your source/core.
@@ -12,7 +6,15 @@ The RiptOPL menu and OPL core are in `RIPTOPL.ELF`. Neutrino and PS1 launching a
 
 ## What is RIPTOPL.ELF?
 
-RiptOPL is a downstream fork of [Open PS2 Loader](https://github.com/ps2homebrew/Open-PS2-Loader) compiled to a single PS2 ELF binary. The standard build includes GSM video-mode handling (including the hardware-confirmed forced-progressive 1080p mode), DS3/DS4 pad emulation (PADEMU), Virtual Memory Cards (VMC), PS2RD cheats, and parental controls in one file. There are no per-feature variant builds to choose between for those; the one ELF does it all. Some build flags are left off by default. **In-game screenshots (IGS) and right-to-left (RTL) language support are not compiled into the standard loader folders in the unified package** — the Makefile ships `EXTRA_FEATURES ?= 0` and both flags follow it. To get IGS or RTL, use a ready-made `-extra1` loader from `RIPTOPL-VARIANTS-*.zip` or build with `make EXTRA_FEATURES=1`. DualSense / DualShock 5 (USB) support ships as a ready-made `RIPTOPL-<version>-<SDK>-ds5.ELF` for each available SDK flavour inside `RIPTOPL-VARIANTS-*.zip`. The standard loaders already include 1080p; its picker is gated behind a triple confirmation, and holding **Triangle \+ Cross** during console boot forces 480p for the menu only, on displays/connections that accept it. You only need `make DUALSENSE=1` if you build your own DualSense loader — check the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page for current assets.
+RiptOPL is the C\+\+ rewrite of [Open PS2 Loader](https://github.com/ps2homebrew/Open-PS2-Loader),
+built with one SDK, ps2build, into a single PS2 ELF. It is the main line of this project; the C codebase lives on as the
+[legacy Open-PS2-Loader edition](https://github.com/NathanNeurotic/Open-PS2-Loader). The standard loader includes
+GSM video-mode handling (including the forced-progressive 1080p mode), DS3/DS4 pad emulation (PADEMU), Virtual Memory Cards,
+PS2RD cheats and parental controls in one file. **In-game screenshots (IGS) and right-to-left (RTL) language support are not in
+the standard loader**; they belong to the `extras` configuration. USB DualSense support is the `ds5`
+configuration. Ready-made loaders for both are in the Korium release's `RIPTOPL-VARIANTS.zip` (see
+[Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases)). The 1080p picker is gated behind a triple confirmation, and holding **Triangle \+ Cross**
+during console boot forces 480p for the menu only, on displays and connections that accept it.
 
 **Private config, shared data**
 
@@ -26,43 +28,64 @@ do not assume it is always `mc0:/OPL/`.
 
 <a name="release-channels"></a>
 
-## Release channels
+## Editions
 
-Choose current development or a preserved development snapshot. Neither is a universal compatibility guarantee; check the release notes for the exact build and available files.
+RiptOPL publishes three editions, each with its own release channel. They are development builds from
+`rebuild/main`: every build is verified before publication, but none is a compatibility guarantee, so check the
+release notes for the exact build.
 
-| Channel | Tag | When to use |
+| Edition | Tag | What it is |
 | --- | --- | --- |
-| **Rolling (Latest)** | `rolling` | Latest code from the publishing branch (`rebuild/main`), rebuilt on every push and published as GitHub's full, non-pre-release Latest release. Best for eager testers; it may be unstable. |
-| Current Fan Favorite Build | `current-fan-favorite` | Preserved development snapshot selected after positive feedback; compatibility is setup-dependent. |
+| **Korium** | [`rolling-korium`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | The standard loader with the Korium Komblete theme. Also carries `RIPTOPL-VARIANTS.zip` and `RIPTOPL-DEBUG.zip`. |
+| **IncebtIon** | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | The standard loader with the IncebtIon theme. GitHub marks it as Latest. |
+| **RetroAchievements** | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium with the RetroAchievements runtime, plus the same kit built with the IncebtIon theme. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). |
 
-See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for the full asset listing and pull instructions. The short version: download the `RIPTOPL-<version>.zip` installable package, unzip it, and either install its ready app (`APPS/APP_RIPTOPL/`, or `APP_RIPTOPL.psu` on a memory card) or start with the pinned `APPS/APP_RIPTOPL-PS2DEVPINNED/RIPTOPL.ELF` when that best-effort flavour is present.
+Download your edition's install kit (`RIPTOPL-Korium.zip`, `RIPTOPL-IncebtIon.zip` or
+`RIPTOPL-RetroAchievements.zip`), unzip it, and either copy its ready app folder
+(`APPS/APP_RIPTOPL/`) to a device or import `APP_RIPTOPL.psu` onto a memory card. See
+[Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for the full asset list.
 
 **Already have RiptOPL installed?**
 
-This page is for a **first** install. To update one you already have, skip the package: the
-release carries a loose [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling/RIPTOPL.ELF)
-(the `-OFFICIALROLLING` flavour) whose filename and link never change. Download it and
-overwrite the `RIPTOPL.ELF` you already have — `POPS/`, `EMBER/`,
-`neutrino/` and your settings stay where they are. Use the full package instead if you
-want a pinned flavour, if companion folders are missing, or if the release notes announce updated companion cores or modules. Replacing only the loader does not update an existing Neutrino or Ember installation. Back up your configuration and save cards before updating; do not overwrite them with unrelated package defaults.
+This page is for a **first** install. To update, each channel carries a loose loader whose name and link never change:
+[`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/RIPTOPL.ELF) for Korium,
+[`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-incebtion/RIPTOPL.ELF) for IncebtIon and
+[`RIPTOPL-RA.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF) for RetroAchievements. It is the exact
+loader inside that kit. Overwrite the ELF you already have; `POPS/`, `EMBER/`, `neutrino/` and
+your settings stay where they are. Use the full kit instead if companion folders are missing or the release notes announce updated
+companion cores or modules: replacing only the loader does not update Neutrino or Ember. Back up your configuration and save cards
+before updating.
 
-**What is inside the installable zip?**
+**What is inside the install kit?**
 
-The `RIPTOPL-<version>.zip` package contains:
+Each `RIPTOPL-<edition>.zip` contains:
 
-- `APPS/APP_RIPTOPL/` — the ready-to-install app: `RIPTOPL.ELF` with its icons, `title.cfg` and music. It is the `-OFFICIALROLLING` build when that flavour built; otherwise the first available of `-PS2DEVPINNED`, `-OFFICIALPINNED` and `-PS2DEVROLLING`, and the app's metadata records which. Copy the folder into a device's `APPS/`.
-- `APP_RIPTOPL.psu` — the same app as one memory-card save, for a PS2 save manager to import. It holds only the app folder's own files.
-- `ART/` — the app's matching artwork (`RIPTOPL.ELF_*.png`) for the device's `ART/` folder.
-- `APPS/APP_RIPTOPL-PS2DEVPINNED/RIPTOPL.ELF` — #1 recommended primary, built with a digest-pinned ps2dev SDK.
-- `APPS/APP_RIPTOPL-OFFICIALPINNED/RIPTOPL.ELF` — #2 recommended official pinned control.
-- `APPS/APP_RIPTOPL-PS2DEVROLLING/RIPTOPL.ELF` — #3 moving `ps2dev:latest` canary and the required-to-compile flavour.
-- `APPS/APP_RIPTOPL-OFFICIALROLLING/RIPTOPL.ELF` — #4 moving official `ps2homebrew:main` canary. Each of these four labelled folders is a complete alternate app folder, with the same set of icon and metadata files as the ready app.
-- `POPS/` — the single canonical release folder for POPSTARTER support. It contains `POPSTARTER.ELF`, the SMB externals, `PATCH_5.BIN`, and every loose BDMA `usbd.irx.*` / `usbhdfsd.irx.*` pair, including `.ilink` and Okeanos’s `.udpfs` pair, plus optional `IPCONFIG.DAT` / `UDPFSCONFIG.DAT` examples and upstream notices. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). No BDMA pair is embedded in `RIPTOPL.ELF`, and there is no duplicate release-root `POPSTARTER/` folder. Only `POPS.ELF` — Sony's PS1 emulator — is not distributed here.
-- `EMBER/` — the bundled external Ember PS1 core, unmodified and ready for the user-supplied BIOS and games.
-- `neutrino/` — the bundled Neutrino external core, shipped extracted as a drag-and-drop folder (`neutrino.elf` \+ `config/` \+ `modules/`) used by per-game Neutrino launching and **network boot (UDPBD/UDPFS)** (pre-populated with the UDPFS config). Copy the **whole folder** to a resolver location. Ordinary non-MMCE setups may use `mc0:/neutrino/` or `mc1:/neutrino/`; for MMCE games using GameID card switching, use the MMCE game device instead (`mmceN:/neutrino/`, or under its Prefix Path). No separate download is needed.
-- Five `.url` shortcuts — [PS2-Servers](https://github.com/NathanNeurotic/PS2-Servers), [udpfs-server](https://github.com/YouKnow-sys/udpfs-server), [OrbitPS2 Manager](https://github.com/Luden02/OrbitPS2-Manager), [OPL PS1 AIO Converter GUI](https://github.com/shaanhomebrew-cloud/OPL-PS1-AIO-Converter-GUI), and [PS2RD CHT Manager](https://github.com/TheRealNextria/PS2RD-CHT-Manager). These are links to the maintained external tools; the tools themselves are not embedded in the RiptOPL package.
+- `APPS/APP_RIPTOPL/` (`APP_RIPTOPL-RA/` in the RetroAchievements kit): the ready-to-install app,
+  `RIPTOPL.ELF` with its icons, `title.cfg` and music. Copy the folder into a device's `APPS/`.
+- `APP_RIPTOPL.psu`: the same app as one memory-card save for a PS2 save manager. It holds only the app folder's own files.
+- `ART/`: the app's matching artwork for the device's `ART/` folder.
+- `POPS/`: the single folder for POPSTARTER support. It contains `POPSTARTER.ELF`, the SMB modules,
+  `PATCH_5.BIN` and every loose BDMA `usbd.irx.*` / `usbhdfsd.irx.*` pair, including
+  `.ilink` and Okeanos's `.udpfs` pair, plus optional `IPCONFIG.DAT` / `UDPFSCONFIG.DAT`
+  examples and upstream notices. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). No BDMA pair is embedded in
+  `RIPTOPL.ELF`. Only `POPS.ELF`, Sony's PS1 emulator, is not distributed here.
+- `EMBER/`: the bundled Ember PS1 core, unmodified and ready for your own BIOS and games.
+- `neutrino/`: the official Neutrino release, extracted as a drag-and-drop folder (`neutrino.elf` \+
+  `config/` \+ `modules/`) with RiptOPL's UDPFS config added and its i.LINK pair replaced by RiptOPL's
+  builds (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The RetroAchievements kit carries ORBIT's RA build of Neutrino
+  instead (see [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)); an ELF-only update does not install it. It is used by per-game Neutrino launching and
+  **network boot (UDPBD/UDPFS)**. Copy the **whole folder**; see step 3 below.
+- `BUILD-MANIFEST.json`, `LICENSE`, `CREDITS` and `README.md`.
+- Five `.url` shortcuts: [PS2-Servers](https://github.com/NathanNeurotic/PS2-Servers),
+  [udpfs-server](https://github.com/YouKnow-sys/udpfs-server),
+  [OrbitPS2 Manager](https://github.com/Luden02/OrbitPS2-Manager),
+  [OPL PS1 AIO Converter GUI](https://github.com/shaanhomebrew-cloud/OPL-PS1-AIO-Converter-GUI) and
+  [PS2RD CHT Manager](https://github.com/TheRealNextria/PS2RD-CHT-Manager). The tools themselves are not embedded.
+  The RetroAchievements kit adds a shortcut to the xeRAbora client.
 
-The final GitHub asset set contains archives by purpose (including the separate experimental RA package): the unified package, exact source snapshot, variants, and the language/debug packs when those optional jobs produce them. Besides the archives, the release publishes up to two stable-name update loaders, `RIPTOPL.ELF` and `RIPTOPL-RA.ELF`, each only when its `-OFFICIALROLLING` build succeeded, and the ready apps as standalone saves: `APP_RIPTOPL.psu`, plus `APP_RIPTOPL-RA.psu` whenever the RA package is published. Other bare loader ELFs and build/checksum manifests are not separate public assets; the labelled standard loaders are inside the unified package, and DualSense loaders are inside `RIPTOPL-VARIANTS-*.zip`.
+Translations are a separate asset, `RIPTOPL-LANGS.zip` (see [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages)). Every channel
+also publishes the loose loader, the app `.psu`, `RIPTOPL-src.zip` (the exact built commit),
+`BUILD-MANIFEST.json` and `SHA256SUMS.txt`.
 
 
 
@@ -74,11 +97,11 @@ RiptOPL requires a way to boot unsigned ELFs on the PS2. The two most common are
 
 ### 1\. Download the package
 
-Go to the [Releases page](https://github.com/NathanNeurotic/RiptOPL/releases) and grab the `rolling` development build or preserved `current-fan-favorite` snapshot. Download the unified `RIPTOPL-<version>.zip` installable package (the archive without `LANGS`, `VARIANTS`, `DEBUG`, `RetroAchievements`, or `src` in its name) and unzip it locally.
+Go to the [Releases page](https://github.com/NathanNeurotic/RiptOPL/releases), pick an [edition](#release-channels), and download its install kit: `RIPTOPL-Korium.zip`, `RIPTOPL-IncebtIon.zip` or `RIPTOPL-RetroAchievements.zip`. Unzip it locally.
 
 ### 2\. Copy RIPTOPL.ELF to your boot location
 
-Use the ELF from `APPS/APP_RIPTOPL-PS2DEVPINNED/RIPTOPL.ELF` inside the zip when present; otherwise use the next available labelled flavour in the documented order. If you would rather install the ready app, copy the whole `APPS/APP_RIPTOPL/` folder into a device's `APPS/` (or import `APP_RIPTOPL.psu` onto a memory card) and point your launcher at the `RIPTOPL.ELF` inside it; that app is the `-OFFICIALROLLING` build when available. Where the ELF goes depends on your boot method:
+The loader is `APPS/APP_RIPTOPL/RIPTOPL.ELF` inside the kit. The simplest install is to copy the whole `APPS/APP_RIPTOPL/` folder into a device's `APPS/` (or import `APP_RIPTOPL.psu` onto a memory card) and point your launcher at the `RIPTOPL.ELF` inside it. Where the ELF goes depends on your boot method:
 
 - **FMCB** — copy `RIPTOPL.ELF` to a folder on a device that your launcher can access, such as a USB drive or memory card, then add a FMCB menu entry pointing to it. A common convention is `mass:/APPS/RIPTOPL/RIPTOPL.ELF` or `mc0:/RIPTOPL/RIPTOPL.ELF`.
 - **FHDB** — copy into an HDD partition the same way FHDB expects its launch targets.
@@ -88,7 +111,7 @@ The ELF filename itself does not matter to RiptOPL, only to your launcher's menu
 
 ### 3\. (Optional) Place the Neutrino folder
 
-Copy the bundled `neutrino/` folder (drag-and-drop: `neutrino.elf` \+ `config/` \+ `modules/`, pre-populated with the UDPFS config) to a location RiptOPL can keep available through the launch handoff. For ordinary non-MMCE setups, `mc0:/neutrino/` or `mc1:/neutrino/` is supported. **For MMCE games with GameID card switching, put the folder on the MMCE game device**: `mmce0:/neutrino/` / `mmce1:/neutrino/`, or under your configured MMCE Prefix Path. The automatic lookup probes the active game's prefix and device root before the memory cards. If Neutrino resolves from `mcN:` on the MMCE slot, RiptOPL deliberately skips that slot's GameID switch so the loader is not displaced, which means the per-game card switch is not applied for that launch. To use a copy anywhere else, set **Settings → Game Launching → Neutrino Defaults → Neutrino Path** to its full path. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
+Copy the bundled `neutrino/` folder (drag-and-drop: `neutrino.elf` \+ `config/` \+ `modules/`, with RiptOPL's UDPFS config added) to a location RiptOPL can keep available through the launch handoff. For ordinary non-MMCE setups, `mc0:/neutrino/` or `mc1:/neutrino/` is supported. **For MMCE games with GameID card switching, put the folder on the MMCE game device**: `mmce0:/neutrino/` / `mmce1:/neutrino/`, or under your configured MMCE Prefix Path. The automatic lookup probes the active game's prefix and device root before the memory cards. If Neutrino resolves from `mcN:` on the MMCE slot, RiptOPL deliberately skips that slot's GameID switch so the loader is not displaced, which means the per-game card switch is not applied for that launch. To use a copy anywhere else, set **Settings → Game Launching → Neutrino Defaults → Neutrino Path** to its full path. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 
 ### 4\. Prepare your storage device
 
@@ -116,7 +139,7 @@ When you enable a device mode in OPL settings and exit back to the game list, OP
 
 ## Optional: Unicode/Japanese game titles
 
-For Japanese UTF-8 game titles with English menus, a compatible RiptOPL build can load `font_CJK.ttf` from the same directory as `settings_riptopl.cfg`. Restart to enable. The font is user-supplied; read [the installation guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles) for naming, builds and memory limits.
+For Japanese UTF-8 game titles with English menus, RiptOPL can load `font_CJK.ttf` from the same directory as `settings_riptopl.cfg`. Restart to enable. The font is user-supplied; read [the installation guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles) for naming, builds and memory limits.
 
 <a name="first-boot"></a>
 
@@ -124,7 +147,7 @@ For Japanese UTF-8 game titles with English menus, a compatible RiptOPL build ca
 
 ### Launch RIPTOPL.ELF
 
-Boot through FMCB, FHDB, or your chosen launcher. On a fresh install you land on the **start menu** — no game-list tabs exist yet, because every device ships off. Enable a device and its tab appears, rendered by the Coverflow theme (RiptOPL's built-in cover-art carousel) once you have games in the right folders.
+Boot through FMCB, FHDB, or your chosen launcher. On a fresh install you land on the **start menu** — no game-list tabs exist yet, because every device ships off. Enable a device and its tab appears, drawn by the built-in `<OPL>` theme until you pick another (such as [Coverflow or PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow)), once you have games in the right folders.
 
 ### Enable your device
 
@@ -136,31 +159,32 @@ Go to **Settings → Save Changes** (or the equivalent save action in the settin
 
 ### Launch a game
 
-Back on the main list, your games appear under the device tabs. Highlight a title and press **Cross** (or **Circle** for Japanese-layout controllers — the confirm button follows standard OPL behavior and is configurable). The game boots via OPL's built-in core by default. To use Neutrino instead, open **Game Settings → Loader Core → Neutrino** for that title. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings).
+Back on the main list, your games appear under the device tabs. Highlight a title and press the confirm button: **Cross**, or **Circle** on Japanese consoles. It is configurable, so follow the on-screen hints. The game boots via OPL's built-in core by default. To use Neutrino instead, open **Game Settings → Loader Core → Neutrino** for that title. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings).
 
 <a name="opinionated-defaults"></a>
 
 ## Fresh-start defaults
 
-See [the verified defaults guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide) for this C\+\+ branch. Existing saved settings override these initial values.
-
-Unlike upstream OPL — which ships with most features off and expects you to enable them — RiptOPL boots with a set of opinionated defaults that are on from the very first launch, before you have saved any settings. You can change any of them under **Settings** at any time.
+These are the values RiptOPL uses when no saved settings are found; they match the original Open-PS2-Loader's fresh
+defaults. Existing saved settings override them, and updating the ELF does not reset them. See
+[Defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide) for the full list and how to get the widescreen carousel look.
 
 | Setting | Default | Where to change |
 | --- | --- | --- |
-| Widescreen (16:9) | ON | Interface |
-| Cover Art | ON | Interface → Artwork Settings |
-| Notifications (popups) | ON | Interface |
-| PS2 Logo | ON | Game Launching |
-| Sound effects (SFX) | ON (volume 90\) | Audio Settings |
-| Boot sound | ON (volume 90\) | Audio Settings |
-| BGM (background music) | ON (volume 90\) | Audio Settings |
-| USB, iLink, MX4SIO, Internal HDD (exFAT) | OFF | Game Sources |
+| Menu aspect ratio | 4:3 (Widescreen off) | Interface |
+| Theme | \<OPL\> (built-in); \<Coverflow\> and \<PSBBN Flow\> are optional built-ins | Interface |
+| Cover Art | On | Interface → Artwork Settings |
+| Per-game background art | Off in Korium and RetroAchievements; On in IncebtIon | Interface → Artwork Settings |
+| Notifications (popups) | On | Interface |
+| PS2 Logo | On | Game Launching |
+| Sound effects, boot sound, background music | Off (stored volume 90\) | Audio Settings |
+| Controller Vibration in Menus | Off | Controller Settings |
+| Confirm button | Cross; Circle on Japanese consoles | Controller Settings |
+| USB, iLink, MX4SIO, Internal HDD (exFAT) | Off | Game Sources |
 | Every start mode (HDD, MMCE, BDM devices, network, Apps, Favorites) | Off | Game Sources |
-| Video mode | Auto (0) | Interface (menu only) |
-| Theme | \<OPL\> (built-in) | Interface |
-| Write Operations (rename, delete, VMC creation) | ON | General \& System |
-| Show GameID Barcode (Pixel FX) | Off | Interface |
+| Video mode | Auto | Interface (menu only) |
+| Write Operations (rename, delete, VMC creation) | On | General \& System |
+| Show GameID Barcode (Pixel FX) | On (POPSTARTER only): PS1 half On, PS2 half Off | Interface |
 | Network Connectivity | Off | Game Sources |
 
 **Start modes**
@@ -218,7 +242,7 @@ Only the **key** — the part before the suffix — changes with the kind of ite
 | PS2 game | The game ID | `ART/SLUS_012.34_COV.png` |
 | PS1 game (VCD, POPSTARTER) | The VCD's name | `ART/Spyro 2 (Ripto's Rage)_COV.png` |
 | PS1 game (Ember) | The PS1 disc ID | See [PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) |
-| App | The ELF filename | `ART/MYAPP_COV.png` |
+| App | The boot ELF filename | `ART/MYAPP.ELF_COV.png` |
 
 The suffix says which image it is — `_COV` is the cover, `_SCR` and
 `_SCR2` are screenshots, `_BG` a background, `_ICO` an icon. Which of them a
@@ -251,7 +275,7 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 
 
-- [Releases Rolling vs tagged, asset list, checksums](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases)
+- [Releases Editions, asset list, checksums](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases)
 
 
 
@@ -259,5 +283,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ 856841a0d449](https://github.com/NathanNeurotic/RiptOPL/blob/856841a0d449fbe9a537c103e0f4963c900613d6/install.html).
+Source: [install.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

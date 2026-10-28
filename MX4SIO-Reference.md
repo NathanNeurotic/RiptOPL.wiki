@@ -1,75 +1,28 @@
-# MX4SIO game-launch module contract
+# MX4SIO launch reference
 
-MX4SIO has two separate runtime paths in OPL: the menu path that lists games and the
-post-reset game path that reads the selected disc image. A working game list therefore
-does not prove that the modules required after game launch were supplied to the new IOP.
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/MX4SIO.md).
 
-## Why launches regressed
+This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
-[ps2sdk PR #862](https://github.com/ps2dev/ps2sdk/pull/862) changed `mx4sio_bd` to rely
-on PS2SDK's `sio2man` implementation. OPL's menu already loaded that implementation from
-`freesio2.irx`, so browsing an MX4SIO card continued to work. At game launch, however,
-OPL reset the IOP and originally copied and loaded only `mx4sio_bd`; the required
-`freesio2` module was no longer present.
+<a name="mx4sio-game-launch-module-contract"></a>
 
-This explains the shared failure pattern in
-[RiptOPL issue #317](https://github.com/NathanNeurotic/Open-PS2-Loader/issues/317) and
-[upstream OPL issue #1731](https://github.com/ps2homebrew/Open-PS2-Loader/issues/1731):
-the card mounts and games are listed, but launching a game stalls before MX4SIO reads
-resume. The SCPH-50004 report in
-[upstream issue #1750](https://github.com/ps2homebrew/Open-PS2-Loader/issues/1750)
-also shows why this is not adequately explained as a DECKARD-only ROM-module problem.
+- [mx4sio game launch module contract](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/MX4SIO.md#mx4sio-game-launch-module-contract)
 
-The broader failures collected in
-[ps2sdk issue #892](https://github.com/ps2dev/ps2sdk/issues/892) are useful regression
-context, but they do not identify the MX4SIO launch cause. The direct evidence is the new
-dependency declared by PR #862 and its absence from OPL's post-reset game module set.
+<a name="required-implementation"></a>
 
-## Required implementation
+- [required implementation](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/MX4SIO.md#required-implementation)
 
-The minimal dependency fix is:
+<a name="verification-boundary"></a>
 
-1. Give the embedded `freesio2.irx` image its own `OPL_MODULE_ID_SIO2MAN` identifier.
-2. For `CORE_IRX_MX4SIO`, place `sio2man_irx` immediately before `mx4sio_bd_irx` in
-   the module table copied to kernel RAM.
-3. In the MX4SIO game-core path, load `OPL_MODULE_ID_SIO2MAN` first and load
-   `OPL_MODULE_ID_MX4SIOBD` only when the first load returns a positive module ID.
-4. Build `freesio2.irx` and `mx4sio_bd{,_mini}.irx` from the same PS2SDK so their
-   interface generations cannot drift apart.
+- [verification boundary](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/MX4SIO.md#verification-boundary)
 
-The positive-result guard is intentional. `LoadOPLModule()` returns the loaded IOP module
-ID on success; zero does not prove that a module was loaded. Starting `mx4sio_bd` after a
-zero or negative dependency result would recreate the unsupported launch state.
+<a name="why-launches-regressed"></a>
 
-This works because the game IOP now receives the exact SIO2 implementation required by
-the current SDK driver, in dependency order, rather than asking the driver to adapt to an
-arbitrary ROM `sio2man`. A previous downstream workaround vendored a patched driver that
-restored legacy ROM-hook behavior, but the reporter still stalled on the resulting build.
-Keeping that unconfirmed driver would add a second variable and hide whether the declared
-PS2SDK dependency was actually satisfied, so OPL uses the coordinated SDK pair instead.
+- [why launches regressed](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/MX4SIO.md#why-launches-regressed)
 
-## Verification boundary
-
-Source inspection can prove that both module images are embedded, copied, and loaded in
-the required order. The normal debug and release builds prove that the module IDs and
-tables remain internally consistent. Neither replaces a real-console launch test.
-
-For a controlled hardware check:
-
-1. Use the same console, adapter, SD card, filesystem, and game for the before/after builds.
-2. Disable PADEMU and VMC for the first pass so they do not add SIO2 traffic or extra modules.
-3. Confirm that the MX4SIO activity LED resumes after the green debug stage and that the
-   game reaches its first screen.
-4. Verify controller input and a real memory card, then repeat with any normally used VMC
-   or PADEMU options separately.
-5. Test the SCPH-77008 report case and, if available, prefer an SCPH-50004 as the
-   non-DECKARD control. Record other SCPH-50000-series models separately.
-
-Until that A/B test is reported, this is a source- and build-validated fix with hardware
-confirmation still pending.
 
 **Related guide:** [USB MX4SIO and iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink).
 
 ---
 
-Source: [docs/MX4SIO.md @ 679582deddf5](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/679582deddf5d0a997ee6ab4c7b786246d3ea00c/docs/MX4SIO.md).
+Source: [docs/MX4SIO.md @ 53ac593cf131](https://github.com/NathanNeurotic/RiptOPL/blob/53ac593cf131dd38296df646c8fa38cd9c1eac54/docs/MX4SIO.md).

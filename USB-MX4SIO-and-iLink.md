@@ -51,7 +51,7 @@ Enable toggle in Game Sources: **iLink → On/Off**.
 
 **Revision 2692 iLink launch status**
 
-On an SCPH-39001, the same IEEE 1394 disk listed and launched Ember in all four SDK flavours, but
+On an SCPH-39001 running the legacy C loader (Open-PS2-Loader), the same IEEE 1394 disk listed and launched Ember in all four of its SDK builds, but
 native OPL, Neutrino, and POPSTARTER failed at their reset/handoff boundaries. The post-2692 build
 corrects a confirmed Neutrino handoff mismatch by auto-emitting `-qb` with
 `-bsd=ilink`; hardware retest must still prove whether that was the complete cause.
@@ -252,5 +252,5 @@ is SBP-2 compliant.
 
 ---
 
-Source: [usb.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/usb.html).
+Source: [usb.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/usb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/usb.html).

@@ -28,9 +28,9 @@ PC-side server. Pick a protocol only when you have those pieces in place. Local 
 | **UDPBD** | SUDPBDv2 | a served disk image mounted as `massN:` | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / `udpbd-server` | Neutrino only |
 | **HTTP** | HTTP byte ranges | games.csv catalog and ISO streams | Server meeting the [client profile](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) | OPL core; hardware validation pending |
 
-**POPS UDPFS and Ember network libraries**
+**PS1 network libraries**
 
-RiptOPL’s UDPFS/UDPBD pages currently enumerate Ember folders. **POPSTARTER can read VCDs over UDPFS** using [Okeanos’s BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases): USB is tried first, then the same VCD path is read from the server. Other POPS files remain on USB. See [manual setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). This separate driver survives POPSTARTER’s IOP reset; automatic network VCD enumeration/equip remains a separate integration step. UDPBD is outside this driver’s scope.
+UDPFS Files lists uppercase `POPS/*.VCD` alongside Ember titles and can automatically equip Okeanos's `.udpfs` pair. The POPSTARTER driver (UDPFS Assault 1.0.0) reads every POPS file and writes VMC saves on the server, with no USB device involved, so the server must allow writes. The VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only for PS1. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs).
 
 **Apply and retry without leaving the page**
 
@@ -52,8 +52,7 @@ not retired — it is kept because SUDPBDv2 is **wire-incompatible** with UDPRDM
 port `0xBDBD` via `udpbd-server`; UDPFS speaks `0xF5F6` via `udpfsd`),
 so users still running the old `udpbd-server` must be able to keep selecting it. A config
 saved as UDPBD **stays UDPBD** — RiptOPL never silently migrates you off it. If you are setting up
-fresh, prefer **UDPFS** (it also serves loose ISOs and transparent
-`.zso`/`.cso`/`.chd` — see below).
+fresh, UDPFS can serve loose ISOs as well as disk images. See the format limits below before relying on server-side decompression.
 
 **UDPBD, UDPFS and SMB work on a real PS2**
 
@@ -107,7 +106,7 @@ the `udpfs_ioman` **filesystem** (`udpfs:`), IMG is the `udpfs_bd`
 | **Server command** | `udpfsd -fsroot <dir>` | `udpfsd -bdpath <image>` |
 | **Launch** | by name (`-dvd=udpfs:<name>`, stock `-bsd=udpfs`) — no `massN:`, no fragment list | mounted like a USB drive (`massN:`, fragment-list launch) |
 | **Add a game** | drop it into the served `CD/` or `DVD/` folder | mount the image, copy, unmount |
-| **Compression** | transparent `.zso`/`.cso`/`.chd` | — (raw sectors only) |
+| **Compression** | server-dependent virtual ISO exposure (see the format limits below) | — (raw sectors only) |
 
 Both ride the same UDPRDMA transport and the same server — [pcm720/udpfsd](https://github.com/pcm720/udpfsd),
 a single prebuilt Go binary (no Python) that serves both; just pass
@@ -140,7 +139,7 @@ is a **config-time choice**, and switching between them needs an **OPL restart**
 **So why offer both Files and IMG?**
 
 They're the same protocol but a genuinely different workflow. **Files** is the lower-friction,
-"modern" model (loose ISOs, drop-in, transparent `.zso`/`.cso`/`.chd`
+"modern" model (loose ISOs, drop-in, server-dependent virtual ISO exposure (see the format limits below)
 compression) and matches how NHDDL and pcm720's server are designed. **IMG** reuses OPL's
 existing `massN:` block pipeline (a disk image the PS2 mounts with its own FAT/exFAT
 drivers) — handy if you already keep a block image or want the exact same shape as USB/HDD. Pick
@@ -207,12 +206,7 @@ the RiptOPL source tree into your `neutrino/config/` folder.
   UDPFS feature ships its **own bundled Neutrino** (a ready-to-use `neutrino/` folder in
   the release zip, pre-populated with the UDPFS config). See [Neutrino
   Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). *(SMB needs no Neutrino — it uses OPL's own core.)*
-- **Neutrino reads its own IP from a toml, not from OPL.** When a UDPFS game boots, control hands
-  to the external Neutrino, which reads the toml for the active mode — **Files** uses the stock
-  `config/bsd-udpfs.toml`; **IMG** uses the bundled `config/bsd-udpfsbd.toml`.
-  Both hardcode `ip=192.168.1.10`. If your PS2's static IP differs, edit the `ip=`
-  line in whichever toml is active (under the bundled `neutrino/config/`) to match — otherwise
-  games list fine in OPL but fail to boot.
+- **UDPFS runtime IP:** RiptOPL rewrites the active Neutrino TOML's `ip=` value from the configured PS2 static IP before launch. Files uses `config/bsd-udpfs.toml`; IMG uses `config/bsd-udpfsbd.toml`. Keep that configuration writable and retain its expected IP token. A missing or unreadable required TOML aborts before teardown. A restructured, oversized or unwritable file is logged and left under the existing manual-IP contract; verify its IP yourself in that case.
 - **Game files laid out with standard OPL folders** for the **IMG** mode and SMB:
   `CD/`, `DVD/`, `ART/`, `CFG/`, etc. — the same
   structure you would use on a USB drive. UDPFS **Files** also expects the standard layout: its
@@ -285,7 +279,7 @@ UDPFS (both Files and IMG) has no embedded `cdvdman` backend, so it cannot use O
 built-in EE core. Every UDPFS game launches via Neutrino, regardless of the per-game **Loader Core**
 setting. In the per-game Compatibility screen, the Loader Core selector is **locked to Neutrino** on
 the block-device tabs (UDPFS **IMG** and UDPBD) — it cannot be changed to `<OPL>`;
-on the UDPFS **Files** tab the row stays editable, but the launch forces Neutrino anyway. If
+the UDPFS **Files** tab also locks the selector, including Favorites resolved to these sources. If
 `neutrino.elf` is missing when a game is launched, OPL shows a warning and returns to the
 menu; it does not attempt an OPL-core fallback.
 
@@ -297,8 +291,8 @@ classic OPL network share. See [SMB (network share)](https://github.com/NathanNe
 UDPFS games support the full per-game settings screen in its Neutrino-aware mode:
 compat modes 1/2/3/5 (mapped to `-gc`), mode 7 (fix IOP buffer overrun,
 `-gc=7`), the Neutrino Video picker (`-gsm`), VMC, and free-text
-Neutrino Launch Args. OPL-core-only panels (GSM, Cheats, PADEMU, OSD Language) show a
-"not used with the Neutrino core" notice. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings)
+Neutrino Launch Args. OPL-core-only panels (GSM, PADEMU, OSD Language) show a
+"not used with the Neutrino core" notice. Text cheats use the same selection UI when the installed Neutrino runtime supports them; cheat images remain native-only. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings)
 and [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) for details.
 
 <a name="single-nic"></a>
@@ -357,8 +351,8 @@ mass0:/  (device root — folders sit here directly by default)
   ART/         ← cover art (same naming as USB)
   CFG/         ← per-game config files
   VMC/         ← virtual memory cards (optional)
-  POPS/        ← PS1 POPS firmware (for VCD, if used)
-  POPSTARTER/  ← POPSTARTER.ELF (for VCD, if used)
+  POPS/        ← POPSTARTER.ELF and VCDs (UDPFS Files only; see PS1 setup)
+  EMBER/       ← Ember runtime and games (where supported)
   APPS/        ← homebrew ELF files (optional)
 ```
 
@@ -367,15 +361,11 @@ disk image: point `udpfsd -fsroot` at a folder that contains `CD/` and
 `DVD/` subfolders of ISOs (OPL lists from `<served>/CD` \+
 `<served>/DVD`, not the served root). Drop an ISO into `CD/` or
 `DVD/` and it appears in the UDPFS games list — no `massN:`, no fragment list, and
-transparent `.zso`/`.cso`/`.chd` compression.
+server-dependent virtual ISO exposure (see the format limits below).
 
 **Can I use ZSO or UL-format images over UDPFS?**
 
-It depends on the access mode. **Files** (the filesystem) supports transparent
-`.zso`/`.cso`/`.chd` compression — Neutrino opens the file by name and
-the server decompresses on the fly. The **IMG** mode serves raw sectors only, and USB Extreme
-split (`.ul`) images require the OPL built-in core, which UDPFS does not use — so
-in IMG mode, only standard ISO images work.
+RiptOPL scans ISO/ZSO-style names, but Neutrino launches require ISO bytes: a direct `.zso` is refused, `.cso`/`.chd` names are not discovered, and UL split images have no Neutrino path. A server may transparently decompress a file only if it exposes an `.iso` entry with correct ISO contents and size. This is server-specific; verify its behavior. IMG and UDPBD expose raw disk sectors, so use ordinary ISO files in that filesystem.
 
 
 
@@ -388,7 +378,7 @@ in IMG mode, only standard ISO images work.
 | No network games list appears | Network Protocol is Off, or the IOP module failed to load (no network link at boot). | Check **Game Sources → Network Connectivity** is **Manual** or **Auto** (not Off), and that **Protocol** is set to your chosen transport. Verify the PS2 has a physical Ethernet link before power-on. |
 | "UDPFS/UDPBD use the saved static PS2 IP" notice when selecting a UDP protocol or at boot | Your kept IP Address Type preference is DHCP, which SMB and HTTP still use. UDP always uses the static fields. | Nothing to switch off. Check that the IP address, mask and gateway in **Settings → Network** suit your LAN. |
 | List appears but game list is empty | PC server not running, wrong IP, or the server is in a different mode than the Access you selected. | Confirm the server is running. Confirm the PS2 IP on the Network page matches the server's expected client address. Confirm the **Access** mode matches the server flag (`-fsroot` for Files, `-bdpath` for IMG). |
-| Game launches but immediately crashes or freezes | `neutrino.elf` not found, wrong `ip=` in the Neutrino toml, or server disconnect mid-launch. | Verify `neutrino.elf` exists (bundled `neutrino/` folder, or wherever **Neutrino Path** points). Check the `ip=` line in the active mode's toml (`neutrino/config/bsd-udpfs.toml` for Files, `bsd-udpfsbd.toml` for IMG) matches your PS2's static IP. Keep the PC server running throughout play. |
+| Game launches but immediately crashes or freezes | `neutrino.elf` not found, unwritable or incompatible Neutrino TOML, or server disconnect mid-launch. | Verify `neutrino.elf` exists (bundled `neutrino/` folder, or wherever **Neutrino Path** points). RiptOPL normally updates the active TOML IP automatically. On restructured or read-only installations, verify its IP manually; check any missing-file warning and write permissions. Keep the PC server running throughout play. |
 | UDPFS IMG game fails but Files works (or vice-versa) | For IMG: `bsd-udpfsbd.toml` missing from the Neutrino config folder, or the server is in the wrong mode for the Access you selected. (Switching Files ↔ IMG also needs an OPL restart.) | Use the bundled Neutrino folder from the RiptOPL release (it contains `config/bsd-udpfsbd.toml` pre-injected). If you installed Neutrino manually, copy `neutrino/bsd-udpfsbd.toml` from the RiptOPL source into `neutrino/config/`. Make sure the server runs with `-bdpath` for IMG (block) or `-fsroot` for Files (filesystem), and that you restarted OPL after switching Access. |
 | Existing UDPBD setup stopped working after updating | The **Protocol** row is set to something other than **UDPBD** (UDPBD is wire-incompatible with UDPFS, so a UDPFS pick won't talk to `udpbd-server`). | Set **Network → Protocol** back to **UDPBD** (with **Network Connectivity** on **Manual** or **Auto**) and keep running the same `udpbd-server` on the PC — a config saved as UDPBD is preserved as-is, never migrated. (Alternatively, switch to **UDPFS** and run `udpfsd` instead — but that is a different protocol and server.) |
 
@@ -398,5 +388,5 @@ the OPL built-in core and does not require Neutrino).
 
 ---
 
-Source: [network-boot.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/network-boot.html).
+Source: [network-boot.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

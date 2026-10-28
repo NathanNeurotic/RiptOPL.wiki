@@ -1,27 +1,25 @@
-<a name="sdk-migration-status"></a>
+<a name="coverflow"></a>
 
-**ps2build C\+\+ migration**
+# Coverflow \& PSBBN Flow
 
-This repository is the C\+\+/ps2build transition of RiptOPL. These guides include the production project's full documentation; feature and hardware parity are still being validated. The release targets are **Korium**, **RetroAchievements** and **IncebtIon**, all on ps2build. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/f4988587fb5ff9cec244673eb76f6e350bf5c7b4/docs/UPSTREAM-PARITY-2026-10-12.md) before treating an imported production feature as verified here.
-
-# Coverflow
-
-RiptOPL's optional built-in theme — a centered cover-art carousel with an alpha-faded
+Coverflow is RiptOPL's optional built-in centered carousel theme — centered cover art with an alpha-faded
 reflection, animated scrolling between titles, and aspect-correct cover frames in both 4:3
-and widescreen. It is a **built-in theme**: no files to copy, select it under Interface → Theme. Fresh configurations start with \<OPL\>; see [fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide).
+and widescreen. It is a **built-in theme**: no theme files to copy. Choose it in the Theme picker; fresh settings use `<OPL>`.
+For the Collection-style perspective fan, see [PSBBN Flow](#psbbn-flow) below.
 
 **Built-in, not a THM folder theme**
 
 `<Coverflow>` is compiled into RiptOPL and appears in the theme list alongside
 any custom `THM/` themes you add. You can switch to a different theme in
 **Interface → Theme** and switch back at any time. The **Coverflow Settings**
-button only appears in **Interface** while a Coverflow-based theme is active.
-
-L1/R1 page navigation also animates a changed carousel selection, including wraps. An unchanged selection does not start an animation. Flat list themes retain their page behavior.
+button in **Interface** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation.
+Fresh configurations start with `<OPL>`, a 4:3 menu and Auto video mode.
+Choose `<Coverflow>` under **Settings → Interface → Theme**, apply and save.
+Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence.
 
 <a name="how-it-works"></a>
 
-## How it works
+## How Coverflow works
 
 When the `<Coverflow>` theme is active, the game list view shows a row of
 cover-art images centred on the screen. The currently selected title sits at the centre; side
@@ -56,12 +54,40 @@ follows each row's aspect, and every cover stands on a common bottom edge, so po
 share one baseline and their reflections start together. See
 [Block families](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#block-families) for the full resolution rules.
 
+<a name="psbbn-flow"></a>
+
+## PSBBN Flow
+
+Select **Settings → Interface → Theme → `<PSBBN Flow>`**, apply and save.
+The theme adapts **dnunezx / darkladark**'s LUNA Collection display from
+[#733](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/733), as superseded by the original's
+[#977](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/977):
+a large focal cover on the right, a diminishing tail of up to six neighbors on the left,
+an outgoing foreground cover, a blue frame/footer and a 25-frame cubic glide.
+
+It uses the same native sources, selected rows, folders, Favorites, per-game settings and
+launch actions as Coverflow. **Left/Right browse covers; Up/Down change sources; R3 toggles Favorite.**
+Choose the display through the Theme picker. There is no R3 display switch or separate Collection screen.
+
+Artwork comes through the normal `ART/<startup>_COV` loaders and shared asynchronous
+cache, including the existing archive and per-kind fallback handling. No `ART/PSBBN`
+folder is needed. Portrait and square covers retain their proportions; missing covers use native
+placeholders. See [artwork naming](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation#cover-art) for PS2, PS1 and app keys.
+
+Theme and widescreen choices are independent, and the selection persists by name when disk themes
+are discovered or removed. The built-in shares editable palette and audio settings with the other
+built-ins. Coverflow's count, scale, duration and dimming settings tune the centered carousel;
+PSBBN Flow retains its fixed perspective, distance shading and 25-frame animation.
+
+Theme authors can use `type=PSBBNFlow` alongside a native `ItemsList`.
+See [PSBBNFlow authoring](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#psbbn-flow) for sizing, overlay and family rules.
+
 <a name="coverflow-settings"></a>
 
 ## Coverflow Settings
 
-Open **Interface** and press the **Coverflow Settings** button (it appears only
-when a Coverflow theme is active). Four options are available:
+Open **Interface** and press the **Coverflow Settings** button. These options affect `Coverflow` elements,
+including those in custom themes. PSBBN Flow uses its fixed layout and animation. Four options are available:
 
 | Setting | Options | What it does |
 | --- | --- | --- |
@@ -84,7 +110,7 @@ The carousel pulls cover art from the `ART/` folder on the active storage device
 
 ```
 ART/
-  SLUS_012.34_COV.png   ← cover art (used by Coverflow)
+  SLUS_012.34_COV.png   ← cover art (used by Coverflow and PSBBN Flow)
   SLUS_012.34_SCR.png   ← screenshot 1 (shown on the info page)
   SLUS_012.34_SCR2.png  ← screenshot 2
 ```
@@ -96,7 +122,7 @@ built-in carousel uses a fixed slot count) and is not user-configurable.
 **Art is shared across OPL builds**
 
 Because all OPL-family builds use the same `ART/` folder layout, artwork you already
-have for stock OPL, uOPL, or wOPL works with RiptOPL's Coverflow carousel without any changes.
+have for stock OPL, uOPL, or wOPL works with both RiptOPL flow themes without any changes.
 
 <a name="theme-authoring"></a>
 
@@ -143,5 +169,5 @@ not appear in the Coverflow Settings menu.
 
 ---
 
-Source: [coverflow.html @ 856841a0d449](https://github.com/NathanNeurotic/RiptOPL/blob/856841a0d449fbe9a537c103e0f4963c900613d6/coverflow.html).
+Source: [coverflow.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

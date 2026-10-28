@@ -25,7 +25,7 @@ The NBD server exports the drive as **read-only** when the **Write Operations** 
 
 ### Open the main menu
 
-From any game list, press **Triangle** to open the main menu.
+From any game list, press **Start** to open the main menu.
 
 ### Select "Start NBD Server"
 
@@ -134,7 +134,7 @@ wnbd-client.exe unmap hdd0
 
 ## macOS
 
-macOS is **not supported**. There is no NBD client available for macOS that is compatible with the lwNBD server.
+macOS is **not supported**. This project does not document or validate a macOS NBD client. Use one of the tested client environments above.
 
 <a name="hdl-dump-workflow"></a>
 
@@ -166,7 +166,7 @@ Disconnect the NBD client, then dismiss the server on the PS2.
 
 **What happens internally when the server starts?**
 
-Selecting **Start NBD Server** calls `handleLwnbdSrv()` in `src/opl.c`. This function:
+Selecting **Start NBD Server** calls `handleLwnbdSrv()` in `src/app/lwnbdctl.cpp`. This function:
 
 1. Suspends the audio library (`audioEnd()`).
 2. Blocks pending I/O operations and waits for them to finish.
@@ -200,5 +200,5 @@ The lwNBD source is vendored from [github.com/bignaux/lwNBD](https://github.com/
 
 ---
 
-Source: [nbd.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/nbd.html).
+Source: [nbd.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/nbd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/nbd.html).

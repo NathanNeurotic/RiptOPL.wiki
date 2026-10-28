@@ -195,15 +195,14 @@ then reports a disc error. It will not sit there reconnecting forever.
 
 ## Notes for anyone changing this code
 
-- **`src/httpcatalog.c` and `pc/http/catalog_reference.py` are one contract.** The fixtures in
+- **`src/platform/httpcatalog.cpp` and `pc/http/catalog_reference.py` are one contract.** The fixtures in
   `pc/http/fixtures/` hold them to it and `pc/http/tests/compare_catalog.py` proves it. Change one,
   change all three, in the same commit.
-- **Run the host tests.** `sh pc/http/tests/run.sh` compiles the real sources and exercises the
+- **Run the host tests.** `sh tools/pc/http/tests/run.sh` compiles the real sources and exercises the
   parsers directly — header framing, range validation, truncation, and every catalog fixture in
   three line-ending forms.
 - **`modules/network/common/httpstream.inc` is shared** by the menu RPC module and the in-game
-  cdvdman driver. Both IRX rules depend on it in the top-level Makefile, because make cannot see
-  inside a sub-make and a stale IRX otherwise builds clean locally and fails CI.
+  cdvdman driver. A change to it must rebuild both modules; check both after editing it.
 - **The two lwIP stacks are not interchangeable.** `MSG_DONTWAIT` is `0x08` on the menu path and
   `0x40` in SMSTCPIP, and SMSTCPIP exports no `select`, so the in-game reader polls against a
   deadline instead.
@@ -225,5 +224,5 @@ then reports a disc error. It will not sit there reconnecting forever.
 
 ---
 
-Source: [http.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/http.html).
+Source: [http.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/http.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/http.html).

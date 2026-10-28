@@ -1,8 +1,10 @@
 # ZSO Format
 
+For ISO, CHD, CSO and server-decoded ZSO, see [Game image formats](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Formats).
+
 ZSO is a compressed variant of the standard ISO disc image. OPL decompresses each sector
 on the fly using LZ4, so the PS2 sees a normal disc — but your storage device holds a smaller file.
-Support was added in OPL 1.2.0 and works across all storage backends that use OPL's built-in core.
+Support was added in OPL 1.2.0 and works on native OPL backends that implement ZSO; HTTP is ISO-only.
 
 **Neutrino does not support ZSO**
 
@@ -11,8 +13,7 @@ If a game is configured to launch via the [Neutrino core](https://github.com/Nat
 SMB, and the internal HDD) it then falls back to its own built-in core and the game still launches —
 just via the OPL core instead of Neutrino. **Exception:** for games sourced from [UDPBD or UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 the launch is aborted entirely rather than falling back, because those network transports have no
-built-in OPL core — Neutrino is their only launch path. To use Neutrino for a game on any backend you
-must first decompress the image back to `.iso` (see below).
+built-in OPL core — Neutrino is their only launch path. To use Neutrino, supply ISO data: decompress locally or use PS2-Servers UDPFS virtual ISO decoding (see [Game image formats](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Formats)).
 
 <a name="requirements"></a>
 
@@ -56,8 +57,7 @@ uncompressed inside the ZSO file automatically — no manual tuning needed.
 
 ## Decompressing a ZSO back to ISO
 
-Pass `-c 0` to decompress. This is the only way to use the image with Neutrino or any
-other tool that does not understand the ZSO container.
+Pass `-c 0` to decompress. This produces a local ISO for Neutrino or another tool that does not understand ZSO. PS2-Servers UDPFS can also expose a server-decoded virtual ISO without permanently extracting the image.
 
 ```
 python ziso.py -c 0 "input.zso" "output.iso"
@@ -83,7 +83,7 @@ ZSO files follow the same naming conventions as ISO files. A game named
 
 ### Internal HDD (APA)
 
-Use the latest version of [HDL-Dump](https://github.com/APA-OPL/hdl-dump)
+Use the latest version of [HDL-Dump](https://github.com/ps2homebrew/hdl-dump)
 to install a ZSO image to the internal HDD in the same way you would install a plain ISO. The APA
 partition will contain the compressed data; OPL reads the ZSO magic from the partition header and
 initialises the decompressor before any sector reads.
@@ -145,5 +145,5 @@ entry.
 
 ---
 
-Source: [zso.html @ 0a6143cd8956](https://github.com/NathanNeurotic/Open-PS2-Loader/blob/0a6143cd89562c78e4daf88c171f5166e10478c6/zso.html).
+Source: [zso.html @ 11482f05e813](https://github.com/NathanNeurotic/RiptOPL/blob/11482f05e8132cb993cc936027d143f6e41f015a/zso.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/zso.html).

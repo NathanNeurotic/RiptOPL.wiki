@@ -1,4 +1,6 @@
-> **Migration status:** This is the complete production wiki import for the C++/ps2build transition. Imported hardware claims describe the original tested production builds. Check the [migration ledger](https://github.com/NathanNeurotic/RiptOPL/blob/rebuild/main/docs/UPSTREAM-PARITY-2026-10-12.md) for this repository's verified state. Release editions: **Korium, RetroAchievements, IncebtIon**, all using ps2build.
+> [!NOTE]
+> This is the wiki of **RiptOPL**, the C++ edition built with ps2build, where RiptOPL is developed.
+> The C codebase continues as the [legacy Open-PS2-Loader edition](https://github.com/NathanNeurotic/Open-PS2-Loader).
 
 ![RiptOPL](https://nathanneurotic.github.io/RiptOPL/assets/riptopl.png)
 
@@ -14,16 +16,23 @@ settings and troubleshooting guides close by.
 
 The [documentation website](https://nathanneurotic.github.io/RiptOPL/), [repository documentation](https://github.com/NathanNeurotic/RiptOPL/tree/rebuild/main/docs),
 and this wiki offer complementary ways to read the project guides. The wiki includes
-the website's task guides and the repository's detailed references. Language support
+the website's task guides and unique repository references. Overlapping source references are linked
+as section indexes, so each subject has one main wiki reading page. Language support
 and translation maintenance are covered under [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages).
 
 ## Choose a starting point
 
 | I want to… | Start here |
 | --- | --- |
-| Run my first PS2 game | [Getting started](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started) |
+| Run my first PS2 game | [Getting started](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started) · [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide) |
+| Choose an edition or build configuration | [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) · [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations) · [Setup questions](https://github.com/NathanNeurotic/RiptOPL/wiki/Setup-Questions) |
+| Use ISO, ZSO, CHD or CSO game images | [Game image formats](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Formats) · [ZSO](https://github.com/NathanNeurotic/RiptOPL/wiki/ZSO) |
 | Use USB, MX4SIO or iLink storage | [USB, MX4SIO and iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) |
 | Use an SD2PSX or compatible MMCE device | [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE) |
+| Test a supplied preview or diagnose a failed save card | [Test builds](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds) · [VMC recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/VMC-Recovery) |
+| Diagnose by package, core and transport | [Launch diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics) |
+| Compare and share improvements across projects | [Fork collaboration](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Collaboration) |
+| Use experimental special hardware | [DESR DVR](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR) · [PC CARD CF](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CARD-CompactFlash) |
 | Use an internal HDD | [APA and exFAT HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) · [Disk safety and code 402](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety) |
 | Share games from a PC or NAS | [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB) · [UDPFS / UDPBD](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) · [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) |
 | Choose between OPL and Neutrino | [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) · [Per-game settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings) |
@@ -48,12 +57,15 @@ a guide does not establish hardware compatibility.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide)
 - [Installation and first boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation)
 - [Releases and packages](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases)
+- [Launch diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics-Guide)
 
 ### Storage and networking
 
 - [USB, MX4SIO and iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink)
 - [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE)
 - [Internal HDD: APA and exFAT](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD)
+- [PSX DESR DVR (experimental)](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR)
+- [PC CARD CompactFlash (experimental)](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CARD-CompactFlash)
 - [SMB shares](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)
 - [Network boot: UDPFS and UDPBD](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 - [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP)
@@ -61,6 +73,7 @@ a guide does not establish hardware compatibility.
 
 ### Games and features
 
+- [Game image formats: ISO, ZSO, CHD and CSO](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Formats)
 - [Neutrino core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)
 - [PS1: POPStarter and Ember](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games)
 - [Per-game settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings)
@@ -80,6 +93,7 @@ a guide does not establish hardware compatibility.
 - [Favorites](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites)
 - [Theme engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes)
 - [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages)
+- [Japanese / Unicode game titles](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles)
 
 ### Help and reference
 
@@ -88,30 +102,33 @@ a guide does not establish hardware compatibility.
 - [Backward-compatible PS3](https://github.com/NathanNeurotic/RiptOPL/wiki/PS3-Compatibility)
 - [Credits and sources](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)
 - [Features in other forks](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Feature-Gaps)
+- [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/wiki/PS2SDK-Notes)
 - [Project overview](https://github.com/NathanNeurotic/RiptOPL/wiki/Project-Overview)
 
 ### Detailed repository references
 
-- [Fresh-start defaults reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults)
-- [Complete repository guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Repository-Guide)
-- [Rolling release reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference)
+- [Documentation index](https://github.com/NathanNeurotic/RiptOPL/wiki/Documentation-Index)
+- [Test builds and diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds)
+- [Launch diagnostics by package, core and transport](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics)
+- [Learning across PS2 loader projects](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Collaboration)
+- [VMC creation and recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/VMC-Recovery)
+- [PC CARD CF implementation reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CARD-CF-Reference)
+- [DESR DVR implementation reference](https://github.com/NathanNeurotic/RiptOPL/wiki/DESR-DVR-Reference)
+- [Per-game parental lock](https://github.com/NathanNeurotic/RiptOPL/wiki/Parental-Lock)
+- [SIO2MAN hook compatibility](https://github.com/NathanNeurotic/RiptOPL/wiki/SIO2MAN-Compatibility)
 - [APA hard disk safety and code 402](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety)
 - [Autolaunch and global settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Autolaunch)
-- [Controls reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference)
-- [GSM reference](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM-Reference)
-- [HTTP reference](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Reference)
-- [In-game reset reference](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference)
 - [Folders, parental lock and audio](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors)
 - [Language maintenance](https://github.com/NathanNeurotic/RiptOPL/wiki/Language-Maintenance)
-- [MX4SIO launch reference](https://github.com/NathanNeurotic/RiptOPL/wiki/MX4SIO-Reference)
-- [Neutrino reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference)
-- [PADEMU reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU-Reference)
-- [RetroAchievements reference](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements-Reference)
-- [Theme engine: full authoring reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference)
-- [PS1/VCD reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference)
 - [HTTP server conformance tools](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Conformance)
 - [APA recovery tool](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Recovery-Tool)
+- [Setup questions and reporting launch failures](https://github.com/NathanNeurotic/RiptOPL/wiki/Setup-Questions)
+- [Editions and build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations)
+- [Automatic VMC creation](https://github.com/NathanNeurotic/RiptOPL/wiki/Automatic-VMC)
+- [Compressed PS2 images: ZSO, CSO and CHD](https://github.com/NathanNeurotic/RiptOPL/wiki/Compressed-Images)
+- [Favorites storage, staged saves and recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage)
+- [CFG titles in game lists](https://github.com/NathanNeurotic/RiptOPL/wiki/CFG-Titles)
+- [RA watch-list and snapshot budgets](https://github.com/NathanNeurotic/RiptOPL/wiki/RA-Runtime-Budgets)
+- [Maintaining the documentation](https://github.com/NathanNeurotic/RiptOPL/wiki/Maintaining-Docs)
 
 For documentation corrections and rebuilding this wiki, see [Wiki maintenance](https://github.com/NathanNeurotic/RiptOPL/wiki/Wiki-Maintenance).
-
-[Japanese / Unicode Game Titles](Unicode-Game-Titles) — optional CJK font activation with English menus.
