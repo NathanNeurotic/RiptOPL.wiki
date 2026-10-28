@@ -39,6 +39,12 @@ Use one of the client options below (Linux `nbd-client`, Linux/WSL2 `nbdfuse`, o
 
 Disconnect the client first, then dismiss the "NBD Server running…" message box on the PS2. RiptOPL will display *"NBD Server unloading…"* and then return to the normal menu.
 
+**Drives come back after the server stops**
+
+Stopping the server resets the IOP. Before, USB, iLink, MX4SIO, the exFAT HDD, PC CARD CF, UDPBD, the APA HDD,
+MMCE and UDPFS then stayed unloaded until a reboot. Their modules now load again when their pages are used.
+From RIPPS2 by akilluminati47; NOT TESTED on hardware.
+
 **Audio is suspended while the server runs**
 
 RiptOPL mutes the audio library while the NBD server is active and restores it when the server is dismissed. This is expected behaviour.
@@ -200,5 +206,5 @@ The lwNBD source is vendored from [github.com/bignaux/lwNBD](https://github.com/
 
 ---
 
-Source: [nbd.html @ 0106980c85f1](https://github.com/NathanNeurotic/RiptOPL/blob/0106980c85f19cbedd1056d2f865edeee1284785/nbd.html).
+Source: [nbd.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/nbd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/nbd.html).

@@ -20,7 +20,7 @@ Neutrino's BDM mapper supports multiple extents and shares a 64-fragment budget 
 
 Report card size/path, PS2 model, exact build, device, filesystem, VMC/PADEMU state, error text, and whether the same unchanged file works after restart. An already expanded Custom ELF path from older config save behavior must be re-entered after updating; repeated save/reload should preserve it after #885.
 
-For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
+For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
 
 ## New native BDM cards: contiguous reservation
 
@@ -58,8 +58,40 @@ The card itself is only ever opened read-only. On any failure or cancellation be
 
 Host tests run genvmc's real request, worker, copy and verify code and the loader's real start, layout check and swap over an in-memory filesystem with a fault at every step: reservation refusal, card read error, short copy write, copy reading back different, failed close, driver layout failure, a copy whose layout fails or cannot be checked, each rename failing or reporting failure after it happened, a `.bak` or `.new` already present or appearing during the job, an unreadable folder, and an abort during the copy and during the verify, on both BDM and PFS. A second test writes a card interleaved with other files on disposable FAT32 and exFAT images (pinned FatFs, the shipped fragment walker and allocation patch), confirms the launch check calls it fragmented, gets "not enough unbroken free space" with nothing changed while no 8 MiB run is free, then rebuilds it to one extent with identical bytes and the old card kept as `.bak` across a remount. None of this establishes real-console behaviour; the rebuild has not been run on hardware.
 
+## Saves on a card
+
+*(From RIPPS2 builds 98 to 115, akilluminati47. NOT TESTED on hardware yet.)*
+
+The per-game VMC dialog has a **Saves** button for a card that exists. It opens a page that treats the card like a
+folder:
+
+- **On the card** lists the saves on the card by their titles, read from each save's `icon.sys`. A save without
+  one is listed by its folder name. **Free** shows the card's free space.
+- **In the folder** lists the save folders in `SAVES/`, beside the card (for example `mass0:/VMC/SAVES/`).
+- **Copy out** copies the picked save into `SAVES/<save folder>/` as plain files. The card is not changed. A
+  folder of that name already in `SAVES/` is never overwritten.
+- **Copy in** copies the picked folder from `SAVES/` onto the card as a new save. A save of that name already on
+  the card is never overwritten. A save that does not fit is refused before anything is written.
+- **Delete** removes the picked save from the card after you confirm it.
+
+Because `SAVES/` is shared by every card in that `VMC` folder, this is also how to move a save from one card to
+another.
+
+The card file is edited in place. Its size and its place on the drive never change, so a card the native core
+can map stays mappable. The order of writes is chosen so an interrupted change can only leave unused space
+marked as used, never a save that points at freed space:
+
+- **Copy in** writes the save's data and its folder first, then the card's allocation table, and only then
+  the entry that makes the save appear.
+- **Delete** hides the save's entry first, and only then frees its space.
+
+On the internal HDD each action is synced before the page reports it done.
+
+A card image with ECC data, such as a PCSX2 `.ps2` file, can be listed and copied out, but it is never
+changed here. With writes disabled in Settings, only listing is offered.
+
 **Related guide:** [Virtual Memory Cards](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards).
 
 ---
 
-Source: [docs/VMC.md @ fd6cd77588ff](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/docs/VMC.md).
+Source: [docs/VMC.md @ 027a6c3706fe](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/VMC.md).

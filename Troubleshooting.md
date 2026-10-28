@@ -337,6 +337,10 @@ PADEMU ENABLED/DISABLED:
 EXACT ERROR AND REPRODUCTION STEPS:
 ```
 
+Attach `DIAG.TXT` too: open **Drive Status** from the main menu and press **Save Diagnostics**.
+It writes what RiptOPL noted about the pads, drives, MMCE cards, the boot and the last launches to the settings
+folder. See [Launch Diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics-Guide#drive-status-and-diagtxt).
+
 Report a RiptOPL UI, configuration or handoff regression in [RiptOPL's tracker](https://github.com/NathanNeurotic/RiptOPL/issues). If the game failure also reproduces in standalone Neutrino with the same arguments and files, report it to [Neutrino](https://github.com/rickgaiser/neutrino/issues) and link the related report. Include a known-good version comparison when available; a black screen alone does not identify the responsible component.
 
 <a name="setup-setup-questions-and-reporting-launch-failures"></a>
@@ -393,5 +397,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [troubleshooting.html @ 0106980c85f1](https://github.com/NathanNeurotic/RiptOPL/blob/0106980c85f19cbedd1056d2f865edeee1284785/troubleshooting.html).
+Source: [troubleshooting.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

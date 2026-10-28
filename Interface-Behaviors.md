@@ -29,6 +29,20 @@ Explicit custom theme point sizes stay unchanged.
 
 ---
 
+## Button glyphs
+
+**Settings → Interface → Button Glyphs.** Choose **Theme**, **Built-in**, **Standard** or **White**.
+
+These are the button pictures in the hint bar. **Theme** uses the theme's own glyphs, or the set its
+`glyph_set` key names. Each of the other choices replaces the glyphs on every theme. **Built-in** is the
+built-in set. **Standard** and **White** come from RIPPS2 (akilluminati47), drawn from its Adapt and Grunge
+themes. The change shows on the next frame and is saved with your settings. Theme authors can find the
+`glyph_set` key and the hint bar keys in the [Theme Engine reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#button-hints-and-glyphs).
+
+*Not yet tested on hardware.*
+
+---
+
 ## Folder browsing
 
 **Settings → General & System → Browse Folders in Game List.** Off by default.
@@ -152,4 +166,4 @@ volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/The
 
 ---
 
-Source: [docs/INTERFACE.md @ fd6cd77588ff](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/docs/INTERFACE.md).
+Source: [docs/INTERFACE.md @ 027a6c3706fe](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/INTERFACE.md).

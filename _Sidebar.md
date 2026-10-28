@@ -40,6 +40,7 @@
 - [Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls)
 - [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow)
 - [Favorites](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites)
+- [Game library: All Games, Recent, Hide and Delete](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library)
 - [Theme engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes)
 - [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages)
 - [Japanese / Unicode game titles](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles)

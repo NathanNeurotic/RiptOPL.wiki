@@ -81,6 +81,8 @@ sizes are on [General \& System](#general-settings).
 | Protocol | SMB / UDPFS / UDPBD / HTTP | Indented under Network Connectivity. The same setting as [Network → Protocol](#network-settings): changing it on either page changes both. Greyed while Connectivity is *Off*; the protocol you chose is kept and comes back when you turn Connectivity on again. *Access* (Files / IMG) stays on the Network page. |
 | Applications Page Start Mode | Off / Manual / Auto | Startup mode for the Apps tab. See [Apps](https://github.com/NathanNeurotic/RiptOPL/wiki/Apps). |
 | Favorites Page Start Mode | Off / Manual / Auto | Startup mode for the Favorites tab. *Off* hides the tab. See [Favorites](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites). |
+| All Games List | Off / On | Off by default. The Favorites page becomes **All Games**: one list of every started device's PS2 games, PS1 games and apps. Device tabs whose games are on it step aside; a title on two devices shows each device's name. L3 cycles All, PS2, PS1, Apps, Favorites and Recent. Works with Favorites Page Start Mode Off. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library). |
+| Show Hidden Games | Off / On | Off by default. Lists the games hidden with **Hide Game**, so one can be shown again from its game menu. Each device keeps its own `hidden.txt`. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library#hide-game). |
 
 <a name="mmce-settings"></a>
 
@@ -309,12 +311,13 @@ How the menu looks: game display, theme, font size, artwork, colours, and screen
 | Video Mode | Auto / PAL / NTSC / … | Output mode for the **menu**. *Auto* follows the console. The two *FLICKER-FREE* entries at the end of the list send the same 480i/576i signal but read both fields from the same lines, so thin lines and font edges stop strobing on a CRT — at the cost of half the vertical detail. After a change, **hold** Accept to keep the new mode; a tap does nothing, and Back or 10 seconds restores the old one (see [Keeping a new video mode](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls#keep-video-mode)). Games use GSM instead; see [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 | Theme | *built-in and installed themes* | A fresh configuration starts with `<OPL>`. Select the optional `<Coverflow>` carousel or `<PSBBN Flow>` perspective fan here, then apply and save. Both use Left/Right to browse covers and keep R3 as Favorite. See [PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow). Saved theme choices override the default. External themes are read from `THM/` on each device. See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes). |
 | Font Size | Small / Default / Large | Standard menu text at 15 / 17 / 19 pixels, with matching list and dialog spacing. Theme fonts with other point sizes keep their own size. |
+| Button Glyphs | Theme / Built-in / Standard / White | The button pictures in the hint bar. *Theme* (the default) uses the theme's own glyphs, or the set its `glyph_set` key names; the others replace them on every theme. Standard and White come from RIPPS2 by akilluminati47. See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#hint-glyphs). |
 | Coverflow Settings | \[sub-screen\] | See [Coverflow Settings](#coverflow-settings). |
 | Artwork Settings | \[sub-screen\] | See [Artwork Settings](#artwork-settings). |
 | Colors | \[sub-screen\] | See [Colors](#colors-settings). |
 | VCD Games List Settings | \[sub-screen\] | How the PS1 list is shown. See [VCD Games List Settings](#vcd-list-settings). |
 | Notifications | Off / On | Brief on-screen notices when a config, theme or language file loads, or a partition mounts. On by default. |
-| Sort Games Alphabetically | Off / On | Sorts game lists by title. Off lists games in the order they are found. On by default. |
+| Sort Games | Off / A to Z / Last played | *A to Z* (the default) sorts game lists by title. *Last played* puts the last 10 games played first, newest first, with the rest A to Z beneath. *Off* keeps the order they were found. Replaces Sort Games Alphabetically; an old On reads as A to Z. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library#recent-games-and-sort-games). |
 | Automatic Refresh | Off / On | Re-scans for newly connected devices and adds their games without a manual refresh. Off by default. |
 | Widescreen | Off / On | Draws the menu for a 16:9 screen when On. Fresh configurations start Off (4:3); saved choices override this. Selecting either flow theme does not enable widescreen. |
 | H-POS | −300–300 | Horizontal screen offset. |
@@ -548,5 +551,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ 0106980c85f1](https://github.com/NathanNeurotic/RiptOPL/blob/0106980c85f19cbedd1056d2f865edeee1284785/settings.html).
+Source: [settings.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

@@ -135,10 +135,20 @@ an existing valid saved shelf is preserved. Press **L3** to cycle through:
 2. **PS1** — POPSTARTER and Ember favorites together.
 3. **ELF** — homebrew/app favorites only.
 4. **All in One** — PS2, PS1, and ELF favorites together.
+5. **Recent** — the last 10 games launched, newest first, from `recents.bin`. It keeps play
+   order and draws no stars; R3 on a Recent row adds the game to Favorites.
+
+**All Games turns this page into every game**
+
+With
+**Settings → Game Sources → All Games List** on, this page lists every game of every started device,
+not just the starred ones, and L3 cycles All, PS2, PS1, Apps, Favorites and Recent. R3 still stars and
+unstars rows in place. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library) for All Games, Recent, Sort Games,
+Random Game, Hide Game and Delete. From RIPPS2 by akilluminati47; NOT TESTED on hardware.
 
 The mixed view keeps each row's real behavior: PS1 rows open PS1 options and launch through their
 own core; ELF rows use the app path; PS2 rows retain normal game options. All four stops remain
-available regardless of how ordinary device game pages are displayed.
+available regardless of how ordinary device game pages are displayed. Recent is the fifth stop.
 
 **Where you leave it is where you come back**
 
@@ -204,5 +214,5 @@ because the launch path proxies to the source device entry with all its settings
 
 ---
 
-Source: [favourites.html @ 0106980c85f1](https://github.com/NathanNeurotic/RiptOPL/blob/0106980c85f19cbedd1056d2f865edeee1284785/favourites.html).
+Source: [favourites.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/favourites.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/favourites.html).

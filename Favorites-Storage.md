@@ -58,6 +58,14 @@ ASan/UBSan, including restart-style snapshots at truncate/write/close/cleanup
 boundaries and allocation failures. They establish host behavior; physical
 memory-card, BDM, MMCE, HDD and network filesystem acceptance remains separate.
 
+## Recent games (`recents.bin`)
+
+`recents.bin` sits beside `favourites.bin` and uses the same OFAV record format. It holds the last
+10 games launched, newest first, one row per game. A launch rewrites it only while the Favourites
+page or All Games is on, or Sort Games is **Last played**. An unreadable or unknown-version
+`recents.bin` is never replaced, as with `favourites.bin`. See [Game library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference)
+for what reads it. NOT TESTED on hardware.
+
 ---
 
-Source: [docs/FAVORITES-STORAGE.md @ fd6cd77588ff](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/docs/FAVORITES-STORAGE.md).
+Source: [docs/FAVORITES-STORAGE.md @ 027a6c3706fe](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/docs/FAVORITES-STORAGE.md).

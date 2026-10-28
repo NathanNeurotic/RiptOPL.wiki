@@ -25,8 +25,8 @@ are given below.
 | **L1 / R1** | Previous / next page of the list; both wrap around at the ends |
 | **L2** | Jump to the first page |
 | **R2** | Jump to the last page |
-| **L3** | Cycle this page's library view (PS2 / PS1 / Both / …) |
-| **R3** | Star or un-star the selected title as a Favorite |
+| **L3** | Cycle this page's library view (PS2 / PS1 / Both / …; All, PS2, PS1, Apps, Favorites and Recent on All Games) |
+| **R3** | Star or un-star the selected title as a Favorite (also on All Games and Recent rows) |
 | **Start** | Open the main menu |
 | **Select** | Refresh the current device list |
 
@@ -62,7 +62,13 @@ Folder rows have no settings screen, so Triangle does nothing on them.
 size field is intentionally left blank rather than computed.
 
 **R3** does nothing when Favorites is disabled — it never writes silently. On the
-[Favorites](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites) page itself, R3 removes the selected entry.
+[Favorites](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites) page itself, R3 removes the selected entry. On the All Games page R3
+stars or unstars the row in place, and on a Recent row it adds the game to Favorites; see
+[Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library).
+
+**Start** opens the main menu, which also holds **Random Game** (moves the cursor to a random game on
+this page; Cross launches it) and **Drive Status** (free space on every started drive, and **Save
+Diagnostics**; see [Launch Diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics-Guide#drive-status-and-diagtxt)).
 
 **Select / Refresh** is also the retry for a device page that failed to populate — a network share that
 was not up when RiptOPL started, for example. A USB, MX4SIO, iLink, UDPBD or BDM HDD page whose `CD`
@@ -99,6 +105,12 @@ Menus have two states, and the same buttons do different things in each.
 
 It moves the cursor when nothing is being edited, and changes a setting once a control is active. That is
 one control state, not two different bindings.
+
+A row that cannot be changed right now is drawn at half strength, label included, and a row whose controls
+are all hidden takes no line. A page too long for the screen shows a scroll bar. The **right stick** slides
+the page to look further down without moving the cursor; the D-pad or the first confirm brings the cursor back
+into view. Backing out of a submenu lands on the button that opened it. From RIPPS2 by akilluminati47;
+NOT TESTED on hardware.
 
 <a name="settings-screens"></a>
 
@@ -239,5 +251,5 @@ This is menu rumble only, and is independent of in-game vibration, which is the 
 
 ---
 
-Source: [controls.html @ 0106980c85f1](https://github.com/NathanNeurotic/RiptOPL/blob/0106980c85f19cbedd1056d2f865edeee1284785/controls.html).
+Source: [controls.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/controls.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/controls.html).

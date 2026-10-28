@@ -179,6 +179,29 @@ step on BDM and PFS; **the rebuild has NOT been run on hardware.** See the
 
 A format failure after the erase pass can leave a full-size image without completed card metadata. [PR #38](https://github.com/NathanNeurotic/RiptOPL/pull/38) makes automatic assignment check the complete header, which the formatter writes after its metadata, and matching geometry. Erased headers and seek/read/close failures refuse assignment on retry, including after restart. Invalid files remain intact for recovery; manual selection is separate. Back up any card containing saves and keep the original failure details. Header validation is not a filesystem integrity scan or proof of media flush/power-loss durability. See [original issue #941](https://github.com/NathanNeurotic/Open-PS2-Loader/issues/941) and [migration issue #20](https://github.com/NathanNeurotic/RiptOPL/issues/20) for remaining acceptance work.
 
+<a name="saves"></a>
+
+## Saves on a card
+
+The per-game VMC dialog has a **Saves** button for a card that exists. It opens a page that treats the
+card like a folder. From RIPPS2 builds 98 to 115 by akilluminati47; NOT TESTED on hardware.
+
+- **On the card** lists the saves by their titles, read from each save's `icon.sys`; **Free**
+  shows the card's free space.
+- **In the folder** lists the save folders in `SAVES/`, beside the card (for example
+  `mass0:/VMC/SAVES/`).
+- **Copy out** copies the picked save into `SAVES/<save folder>/`. **Copy in** copies a
+  folder from `SAVES/` onto the card as a new save; one that does not fit is refused before anything is
+  written. Neither ever overwrites a save or folder of the same name.
+- **Delete** removes the picked save from the card after you confirm it.
+
+`SAVES/` is shared by every card in that `VMC` folder, so this is also how a save moves
+between cards. The card is edited in place; its size and place on the drive never change, so a card the native
+core can map stays mappable. Copy in writes the data, then the allocation table, then the entry that makes the
+save appear; Delete hides the entry before it frees the space. A card with ECC data, such as a PCSX2
+`.ps2` file, can be listed and copied out but is never changed. With writes disabled, only listing is
+offered.
+
 <a name="access-errors"></a>
 
 ## Access errors at launch
@@ -243,5 +266,5 @@ Yes. Because the Name field is free-form, you can type the same filename for mul
 
 ---
 
-Source: [vmc.html @ 0106980c85f1](https://github.com/NathanNeurotic/RiptOPL/blob/0106980c85f19cbedd1056d2f865edeee1284785/vmc.html).
+Source: [vmc.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/vmc.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/vmc.html).

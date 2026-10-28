@@ -173,6 +173,8 @@ Colours are 8 bits per channel in hex; alpha is fixed internally (the parser set
 | `font1` … `font15` | font file path | Extra fonts; each defaults to `default_font` if not set. |
 | `default_font_size` | int (px) | Size for the default font (defaults to the system default if ≤ 0). |
 | `font1_size` … `font15_size` | int (px) | Per-font sizes. |
+| `default_font_weight` | 100–900 | Draws the default font heavier. A variable font follows its `wght` axis within its range. A static font, or a weight past a variable font's range, has its outlines grown in code (about 1 px at 18 px for every 300 units). Omit the key for the font's own weight. From RIPPS2 build 114\. |
+| `font1_weight` … `font15_weight` | 100–900 | The same, per font. |
 
 Reference a font from an element with `font=N` (0 \= default). `font1=builtin` is
 not a real token: the parser builds the path `<theme>/builtin`, that file doesn't exist, so the
@@ -188,6 +190,29 @@ all, since font loading is skipped for buffer-loaded built-in themes).
 | `use_real_height` | 0 / 1 | Lay out against the real screen height instead of the virtual 480\. |
 | `use_settings_bg` | 0 / 1 | Load the theme's own `settings_bg.png` behind the settings menus instead of the plasma. Theme-supplied only — there is no embedded default, so the built-in themes leave the plasma in place. |
 | `coverflow_cover_offset` | int (clamped −1024…1024, default 0\) | Horizontal nudge for the Coverflow carousel (see §9). |
+
+<a name="hint-glyphs"></a>
+
+### Button hints and glyphs
+
+These keys come from RIPPS2 (akilluminati47, build 90). A theme that sets none of them draws the hint bar
+exactly as before. NOT TESTED on hardware.
+
+| Key | Value | Meaning |
+| --- | --- | --- |
+| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two sets built into the ELF, drawn from RIPPS2's Adapt and Grunge themes. **Settings → Interface → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
+| `hints_hide` | hint list | Hints the theme leaves off the bar, e.g. `hints_hide=star,view`. |
+| `hints_order` | hint list | These hints come first, in this order. The rest follow in the order the page adds them. Example: `hints_order=run,info,menu`. |
+| `hints_labels` | 0 / 1 | `0` draws the glyphs alone, without the labels. `1` (the default) draws a glyph and its label. |
+| `hints_layout` | `row` / `column` | `column` draws one hint a line, down from the `HintText` element's `x`/`y`. A column that would run off the bottom ends on the last line instead. `row` is the default. |
+| `hints_spacing` | int, 12–96 (default 28\) | The line pitch of a column. |
+
+A hint list names hints by what they do: `menu`, `run`, `info`, `options`,
+`refresh`, `star` (Favorite) and `view` (the L3 view toggle). Their buttons work too:
+`start`, `select`, `r3`, `l3`, `cross`, `circle`,
+`square` and `triangle`. Separate the names with commas or spaces. Unknown names are skipped,
+and a name given twice keeps its first place. The glyph slots a set replaces are cross, circle, square, triangle,
+start, select, L1, R1, L3, R3, left and right.
 
 **i Tinting the plasma**
 
@@ -647,7 +672,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/fd6cd77588ffc5f9dcd648c862dc80d6f1fc9363/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/027a6c3706fe0ed9c92304943736f907a70eeff4/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="saveicon"></a>
 
@@ -1011,5 +1036,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ 0106980c85f1](https://github.com/NathanNeurotic/RiptOPL/blob/0106980c85f19cbedd1056d2f865edeee1284785/themes.html).
+Source: [themes.html @ da860cbef498](https://github.com/NathanNeurotic/RiptOPL/blob/da860cbef498125b0a5b4294e7c34e77bdba7ec5/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).
