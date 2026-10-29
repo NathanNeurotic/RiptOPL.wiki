@@ -34,8 +34,7 @@ the same `CD/` or `DVD/` placement and naming rules as ISO. APA installations
 require an appropriate installer rather than copying a file into a folder.
 
 When Neutrino is selected for a direct ZSO image, RiptOPL falls back to OPL on
-paths with a built-in core, which now include UDPBD and UDPFS IMG. UDPFS Files has
-no such fallback, so a compressed image reaching Neutrino there is refused. A **server-decoded virtual ISO**
+paths with a built-in core, which now include UDPBD and both UDPFS modes (Files and IMG). A **server-decoded virtual ISO**
 over UDPFS avoids this restriction: Neutrino receives ISO data, not ZSO bytes.
 
 See the [ZSO guide](https://github.com/NathanNeurotic/RiptOPL/wiki/ZSO)
@@ -88,6 +87,17 @@ the folder alone does not make CHD or CSO playable.
 **UDPBD:** exports block-device contents. Select a supported disk/filesystem
 layout for Neutrino; it is not the same service as UDPFS virtual ISO streaming.
 
+**Read-only UDPBD/UDPFS IMG servers** (udpbd-vexfat, udpbd-server on a
+read-only image, PS2-Servers serving a folder or run with `--read-only`)
+acknowledge writes they never keep. When such a device connects, the loader
+writes a small `opl_write_test.tmp` file, reads it back and deletes it. If the
+data does not come back, the device is treated as read-only: no folders or
+`games.bin` cache are created on it, OPL's own settings are never saved there,
+a game's settings are kept in `CFG/` next to OPL's settings (a CFG file already
+on the server is still read the first time), a VMC set for its games is not used
+(they save to the real memory card), and Rename, Delete, VMC and Ember settings
+are hidden for its games and apps. Not yet tested on hardware.
+
 <a name="renaming-or-deleting-a-ul-game"></a>
 
 ## Renaming or deleting a UL game
@@ -136,5 +146,5 @@ and [edition guide](https://github.com/NathanNeurotic/PS2-Servers/blob/main/docs
 
 ---
 
-Source: [game-formats.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/game-formats.html).
+Source: [game-formats.html @ 6a0161ef4953](https://github.com/NathanNeurotic/RiptOPL/blob/6a0161ef495323882e9ddbd15a67059d5d7d6e39/game-formats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/game-formats.html).

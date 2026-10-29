@@ -93,7 +93,7 @@ Save. The selection is written as `$CoreLoader` in that game's `.cfg` file.
 | Internal ATA (BDM block device) | Yes |
 | Internal HDD (APA partition → HDL) | Yes |
 | MMCE (SD2PSX / MemCard PRO2) | Yes |
-| UDPBD / UDPFS (network block device) | Yes — the default. UDPFS Files is Neutrino-only; UDPBD and UDPFS IMG can also run on `<OPL>` per game (see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#neutrino-only)). Both work on a real PS2; the UDPBD test (2026-09-26) used every Neutrino setting at its default. |
+| UDPBD / UDPFS (network block device) | Yes — the default. UDPBD and UDPFS (Files and IMG) can also run on `<OPL>` per game (see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#neutrino-only)). Both work on a real PS2; the UDPBD test (2026-09-26) used every Neutrino setting at its default. |
 | SMB / Ethernet | No — falls back to `<OPL>` |
 | USB Extreme split images (`.ul`) | No — falls back to `<OPL>` |
 | Compressed ISO (`.zso`) | No — falls back to `<OPL>` |
@@ -286,7 +286,7 @@ The per-game settings screen adapts to the **Loader Core** chosen for each title
 - The **Configure GSM**, **Controller Emulation** and **OSD Settings** screens show a "not used with the Neutrino core" message instead of dead controls. Use the Neutrino Video picker for video forcing.
 - **Cheat Settings** works on both cores; only its **PS2RD Cheat Image** row is greyed, because Neutrino has no cheat-image support. See [Cheats with the Neutrino core](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino).
 - **VMC** and the rest of **Game Settings** remain fully available — VMC is passed to Neutrino as `-mc0`/`-mc1` arguments on BDM devices (USB/iLink/MX4SIO/exFAT HDD/UDPBD), MMCE and UDPFS. The one exception is **APA HDD**: Neutrino has no APA/pfs backing store to open the `.bin` from, so the game boots *without* the VMC and OPL shows a warning (the OPL core honors the same card normally). See [VMC with the Neutrino core](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#neutrino-vmc).
-- **UDPFS Files games** have no OPL core backend, so their Loader Core selector is locked to Neutrino. **UDPBD and UDPFS IMG games** keep the selector open; there, **Default** means Neutrino and `<OPL>` picks the OPL core.
+- **UDPBD and UDPFS games** (Files and IMG) keep the selector open; there, **Default** means Neutrino and `<OPL>` picks the OPL core.
 
 ### When Loader Core \= \<OPL\>
 
@@ -302,7 +302,7 @@ Neutrino honors: the storage backend \+ image path (`-bsd` / `-dvd`, automatic),
 
 ## 7\. Network boot — UDPBD / UDPFS
 
-UDPBD and UDPFS stream games from a PC over the LAN as network block devices. The block protocols (UDPBD and UDPFS-Image) share the BDM block tab — labelled **UDPBD Games** or **UDPFSBD Games** depending on which one is active — while UDPFS-Files is a separate filesystem device with its own **UDPFS Games** tab. Only one can be active per boot anyway (a single NIC), so the two never appear side by side. Either list carries covers and per-game settings. UDPFS-Files games **only launch via Neutrino**; if `neutrino.elf` is missing, OPL warns and returns to the menu. UDPBD and UDPFS-Image games launch via Neutrino by default and run on the OPL core when their Loader Core is `<OPL>`, or when the Neutrino launch cannot start (see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#neutrino-only)).
+UDPBD and UDPFS stream games from a PC over the LAN as network block devices. The block protocols (UDPBD and UDPFS-Image) share the BDM block tab — labelled **UDPBD Games** or **UDPFSBD Games** depending on which one is active — while UDPFS-Files is a separate filesystem device with its own **UDPFS Games** tab. Only one can be active per boot anyway (a single NIC), so the two never appear side by side. Either list carries covers and per-game settings. UDPBD and UDPFS games (Files and Image) launch via Neutrino by default and run on the OPL core when their Loader Core is `<OPL>`, or when the Neutrino launch cannot start (see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#neutrino-only)).
 
 Full setup, server instructions, and the UDPBD vs UDPFS protocol comparison are on the [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) page.
 
@@ -332,5 +332,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/neutrino.html).
+Source: [neutrino.html @ 6a0161ef4953](https://github.com/NathanNeurotic/RiptOPL/blob/6a0161ef495323882e9ddbd15a67059d5d7d6e39/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

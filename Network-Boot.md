@@ -1,6 +1,6 @@
 # Network Boot (SMB / UDP)
 
-UDPFS and UDPBD stream PS2 games from a PC. They launch through Neutrino by default; UDPBD and UDPFS IMG games can also run on OPL's own core, per game. Set **Network Connectivity** (Off / Manual / Auto) in **Game Sources** and choose the **Protocol** indented under it (the same row is on the **Network** page). The picker contains SMB / UDPFS / UDPBD / HTTP. SMB and [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) use OPL's own core; HTTP has separate setup and limits.
+UDPFS and UDPBD stream PS2 games from a PC. They launch through Neutrino by default; UDPBD and UDPFS games (Files and IMG) can also run on OPL's own core, per game. Set **Network Connectivity** (Off / Manual / Auto) in **Game Sources** and choose the **Protocol** indented under it (the same row is on the **Network** page). The picker contains SMB / UDPFS / UDPBD / HTTP. SMB and [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) use OPL's own core; HTTP has separate setup and limits.
 
 **Four rows, Off by default**
 
@@ -24,7 +24,7 @@ PC-side server. Pick a protocol only when you have those pieces in place. Local 
 | --- | --- | --- | --- | --- |
 | **Off** | — | no network device (default) | — | — |
 | **SMB** | SMBv1 or SMB2 (Network → SMB Version; default SMBv1) | a mounted file share | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / Samba | OPL's **own** core (not Neutrino) |
-| **UDPFS** | UDPRDMA | a games source served over UDP — a **filesystem** (`udpfs:`, loose ISOs) or a **block device** (`massN:`, disk image), set by **Access** below | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended, PC) / [udpfs-server](https://github.com/YouKnow-sys/udpfs-server) (Android) / `udpfsd` | Files: Neutrino only. IMG: Neutrino by default, `<OPL>` per game |
+| **UDPFS** | UDPRDMA | a games source served over UDP — a **filesystem** (`udpfs:`, loose ISOs) or a **block device** (`massN:`, disk image), set by **Access** below | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended, PC) / [udpfs-server](https://github.com/YouKnow-sys/udpfs-server) (Android) / `udpfsd` | Neutrino by default, `<OPL>` per game (Files and IMG) |
 | **UDPBD** | SUDPBDv2 | a served disk image mounted as `massN:` | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / `udpbd-server` | Neutrino by default, `<OPL>` per game |
 | **HTTP** | HTTP byte ranges | games.csv catalog and ISO streams | Server meeting the [client profile](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) | OPL core; hardware validation pending |
 
@@ -201,9 +201,8 @@ the RiptOPL source tree into your `neutrino/config/` folder.
   [pcm720/udpfsd](https://github.com/pcm720/udpfsd) directly. The standalone
   `udpbd-server` (SUDPBDv2) does **not** work with UDPFS — it belongs to the separate
   **Protocol** \= **UDPBD** choice.
-- **Neutrino ELF** for UDPFS. UDPFS Files always launches via Neutrino; if
-  `neutrino.elf` is not found at launch, RiptOPL warns and returns to the menu. UDPFS IMG
-  launches via Neutrino by default and falls back to OPL's own core without it (see
+- **Neutrino ELF** for UDPFS. UDPFS Files and IMG
+  launch via Neutrino by default and fall back to OPL's own core without it (see
   [Which core runs a network game](#neutrino-only)). The
   UDPFS feature ships its **own bundled Neutrino** (a ready-to-use `neutrino/` folder in
   the release zip, pre-populated with the UDPFS config). See [Neutrino
@@ -271,18 +270,13 @@ udpfsd.exe -bdpath C:\path\to\games.img  # IMG   (Windows)
 RiptOPL loads the IOP module as soon as it starts. UDPFS **Files** mounts the `udpfs:`
 filesystem; UDPFS **IMG** mounts the served image as `massN:`. Your games appear in the
 UDPFS games list. Select a game and launch it — Neutrino is invoked automatically unless the game's Loader Core is
-`<OPL>` (UDPBD and UDPFS IMG only); SMB boots through OPL's own core.
+`<OPL>`; SMB boots through OPL's own core.
 
 <a name="neutrino-only"></a>
 
 ## Which core runs a network game
 
-**UDPFS Files** has no OPL core backend. Every UDPFS Files game launches via Neutrino, whatever
-the per-game **Loader Core** says, and its Loader Core selector is **locked to Neutrino**, including
-Favorites that resolve back to it. If `neutrino.elf` is missing, OPL shows a warning and
-returns to the menu.
-
-**UDPBD and UDPFS IMG** (the block-device tabs) launch via Neutrino by default, even when the
+**UDPBD and UDPFS** (Files and IMG) launch via Neutrino by default, even when the
 global Default Loader Core is `<OPL>`. Set a game's Loader Core to `<OPL>`
 to run it on OPL's own core instead (ported from YAOPL). The selector stays open, and its **Default**
 entry means Neutrino on these tabs. If the Neutrino launch cannot start (no `neutrino.elf`, a
@@ -294,6 +288,16 @@ the menu used, gives it the static PS2 IP from **Settings → Network**, and fak
 and SMAP modules. There is no RetroAchievements telemetry and no in-game UDPTTY on that path. UDPBD
 reads at most 16 KiB per request. If the block driver does not start, the screen blinks red and the
 console stops instead of hanging on black. **Not tested on hardware yet.**
+
+**UDPFS Files on the OPL core** ([RiptOPL #161](https://github.com/NathanNeurotic/RiptOPL/pull/161), [Open-PS2-Loader #1134](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/1134)) follows Neutrino's own design. The menu
+opens the game's ISO on the server and keeps it open across the IOP reset; in game OPL loads
+`udpfs_smap`, `udpfs_ministack` and `udpfs_fhi`, which finds the server
+again and reads that open file. The game waits up to 30 seconds for the server at start and retries a
+read after a dropped connection. **VMCs work and save to the server**: each card is opened read-write
+and kept open the same way, and a card the server will not open for writing (read-only share, file
+already open) offers the usual prompt to continue without it. If the PC server is restarted while a
+game runs, the game cannot reopen its files; restart the game (Neutrino has the same limit).
+**Not tested on hardware yet.**
 
 **SMB is different:** it is served by OPL's own core, needs no Neutrino, and behaves like the
 classic OPL network share. See [SMB (network share)](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB).
@@ -400,5 +404,5 @@ the OPL built-in core and does not require Neutrino).
 
 ---
 
-Source: [network-boot.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/network-boot.html).
+Source: [network-boot.html @ 6a0161ef4953](https://github.com/NathanNeurotic/RiptOPL/blob/6a0161ef495323882e9ddbd15a67059d5d7d6e39/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

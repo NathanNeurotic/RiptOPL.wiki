@@ -43,7 +43,7 @@ Choose a source that matches your hardware and game core:
 | **SMB** | A network share on a PC or NAS (SMBv1 or SMB2 — pick it with the **SMB Version** setting in Network; SMBv1 is the default); PS2 needs a network adapter | [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB) |
 | **Internal HDD (APA)** | Internal ATA HDD formatted with APA/PFS — classic PS2 HDD setup | [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) |
 | **Internal HDD (exFAT)** | Internal ATA HDD formatted exFAT — BDM path, same folder layout as USB | [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) |
-| **Network boot (UDPBD / UDPFS)** | PS2 network adapter \+ a PC running the server; Neutrino by default (UDPBD and UDPFS IMG can also use the OPL core) | [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) |
+| **Network boot (UDPBD / UDPFS)** | PS2 network adapter \+ a PC running the server; Neutrino by default (UDPBD and UDPFS can also use the OPL core) | [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) |
 
 **Simplest first-time choice**
 
@@ -194,5 +194,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/getting-started.html).
+Source: [getting-started.html @ 6a0161ef4953](https://github.com/NathanNeurotic/RiptOPL/blob/6a0161ef495323882e9ddbd15a67059d5d7d6e39/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).

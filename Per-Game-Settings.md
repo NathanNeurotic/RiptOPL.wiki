@@ -52,9 +52,7 @@ The screen adapts immediately when you change this picker — see
 
 **i UDPBD / UDPFS games default to Neutrino**
 
-UDPFS **Files** games have no OPL core backend: their Loader Core selector is locked to
-**Neutrino**, including Favorites that resolve back to them, and a missing `neutrino.elf`
-returns you to the menu. UDPBD and UDPFS **IMG** games launch through Neutrino by default; set the
+UDPBD and UDPFS games (**Files** and **IMG**) launch through Neutrino by default; set the
 Loader Core to `<OPL>` to use OPL's own core (on these games **Default** means Neutrino).
 
 <a name="neutrino-args-video"></a>
@@ -260,7 +258,7 @@ will be silently ignored at launch.
 | PADEMU / Pad Macro panels | **Active** | Shows "not used with Neutrino core" |
 | OSD Language panel | **Active** | Shows "not used with Neutrino core" |
 | VMC panel | **Active** | **Active** (via -mc0/-mc1) |
-| Loader Core selector | **Active** where supported | **Active** where supported; locked to Neutrino for UDPFS Files (on UDPBD/UDPFS IMG, Default means Neutrino), and locked away from Neutrino for SMB/HTTP/PS1 |
+| Loader Core selector | **Active** where supported | **Active** where supported; on UDPBD and UDPFS (Files and IMG), Default means Neutrino, and locked away from Neutrino for SMB/HTTP/PS1 |
 
 **i PS1 games**
 
@@ -353,5 +351,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/per-game-settings.html).
+Source: [per-game-settings.html @ 6a0161ef4953](https://github.com/NathanNeurotic/RiptOPL/blob/6a0161ef495323882e9ddbd15a67059d5d7d6e39/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

@@ -17,7 +17,7 @@ slots remain unchanged. Slot 2 is untouched.
 Apps and PS1 rows are skipped. HTTP has no writable VMC backend, and internal
 APA HDD games under Neutrino have no supported VMC path, so those are skipped
 too. Favorites resolve the owning source before applying this policy.
-UDPFS Files uses Neutrino regardless of the saved loader preference, UDPBD and UDPFS IMG use
+UDPFS (Files and IMG) and UDPBD use
 Neutrino unless the game's own Loader Core is `<OPL>`, and SMB uses the native core. The same effective-loader rules govern VMC checks and warnings.
 The VMC configuration dialogs resolve the effective launch core for the selected
 title, ensuring games launching through Neutrino suppress native mcemu single-extent
@@ -105,4 +105,4 @@ entry or existing save's health. Physical-device acceptance remains open.
 
 ---
 
-Source: [docs/AUTOMATIC-VMC.md @ 33838c2bfee8](https://github.com/NathanNeurotic/RiptOPL/blob/33838c2bfee8d778b8736bfe1f4160ee07b0cabb/docs/AUTOMATIC-VMC.md).
+Source: [docs/AUTOMATIC-VMC.md @ 2b948bc32b75](https://github.com/NathanNeurotic/RiptOPL/blob/2b948bc32b75a8f093c7dccae68e8327368a6f9c/docs/AUTOMATIC-VMC.md).

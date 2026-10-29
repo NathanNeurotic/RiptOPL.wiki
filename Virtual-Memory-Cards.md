@@ -84,7 +84,7 @@ With the VMC safety follow-ups in [PR #34](https://github.com/NathanNeurotic/Rip
 
 Before automatic reuse, and again after creation reports success, the game source must contain a readable formatted image with a complete PS2 header and matching file length and geometry. Newly created cards must also be the expected 8 MB. A changed game row or device during the progress screen cancels continuation. PS2 Favorites resolve their owning source again after the wait.
 
-The actual loader governs existing-card handling: UDPFS Files uses Neutrino, UDPBD and UDPFS IMG use Neutrino unless the game's Loader Core is `<OPL>`, and SMB uses native OPL. Native OPL requires a supported card size; Neutrino can reuse an existing formatted odd-size card. Neither path automatically reformats or deletes an existing image. These checks validate the header and geometry, not every filesystem entry or save.
+The actual loader governs existing-card handling: UDPBD and UDPFS (Files and IMG) use Neutrino unless the game's Loader Core is `<OPL>`, and SMB uses native OPL. Native OPL requires a supported card size; Neutrino can reuse an existing formatted odd-size card. Neither path automatically reformats or deletes an existing image. These checks validate the header and geometry, not every filesystem entry or save.
 
 <a name="configure-vmc-screen"></a>
 
@@ -266,5 +266,5 @@ Yes. Because the Name field is free-form, you can type the same filename for mul
 
 ---
 
-Source: [vmc.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/vmc.html).
+Source: [vmc.html @ 6a0161ef4953](https://github.com/NathanNeurotic/RiptOPL/blob/6a0161ef495323882e9ddbd15a67059d5d7d6e39/vmc.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/vmc.html).
