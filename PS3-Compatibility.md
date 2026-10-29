@@ -57,5 +57,5 @@ MMCE, MX4SIO, iLink, UDPFS/UDPBD, HTTP, Neutrino and RA are not established PS3 
 
 ---
 
-Source: [ps3-bc.html @ 6a0161ef4953](https://github.com/NathanNeurotic/RiptOPL/blob/6a0161ef495323882e9ddbd15a67059d5d7d6e39/ps3-bc.html).
+Source: [ps3-bc.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/ps3-bc.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps3-bc.html).
