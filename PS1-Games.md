@@ -43,7 +43,7 @@ covers, favorites, and per-game settings — rather than separate device tabs.
 
 **POPS UDPFS and Ember network libraries**
 
-**UDPFS Files** lists uppercase `POPS/*.VCD` alongside Ember titles and launches them through [Okeanos's UDPFS Assault 1.0.0](https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.0), which serves every POPSTARTER file and VMC save from the server. No USB device is involved. See [setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). The VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only.
+**UDPFS Files** lists uppercase `POPS/*.VCD` and `POPS/*.cue` games alongside Ember titles and launches them through [Okeanos's UDPFS Assault TEST](https://github.com/Okeanos86/BDMAssault/releases/tag/UDPFS_TEST) pre-release, which serves every POPSTARTER file and VMC save from the server and builds a VCD from a cue sheet on the fly. No USB device is involved. See [setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). The VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only.
 
 <a name="default-game-view"></a>
 
@@ -238,18 +238,18 @@ From RIPPS2 builds 85, 89 and 115 by akilluminati47. NOT TESTED on hardware.
 
 ## POPS UDPFS with BDM-UDPFS Assault
 
-RiptOPL uses [Okeanos's UDPFS Assault 1.0.0](https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.0) as its only POPSTARTER UDPFS
-BDMA driver. It serves every `mass:` request from the UDPFS server, including POPS dependencies
+RiptOPL uses [Okeanos's UDPFS Assault TEST](https://github.com/Okeanos86/BDMAssault/releases/tag/UDPFS_TEST) pre-release (2026-10-28; it replaces
+[1.0.0](https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.0)) as its only POPSTARTER UDPFS BDMA driver. It serves every `mass:` request from the UDPFS server, including POPS dependencies
 and VMC writes. **USB is not required.** The older Alpha driver, which tried USB first and only
 fetched VCDs from the network, is no longer bundled or selected. The driver starts again after POPSTARTER
 resets the IOP, independently of RiptOPL's own UDPFS connection, and is separate from Neutrino's PS2 UDPFS
 loader.
 
-**BDMA Mode → UDPFS** uses `POPS/usbd.irx.udpfs` (the unmodified 44,597-byte
+**BDMA Mode → UDPFS** uses `POPS/usbd.irx.udpfs` (the unmodified 51,029-byte
 `udp_fs_assault.irx`) and `POPS/usbhdfsd.irx.udpfs` (the 34,508-byte
 `usbd_bd_assault.irx`). They install as `mc?:/POPSTARTER/usbd.irx` and
 `usbhdfsd.irx`. With **VCD BDMA Apply on Launch** enabled, a UDPFS game equips this pair
-automatically; a matching installed pair is not copied again, and an old Alpha pair counts as stale. With
+automatically; a matching installed pair is not copied again, and a 1.0.0 or Alpha pair counts as stale and is replaced. With
 automatic equip disabled, equip **UDPFS** manually before launching.
 
 Keep all support files in `POPS/` under the server's shared root (`udpfs:/POPS/` while
@@ -257,6 +257,16 @@ RiptOPL is running). Automatic equip reads this folder only and never substitute
 your own `POPSTARTER.ELF`, `POPS_IOX.PAK`, VCDs and other POPS dependencies there at their
 normal paths. Use uppercase `.VCD` and exact path casing on Linux servers. RiptOPL does not migrate
 existing saves.
+
+**BIN/CUE without conversion.** A game can also be `POPS/<game>.cue` (or `.CUE`)
+plus the `.bin` file(s) it names, in the same folder. RiptOPL lists it like a VCD, and the driver
+presents it to POPSTARTER as `POPS/<game>.VCD`, built on the fly. A real `.VCD` with the same
+name always wins, and the list shows that game once. One `.bin` per disc or one per track (Redump)
+both work. Upstream limits: track 1 must be MODE2/2352, no PREGAP/POSTGAP, every track needs INDEX 01,
+`.bin` sizes must be multiples of 2352, cue sheets up to 16 KiB and 99 tracks, images under 4 GiB.
+The driver opens each `.bin` once at start (about 10 ms per file) and uses about 46 KB more IOP RAM
+than 1.0.0. A cue game's disc ID is not read from the image in the list or for the RetroGEM barcode; name
+the file `SLUS_123.45.Title.cue` if you want the ID shown. **NOT TESTED** on a real console.
 
 | Optional file in the server's `POPS/` | Memory-card destination | Contents |
 | --- | --- | --- |
@@ -485,5 +495,5 @@ re-documented here:
 
 ---
 
-Source: [ps1-vcd.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/ps1-vcd.html).
+Source: [ps1-vcd.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/ps1-vcd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).

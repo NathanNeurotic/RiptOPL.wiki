@@ -163,7 +163,7 @@ perspective geometry and animation while preserving the normal R3 Favorite actio
 
 **Okeanos — POPS UDPFS / BDM-UDPFS Assault**
 
-**[BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases)** by **[Okeanos](https://github.com/Okeanos86)** — the UDPFS Assault 1.0.0 POPSTARTER BDMA driver, which serves VCDs, POPS files and VMC saves from a UDPFS server, based on israpps' BDM Assault. Credits also belong to krHACKen (POPSTARTER), ps2max32 / rickgaiser (UDPFS/UDPRDMA), pcm720 (udpfsd), Gageformer, and the PS2SDK contributors. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs) and the bundled upstream notices.
+**[BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases)** by **[Okeanos](https://github.com/Okeanos86)** — the UDPFS Assault (TEST 2026-10-28) POPSTARTER BDMA driver, which serves VCDs, BIN/CUE games, POPS files and VMC saves from a UDPFS server, based on israpps' BDM Assault. Credits also belong to krHACKen (POPSTARTER), ps2max32 / rickgaiser (UDPFS/UDPRDMA), pcm720 (udpfsd), Gageformer, and the PS2SDK contributors. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs) and the bundled upstream notices.
 
 **saildot4k — BDMA-ATA / exFAT HDD**
 
@@ -332,7 +332,7 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/b4c23bdac8f983a4b4e3456d4036b8645cf95842/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/33838c2bfee8d778b8736bfe1f4160ee07b0cabb/LICENSE)
 file in the repository for the full terms.
 
 **Why a fork at all, rather than contributing upstream?**
@@ -348,5 +348,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/credits.html).
+Source: [credits.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).

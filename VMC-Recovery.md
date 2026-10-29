@@ -20,7 +20,7 @@ Neutrino's BDM mapper supports multiple extents and shares a 64-fragment budget 
 
 Report card size/path, PS2 model, exact build, device, filesystem, VMC/PADEMU state, error text, and whether the same unchanged file works after restart. An already expanded Custom ELF path from older config save behavior must be re-entered after updating; repeated save/reload should preserve it after #885.
 
-For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/b4c23bdac8f983a4b4e3456d4036b8645cf95842/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
+For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/33838c2bfee8d778b8736bfe1f4160ee07b0cabb/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
 
 ## New native BDM cards: contiguous reservation
 
@@ -90,8 +90,21 @@ On the internal HDD each action is synced before the page reports it done.
 A card image with ECC data, such as a PCSX2 `.ps2` file, can be listed and copied out, but it is never
 changed here. With writes disabled in Settings, only listing is offered.
 
+## Fragment-count diagnostics
+
+When a native BDM VMC is fragmented, the launch warning shows its fragment
+count and asks whether to continue with the physical memory card in that slot.
+The fragmented VMC remains disabled. Cancel stops the launch and shows recovery
+advice: back up the VMC to a PC before removing and copying it back. Never delete
+the only copy; recopying is not guaranteed to make a file contiguous.
+
+Unknown layouts and out-of-range LBAs keep their own warnings. This does not
+change Neutrino's separate VMC mapping. Adapted from belomaxorka/YAOPL
+[c19eed08](https://github.com/yaopl/yaopl/commit/c19eed0850aed1ec30286f8448681043144b9d5c);
+console validation remains pending.
+
 **Related guide:** [Virtual Memory Cards](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards).
 
 ---
 
-Source: [docs/VMC.md @ b4c23bdac8f9](https://github.com/NathanNeurotic/RiptOPL/blob/b4c23bdac8f983a4b4e3456d4036b8645cf95842/docs/VMC.md).
+Source: [docs/VMC.md @ 33838c2bfee8](https://github.com/NathanNeurotic/RiptOPL/blob/33838c2bfee8d778b8736bfe1f4160ee07b0cabb/docs/VMC.md).

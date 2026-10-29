@@ -76,11 +76,11 @@ RiptOPL's **C\+\+ edition on ps2build** is built in collaboration with
   every device. Imports an existing uOPL / wOPL `favourites.bin`.
 - **Neutrino external core (per-game)** — hand a game to an external `neutrino.elf` instead of OPL's
   built-in core, with a full **Neutrino Path** setting and a structured **Launch Args** screen.
-- **Network boot** — stream games from a PC over the LAN as their own list via **UDPBD** or **UDPFS** (Neutrino).
+- **Network boot** — stream games from a PC over the LAN as their own list via **UDPBD** or **UDPFS** (Neutrino by default; UDPBD and UDPFS IMG also run on the OPL core).
 - **PS1 games — two cores, flexible display** — **POPSTARTER** (`*.VCD`) and
   **Ember** (`*.cue`) share one PS1 library, while **PS2/PS1 Game Display** offers
   separate L3 views, a combined Mixed list with filters, or a locked PS2/PS1 list. UDPFS Files lists
-  Ember and uppercase VCDs; UDPBD and UDPFS IMG remain Ember-only; [POPS UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs) uses Okeanos’s network-only UDPFS Assault driver; APA HDD supports `__.EMBER` and `__.EMBER0`–`9`.
+  Ember and uppercase VCDs; UDPBD and UDPFS IMG remain Ember-only; [POPS UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs) uses Okeanos’s network-only UDPFS Assault driver and also plays `POPS/*.cue` \+ `.bin` games without conversion; APA HDD supports `__.EMBER` and `__.EMBER0`–`9`.
 - **Category settings layout** — organised category pages (Game Sources, General \& System, Network, Interface, Game Launching, PS Emulation Settings, Controller Settings, Audio Settings, Language) instead of one flat list.
 - **Ready-to-use defaults** — cover art, notifications and the PS2 logo are on out of the box; the menu starts in 4:3 with sound and menu vibration off, and storage devices ship off until enabled under Game Sources.
 
@@ -202,7 +202,7 @@ Jump straight in, or use the search box up top to find any device, setting, or t
 **[OPL HTTP PC server](https://github.com/Docmine17/Open-PS2-Loader-HTTP)** by **[Docmine17](https://github.com/Docmine17)** — the PC side of RiptOPL’s **HTTP** protocol: a small static HTTP server with byte-range support that serves your `games.csv` catalog and streams the ISOs. RiptOPL works with it **unmodified** — no new API, no catalog conversion, no changed layout — with host conformance checks against the upstream server; PS2 hardware validation is still pending.\
 **[PS2RD CHT Manager](https://github.com/TheRealNextria/PS2RD-CHT-Manager)** by **[TheRealNextria](https://github.com/TheRealNextria)** — PC manager for the PS2RD `.cht` cheat files RiptOPL reads from your device's `CHT` folder.\
 **[Ember](https://github.com/Gageformer/Ember)** by **[Gageformer](https://github.com/Gageformer)** — a PS1 emulator running natively on the PS2, used as RiptOPL's second PS1 core alongside POPSTARTER. Ships as an `EMBER/` folder inside the release package, bundled unmodified under the Ember Public Beta Testing Licence (`EMBER/LICENSE-BETA.txt`); [releases](https://github.com/Gageformer/Ember/releases).\
-**[BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases)** by **[Okeanos](https://github.com/Okeanos86)** — UDPFS Assault 1.0.0, the POPSTARTER network VCD driver RiptOPL ships as `POPS/usbd.irx.udpfs`: it reads every VCD file and writes VMC saves on the PC. Based on israpps' BDM Assault.\
+**[BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases)** by **[Okeanos](https://github.com/Okeanos86)** — UDPFS Assault (TEST pre-release of 2026-10-28), the POPSTARTER network VCD driver RiptOPL ships as `POPS/usbd.irx.udpfs`: it reads every VCD file, plays `.cue` \+ `.bin` games without conversion and writes VMC saves on the PC. Based on israpps' BDM Assault.\
 **[POPStarter](https://www.psx-place.com/resources/popstarter.683/)** by **krHACKen** — a PS1 launcher built around Sony's native **POPS** emulator for the PS2, used as RiptOPL's primary PS1 core alongside Ember. POPStarter provides the compatibility and launch layer for running PS1 VCDs from USB, MX4SIO, MMCE, iLink, internal HDD, and SMB; RiptOPL's iLink handoff is wired but still awaiting a passing hardware retest. The official POPStarter r13 package contains no Sony emulator binaries, libraries, or BIOS files; those components must be supplied separately by the user. Official download, documentation, compatibility information, and releases are maintained on [PSX-Place](https://www.psx-place.com/resources/popstarter.683/).\
 **[ORBIT Neutrino RA runtime](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2)** by **[Daniel (danielnuld)](https://github.com/danielnuld)** — the existing RA-capable Neutrino runtime, bundled only in the RetroAchievements kit. Based on Neutrino by Maximus32 and xeRAbora protocol work by hacan359; AFL-3.0. Exact release, archive digest and source commit ship in `neutrino/ORBIT-RA.json`. Standard kits retain ordinary upstream Neutrino.\
 **[Neutrino](https://github.com/rickgaiser/neutrino)** by **[rickgaiser](https://github.com/rickgaiser)** — a small, fast, modular PS2 device emulator, and RiptOPL's second PS2 loader core alongside OPL's own. Ships as a ready-to-use `neutrino/` folder inside each installable ZIP (drag-and-drop to `mc?:/neutrino/`), under the **AFL-3.0** licence; [releases](https://github.com/rickgaiser/neutrino/releases).\
@@ -224,5 +224,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/index.html).
+Source: [index.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

@@ -34,8 +34,8 @@ the same `CD/` or `DVD/` placement and naming rules as ISO. APA installations
 require an appropriate installer rather than copying a file into a folder.
 
 When Neutrino is selected for a direct ZSO image, RiptOPL falls back to OPL on
-paths with a built-in core. UDPFS/UDPBD have no such fallback, so a compressed
-image reaching Neutrino directly is refused. A **server-decoded virtual ISO**
+paths with a built-in core, which now include UDPBD and UDPFS IMG. UDPFS Files has
+no such fallback, so a compressed image reaching Neutrino there is refused. A **server-decoded virtual ISO**
 over UDPFS avoids this restriction: Neutrino receives ISO data, not ZSO bytes.
 
 See the [ZSO guide](https://github.com/NathanNeurotic/RiptOPL/wiki/ZSO)
@@ -136,5 +136,5 @@ and [edition guide](https://github.com/NathanNeurotic/PS2-Servers/blob/main/docs
 
 ---
 
-Source: [game-formats.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/game-formats.html).
+Source: [game-formats.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/game-formats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/game-formats.html).

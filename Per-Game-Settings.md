@@ -50,12 +50,12 @@ Config key: `$CoreLoader` — no key is written while the picker reads **Default
 The screen adapts immediately when you change this picker — see
 [Core-aware adaptation](#core-aware-adaptation) below.
 
-**i UDPBD / UDPFS games always launch through Neutrino**
+**i UDPBD / UDPFS games default to Neutrino**
 
-Network-boot games (UDPBD / UDPFS) have no OPL core backend, so they launch through Neutrino.
-The Loader Core selector is locked to **Neutrino** on UDPBD, UDPFS **IMG**, and UDPFS
-**Files** games, including Favorites that resolve back to those sources. If
-`neutrino.elf` is missing, OPL warns you and returns to the menu — there is no fallback.
+UDPFS **Files** games have no OPL core backend: their Loader Core selector is locked to
+**Neutrino**, including Favorites that resolve back to them, and a missing `neutrino.elf`
+returns you to the menu. UDPBD and UDPFS **IMG** games launch through Neutrino by default; set the
+Loader Core to `<OPL>` to use OPL's own core (on these games **Default** means Neutrino).
 
 <a name="neutrino-args-video"></a>
 
@@ -260,7 +260,7 @@ will be silently ignored at launch.
 | PADEMU / Pad Macro panels | **Active** | Shows "not used with Neutrino core" |
 | OSD Language panel | **Active** | Shows "not used with Neutrino core" |
 | VMC panel | **Active** | **Active** (via -mc0/-mc1) |
-| Loader Core selector | **Active** where supported | **Active** where supported; locked to Neutrino for UDPFS/UDPBD, and locked away from Neutrino for SMB/HTTP/PS1 |
+| Loader Core selector | **Active** where supported | **Active** where supported; locked to Neutrino for UDPFS Files (on UDPBD/UDPFS IMG, Default means Neutrino), and locked away from Neutrino for SMB/HTTP/PS1 |
 
 **i PS1 games**
 
@@ -353,5 +353,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/per-game-settings.html).
+Source: [per-game-settings.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

@@ -283,7 +283,7 @@ The `eth_prefix` key (set via **Settings → Game Sources → ETH Prefix Path**)
 
 ## See also
 
-- [Network Boot UDPBD \& UDPFS — block-level streaming via Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
+- [Network Boot UDPBD \& UDPFS — streaming via Neutrino or the OPL core](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
@@ -299,5 +299,5 @@ The `eth_prefix` key (set via **Settings → Game Sources → ETH Prefix Path**)
 
 ---
 
-Source: [smb.html @ e055fe5dd3c6](https://github.com/NathanNeurotic/RiptOPL/blob/e055fe5dd3c65a109b3be5c318db6bfa9eca1127/smb.html).
+Source: [smb.html @ faa717e27ce2](https://github.com/NathanNeurotic/RiptOPL/blob/faa717e27ce27d652fec3ed780c2fdcc1c26c482/smb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/smb.html).

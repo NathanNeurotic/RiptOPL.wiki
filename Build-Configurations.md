@@ -14,7 +14,7 @@ and `RIPTOPL-RA-VARIANTS-IncebtIon.zip` for its IncebtIon-theme kit. The
 publisher packs them only from builds of the released commit and SDK suite. Every channel
 also publishes `RIPTOPL-LANGS.zip`, the translations and their fonts.
 
-Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/b4c23bdac8f983a4b4e3456d4036b8645cf95842/docs/PS2BUILD-MIGRATION.md),
+Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/33838c2bfee8d778b8736bfe1f4160ee07b0cabb/docs/PS2BUILD-MIGRATION.md),
 then use the existing builder:
 
 ```sh
@@ -90,4 +90,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ b4c23bdac8f9](https://github.com/NathanNeurotic/RiptOPL/blob/b4c23bdac8f983a4b4e3456d4036b8645cf95842/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ 33838c2bfee8](https://github.com/NathanNeurotic/RiptOPL/blob/33838c2bfee8d778b8736bfe1f4160ee07b0cabb/docs/BUILD-CONFIGURATIONS.md).
