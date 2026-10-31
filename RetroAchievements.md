@@ -364,6 +364,9 @@ launch or a network settings change waits until the page has loaded.
   then shows its title and achievement count with a note to play it once. A failed connection is
   tried once per session; **Select** tries again. TCP needs the menu's own network stack, so UDPFS
   and UDPBD cannot open it.
+  A set opened from a game's **View achievements** is also saved as `<device>/RA/<serial>.ach` beside
+  the watch list; with **In-Game Menu** on, the game's next launch shows it on the menu's Achievements
+  page with what is left to hunt ([IGR.md](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference)). Open it again to bring the list up to date.
 - **The HTTPS lookup** uses [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) 3.6.7 (RA edition only,
   Apache-2.0, `LICENSE-MBEDTLS.txt` in the package) with TLS 1.3/1.2 and full certificate checks
   against five embedded roots (`third_party/ca-roots`). The PS2 has no hardware random number
@@ -428,16 +431,18 @@ Each edition build regenerates its assets and objects under `build/editions/<edi
 switching between RA and a standard edition needs no clean step. See
 [release channels and packaging](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference) for packaging.
 
-The `rolling-ra` channel publishes the kit as **`RIPTOPL-RetroAchievements.zip`**, built to the same
-shape as the standard kit: `POPS/`, `EMBER/`, `neutrino/` and the PC-tool shortcuts, with
+The `rolling-ra` channel publishes the kit as **`RIPTOPL-RetroAchievements-<version>.zip`**, built to the same
+shape as the standard kit: `POPS/`, `EMBER/`, `neutrino/` (here the
+[ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2), see
+[Neutrino in the RA edition](#neutrino-in-the-ra-edition)) and the PC-tool shortcuts, with
 `APPS/APP_RIPTOPL-RA/RIPTOPL-RA.ELF`, matching `ART/RIPTOPL-RA.ELF_*.png` artwork, and
 `APP_RIPTOPL-RA.psu`. The PSU contains only the direct files of `APP_RIPTOPL-RA`; import it with a
 PS2 save manager for a memory-card installation, then copy the other folders separately.
 
-The same channel carries the IncebtIon-theme kit (`RIPTOPL-RetroAchievements-IncebtIon.zip`, with
+The same channel carries the IncebtIon-theme kit (`RIPTOPL-RetroAchievements-IncebtIon-<version>.zip`, with
 `RIPTOPL-RA-IncebtIon.ELF` and `APP_RIPTOPL-RA-IncebtIon.psu`; inside it the app is still
-`APP_RIPTOPL-RA`), and `RIPTOPL-RA-VARIANTS.zip` with the `pademu0` loader (pad emulation compiled
-out); `RIPTOPL-RA-VARIANTS-IncebtIon.zip` is the same loader with the IncebtIon theme. The kit also carries **`xeRAbora.url`** (pointing directly to the paired
+`APP_RIPTOPL-RA`), and `RIPTOPL-RA-VARIANTS-<version>.zip` with the `pademu0` loader (pad emulation compiled
+out); `RIPTOPL-RA-VARIANTS-IncebtIon-<version>.zip` is the same loader with the IncebtIon theme. The kit also carries **`xeRAbora.url`** (pointing directly to the paired
 [v1.0.1 release](https://github.com/hacan359/xerabora/releases/tag/v1.0.1)),
 because the loader does nothing without the PC client.
 
@@ -451,7 +456,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/983cc93b93c83115a177804271882b35f0c7f060/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -572,5 +577,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/retroachievements.html).
+Source: [retroachievements.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).

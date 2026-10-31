@@ -6,15 +6,18 @@ settings within an edition. GCC and LLVM select compilers. Configuration
 candidates are not extra release channels and cannot replace standard release kits.
 
 Releases carry them for every theme, as the original did: the Korium and IncebtIon
-channels each publish `RIPTOPL-VARIANTS.zip` (`pademu0`, `ds5`, `extras`, `extras_ds5`)
-and `RIPTOPL-DEBUG.zip` (every other nonstandard configuration), built with that channel's
+channels each publish `RIPTOPL-VARIANTS-<version>.zip` (`pademu0`, `ds5`, `extras`, `extras_ds5`)
+and `RIPTOPL-DEBUG-<version>.zip` (every other nonstandard configuration), built with that channel's
 theme, one folder per configuration with its GCC `RIPTOPL.ELF` and build manifest; the
-RetroAchievements channel publishes `RIPTOPL-RA-VARIANTS.zip` (`pademu0`, as `RIPTOPL-RA.ELF`)
-and `RIPTOPL-RA-VARIANTS-IncebtIon.zip` for its IncebtIon-theme kit. The
+RetroAchievements channel publishes `RIPTOPL-RA-VARIANTS-<version>.zip` (`pademu0`, as `RIPTOPL-RA.ELF`)
+and `RIPTOPL-RA-VARIANTS-IncebtIon-<version>.zip` for its IncebtIon-theme kit. The
 publisher packs them only from builds of the released commit and SDK suite. Every channel
-also publishes `RIPTOPL-LANGS.zip`, the translations and their fonts.
+also publishes `RIPTOPL-LANGS-<version>.zip`, the translations and their fonts. Every archive
+name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-3925.zip`; the
+loader ELFs, PSUs, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed names, so their download
+links never change. The release notes name the version at the top.
 
-Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/983cc93b93c83115a177804271882b35f0c7f060/docs/PS2BUILD-MIGRATION.md),
+Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/docs/PS2BUILD-MIGRATION.md),
 then use the existing builder:
 
 ```sh
@@ -43,7 +46,7 @@ version. Nonstandard version strings also name their configuration.
 | `eesio_debug` | EE serial logging via the installed SIOCookie package, plus the menu debug resources. |
 | `ingame_debug_uart` | PPC UART menu/in-game debug modules and CDVDMAN diagnostics. |
 | `iopcore_debug_uart` | Also enable memory-card module diagnostics. |
-| `ingamediag` | In-game freeze report: after a freeze, the IGR combo writes `mc0:/RIPTFRZ.TXT`. Refused with RetroAchievements. |
+| `ingamediag` | In-game freeze report: after a freeze (the IGR combo, a power-button tap, or 15 s with no controller data) the report shows on the TV, then a power-button tap writes `mc0:/RIPTFRZ.TXT`, including the game's IOP allocations and 0xFF overrun runs. Refused with RetroAchievements. |
 
 Menu/core transport flags agree (`TTY_PPC_UART` versus `TTY_PPC` is the existing
 interface between those components). In-game debug removes SMSTCPIP's reduced
@@ -90,4 +93,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ 983cc93b93c8](https://github.com/NathanNeurotic/RiptOPL/blob/983cc93b93c83115a177804271882b35f0c7f060/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ 594fa9e0f79b](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/docs/BUILD-CONFIGURATIONS.md).

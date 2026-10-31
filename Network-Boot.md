@@ -404,5 +404,5 @@ the OPL built-in core and does not require Neutrino).
 
 ---
 
-Source: [network-boot.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/network-boot.html).
+Source: [network-boot.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

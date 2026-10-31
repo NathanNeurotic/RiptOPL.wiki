@@ -9,7 +9,7 @@ These library features came from [RIPPS2](https://github.com/akilluminati47/RIPP
 
 | Feature | Where | Saved as |
 | --- | --- | --- |
-| All Games list | Settings → Game Sources → **All Games List** | `all_games` (Off) |
+| All Games list | Settings → Interface → **Library: All Games List**, or Settings → Game Sources → **All Games List** | `all_games` (Off) |
 | Show hidden games | Settings → Game Sources → **Show Hidden Games** | `show_hidden` (Off) |
 | Sort order | Settings → Interface → **Sort Games**: Off, A to Z, Last played | `autosort` |
 | Random game | Start menu → **Random Game**, under Launch PS2 Disc | nothing |
@@ -21,11 +21,21 @@ These library features came from [RIPPS2](https://github.com/akilluminati47/RIPP
 
 ## All Games list
 
+Turn it on with **Settings → Interface → Library: All Games List** (right under Theme View, and it works
+with every view) or **Game Sources → All Games List**; both are the same setting.
 With **All Games List** on, the Favourites page becomes **All Games**: one list of the PS2 games,
-PS1 games and apps of every device that is started. Device tabs whose games are on it step aside.
-Tabs for devices set to Manual, and the network share picker, stay so those can still be started.
-When the same title is on two devices, each row shows its device's name. The menu opens on this
-page when the setting is on.
+PS1 games and apps of every device that is started. Device tabs whose games are on it step aside,
+and so does the Apps tab once the apps are on it. All Games starts the apps itself when
+Applications Page Start Mode is Manual, so that tab goes too; with it Off there are no apps and no
+tab. Tabs for devices set to Manual, and the network share picker, stay so those can still be
+started. A device that is pulled out, or whose start mode is switched Off, leaves the list with its
+tab. When the same title is on two devices, each row shows its device's name. The page draws no
+page icon, since it is not any one device. The menu opens on this page when the setting is on.
+
+Turning the setting off brings back every tab that is otherwise shown. A device that is pulled out,
+or whose start mode is Off, keeps its tab hidden until it comes back or is switched on. If Favourites Page Start Mode is Off, the Favourites
+page goes away with it and the menu moves to the startup page (Settings → Game Sources → Default
+Menu), or to the first tab when that page is not available.
 
 L3 on All Games cycles **All**, **PS2**, **PS1**, **Apps**, **Favourites** and **Recent**. R3 stars
 or unstars a row in place, and starred rows draw the favourite star. If the star cannot be saved,
@@ -121,11 +131,11 @@ JPG support costs about 261 KB in the ELF (101 KB packed).
 
 - [Favourites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage) for how `favourites.bin` and `recents.bin` are saved.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for every setting's starting value.
-- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/983cc93b93c83115a177804271882b35f0c7f060/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the RIPPS2 port.
+- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the RIPPS2 port.
 
 **Detailed reference:** [Game library reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference).
 
 ---
 
-Source: [library.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/library.html).
+Source: [library.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).

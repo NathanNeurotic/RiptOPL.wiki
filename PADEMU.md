@@ -66,7 +66,7 @@ already hardware-proven.
 
 **You do not have to build it yourself**
 
-Each standard release's `RIPTOPL-VARIANTS.zip` (Korium and IncebtIon) carries a ready-made DualSense loader in its
+Each standard release's `RIPTOPL-VARIANTS-<version>.zip` (Korium and IncebtIon) carries a ready-made DualSense loader in its
 `ds5` folder, and `extras_ds5` adds in-game screenshots and right-to-left language
 support. Each folder holds its own `RIPTOPL.ELF` and build manifest, built from the released
 commit. The same archive's `pademu0` folder is a loader with pad emulation compiled out.
@@ -98,5 +98,5 @@ Emulation itself is on.
 
 ---
 
-Source: [pademu.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/pademu.html).
+Source: [pademu.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/pademu.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/pademu.html).

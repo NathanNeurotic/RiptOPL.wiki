@@ -191,13 +191,13 @@ hides a base block. The [contiguous numbering rule](#block-families) applies to 
 
 | Key | Value | Meaning |
 | --- | --- | --- |
-| `views` | comma list of `list`, `coverflow`, `psbbn`, `grid` | The views the theme offers (a bitmask inside the loader). Holding L3 always steps through them in the fixed order list, coverflow, psbbn, grid, whatever order `views=` lists them in. Absent: the theme's own view (the first `PSBBNFlow`, `Coverflow` or `Grid` element among the base's contiguous `mainN` blocks gives psbbn, coverflow or grid, else list; `appsMain`, `vcdMain` and `favsMain` blocks do not count) plus every view it declares a `<view>.` key for. |
+| `views` | comma list of `list`, `coverflow`, `psbbn`, `grid` | The views the theme offers, and only those. Holding L3 always steps through them in the fixed order list, coverflow, psbbn, grid, whatever order `views=` lists them in. Absent: **every** view; a view the theme does not declare is built for it (see [Fallback views](#fallback-views)). The theme's own view, its default, is the first `PSBBNFlow`, `Coverflow` or `Grid` element among the base's contiguous `mainN` blocks (psbbn, coverflow or grid), else list; `appsMain`, `vcdMain` and `favsMain` blocks do not count. |
 | `default_view` | a view name | The view used until the user picks one, and when the user's pick is not offered. Absent, or naming a view the theme does not offer: the theme's own view if `views=` offers it, else the first offered view in the order list, coverflow, psbbn, grid. |
 | `<view>.inherit` | `0` | That view never falls back to the base blocks: it brings its whole main and info layout. |
 | `<view>.<global key>` | as the key | Overrides `use_default`, `use_real_height`, `coverflow_cover_offset` and the colour keys in that view. |
 
 - Make the base the List view. Stock OPL and other forks ignore the prefixed blocks, so they still load the theme as a list.
-- The user's Theme View choice is one setting for every theme (`theme_view=`). A theme that does not offer it shows its `default_view`.
+- The user's Theme View choice is one setting for every theme (`theme_view=`). A theme that does not offer it (it limits itself with `views=`) shows its `default_view`.
 - Only the active view is built. Switching views reloads the theme, so it costs no extra memory.
 - Names stay within 47 characters; the longest prefixed key, `coverflow.favsVcdMain12_reflection_offset`, is 41\.
 - The built-in `<OPL>` theme offers List, Coverflow, PSBBN Flow and Grid. Each still lives in its own file
@@ -205,6 +205,80 @@ hides a base block. The [contiguous numbering rule](#block-families) applies to 
   references for a view's blocks.
 
 Full reference: [THEME\_ENGINE.md, Views](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#views-multi-view-themes--this-fork).
+
+<a name="fallback-views"></a>
+
+### Fallback views — *this fork*
+
+A theme without `views=` offers all four views, even when it only describes one. When the user picks a view the
+theme does not declare, it is built from the theme's own layout. The background, colours, fonts, menu icons, hints, text and
+the whole info page stay the theme's. Only the **presenter** is swapped, for the one in the built-in `<OPL>`
+theme's file for that view (`misc/theme_coverflow.cfg`, `misc/theme_psbbn_flow.cfg`,
+`misc/theme_grid.cfg`, or `misc/conf_theme_OPL.cfg` for List). Design: KrahJohlito. Added in
+[RiptOPL #183](https://github.com/NathanNeurotic/RiptOPL/pull/183); NOT TESTED on hardware or with community themes.
+
+- In each of `main`, `appsMain`, `vcdMain`, `favsMain`, `favsVcdMain` and
+  `favsAppsMain`, the first `ItemCover`, `Coverflow`, `PSBBNFlow` or `Grid` block
+  becomes that file's presenter for the family, in the same slot (so it draws at the same depth). Any further one is hidden.
+- An `ItemsList` without `devices=` keeps its font and colours but takes that file's list position and size
+  (the title strip in Coverflow and Grid, the right-hand column in PSBBN Flow, the left panel in List).
+- A theme with no cover at all gets the presenter after its last `mainN` block. Apps and PS1 pages get the file's own
+  `appsMain`/`vcdMain` presenter in the same slot unless the theme put a block there.
+- Info blocks and the theme's own `<view>.` blocks are never touched. The theme's static art is not moved, so a
+  built view can overlap it. To keep a theme to the views it was designed for, list them in `views=`.
+
+<a name="sd-hd-layouts"></a>
+
+### SD and HD layouts (`_sd` / `_hd`) — *this fork*
+
+One `conf_theme.cfg` can carry a 4:3 layout and a 16:9 layout, so a theme no longer needs separate SD and
+HD/widescreen packages. Ideas: KrahJohlito (uOPL/wOPL's `wsX` key) and Berion (`_sd`/`_hd`
+suffixes that fall back to the plain key). Added in [RiptOPL #181](https://github.com/NathanNeurotic/RiptOPL/pull/181); NOT TESTED on hardware.
+
+Add `_hd` to **any** key for the value used while **Settings → Interface → Widescreen** is on, or
+`_sd` for the value used while it is off. A key without a variant for the current mode keeps its plain value, so a
+theme without these keys looks exactly as before:
+
+```
+main3:
+	type=AttributeImage
+	attribute=#Compatibility
+	x=420
+	y=300
+	x_hd=455          # 16:9: closes the gap the narrower 16:9 badges leave
+	y_hd=310          # Y can differ too
+	wsX=455           # uOPL/wOPL spelling of x_hd; also read (x_hd wins if both are given)
+
+bg_color_hd=#101018              # globals work the same way
+coverflow.main2_y_hd=250         # and so do view-prefixed keys
+main9_type_hd=StaticText         # an element that only exists in 16:9
+```
+
+| Key | Value | Meaning |
+| --- | --- | --- |
+| `<key>_hd` | as `<key>` | Used instead of `<key>` while Widescreen is on. |
+| `<key>_sd` | as `<key>` | Used instead of `<key>` while Widescreen is off. Handy for a theme authored 16:9-first. |
+| `wsX` (in a block) | as `x` | The uOPL/wOPL key: the element's x in 16:9. Same as `x_hd`; `x_hd` wins if both are given. Negative values count from the right edge, as for `x`. |
+| `hd_autofit` | `0` / `1` | `1`: in 16:9, keep the 4:3 layout's proportions automatically (below). Default `0`. Works as `<view>.hd_autofit` too. |
+
+**Precedence.** The variant replaces its plain key before anything else reads the file, so the view rules above still apply
+on top: `coverflow.main2_x_hd` → `coverflow.main2_x` → `main2_x_hd` → `main2_x`.
+
+**`hd_autofit=1`.** In 16:9 OPL draws scaled widths at 3/4 but leaves x where it was, which opens gaps between
+neighbouring elements (badge rows, a cover beside its case). With `hd_autofit=1` each element's x becomes
+`320 + (x − 320) × 3/4`: the whole 4:3 composition shrinks horizontally about the screen centre, so edges, centres and
+the gaps between elements keep their 4:3 shape whatever the alignment, and text/list boxes narrow to match their already-narrower
+text. It is the one placement that can be computed exactly; spreading a layout across the extra 16:9 width depends on the
+designer's intent, which is what `_hd` keys are for. Left alone: elements with their own `x_hd`/`wsX`,
+the background and anything as wide as the screen, `Coverflow`/`PSBBNFlow`/`Grid` (they lay themselves
+out for 16:9 already), and `scaled=0` images.
+
+- Switching Widescreen in Settings reloads a theme that has any `_sd`/`_hd`/`wsX`/`hd_autofit` keys, once the settings page is closed. Other themes are not reloaded.
+- Keep the plain keys as your 4:3 layout: stock OPL and other forks ignore the variants and use them.
+- The background stays one setting for both modes unless the theme gives its keys `_hd` variants.
+- Names stay within 47 characters including the suffix; `coverflow.favsVcdMain12_reflection_offset_hd` is 44\.
+
+Full reference: [THEME\_ENGINE.md, SD and HD layouts](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#sd-and-hd-layouts-_sd--_hd--this-fork).
 
 <a name="global-properties"></a>
 
@@ -731,28 +805,51 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/983cc93b93c83115a177804271882b35f0c7f060/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
 ## The Grid element
 
-Use `type=Grid` for the page's covers in rows and columns, the selected cover framed in the selected-text colour
-and the others dimmed. Left/Right step one cover; Up/Down step one row and keep the column (a short last row takes its last
-cover). Up on the top row and Down on the bottom row switch to the previous or next device page, as Up/Down do in Coverflow.
-The selected row stays in the middle of the grid where the list allows, and the grid never scrolls past its last row. A
-position counter (`12/40`) sits under the grid's lower right corner. Idea: KrahJohlito (multi-view themes).
-Added in [RiptOPL #121](https://github.com/NathanNeurotic/RiptOPL/pull/121); NOT TESTED on hardware.
+Use `type=Grid` for the page's covers in rows and columns. The selected cover is drawn 12% larger and last,
+over its neighbours, inside a soft glow and a 2-pixel frame in the selected-text colour; the others are a step darker under
+a vignette. Left/Right step one cover; Up/Down step one row and keep the column (a short last row takes its last cover),
+and stop at the top and bottom rows. L1/R1 turn a whole page, the cursor keeping its place on it (on a short last page, a place past the last cover takes
+the last cover), and wrap at either end as they do in the list; with every cover on one page they do nothing. The grid shows whole pages: the page holding the selection stays still while the cursor moves on it,
+a new page slides in as the old one slides out (at Coverflow's Animation Speed; Off turns the slide off), and a short last
+page keeps its covers in their cells from the top. A position counter (`12/40`) sits under the grid's lower right
+corner.
+
+The devices sit in a slim sidebar on the left, one glyph each, the page on screen lit. Left from the grid's first column
+opens it into a drawer with the devices' names; Up/Down there switch device (the grid shows that device at once), and
+Right, Cross or Circle go back to the covers. Hold the right stick to one side for half a second and the selected case turns
+over to its back cover (`COV2`), the way the stick leans; it stays turned until the stick turns it home.
+*Settings → Interface → Coverflow Settings → Grid Layout* swaps the theme's shape for 4 × 2, 5 × 2, 3 × 2 Large or
+6 × 3 Compact (6 × 2, 7 × 2, 5 × 2 and 8 × 3 on a 16:9 picture), and *Dim Side Covers* there makes the vignette full
+strength. Idea: KrahJohlito (multi-view themes); the pages, slide, selection, vignette, case flip, sidebar, tiles and layouts
+follow RIPPS2's grid (akilluminati47).
+Added in [RiptOPL #121](https://github.com/NathanNeurotic/RiptOPL/pull/121); NOT TESTED on hardware. Sidebar, slide, flip, vignette, tiles and Grid Layout: [RiptOPL #196](https://github.com/NathanNeurotic/RiptOPL/pull/196); NOT TESTED on hardware.
 
 | Property | Grid behaviour |
 | --- | --- |
 | `x`, `y` | Centre of the whole grid; default is the screen centre. |
 | `width`, `height` | One cover; default 80 × 112\. In widescreen the cover and the column pitch narrow with the aspect correction. |
-| `<block>_rows`, `<block>_columns` | Grid shape, read from the theme's **first** `Grid` block only (navigation needs one column count): default 3 rows of 4, at most 6 columns and 4 rows, and never more than 16 covers (rows are dropped first). |
+| `<block>_rows`, `<block>_columns` | Grid shape, read from the theme's **first** `Grid` block only (navigation needs one column count): default 3 rows of 4, at most 8 columns and 4 rows, and never more than 24 covers (rows are dropped first). Grid Layout, when set, replaces them. |
 | `<block>_spacing` | Gap between covers in pixels, from the first `Grid` block; default 16\. |
 | `pattern`, `default`, `count` | Native artwork suffix (default `COV`), missing-art asset and cache capacity, as for `Coverflow`. |
 | `overlay`, `overlay2`, overlay corners | Native frame layers, scaled with each cover. Author corners against the element's `width` / `height`. |
 | `font` | Font for the position counter. |
+| `<block>_counter` | `0` hides the position counter; default `1`. From the first `Grid` block. |
+| `<block>_title` | `1` draws the selected title on its own line under the grid, centred and kept clear of the counter; default `0`. From the first `Grid` block. |
+| `<block>_title_y`, `<block>_title_font` | That line's centre (default: just under the grid) and font slot (default `0`). |
+| `<block>_devices` | `0` drops the device sidebar: Up on the top row and Down on the bottom row then switch device page, as Up/Down do in Coverflow, and Left on the first column goes to the last cover of the row above. Default `1`. From the first `Grid` block. |
+| `<block>_vignette` | The other covers' vignette: `0` off, `1` weak (default), `2` full. From the first `Grid` block. |
+| `<block>_coverless` | A game with no cover art: `default` shows the `default` image (the default), `name` a glass tile with its name, `serial` a glass tile with the serial its case prints (`SLUS-20482`; the name when it has none). From the first `Grid` block. |
+| `<block>_flip` | `0` turns the case flip off; default `1`. Each `Grid` block with it keeps a few back covers (`COV2`) in memory. |
+
+For a 16:9 picture, give the grid its own shape with the SD/HD keys (`_sd` / `_hd`): a cover
+draws at three quarters of its width there, so more columns fit, e.g. `columns_hd=6`. The built-in Grid view shows
+4 × 2 covers of 107 × 150, and 6 × 2 on 16:9, with serial tiles for games without art.
 
 Keep a one-row `ItemsList` in the same family for the selected title. Left/Right step covers and Up/Down step rows
 on the pages whose family has a `Grid` element (a family without one, such as `appsMain` falling back to
@@ -1145,5 +1242,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/themes.html).
+Source: [themes.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

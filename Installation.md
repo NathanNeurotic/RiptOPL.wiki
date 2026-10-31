@@ -12,7 +12,7 @@ built with one SDK, ps2build, into a single PS2 ELF. It is the main line of this
 GSM video-mode handling (including the forced-progressive 1080p mode), DS3/DS4 pad emulation (PADEMU), Virtual Memory Cards,
 PS2RD cheats and parental controls in one file. **In-game screenshots (IGS) and right-to-left (RTL) language support are not in
 the standard loader**; they belong to the `extras` configuration. USB DualSense support is the `ds5`
-configuration. Ready-made loaders for both are in the Korium and IncebtIon releases' `RIPTOPL-VARIANTS.zip` (see
+configuration. Ready-made loaders for both are in the Korium and IncebtIon releases' `RIPTOPL-VARIANTS-<version>.zip` (see
 [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases)). The 1080p picker is gated behind a triple confirmation, and holding **Triangle \+ Cross**
 during console boot forces 480p for the menu only, on displays and connections that accept it.
 
@@ -36,12 +36,12 @@ release notes for the exact build.
 
 | Edition | Tag | What it is |
 | --- | --- | --- |
-| **Korium** | [`rolling-korium`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | The standard loader with the Korium Komblete theme. Also carries `RIPTOPL-VARIANTS.zip` and `RIPTOPL-DEBUG.zip`. |
-| **IncebtIon** | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | The standard loader with the IncebtIon theme. GitHub marks it as Latest. Also carries `RIPTOPL-VARIANTS.zip` and `RIPTOPL-DEBUG.zip`. |
-| **RetroAchievements** | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium with the RetroAchievements runtime, plus the same kit built with the IncebtIon theme. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). |
+| **Korium** | [`rolling-korium`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | The standard loader with the Korium Komblete theme. Also carries `RIPTOPL-VARIANTS-<version>.zip` and `RIPTOPL-DEBUG-<version>.zip`. |
+| **IncebtIon** | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | The standard loader with the IncebtIon theme. GitHub marks it as Latest. Also carries `RIPTOPL-VARIANTS-<version>.zip` and `RIPTOPL-DEBUG-<version>.zip`. |
+| **RetroAchievements** | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium with the RetroAchievements runtime and the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) in place of upstream Neutrino, plus the same kit built with the IncebtIon theme. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). |
 
-Download your edition's install kit (`RIPTOPL-Korium.zip`, `RIPTOPL-IncebtIon.zip` or
-`RIPTOPL-RetroAchievements.zip`), unzip it, and either copy its ready app folder
+Download your edition's install kit (`RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip` or
+`RIPTOPL-RetroAchievements-<version>.zip`), unzip it, and either copy its ready app folder
 (`APPS/APP_RIPTOPL/`) to a device or import `APP_RIPTOPL.psu` onto a memory card. See
 [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for the full asset list.
 
@@ -72,7 +72,7 @@ Each `RIPTOPL-<edition>.zip` contains:
 - `EMBER/`: the bundled Ember PS1 core, unmodified and ready for your own BIOS and games.
 - `neutrino/`: the official Neutrino release, extracted as a drag-and-drop folder (`neutrino.elf` \+
   `config/` \+ `modules/`) with RiptOPL's UDPFS config added and its i.LINK pair replaced by RiptOPL's
-  builds (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The RetroAchievements kit carries ORBIT's RA build of Neutrino
+  builds (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The RetroAchievements kit carries the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2)
   instead (see [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)); an ELF-only update does not install it. It is used by per-game Neutrino launching and
   **network boot (UDPBD/UDPFS)**. Copy the **whole folder**; see step 3 below.
 - `BUILD-MANIFEST.json`, `LICENSE`, `CREDITS` and `README.md`.
@@ -83,8 +83,8 @@ Each `RIPTOPL-<edition>.zip` contains:
   [PS2RD CHT Manager](https://github.com/TheRealNextria/PS2RD-CHT-Manager). The tools themselves are not embedded.
   The RetroAchievements kit adds a shortcut to the xeRAbora client.
 
-Translations are a separate asset, `RIPTOPL-LANGS.zip` (see [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages)). Every channel
-also publishes the loose loader, the app `.psu`, `RIPTOPL-src.zip` (the exact built commit),
+Translations are a separate asset, `RIPTOPL-LANGS-<version>.zip` (see [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages)). Every channel
+also publishes the loose loader, the app `.psu`, `RIPTOPL-src-<version>.zip` (the exact built commit),
 `BUILD-MANIFEST.json` and `SHA256SUMS.txt`.
 
 
@@ -97,7 +97,7 @@ RiptOPL requires a way to boot unsigned ELFs on the PS2. The two most common are
 
 ### 1\. Download the package
 
-Go to the [Releases page](https://github.com/NathanNeurotic/RiptOPL/releases), pick an [edition](#release-channels), and download its install kit: `RIPTOPL-Korium.zip`, `RIPTOPL-IncebtIon.zip` or `RIPTOPL-RetroAchievements.zip`. Unzip it locally.
+Go to the [Releases page](https://github.com/NathanNeurotic/RiptOPL/releases), pick an [edition](#release-channels), and download its install kit: `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip` or `RIPTOPL-RetroAchievements-<version>.zip`. Unzip it locally.
 
 ### 2\. Copy RIPTOPL.ELF to your boot location
 
@@ -210,11 +210,7 @@ If you previously used an older RiptOPL build that saved as `conf_riptopl.cfg`, 
 
 ### Coming from official OPL
 
-If the place RiptOPL reads its settings from has no RiptOPL settings but does have official OPL's
-`conf_opl.cfg`, RiptOPL starts from that file. Swapping `RIPTOPL.ELF` in for
-`OPNPS2LD.ELF` (in a PSBBN, OSDMenu or HDD-OSD launcher, or a plain memory card or USB install)
-therefore keeps the devices and options you already set. RiptOPL only **reads** that file and never writes it:
-the first save writes `settings_riptopl.cfg` to RiptOPL's own settings home.
+RiptOPL does **not** read official OPL's `conf_opl.cfg` (changed 2026-10-29, [RiptOPL #190](https://github.com/NathanNeurotic/RiptOPL/pull/190)). When the place RiptOPL reads its settings from has no RiptOPL settings, it starts from its own defaults, even with official OPL's file beside it, and the first save writes `settings_riptopl.cfg`; official OPL's file is never written. The files the two loaders share, such as `conf_game.cfg`, `conf_network.cfg`, the apps list and last played, are still read, so after swapping `RIPTOPL.ELF` in for `OPNPS2LD.ELF` (in a PSBBN, OSDMenu or HDD-OSD launcher, or a plain memory card or USB install) the global game settings and the network setup carry over. Set the device start modes and menu options once in RiptOPL's [Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings) and save. NOT TESTED on hardware.
 
 **Auto Loading** (a game started straight from PSBBN, OSDMenu or another launcher) reads the same settings
 home as the menu, so global game settings apply the same way, and it starts the game on the core you chose: the game's own **Loader Core**, or the **Default Loader Core** when the game is set to Default, Neutrino included. If such a launch cannot go ahead, because the ISO
@@ -284,5 +280,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/install.html).
+Source: [install.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

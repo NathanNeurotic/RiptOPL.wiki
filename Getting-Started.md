@@ -19,12 +19,12 @@ If `RIPTOPL.ELF` is already on your PS2 and booting, skip ahead to
 - A PlayStation 2 (any model) or a backward-compatible PlayStation 3\.
 - A way to launch homebrew ELFs — Free McBoot (FMCB), Free HD Boot (FHDB), a modchip, or equivalent.
 - At least one storage option: USB drive, MMCE / MX4SIO SD card, iLink storage, SMB network share, or an internal HDD.
-- A complete RiptOPL install kit — download `RIPTOPL-Korium.zip` (or `RIPTOPL-IncebtIon.zip`, or the RetroAchievements kit) from the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
+- A complete RiptOPL install kit — download `RIPTOPL-Korium-<version>.zip` (or `RIPTOPL-IncebtIon-<version>.zip`, or the RetroAchievements kit) from the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
 - At least one PS2 game image in ISO or ZSO format.
 
 **Which release should I download?**
 
-RiptOPL publishes three editions, each rebuilt from `rebuild/main` on every push: **Korium** (`rolling-korium`, the Korium Komblete theme), **IncebtIon** (`rolling-incebtion`, the IncebtIon theme) and **RetroAchievements** (`rolling-ra`, Korium or IncebtIon theme with the RA runtime). They are development builds and may occasionally be unstable. Each edition's install kit (`RIPTOPL-Korium.zip`, `RIPTOPL-IncebtIon.zip`, `RIPTOPL-RetroAchievements.zip`) contains the ready app `APPS/APP_RIPTOPL/`, its artwork, one canonical `POPS/` folder (every loose BDMA pair, including the iLink `.ilink` pair), `EMBER/`, and an extracted `neutrino/` folder. No duplicate release-root `POPSTARTER/` folder or embedded BDMA pair is used. Translations are the separate `RIPTOPL-LANGS.zip` asset. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for details.
+RiptOPL publishes three editions, each rebuilt from `rebuild/main` on every push: **Korium** (`rolling-korium`, the Korium Komblete theme), **IncebtIon** (`rolling-incebtion`, the IncebtIon theme) and **RetroAchievements** (`rolling-ra`, Korium or IncebtIon theme with the RA runtime). They are development builds and may occasionally be unstable. Each edition's install kit (`RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip`) contains the ready app `APPS/APP_RIPTOPL/`, its artwork, one canonical `POPS/` folder (every loose BDMA pair, including the iLink `.ilink` pair), `EMBER/`, and an extracted `neutrino/` folder. No duplicate release-root `POPSTARTER/` folder or embedded BDMA pair is used. Translations are the separate `RIPTOPL-LANGS-<version>.zip` asset. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for details.
 
 
 
@@ -194,5 +194,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/getting-started.html).
+Source: [getting-started.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).

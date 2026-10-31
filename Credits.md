@@ -130,7 +130,7 @@ rcheevos, the RetroAchievements servers, your login — happens on the PC. That 
 console side stays small enough to live inside a loader.
 
 RiptOPL implements the **published wire protocol** and ships
-as its own `RIPTOPL-RetroAchievements.zip` build with a shortcut to xeRAbora inside. Please report
+as its own `RIPTOPL-RetroAchievements-<version>.zip` build with a shortcut to xeRAbora inside. Please report
 *RiptOPL* problems to [us](https://github.com/NathanNeurotic/RiptOPL/issues)
 first, not to him — the loader side is ours.
 
@@ -336,7 +336,7 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/983cc93b93c83115a177804271882b35f0c7f060/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/LICENSE)
 file in the repository for the full terms.
 
 **Why a fork at all, rather than contributing upstream?**
@@ -352,5 +352,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/credits.html).
+Source: [credits.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).

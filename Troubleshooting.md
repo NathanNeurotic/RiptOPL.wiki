@@ -351,7 +351,7 @@ Report a RiptOPL UI, configuration or handoff regression in [RiptOPL's tracker](
 
 ## Which build should I download?
 
-Every RiptOPL build uses one SDK, ps2build, so there is no toolchain flavour to choose. Pick an edition: **Korium** (the default theme), **IncebtIon** (the IncebtIon theme) or **RetroAchievements** (Korium with the achievements runtime and its own kit). The Korium and IncebtIon releases also carry `RIPTOPL-VARIANTS.zip` (pad emulation off, DualSense and extras builds) and `RIPTOPL-DEBUG.zip` (debug and diagnostic builds).
+Every RiptOPL build uses one SDK, ps2build, so there is no toolchain flavour to choose. Pick an edition: **Korium** (the default theme), **IncebtIon** (the IncebtIon theme) or **RetroAchievements** (Korium with the achievements runtime and its own kit). The Korium and IncebtIon releases also carry `RIPTOPL-VARIANTS-<version>.zip` (pad emulation off, DualSense and extras builds) and `RIPTOPL-DEBUG-<version>.zip` (debug and diagnostic builds).
 
 Use builds from the same release when comparing behavior. Record the complete version string, which names a nonstandard configuration; a successful build does not prove that it boots on your console. Keep the disk, configuration and selected core unchanged during a comparison. A failure in one configuration is evidence to investigate, not proof by itself of a defect in that configuration.
 
@@ -397,5 +397,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [troubleshooting.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/troubleshooting.html).
+Source: [troubleshooting.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

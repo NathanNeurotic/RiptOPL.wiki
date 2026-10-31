@@ -19,12 +19,12 @@ switching language.
 The language files are published as a **separate release asset**, not inside the main package:
 
 ```
-RIPTOPL-LANGS.zip
+RIPTOPL-LANGS-<version>.zip
 ```
 
 It contains the `.lng` language files and the non-Latin fonts some of them need. To install:
 
-1. Download `RIPTOPL-LANGS.zip` from the [release](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
+1. Download `RIPTOPL-LANGS-<version>.zip` from the [release](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 2. Extract it.
 3. Put the selected `lang_<Name>.lng`
    directly beside the launched RiptOPL ELF, or inside an `LNG/` directory beside it.
@@ -171,5 +171,5 @@ download the language pack that goes with your build.
 
 ---
 
-Source: [languages.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/languages.html).
+Source: [languages.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/languages.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/languages.html).

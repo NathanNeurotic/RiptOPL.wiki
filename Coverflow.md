@@ -85,7 +85,7 @@ including those in custom themes. PSBBN Flow uses its fixed layout and animation
 
 | Setting | Options | What it does |
 | --- | --- | --- |
-| **Cover Count** | 3 / 5 | Number of covers shown simultaneously. **3** \= one centre \+ one each side; **5** \= one centre \+ two each side. |
+| **Cover Count** | 3 / 5 | Number of covers shown simultaneously. **3** \= one centre \+ one each side; **5** \= one centre \+ two each side. This is now picked as the **Coverflow (3)** or **Coverflow (5)** entry of [Theme View](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#theme-view) (or with a held L3); it is no longer a row of Coverflow Settings. [RiptOPL #199](https://github.com/NathanNeurotic/RiptOPL/pull/199). |
 | **Center Scale** | None / Small / Medium / Large | How much the centre cover grows relative to the side covers. **None** \= all covers the same size. |
 | **Animation Speed** | Off / Fast / Normal / Slow | Duration of the slide animation when the selection changes. **Off** \= instant snap (0 ms); **Fast** \= 100 ms; **Normal** \= 200 ms; **Slow** \= 400 ms. |
 | **Dim Side Covers** | On / Off | When on, non-centre covers are drawn darker to focus attention on the selected title. |
@@ -163,5 +163,5 @@ not appear in the Coverflow Settings menu.
 
 ---
 
-Source: [coverflow.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/coverflow.html).
+Source: [coverflow.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

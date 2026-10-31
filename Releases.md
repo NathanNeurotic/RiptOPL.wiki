@@ -10,7 +10,7 @@ Each edition has its own release channel, rebuilt from `rebuild/main` and verifi
 | Edition | Channel | Contents |
 | --- | --- | --- |
 | Korium | [rolling-korium](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | Standard loader with Korium Komblete graphics and layout. Also carries the variant and debug builds. |
-| RetroAchievements | [rolling-ra](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium theme with the RetroAchievements runtime and the xeRAbora client shortcut, plus the same kit built with the IncebtIon theme. |
+| RetroAchievements | [rolling-ra](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium theme with the RetroAchievements runtime, the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) (in place of upstream Neutrino) and the xeRAbora client shortcut, plus the same kit built with the IncebtIon theme. |
 | IncebtIon | [rolling-incebtion](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | Standard loader with the IncebtIon built-in theme. GitHub marks this channel as Latest. |
 
 **Development builds**
@@ -23,24 +23,24 @@ Every channel is a development build. Publication checks the source commit, clea
 
 | Asset | What it is |
 | --- | --- |
-| `RIPTOPL-Korium.zip`, `RIPTOPL-IncebtIon.zip`, `RIPTOPL-RetroAchievements.zip` | The full install kit: `APPS/` with the ready app, matching `ART/`, the app PSU, `POPS/` with every BDMA pair, the licensed `EMBER/` core, the official Neutrino release as `neutrino/` with RiptOPL's UDPFS config and i.LINK pair (ORBIT's RA build of Neutrino in the RetroAchievements kits), external-tool shortcuts, license, credits and build manifest. |
+| `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip` | The full install kit: `APPS/` with the ready app, matching `ART/`, the app PSU, `POPS/` with every BDMA pair, the licensed `EMBER/` core, the official Neutrino release as `neutrino/` with RiptOPL's UDPFS config and i.LINK pair (the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) in the RetroAchievements kits), external-tool shortcuts, license, credits and build manifest. |
 | `RIPTOPL.ELF` (`RIPTOPL-RA.ELF` in RetroAchievements) | The exact loader used in that kit, under a name and link that never change. Use it to update an existing install. |
 | `APP_RIPTOPL.psu` (`APP_RIPTOPL-RA.psu`) | The app's own files as one memory-card save, for a PS2 save manager. |
-| `RIPTOPL-LANGS.zip` | Every translation and the font its script needs, one folder per language. See [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages). |
-| `RIPTOPL-src.zip` | Git's source archive of the exact built commit. |
+| `RIPTOPL-LANGS-<version>.zip` | Every translation and the font its script needs, one folder per language. See [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages). |
+| `RIPTOPL-src-<version>.zip` | Git's source archive of the exact built commit. |
 | `BUILD-MANIFEST.json`, `SHA256SUMS.txt` | Build identity and asset checksums. |
 
 Every channel carries extra builds, built with its own theme, each as one folder per configuration with its own `RIPTOPL.ELF` and manifest,
 built from the same commit and SDK as the kit:
 
-- **Korium** and **IncebtIon**: `RIPTOPL-VARIANTS.zip` with `pademu0` (pad emulation compiled out), `ds5`
+- **Korium** and **IncebtIon**: `RIPTOPL-VARIANTS-<version>.zip` with `pademu0` (pad emulation compiled out), `ds5`
   (USB DualSense), `extras` (in-game screenshots and right-to-left languages) and `extras_ds5`; and
-  `RIPTOPL-DEBUG.zip` with every debug and diagnostic configuration (`dtl`, `diag`,
+  `RIPTOPL-DEBUG-<version>.zip` with every debug and diagnostic configuration (`dtl`, `diag`,
   `debug`, `debug_uart`, `ingame_debug`, `iopcore_debug`, `eesio_debug`,
   `ingame_debug_uart`, `iopcore_debug_uart`, `ingamediag`).
-- **RetroAchievements**: `RIPTOPL-RA-VARIANTS.zip` with `pademu0`, and the IncebtIon-theme kit as
-  `RIPTOPL-RetroAchievements-IncebtIon.zip`, `RIPTOPL-RA-IncebtIon.ELF`,
-  `APP_RIPTOPL-RA-IncebtIon.psu` and `RIPTOPL-RA-VARIANTS-IncebtIon.zip`. Inside that kit the app is still `APP_RIPTOPL-RA`.
+- **RetroAchievements**: `RIPTOPL-RA-VARIANTS-<version>.zip` with `pademu0`, and the IncebtIon-theme kit as
+  `RIPTOPL-RetroAchievements-IncebtIon-<version>.zip`, `RIPTOPL-RA-IncebtIon.ELF`,
+  `APP_RIPTOPL-RA-IncebtIon.psu` and `RIPTOPL-RA-VARIANTS-IncebtIon-<version>.zip`. Inside that kit the app is still `APP_RIPTOPL-RA`.
 
 Standard kits never include RetroAchievements resources. No BIOS or Sony emulator file is distributed.
 
@@ -60,16 +60,22 @@ Report the edition, source commit, SDK component versions and compiler from `BUI
 
 ## Stable download links
 
-Each channel's asset names never change, so these links always fetch the newest published build of that edition:
+Every ZIP name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-3925.zip`, and the release notes name that version at the top, so a download always says which build it is. The loader ELF, the app `.psu`, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed names, so these links always fetch the newest published build of that edition:
 
 | Edition | Install kit | Loader only |
 | --- | --- | --- |
-| Korium | [`rolling-korium/RIPTOPL-Korium.zip`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/RIPTOPL-Korium.zip) | [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/RIPTOPL.ELF) |
-| IncebtIon | [`rolling-incebtion/RIPTOPL-IncebtIon.zip`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-incebtion/RIPTOPL-IncebtIon.zip) | [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-incebtion/RIPTOPL.ELF) |
-| RetroAchievements | [`rolling-ra/RIPTOPL-RetroAchievements.zip`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RetroAchievements.zip) | [`RIPTOPL-RA.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF) |
+| Korium | [`rolling-korium`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) → `RIPTOPL-Korium-<version>.zip` | [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/RIPTOPL.ELF) |
+| IncebtIon | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) → `RIPTOPL-IncebtIon-<version>.zip` | [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-incebtion/RIPTOPL.ELF) |
+| RetroAchievements | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) → `RIPTOPL-RetroAchievements-<version>.zip` | [`RIPTOPL-RA.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF) |
 
-For a script, fetch `SHA256SUMS.txt` from the same channel and check the download against it, for example
-`curl -LO https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/RIPTOPL-Korium.zip` followed by `sha256sum -c --ignore-missing SHA256SUMS.txt`.
+For a script, fetch `SHA256SUMS.txt` from the channel, read the kit's current name from it and check the download against it, for example
+
+```
+curl -LO https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/SHA256SUMS.txt
+kit=$(grep -o 'RIPTOPL-Korium-v[^ ]*\.zip' SHA256SUMS.txt)
+curl -LO "https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/$kit"
+sha256sum -c --ignore-missing SHA256SUMS.txt
+```
 
 <a name="bundled-neutrino"></a>
 
@@ -78,7 +84,7 @@ For a script, fetch `SHA256SUMS.txt` from the same channel and check the downloa
 The Korium and IncebtIon kits carry the newest build of [rickgaiser/neutrino](https://github.com/rickgaiser/neutrino/releases)'s
 `latest` development release at the time the kit was built (`v1.8.0-61-g7be8de2` on 2026-10-28; each channel's release notes name the included build), unmodified apart from RiptOPL's UDPFS config and i.LINK pair
 (see [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)). It is newer than Neutrino v1.8.0, which is what text cheats under Neutrino need
-(see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino)). The RetroAchievements kits carry ORBIT's RA runtime instead, which is built on
+(see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino)). The RetroAchievements kits carry the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) instead, which is built on
 Neutrino v1.8.0 (see [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)). An ELF-only update never changes the
 `neutrino/` folder; copy it from the kit when the release notes say it changed.
 
@@ -127,7 +133,7 @@ The editions are `korium`, `ra`, `incebtion` and `ra_incebtion`. See
 **[LUNA](https://github.com/dnunezx/LUNA)** by **[darkladark](https://github.com/dnunezx)** — *Lightweight Unified Neutrino Access*, a visual PS2 loader built on NHDDL and Neutrino, and our **#1 recommended alternative** if RiptOPL is more loader than you need. darkladark also contributes to RiptOPL: the PSBBN Flow theme adapts LUNA's Collection display (#733), keeping the normal R3 favorite action.\
 **[RIPPS2](https://github.com/akilluminati47/RIPPS2)** by **Akilluminati47** — a PS2-inspired front end developed in collaboration with RiptOPL, with a **web-theme beta** at **[akilluminati47.github.io/RIPPS2](https://akilluminati47.github.io/RIPPS2/)**. It now offers a downloadable PS2 ELF; consult its own releases and compatibility notes for current builds.\
 **[OPL PS1 AIO Converter GUI](https://github.com/shaanhomebrew-cloud/OPL-PS1-AIO-Converter-GUI)** by **[shaan](https://github.com/shaanhomebrew-cloud)** — Windows all-in-one PS1/POPStarter preparation tool for BIN/CUE → VCD conversion and installation to USB, MX4SIO, MMCE, iLink, exFAT HDD, SMB and APA internal HDD.\
-**[xeRAbora](https://github.com/hacan359/xerabora)** by **[hacan359](https://github.com/hacan359)** — the PC client for **RetroAchievements** on real PS2 hardware. Required client: **[v1.0.1](https://github.com/hacan359/xerabora/releases/tag/v1.0.1)** (alpha.17 or later). RiptOPL's RA build is paired with and requires **xeRAbora v1.0.1** (alpha.17 or later). xeRAbora runs rcheevos, talks to the RetroAchievements servers, unlocks achievements and builds the per-game watch list. Shipped as a shortcut inside `RIPTOPL-RetroAchievements.zip`; MIT licensed. RiptOPL’s RA stabilization on real hardware was driven by **[oMrRexD](https://github.com/oMrRexD)**, whose PRs #702–#705 fixed the ee\_core stack squeeze, MMCE DEV9 path, cold-launch networking and settings placement.\
+**[xeRAbora](https://github.com/hacan359/xerabora)** by **[hacan359](https://github.com/hacan359)** — the PC client for **RetroAchievements** on real PS2 hardware. Required client: **[v1.0.1](https://github.com/hacan359/xerabora/releases/tag/v1.0.1)** (alpha.17 or later). RiptOPL's RA build is paired with and requires **xeRAbora v1.0.1** (alpha.17 or later). xeRAbora runs rcheevos, talks to the RetroAchievements servers, unlocks achievements and builds the per-game watch list. Shipped as a shortcut inside `RIPTOPL-RetroAchievements-<version>.zip`; MIT licensed. RiptOPL’s RA stabilization on real hardware was driven by **[oMrRexD](https://github.com/oMrRexD)**, whose PRs #702–#705 fixed the ee\_core stack squeeze, MMCE DEV9 path, cold-launch networking and settings placement.\
 **[OPL HTTP PC server](https://github.com/Docmine17/Open-PS2-Loader-HTTP)** by **[Docmine17](https://github.com/Docmine17)** — the PC side of RiptOPL’s **HTTP** protocol: a small static HTTP server with byte-range support that serves your `games.csv` catalog and streams the ISOs. RiptOPL works with it **unmodified** — no new API, no catalog conversion, no changed layout — with host conformance checks against the upstream server; PS2 hardware validation is still pending.\
 **[PS2RD CHT Manager](https://github.com/TheRealNextria/PS2RD-CHT-Manager)** by **[TheRealNextria](https://github.com/TheRealNextria)** — PC manager for the PS2RD `.cht` cheat files RiptOPL reads from your device's `CHT` folder.\
 **[Ember](https://github.com/Gageformer/Ember)** by **[Gageformer](https://github.com/Gageformer)** — a PS1 emulator running natively on the PS2, used as RiptOPL's second PS1 core alongside POPSTARTER. Ships as an `EMBER/` folder inside the release package, bundled unmodified under the Ember Public Beta Testing Licence (`EMBER/LICENSE-BETA.txt`); [releases](https://github.com/Gageformer/Ember/releases).\
@@ -159,5 +165,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ bf5958c4aaaf](https://github.com/NathanNeurotic/RiptOPL/blob/bf5958c4aaaf0b270a3326200913cdae3576c63b/releases.html).
+Source: [releases.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).
