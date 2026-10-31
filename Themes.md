@@ -280,6 +280,36 @@ out for 16:9 already), and `scaled=0` images.
 
 Full reference: [THEME\_ENGINE.md, SD and HD layouts](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#sd-and-hd-layouts-_sd--_hd--this-fork).
 
+<a name="alt-background"></a>
+
+### Alternate background (`alt=`) — *this fork*
+
+A theme can ship a second background in the same `conf_theme.cfg`, and the user picks it with
+**Settings → Interface → Alternate Background** (Off by default). Idea: [KrahJohlito](https://github.com/KrahJohlito) ("one theme, a toggle switch").
+
+```
+alt=bg_night              # top level: the alternate picture for every Background element
+
+main0:
+	type=Background
+	default=background    # Alternate Background off (and in stock OPL)
+	alt=background_dark   # Alternate Background on; beats the top-level alt= for this element
+	alt_hd=background_dark_wide   # SD/HD variants work as for any key
+```
+
+| Key | Value | Meaning |
+| --- | --- | --- |
+| `alt` (in a block) | image name, as `default` | Used instead of the element's `default` while Alternate Background is on. Works on any element with `default=` (a `StaticImage` logo too) and in `<view>.` blocks. |
+| `alt` (top level) | image name | The alternate picture for every `Background` element (base and `<view>.` blocks) that has no `alt=` of its own, and the Background OPL adds when a theme has none. |
+
+- With the setting off, or in a theme without any `alt` key, nothing changes. Stock OPL and other forks ignore `alt=`.
+- A `Background` with `alt=` but no `default=` shows the plasma while the setting is off and the picture while it is on.
+- `alt_hd=`/`alt_sd=` pick the picture per display mode, and [fallback views](#fallback-views) pick it up too.
+- Per-game background art still replaces the theme's picture while a game with art is selected.
+- Changing the setting reloads only a theme that has an `alt` key, once the settings page is closed.
+
+Full reference: [THEME\_ENGINE.md, Alternate background](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#alternate-background-alt--this-fork). [RiptOPL #220](https://github.com/NathanNeurotic/RiptOPL/pull/220); NOT TESTED on hardware.
+
 <a name="global-properties"></a>
 
 ## 3 · Global properties
@@ -805,7 +835,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/9eeed4bed01a1188a19a876f637e3f9356d4cf5c/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/6bab0a0257c05c8f7f14c5daf1d9fbc4692f0c26/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
@@ -1242,5 +1272,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/themes.html).
+Source: [themes.html @ 9db960666bc4](https://github.com/NathanNeurotic/RiptOPL/blob/9db960666bc498beabe83cd73e6879f53000fd29/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

@@ -78,6 +78,7 @@ a guide does not establish hardware compatibility.
 - [PS1: POPStarter and Ember](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games)
 - [Per-game settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings)
 - [Virtual memory cards](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards)
+- [File Manager](https://github.com/NathanNeurotic/RiptOPL/wiki/File-Manager)
 - [GSM video modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM)
 - [In-game reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset)
 - [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats)
