@@ -30,7 +30,7 @@ PC-side server. Pick a protocol only when you have those pieces in place. Local 
 
 **PS1 network libraries**
 
-UDPFS Files lists uppercase `POPS/*.VCD` and `POPS/*.cue` games alongside Ember titles and can automatically equip Okeanos's `.udpfs` pair. The POPSTARTER driver (UDPFS Assault TEST pre-release) reads every POPS file, builds a VCD from a cue sheet on the fly and writes VMC saves on the server, with no USB device involved, so the server must allow writes. The VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only for PS1. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs).
+UDPFS Files lists uppercase `POPS/*.VCD` and `POPS/*.cue` games alongside [Ember](https://github.com/Gageformer/Ember) titles and can automatically equip [Okeanos](https://github.com/Okeanos86)'s `.udpfs` pair. The [POPSTARTER](https://www.psx-place.com/resources/popstarter.683/) driver ([UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases) TEST pre-release) reads every POPS file, builds a VCD from a cue sheet on the fly and writes VMC saves on the server, with no USB device involved, so the server must allow writes. The VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only for PS1. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs).
 
 **Apply and retry without leaving the page**
 
@@ -39,7 +39,7 @@ immediately. If a router or server was slow and the page reports a failed connec
 **Select / Refresh** on that network page to retry it; reopening settings or saving every setting
 is no longer required.
 
-**UDPFS** is the one modern network-boot protocol (Rick Gaiser's **UDPRDMA** transport). It
+**UDPFS** is the one modern network-boot protocol ([Rick Gaiser](https://github.com/rickgaiser)'s **UDPRDMA** transport). It
 comes in two shapes, chosen with the **Access** row (see the comparison below): **Files**
 (the `udpfs_ioman` filesystem, loose ISOs) or **IMG** (the `udpfs_bd` block
 device, a served disk image). It has **no DHCP client** and needs a **static PS2 IP**; if
@@ -140,7 +140,7 @@ is a **config-time choice**, and switching between them needs an **OPL restart**
 
 They're the same protocol but a genuinely different workflow. **Files** is the lower-friction,
 "modern" model (loose ISOs, drop-in, server-dependent virtual ISO exposure (see the format limits below)
-compression) and matches how NHDDL and pcm720's server are designed. **IMG** reuses OPL's
+compression) and matches how [NHDDL](https://github.com/pcm720/nhddl) and [pcm720](https://github.com/pcm720)'s server are designed. **IMG** reuses OPL's
 existing `massN:` block pipeline (a disk image the PS2 mounts with its own FAT/exFAT
 drivers) — handy if you already keep a block image or want the exact same shape as USB/HDD. Pick
 whichever fits how you store your games. (If you already run the old `udpbd-server`, that's a
@@ -404,5 +404,5 @@ the OPL built-in core and does not require Neutrino).
 
 ---
 
-Source: [network-boot.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/network-boot.html).
+Source: [network-boot.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

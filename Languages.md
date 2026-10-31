@@ -121,7 +121,7 @@ Two different things are called "language" in RiptOPL:
 
 ## Arabic, Persian, CJK, Thai and Lao text
 
-Ported from RIPPS2 build 104 by akilluminati47. NOT TESTED on hardware.
+Ported from [RIPPS2](https://github.com/akilluminati47/RIPPS2) build 104 by [akilluminati47](https://github.com/akilluminati47). NOT TESTED on hardware.
 
 - **Arabic and Persian** letters are joined into their connected forms (lam-alef as one letter), and each
   line is laid out right to left. Latin words and numbers keep their own order, and brackets are turned round.
@@ -171,5 +171,5 @@ download the language pack that goes with your build.
 
 ---
 
-Source: [languages.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/languages.html).
+Source: [languages.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/languages.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/languages.html).

@@ -53,7 +53,7 @@ share one baseline and their reflections start together. See
 ## PSBBN Flow
 
 Select **Settings → Interface → Theme View → PSBBN Flow** (theme `<OPL>`), apply and save, or hold **L3** for half a second on the main page until it appears.
-The view adapts **dnunezx / darkladark**'s LUNA Collection display from
+The view adapts **dnunezx / [darkladark](https://github.com/dnunezx)**'s [LUNA](https://github.com/dnunezx/LUNA) Collection display from
 [#733](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/733), as superseded by the original's
 [#977](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/977):
 a large focal cover on the right, a diminishing tail of up to six neighbors on the left,
@@ -163,5 +163,5 @@ not appear in the Coverflow Settings menu.
 
 ---
 
-Source: [coverflow.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/coverflow.html).
+Source: [coverflow.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

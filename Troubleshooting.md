@@ -245,7 +245,7 @@ POPSTARTER's built-in path handles ordinary USB FAT32; the other supported block
 
 **PS1 over UDPFS versus UDPBD**
 
-UDPFS Files lists uppercase `POPS/*.VCD` alongside Ember. POPSTARTER needs Okeanos's `.udpfs` pair on the memory card, its network files in `mc?:/SYS-CONF/` (missing ones are copied there at launch from the server's `POPS/`), and a same-subnet server that allows writes. Its VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only for PS1. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs).
+UDPFS Files lists uppercase `POPS/*.VCD` alongside [Ember](https://github.com/Gageformer/Ember). [POPSTARTER](https://www.psx-place.com/resources/popstarter.683/) needs [Okeanos](https://github.com/Okeanos86)'s `.udpfs` pair on the memory card, its network files in `mc?:/SYS-CONF/` (missing ones are copied there at launch from the server's `POPS/`), and a same-subnet server that allows writes. Its VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only for PS1. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs).
 
 **i Favorites always has four views**
 
@@ -397,5 +397,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [troubleshooting.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/troubleshooting.html).
+Source: [troubleshooting.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

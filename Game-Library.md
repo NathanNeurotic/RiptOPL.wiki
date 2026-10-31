@@ -3,7 +3,7 @@
 # Game library: All Games, recents, hiding, deleting and art
 
 These library features came from [RIPPS2](https://github.com/akilluminati47/RIPPS2) by
-**akilluminati47** (builds 95 to 118\) and landed in RiptOPL #99 and Open-PS2-Loader #1084 on
+**[akilluminati47](https://github.com/akilluminati47)** (builds 95 to 118\) and landed in RiptOPL #99 and Open-PS2-Loader #1084 on
 2026-10-28. Both editions behave the same way. They have passed host tests only and are
 **NOT TESTED on hardware**.
 
@@ -131,11 +131,11 @@ JPG support costs about 261 KB in the ELF (101 KB packed).
 
 - [Favourites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage) for how `favourites.bin` and `recents.bin` are saved.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for every setting's starting value.
-- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the RIPPS2 port.
+- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/9eeed4bed01a1188a19a876f637e3f9356d4cf5c/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the RIPPS2 port.
 
 **Detailed reference:** [Game library reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference).
 
 ---
 
-Source: [library.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/library.html).
+Source: [library.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).

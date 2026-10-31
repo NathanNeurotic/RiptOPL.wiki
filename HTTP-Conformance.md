@@ -1,6 +1,6 @@
 # HTTP catalog and range conformance
 
-Phase 1 of [docs/HTTP-INTEGRATION-PLAN.md](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/tools/docs/HTTP-INTEGRATION-PLAN.md): the contract the
+Phase 1 of [docs/HTTP-INTEGRATION-PLAN.md](https://github.com/NathanNeurotic/RiptOPL/blob/9eeed4bed01a1188a19a876f637e3f9356d4cf5c/tools/docs/HTTP-INTEGRATION-PLAN.md): the contract the
 console client must implement, written down and made executable *before* any of it is ported to C.
 
 Nothing here ships to a PlayStation 2. These are host-side tools.
@@ -46,7 +46,7 @@ python tools/pc/http/http_conformance.py http://192.168.1.10:1100/ --iso "DVD/Ga
 It asks what the PS2 will ask, in the order it will ask it, over one persistent connection, and
 fails on the things that would corrupt a disc read rather than the things that merely look untidy.
 
-**Docmine17's unmodified `pc/http_server.py` must pass.** It does, as of donor commit
+**[Docmine17](https://github.com/Docmine17)'s unmodified `pc/http_server.py` must pass.** It does, as of donor commit
 `6fced11a` — 14 passed, 0 failed, with the 4 GiB read skipped for want of a large enough test image.
 That run also confirmed two behaviours the client has to accommodate: his server answers an
 out-of-range request with **416 and no `Content-Range` header**, and it sends `Accept-Ranges` on
@@ -71,4 +71,4 @@ not reasoned about.
 
 ---
 
-Source: [tools/pc/http/README.md @ 594fa9e0f79b](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/tools/pc/http/README.md).
+Source: [tools/pc/http/README.md @ 9eeed4bed01a](https://github.com/NathanNeurotic/RiptOPL/blob/9eeed4bed01a1188a19a876f637e3f9356d4cf5c/tools/pc/http/README.md).

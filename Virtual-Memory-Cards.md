@@ -184,7 +184,7 @@ A format failure after the erase pass can leave a full-size image without comple
 ## Saves on a card
 
 The per-game VMC dialog has a **Saves** button for a card that exists. It opens a page that treats the
-card like a folder. From RIPPS2 builds 98 to 115 by akilluminati47; NOT TESTED on hardware.
+card like a folder. From [RIPPS2](https://github.com/akilluminati47/RIPPS2) builds 98 to 115 by [akilluminati47](https://github.com/akilluminati47); NOT TESTED on hardware.
 
 - **On the card** lists the saves by their titles, read from each save's `icon.sys`; **Free**
   shows the card's free space.
@@ -266,5 +266,5 @@ Yes. Because the Name field is free-form, you can type the same filename for mul
 
 ---
 
-Source: [vmc.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/vmc.html).
+Source: [vmc.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/vmc.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/vmc.html).

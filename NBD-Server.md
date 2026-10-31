@@ -43,7 +43,7 @@ Disconnect the client first, then dismiss the "NBD Server running…" message bo
 
 Stopping the server resets the IOP. Before, USB, iLink, MX4SIO, the exFAT HDD, PC CARD CF, UDPBD, the APA HDD,
 MMCE and UDPFS then stayed unloaded until a reboot. Their modules now load again when their pages are used.
-From RIPPS2 by akilluminati47; NOT TESTED on hardware.
+From [RIPPS2](https://github.com/akilluminati47/RIPPS2) by [akilluminati47](https://github.com/akilluminati47); NOT TESTED on hardware.
 
 **Audio is suspended while the server runs**
 
@@ -206,5 +206,5 @@ The lwNBD source is vendored from [github.com/bignaux/lwNBD](https://github.com/
 
 ---
 
-Source: [nbd.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/nbd.html).
+Source: [nbd.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/nbd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/nbd.html).

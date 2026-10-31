@@ -1,6 +1,6 @@
 **PSX DVR requires a separate Neutrino installation**
 
-The [DESR DVR ISO feature](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR) cannot use ordinary bundled Neutrino; it requires pcm720's complete [`bsd-dvr` backend](https://github.com/pcm720/neutrino/tree/bsd-dvr), configured through Neutrino Path. This experimental flow remains awaiting real DESR console testing.
+The [DESR DVR ISO feature](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR) cannot use ordinary bundled [Neutrino](https://github.com/rickgaiser/neutrino); it requires [pcm720](https://github.com/pcm720)'s complete [`bsd-dvr` backend](https://github.com/pcm720/neutrino/tree/bsd-dvr), configured through Neutrino Path. This experimental flow remains awaiting real DESR console testing.
 
 # Neutrino Core
 
@@ -8,7 +8,7 @@ The [DESR DVR ISO feature](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DV
 
 RiptOPL can hand any individual game to an **external [Neutrino](https://github.com/rickgaiser/neutrino) ELF** instead of OPL's built-in EE core. The choice is made **per game**, leaving other titles on the default OPL core untouched. This is useful for titles that boot more reliably under Neutrino, or when you want fine-grained control over Neutrino's own launch flags.
 
-**Neutrino is created by [rickgaiser](https://github.com/rickgaiser)** — a
+**[Neutrino](https://github.com/rickgaiser/neutrino) is created by [rickgaiser](https://github.com/rickgaiser)** — a
 *"Small, Fast and Modular PS2 Device Emulator"*. The
 standard release package bundles the upstream development pre-release selected at publish time (or upstream latest when none is listed) as a required ready-to-use `neutrino/` folder
 under its **AFL-3.0** licence; see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits#special-thanks) for the full
@@ -332,5 +332,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/neutrino.html).
+Source: [neutrino.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

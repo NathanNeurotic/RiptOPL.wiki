@@ -64,9 +64,9 @@ Each `RIPTOPL-<edition>.zip` contains:
   `RIPTOPL.ELF` with its icons, `title.cfg` and music. Copy the folder into a device's `APPS/`.
 - `APP_RIPTOPL.psu`: the same app as one memory-card save for a PS2 save manager. It holds only the app folder's own files.
 - `ART/`: the app's matching artwork for the device's `ART/` folder.
-- `POPS/`: the single folder for POPSTARTER support. It contains `POPSTARTER.ELF`, the SMB modules,
+- `POPS/`: the single folder for [POPSTARTER](https://www.psx-place.com/resources/popstarter.683/) support. It contains `POPSTARTER.ELF`, the SMB modules,
   `PATCH_5.BIN` and every loose BDMA `usbd.irx.*` / `usbhdfsd.irx.*` pair, including
-  `.ilink` and Okeanos's `.udpfs` pair, plus optional `IPCONFIG.DAT` / `UDPFSCONFIG.DAT`
+  `.ilink` and [Okeanos](https://github.com/Okeanos86)'s `.udpfs` pair, plus optional `IPCONFIG.DAT` / `UDPFSCONFIG.DAT`
   examples and upstream notices. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). No BDMA pair is embedded in
   `RIPTOPL.ELF`. Only `POPS.ELF`, Sony's PS1 emulator, is not distributed here.
 - `EMBER/`: the bundled Ember PS1 core, unmodified and ready for your own BIOS and games.
@@ -280,5 +280,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/install.html).
+Source: [install.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

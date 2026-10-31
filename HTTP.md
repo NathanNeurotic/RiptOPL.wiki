@@ -53,7 +53,7 @@ until that changes.
 ## Setting it up
 
 On the PC, run an HTTP server meeting the profile above, with your ISOs under its document root,
-and put a `games.csv` beside them. Docmine17's `http_server.py` does exactly this and defaults to
+and put a `games.csv` beside them. [Docmine17](https://github.com/Docmine17)'s `http_server.py` does exactly this and defaults to
 port **1100**.
 
 On the console, set **Network Connectivity** to **Manual** or **Auto** in **Game Sources** and the **Protocol** under it to **HTTP**, then open **Settings → Network**:
@@ -224,5 +224,5 @@ then reports a disc error. It will not sit there reconnecting forever.
 
 ---
 
-Source: [http.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/http.html).
+Source: [http.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/http.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/http.html).

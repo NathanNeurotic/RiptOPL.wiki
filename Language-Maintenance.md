@@ -113,7 +113,7 @@ drivers mount. A matching `font_<Name>.ttf`/`.otf` beside the file is loaded wit
 
 ## Right-to-left and CJK text
 
-Ported from RIPPS2 build 104 by akilluminati47 (`src/gfx/textshape.cpp`). NOT TESTED on hardware.
+Ported from [RIPPS2](https://github.com/akilluminati47/RIPPS2) build 104 by [akilluminati47](https://github.com/akilluminati47) (`src/gfx/textshape.cpp`). NOT TESTED on hardware.
 
 - **Arabic and Persian** letters are joined into their presentation forms (lam-alef as one
   letter), and each line is laid out right to left. Latin words and numbers keep their own order,
@@ -153,4 +153,4 @@ does not apply to UDPFS IMG or UDPBD disk-image roots.
 
 ---
 
-Source: [docs/LANGUAGES.md @ 594fa9e0f79b](https://github.com/NathanNeurotic/RiptOPL/blob/594fa9e0f79b6cb4e8b5675e1a97d8b9c65df6cf/docs/LANGUAGES.md).
+Source: [docs/LANGUAGES.md @ 9eeed4bed01a](https://github.com/NathanNeurotic/RiptOPL/blob/9eeed4bed01a1188a19a876f637e3f9356d4cf5c/docs/LANGUAGES.md).

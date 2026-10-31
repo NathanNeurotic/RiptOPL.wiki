@@ -212,7 +212,7 @@ Left To Hunt. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/
 - In the **RetroAchievements** editions the menu is a small program of its own, `igrovl.elf`, copied into the top 16 KB of the module area (0xCC000 to 0xD0000) only for a launch with the menu on. A game whose modules are moved elsewhere, or run past 0xCC000, gets the plain combination there.
 - Not in the IGS (`extras`), freeze-report and EE SIO debug builds: those keep the plain combination and have no *In-Game Menu* row.
 
-The menu is [RIPPS2](https://github.com/akilluminati47/RIPPS2)'s, by [akilluminati47](https://github.com/akilluminati47), itself built on the Neutrino in-game menu of
+The menu is [RIPPS2](https://github.com/akilluminati47/RIPPS2)'s, by [akilluminati47](https://github.com/akilluminati47), itself built on the [Neutrino](https://github.com/rickgaiser/neutrino) in-game menu of
 [danielnuld](https://github.com/danielnuld)'s [ps2-launcher](https://github.com/danielnuld/ps2-launcher) (ORBIT, AFL-3.0);
 the silent pause and the exact picture (RIPPS2 build 108\) and Achievements with Left To Hunt (build 94\) are RIPPS2's too.
 The Cheats page is new here; RIPPS2's Screenshot page is not ported yet. [RiptOPL #184](https://github.com/NathanNeurotic/RiptOPL/pull/184), [#200](https://github.com/NathanNeurotic/RiptOPL/pull/200).
@@ -258,5 +258,5 @@ normal play can trigger IGR by accident. Set **Mode 6 — Disable IGR** for that
 
 ---
 
-Source: [igr.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/igr.html).
+Source: [igr.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/igr.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/igr.html).

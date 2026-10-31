@@ -2,12 +2,12 @@
 
 MMCE — **Memory Card Mass Storage Emulation** — lets OPL load PS2 games from an SD card inserted
 into a device (SD2PSX or MemCard PRO2) sitting in the PS2's memory-card slot. The protocol was created by
-**bbsan2k**; OPL's MMCE driver builds directly on that work. The device mounts as `mmce0:` or
+**[bbsan2k](https://github.com/bbsan2k)**; OPL's MMCE driver builds directly on that work. The device mounts as `mmce0:` or
 `mmce1:` and uses the same folder layout as USB.
 
 **MMCE vs MX4SIO**
 
-Both SD2PSX and MemCard PRO2 appear in OPL as MMCE devices (the bbsan2k protocol). **MX4SIO** is a different
+Both SD2PSX and MemCard PRO2 appear in OPL as MMCE devices (the [bbsan2k](https://github.com/bbsan2k) protocol). **MX4SIO** is a different
 SD-in-memory-card-slot adapter that uses a separate OPL driver and mounts into the BDM `massN:`
 namespace alongside USB. If your adapter does not expose the MMCE protocol, see the
 [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) page instead.
@@ -119,11 +119,11 @@ Useful when your SD card serves multiple purposes and you want to keep OPL files
 ### Send GameID on Launch: waiting for the card
 
 sd2psXtd starts the card switch a moment after it is asked, so a launch could start the game while the card
-was still switching (RIPPS2 reported a Burnout 3 hang). RiptOPL now waits up to 2 seconds to see the card go
+was still switching ([RIPPS2](https://github.com/akilluminati47/RIPPS2) reported a Burnout 3 hang). RiptOPL now waits up to 2 seconds to see the card go
 busy, then shows *The MMCE is getting this game's memory card ready (N s)* until it is done, up to
 180 seconds. **START** launches at once. A failed busy query never counts as ready; three in a row end the
 wait and the launch goes ahead. The bundled mmceman also takes upstream fix `21dbc0a` ("don't block
-mc1"), pinned at `de28936f`. Both from RIPPS2 by akilluminati47; NOT TESTED on hardware.
+mc1"), pinned at `de28936f`. Both from RIPPS2 by [akilluminati47](https://github.com/akilluminati47); NOT TESTED on hardware.
 
 <a name="igr"></a>
 
@@ -238,13 +238,13 @@ See [ZSO Format](https://github.com/NathanNeurotic/RiptOPL/wiki/ZSO) for details
   folders under the MMCE root (or the Prefix Path subdirectory if set).
 - The config file (`settings_riptopl.cfg`) can be stored on the MMCE card. OPL probes MMCE before
   BDM devices during config discovery, so an MMCE-resident config is found reliably.
-- MMCE is **not** MX4SIO. If your adapter uses the MX4SIO driver (rather than the bbsan2k MMCE protocol),
+- MMCE is **not** MX4SIO. If your adapter uses the MX4SIO driver (rather than the [bbsan2k](https://github.com/bbsan2k) MMCE protocol),
   it mounts as `massN:` via BDM — enable it with the USB/MX4SIO toggle in Game Sources, not the
   MMCE Start Mode. See [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink).
 
 **What is the MMCE protocol and how does it differ from MX4SIO?**
 
-MMCE (Memory Card Mass Storage Emulation) is a protocol created by **bbsan2k** for SD-card adapters that
+MMCE (Memory Card Mass Storage Emulation) is a protocol created by **[bbsan2k](https://github.com/bbsan2k)** for SD-card adapters that
 plug into the PS2's memory-card slot. The device presents itself as a mass-storage device to a dedicated IOP
 driver (`mmcedrv.irx`) using a custom command set that OPL speaks natively. The SD2PSX and MemCard
 PRO2 both implement this protocol.
@@ -264,5 +264,5 @@ save.
 
 ---
 
-Source: [mmce.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/mmce.html).
+Source: [mmce.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/mmce.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/mmce.html).

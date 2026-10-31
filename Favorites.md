@@ -144,7 +144,7 @@ With
 **Settings → Game Sources → All Games List** on, this page lists every game of every started device,
 not just the starred ones, and L3 cycles All, PS2, PS1, Apps, Favorites and Recent. R3 still stars and
 unstars rows in place. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library) for All Games, Recent, Sort Games,
-Random Game, Hide Game and Delete. From RIPPS2 by akilluminati47; NOT TESTED on hardware.
+Random Game, Hide Game and Delete. From [RIPPS2](https://github.com/akilluminati47/RIPPS2) by [akilluminati47](https://github.com/akilluminati47); NOT TESTED on hardware.
 
 The mixed view keeps each row's real behavior: PS1 rows open PS1 options and launch through their
 own core; ELF rows use the app path; PS2 rows retain normal game options. All four stops remain
@@ -214,5 +214,5 @@ because the launch path proxies to the source device entry with all its settings
 
 ---
 
-Source: [favourites.html @ 1a1b18de84bc](https://github.com/NathanNeurotic/RiptOPL/blob/1a1b18de84bcc8e52bc18e83651970ad10d35a91/favourites.html).
+Source: [favourites.html @ 1fa70acc41fa](https://github.com/NathanNeurotic/RiptOPL/blob/1fa70acc41fadc6bddf07bc5e1b1e5d0dcea4aa3/favourites.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/favourites.html).
