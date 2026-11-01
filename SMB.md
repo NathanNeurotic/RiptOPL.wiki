@@ -306,5 +306,5 @@ The `eth_prefix` key (set via **Settings → Game Sources → ETH Prefix Path**)
 
 ---
 
-Source: [smb.html @ fc165f61af5a](https://github.com/NathanNeurotic/RiptOPL/blob/fc165f61af5a495b2a13cb53efcca2b0d9ef5610/smb.html).
+Source: [smb.html @ 8fc97176ea2a](https://github.com/NathanNeurotic/RiptOPL/blob/8fc97176ea2a46dbe3e9ecbcccaeef0170f256fe/smb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/smb.html).

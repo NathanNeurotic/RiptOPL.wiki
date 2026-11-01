@@ -11,13 +11,17 @@ and `RIPTOPL-DEBUG-<version>.zip` (every other nonstandard configuration), built
 theme, one folder per configuration with its GCC `RIPTOPL.ELF` and build manifest; the
 RetroAchievements channel publishes `RIPTOPL-RA-VARIANTS-<version>.zip` (`pademu0`, as `RIPTOPL-RA.ELF`)
 and `RIPTOPL-RA-VARIANTS-IncebtIon-<version>.zip` for its IncebtIon-theme kit. The
-publisher packs them only from builds of the released commit and SDK suite. Every channel
+publisher packs them only from builds of the released commit and SDK suite. The Korium and
+IncebtIon channels also publish `RIPTOPL-BUGREPORT-<version>.zip`: their `diag` build before
+compression, as `RIPTOPL-BUGREPORT.ELF`, with a README on what to send (see
+[Launch diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics#bug-report-build)). The publisher refuses one that is
+packed or whose program does not start 0x80 bytes into the file. Every channel
 also publishes `RIPTOPL-LANGS-<version>.zip`, the translations and their fonts. Every archive
 name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-3925.zip`; the
 loader ELFs, PSUs, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed names, so their download
 links never change. The release notes name the version at the top.
 
-Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/d2ebc7fa377fda82405063f3a8e003fbc55b2762/docs/PS2BUILD-MIGRATION.md),
+Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/4abd7372880bfb014b4480feb99bb3776834622c/docs/PS2BUILD-MIGRATION.md),
 then use the existing builder:
 
 ```sh
@@ -93,4 +97,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ d2ebc7fa377f](https://github.com/NathanNeurotic/RiptOPL/blob/d2ebc7fa377fda82405063f3a8e003fbc55b2762/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ 4abd7372880b](https://github.com/NathanNeurotic/RiptOPL/blob/4abd7372880bfb014b4480feb99bb3776834622c/docs/BUILD-CONFIGURATIONS.md).

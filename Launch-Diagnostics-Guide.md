@@ -64,6 +64,31 @@ hung). The launch now waits up to 2 seconds to see the card go busy, then shows
 unconfirmed, and the launch goes ahead. Ported from RIPPS2 by [akilluminati47](https://github.com/akilluminati47). NOT TESTED on
 hardware: it needs an SD2PSX with sd2psXtd firmware.
 
+<a name="bug-report-build"></a>
+
+## Bug-report build
+
+The Korium and IncebtIon releases carry `RIPTOPL-BUGREPORT-<version>.zip`. It holds
+`RIPTOPL-BUGREPORT.ELF`, the release's `diag` build, a README on what to send, and the licences
+(`LICENSE`, `CREDITS`, `licenses/libsmb2/` for the embedded smb2man driver). Use it when
+RiptOPL will not start, stops on a black screen or freezes in the menu:
+
+- each start-up step up to the video setup is printed on screen as a numbered line, so a start-up
+  that stops leaves its last step on screen until the watchdog fires 20 seconds later and
+  replaces it with the stage colour, so the tester photographs it promptly; from the video setup
+  on, a start-up that never reaches the menu turns the screen one colour per stage;
+- a menu that stops drawing writes `RIPTOPL-FREEZE.TXT`, and a crash writes `RIPTOPL-CRASH.TXT`, to
+  `mc0:` (`mc1:` if that fails); the screen turns green once the file is written (orange if no
+  card took it), and the README tells the tester to wait for that before restarting;
+- Drive Status and DIAG.TXT work as in the normal build.
+
+The ELF is not compressed and its program starts 0x80 bytes into the file, like a standard ps2sdk
+link. Volventura's console starts that layout from uLaunchELF on `mmce0:` where the compressed
+builds showed a black screen; the bug-report build has the same layout but has not been tried
+there yet, so its README asks the tester to say if it does not start. Copy it next to the normal
+`RIPTOPL.ELF`; both share settings. The RetroAchievements channel has none: RA builds have no
+`diag` configuration. Requested by Volventura on 2026-11-01. NOT TESTED on hardware.
+
 <a name="drive-status-and-diagtxt"></a>
 
 ## Drive Status and DIAG.TXT
@@ -115,5 +140,5 @@ for how candidates become small, credited changes with appropriate checks.
 
 ---
 
-Source: [launch-diagnostics.html @ fc165f61af5a](https://github.com/NathanNeurotic/RiptOPL/blob/fc165f61af5a495b2a13cb53efcca2b0d9ef5610/launch-diagnostics.html).
+Source: [launch-diagnostics.html @ 8fc97176ea2a](https://github.com/NathanNeurotic/RiptOPL/blob/8fc97176ea2a46dbe3e9ecbcccaeef0170f256fe/launch-diagnostics.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/launch-diagnostics.html).
