@@ -176,7 +176,7 @@ VCD carries its own reader into POPStarter (see [PS1 through USB POPStarter](#ps
 ### Neutrino in the RA edition
 
 The RetroAchievements kit's `neutrino/` is **[ORBIT v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2)**'s
-RA-Neutrino by **Daniel / [danielnuld](https://github.com/danielnuld)**, based on [Neutrino](https://github.com/rickgaiser/neutrino) by **[Maximus32](https://github.com/rickgaiser)**, with an achievement agent
+RA-Neutrino by **Daniel / [danielnuld](https://github.com/danielnuld)**, based on [Neutrino](https://github.com/ps2max32/neutrino) by **[Maximus32](https://github.com/rickgaiser)**, with an achievement agent
 (`raagent.irx`) that speaks **[hacan359](https://github.com/hacan359) / [xeRAbora](https://github.com/hacan359/xerabora)**'s protocol. Its AFL-3.0 licence, source commit and
 archive SHA-256 ship beside it (`neutrino/ORBIT-RA.json`). Standard kits keep ordinary upstream Neutrino,
 and an ELF-only update does not install this runtime: copy the RA kit's whole `neutrino/` folder.
@@ -456,7 +456,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/b6bd9460112d1030feb6e19ed270e6006305ee9c/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/b8f01d3e2c15dc39e6a712a273121ed96408b74a/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -577,5 +577,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ badeb5c843b3](https://github.com/NathanNeurotic/RiptOPL/blob/badeb5c843b368c46dbe1d008f4352937453f613/retroachievements.html).
+Source: [retroachievements.html @ 39863101c7aa](https://github.com/NathanNeurotic/RiptOPL/blob/39863101c7aabbef618aad3be7dbd39fdc600a6d/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).

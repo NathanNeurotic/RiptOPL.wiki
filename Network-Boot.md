@@ -8,8 +8,8 @@ The old **Network Boot** ON/OFF toggle and the separate **Net Boot Protocol** pi
 placeholders. The network is now four rows. **Network Connectivity**, on Game Sources, is an
 **Off / Manual / Auto** start mode and defaults to **Off** (no network device).
 **Protocol** chooses **SMB / UDPFS / UDPBD / HTTP**; it sits indented under Network Connectivity on
-Game Sources and on the Network page, as one setting. **SMB Version** and **Access**, on the Network
-page, qualify the chosen protocol. Turning Connectivity **Off** keeps your protocol for when you turn it
+Game Sources and on the Network page, as one setting. **Access**, on the Network page, qualifies the chosen
+protocol (**SMB Version** is shown for SMB, but this edition offers SMBv1 only). Turning Connectivity **Off** keeps your protocol for when you turn it
 back on. UDPFS needs a static PS2 IP and a matching
 PC-side server. Pick a protocol only when you have those pieces in place. Local devices
 (USB / internal HDD / MMCE) are independent and browse alongside whichever network protocol you choose.
@@ -18,12 +18,12 @@ PC-side server. Pick a protocol only when you have those pieces in place. Local 
 
 ## The Network rows
 
-**Game Sources** holds **Network Connectivity** with **Protocol** indented under it. **Network** holds the same **Protocol** row, plus **SMB Version** and **Access**. The SMB version is editable for SMB. Access is Files/IMG for UDPFS, locked to Files for SMB/HTTP and IMG for UDPBD. The first protocol can start while the NIC is unused; switching an already loaded protocol requires restarting RiptOPL.
+**Game Sources** holds **Network Connectivity** with **Protocol** indented under it. **Network** holds the same **Protocol** row, plus **SMB Version** and **Access**. SMB Version shows SMBv1 and stays greyed (this edition speaks SMBv1 only). Access is Files/IMG for UDPFS, locked to Files for SMB/HTTP and IMG for UDPBD. The first protocol can start while the NIC is unused; switching an already loaded protocol requires restarting RiptOPL.
 
 | Choice | Wire protocol | On the PS2 | PC server | Core |
 | --- | --- | --- | --- | --- |
 | **Off** | — | no network device (default) | — | — |
-| **SMB** | SMBv1 or SMB2 (Network → SMB Version; default SMBv1) | a mounted file share | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / Samba | OPL's **own** core (not Neutrino) |
+| **SMB** | SMBv1 on OPL's core; SMB 3.0 on TCP 445 on the Neutrino core | a mounted file share | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / Samba | OPL's **own** core; Neutrino per game or by global Loader Core (experimental, [SMB through Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB#smb-neutrino)) |
 | **UDPFS** | UDPRDMA | a games source served over UDP — a **filesystem** (`udpfs:`, loose ISOs) or a **block device** (`massN:`, disk image), set by **Access** below | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended, PC) / [udpfs-server](https://github.com/YouKnow-sys/udpfs-server) (Android) / `udpfsd` | Neutrino by default, `<OPL>` per game (Files and IMG) |
 | **UDPBD** | SUDPBDv2 | a served disk image mounted as `massN:` | [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) (recommended) / `udpbd-server` | Neutrino by default, `<OPL>` per game |
 | **HTTP** | HTTP byte ranges | games.csv catalog and ISO streams | Server meeting the [client profile](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) | OPL core; hardware validation pending |
@@ -65,20 +65,9 @@ which only fits a server exporting a single raw ISO.
 
 <a name="smb-version"></a>
 
-## SMB Version — SMBv1 or SMB2
+## SMB Version
 
-When **Protocol** \= **SMB**, the **SMB Version** row selects the wire dialect: **SMBv1**
-(the default) or **SMB2**. It applies to **both** halves of SMB — browsing the share from the menu
-and reading the game in-game. The row is greyed unless Protocol is SMB, and its value is *preserved*
-while greyed, so flipping away to UDPFS and back does not silently reset you to SMBv1.
-
-**SMB3 is not offered.** It is reserved internally but deliberately absent from the picker, because
-it mandates packet signing that this tree does not implement.
-
-**Your server must speak the dialect you pick**
-
-An SMBv1-only server lists **nothing** under **SMB2**. If your share stops listing after you
-switch to SMB2, switch back to SMBv1 or point RiptOPL at a server that speaks SMB2.
+This C\+\+ edition speaks **SMBv1** only, for browsing the share and for reading the game in game. When **Protocol** \= **SMB**, the **SMB Version** row shows **SMBv1** and stays greyed until the SMB2 driver is re-added, so point RiptOPL at a server that answers SMBv1, such as the PS2 Servers SMBv1 card or Samba with `min protocol = NT1`. A game on the Neutrino core does not use this row: Neutrino logs in with its own SMB 3.0 client on TCP 445 (see [SMB through Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB#smb-neutrino)).
 
 <a name="saved-protocol-switching"></a>
 
@@ -232,8 +221,8 @@ way to acquire a lease later.
 In **Settings → Game Sources**, set **Network Connectivity** to **Manual** or
 **Auto**, and set the **Protocol** under it (or on **Settings → Network**) to **SMB**,
 **UDPFS**, **UDPBD** or **HTTP**. Set Network Connectivity back to **Off** to disable networking;
-the protocol is kept for when you turn it back on. When Protocol \= **SMB**, pick the **SMB Version** — **SMBv1**
-(default) or **SMB2**. The **Access** row (**Files** / **IMG**) is always present, but it is
+the protocol is kept for when you turn it back on. Under **SMB** the **SMB Version** row shows **SMBv1**, the
+only dialect this edition speaks. The **Access** row (**Files** / **IMG**) is always present, but it is
 only free to change under **UDPFS**: under SMB it is locked to **Files** and under UDPBD to
 **IMG**, greyed in both cases. Because the PS2 has a single
 NIC, choosing one excludes the others automatically. Save settings. When UDPFS is selected, SMB's server / port / share / credentials fields on the
@@ -320,7 +309,7 @@ loads a SMAP driver on it. Only one can own the adapter at a time, so RiptOPL ex
 mutually exclusive **values of one Protocol row** rather than independent toggles. That replaces the
 old model, where a separate **Network Boot** toggle and an **Ethernet (SMB)** mode had to be greyed
 against each other. **Network Connectivity** decides whether the stack starts at all, and on the Network page the chosen
-protocol qualifies its own sub-rows (SMB Version is live only under
+protocol qualifies its own sub-rows (SMB Version is shown only under
 SMB; Access is free only under UDPFS, and is value-locked to **Files** under SMB and to **IMG**
 under UDPBD). Switching between SMB, UDPFS and UDPBD is just changing the **Protocol** value and
 saving. (The same one-transport-per-boot rule is why Access \= Files vs IMG is a config-time choice,
@@ -340,7 +329,7 @@ These values are stored in `settings_riptopl.cfg`.
 | `network_protocol` | int (0–5) | `0` | **Authoritative selector.** User-facing: `0`\=Off, `1`\=SMB, `2`\=UDPFS (Access \= Files), `5`\=HTTP. `3`\=UDPFSBD is the internal value for Access \= IMG — the picker maps both `2` and `3` onto the single "UDPFS" menu entry, and the **Access** row picks between them. `4`\=UDPBD is a **first-class value** for the retained UDPBD (SUDPBDv2) choice: it is **preserved as-is on load**, never migrated, so users still on the old `udpbd-server` keep it. |
 | `net_protocol_pick` | int (1–5) | `1` | The protocol last **chosen** (never Off), using the `network_protocol` values. `network_protocol` is `0` while Network Connectivity is Off; this is what the Protocol rows show then, and what turning Connectivity back on restores. |
 | `net_start_mode` | int (0–2) | `0` | **Network Connectivity**: `0`\=Off, `1`\=Manual, `2`\=Auto. Reconciled with `network_protocol` on load — a protocol of Off forces this to Off, and a live protocol with an Off (or out-of-range) start mode is floored to Manual. |
-| `smb_dialect` | int (0/1) | `0` | Row 3 **SMB Version**: `0`\=SMBv1 (default), `1`\=SMB2. Only meaningful while the protocol is SMB; the value is kept (not reset) when the row is greyed. SMB3 is reserved internally and is not a selectable value. |
+| `smb_dialect` | int (0/1) | `0` | Written by builds before the rebuild (`1`\=SMB2). Current builds neither read nor write it: they speak SMBv1 until the SMB2 driver is re-added. |
 | `enable_udpbd` | bool (0/1) | `0` | **Legacy back-compat shadow** (superseded by `network_protocol`). Still dual-written: `1` whenever the protocol resolves to UDPFSBD (IMG) *or* UDPBD — both block-device transports set it. |
 | `net_boot_protocol` | int (0/1) | `0` | **Legacy back-compat shadow** (superseded). Derived from the selector; only meaningful when the legacy `enable_udpbd=1`. Selecting **UDPBD** sets `enable_udpbd=1` with the classic UDPBD encoding, so a fresh UDPBD config still produces the legacy UDPBD shadow values. |
 | `eth_mode` | int | — | **Legacy back-compat shadow** of the old ETH/SMB start mode; the unified selector supersedes it. Still written for older readers. |
@@ -404,5 +393,5 @@ the OPL built-in core and does not require Neutrino).
 
 ---
 
-Source: [network-boot.html @ badeb5c843b3](https://github.com/NathanNeurotic/RiptOPL/blob/badeb5c843b368c46dbe1d008f4352937453f613/network-boot.html).
+Source: [network-boot.html @ 39863101c7aa](https://github.com/NathanNeurotic/RiptOPL/blob/39863101c7aabbef618aad3be7dbd39fdc600a6d/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

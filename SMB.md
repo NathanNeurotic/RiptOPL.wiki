@@ -1,6 +1,6 @@
 # SMB (network share)
 
-Load PS2 (and PS1) games directly from a shared folder on a Windows PC, Linux Samba server, or NAS over your local network. RiptOPL speaks **SMBv1** by default and can be switched to **SMB2** with the **SMB Version** row in Network. No USB drive required — the PS2 mounts the share and reads ISOs straight off it.
+Load PS2 (and PS1) games directly from a shared folder on a Windows PC, Linux Samba server, or NAS over your local network. RiptOPL's own core speaks **SMBv1**; a game on the Neutrino core can instead use Neutrino's experimental SMB 3.0 client. No USB drive required — the PS2 mounts the share and reads ISOs straight off it.
 
 **SMB and Network Boot share the same adapter**
 
@@ -11,7 +11,7 @@ The PS2 has one Ethernet port and one network driver. **SMB (ETH) and Network Bo
 ## What you need
 
 - A PS2 with a network adapter (PS2 HDD adaptor with Ethernet, or a compatible third-party adapter).
-- A PC, NAS, or Linux/macOS box that can serve a share in the dialect you select — **SMBv1** (the default) or **SMB2**. The server only has to speak the one dialect you pick. On Windows, the recommended path is the [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) all-in-one launcher, whose server is SMBv1-only; Samba and compatible NAS shares remain supported.
+- A PC, NAS, or Linux/macOS box that serves the share over **SMBv1**, the dialect this edition speaks on OPL's core (the experimental [Neutrino SMB path](#smb-neutrino) needs SMB 3.0 on port 445 instead). On Windows, the recommended path is the [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) all-in-one launcher; Samba and compatible NAS shares remain supported.
 - Both devices on the same local network (wired is strongly recommended — Wi-Fi via a media bridge is possible but adds latency).
 - A static IP address for the PS2, *or* DHCP with a known/stable lease. A static IP is far simpler and avoids reconnection surprises.
 
@@ -21,18 +21,16 @@ RiptOPL no longer embeds a PC SMB server. Open `PS2-Servers.url` from the releas
 visit [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers), choose its SMBv1 server,
 select your games folder and follow the protocol-specific IP, port, share and credential values the
 launcher displays. It implements the OPL-compatible SMBv1 subset directly and does not require you
-to enable Windows' built-in SMB1 feature. Because it serves **SMBv1 only**, leave
-**Network → SMB Version** on **SMBv1** when you use it — set to SMB2 it lists no games
-at all. Samba/NAS users staying on SMBv1 may need `min protocol = NT1` if their server
-defaults have been tightened; that line is not needed when you run OPL on SMB2.
+to enable Windows' built-in SMB1 feature. Its SMBv2 and SMBv3 cards are for other clients (and the SMBv3 card for
+the Neutrino SMB path); OPL's core needs the SMBv1 card. Samba/NAS users may need
+`min protocol = NT1` if their server defaults have been tightened.
 
 <a name="share-setup"></a>
 
 ## 1\. Set up the SMB server and share
 
-**PS2 Servers:** download its packaged app, choose **SMBv1 server (RiptOPL)**, select your games
-folder and click **Start**. Use the exact connection settings shown by the launcher, and keep
-**SMB Version** on **SMBv1**. The manual share instructions below are for Samba, a NAS, or
+**PS2 Servers:** download its packaged app, choose the **SMBv1 server** card, select your games
+folder and click **Start**. Use the exact connection settings shown by the launcher. The manual share instructions below are for Samba, a NAS, or
 another already-configured SMB server.
 
 ### Create a folder
@@ -69,7 +67,7 @@ Read access is required for game loading. Write access is also needed to create 
 
 Then run `sudo systemctl restart smbd`. If you use a password, set up a Samba user with `sudo smbpasswd -a <username>` instead of using `guest ok = yes`.
 
-The `min protocol = NT1` line above is only there to let a modern Samba still answer **SMBv1**. If you set **SMB Version** to **SMB2** in Game Sources, drop that line and leave Samba at its own defaults.
+The `min protocol = NT1` line above is there to let a modern Samba still answer **SMBv1**, which OPL's core needs. The Neutrino SMB path uses SMB 3.0 on port 445, which Samba offers by default.
 
 ### Place your game ISOs
 
@@ -102,10 +100,10 @@ In RiptOPL, go to **Settings → Network**. The page has two sections: the PS2's
 | --- | --- |
 | **Address Type** | **IP Address** or **NetBIOS**. For most setups use IP address — it connects directly without name resolution. NetBIOS lets you type a Windows machine name (e.g. `MYPC`) but requires the PS2 to resolve the name first; if the name lookup fails, OPL cannot connect at all. |
 | **Address** | Either the server's IPv4 address (e.g. `192.168.0.5`) or its NetBIOS name (up to 15 characters, e.g. `MYPC`), depending on Address Type. |
-| **Port** | RiptOPL defaults to **1111**, but the client and server must match. [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) currently defaults to **1111**; enter the value its launcher displays. Standard Samba/native SMB commonly uses port 445\. The Network page opens with Advanced Options on, so the Port field is editable straight away. |
+| **Port** | RiptOPL defaults to **1111**, but the client and server must match. [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) defaults to **1025** on its Desktop SMBv1 card and **1111** on its Core/standalone server ([its SMB setup](https://github.com/NathanNeurotic/PS2-Servers/blob/main/docs/SMB.md)); enter the port the running card displays. Standard Samba/native SMB commonly uses port 445\. The Network page opens with Advanced Options on, so the Port field is editable straight away. |
 | **Share** | The share name, e.g. `PS2SMB`. This is the name you gave the share on the server — not a path. A fresh RiptOPL install defaults to `games`. |
 | **User** | The username to log on with. A fresh install defaults to `guest`. For a guest/public share leave this as-is. For a password-protected share enter the correct account name. |
-| **Password** | Leave empty for no-password shares. For password-protected shares OPL first asks the loaded SMB driver to pre-hash the password. The SMBv1 driver does that and sends the hash; the SMB2 driver declines, because its own NTLMSSP exchange wants the password verbatim — so OPL hands it over as-is and the driver still turns it into an NTLM response rather than putting it on the wire in the clear. |
+| **Password** | Leave empty for no-password shares. For password-protected shares OPL asks the SMBv1 driver to pre-hash the password and sends the hash, not the password. For the Neutrino SMB path the password is written in plain text into `config/bsd-smb.toml` in the Neutrino folder, so keep that device private. |
 
 **Subfolder prefix (ETH Prefix)**
 
@@ -121,13 +119,13 @@ After filling in the fields, press **OK** to save. The dialog also has a **Recon
 
 ## 3\. Enable SMB in Game Sources
 
-The **Network** page stores the *how*: protocol, address and credentials. **Game Sources** stores the *whether*. For SMB, set **Network Connectivity** on Game Sources to Manual or Auto and the **Protocol** under it to SMB, then on the Network page set **SMB Version** to the dialect your server speaks:
+The **Network** page stores the *how*: protocol, address and credentials. **Game Sources** stores the *whether*. For SMB, set **Network Connectivity** on Game Sources to Manual or Auto and the **Protocol** under it to SMB, then check the Network page:
 
 | Row | Values | What it does |
 | --- | --- | --- |
 | **Network Connectivity** (Game Sources) | Off / Manual / Auto | The network *start mode*, using the same three options as every other device. **Off** loads no network transport at all. **Manual** registers the **ETH Games** tab and connects when you navigate into it — boot stays fast and you only pay the connection cost on entry. **Auto** brings the stack up during startup instead. |
 | **Protocol** (Game Sources, under Network Connectivity, and Network) | SMB / UDPFS / UDPBD / HTTP | Which transport owns the single Ethernet adapter. One setting shown on both pages. **SMB** is the network-share client documented on this page; UDPFS and UDPBD select Network Boot instead — see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot). |
-| **SMB Version** (Network) | SMBv1 / SMB2 | Which SMB dialect to speak. **SMBv1** is the default. Live only while **Protocol** is SMB, and greyed out otherwise — but the value is kept, so detouring through UDPFS and back does not silently reset you to SMBv1. See [SMB Version](#smb-version) below. |
+| **SMB Version** (Network) | SMBv1 | The SMB dialect. Shown while **Protocol** is SMB; this edition offers SMBv1 only, so the row stays greyed. See [SMB Version](#smb-version) below. |
 | **Access** (Network) | Files / IMG | Only meaningful for UDPFS. Under **SMB** it is locked to **Files** and greyed out; under UDPBD it is locked to **IMG**. You never need to touch it for an SMB setup. |
 
 **SMB is interlocked with Network Boot**
@@ -136,33 +134,23 @@ Because **Protocol** is one exclusive picker, SMB and Network Boot (UDPBD/UDPFS)
 
 <a name="smb-version"></a>
 
-### SMB Version — SMBv1 or SMB2
+### SMB Version
 
-The **SMB Version** row picks the dialect for the whole SMB session. It is not a browse-only or an in-game-only setting — selecting **SMB2** swaps *both* halves of the SMB path:
+This C\+\+ edition speaks **SMBv1** for the whole SMB session: browsing the share in the menu (the **ETH Games** tab, through PS2SDK's `smbman.irx`) and reading the disc image in game (the SMB1 reader inside `cdvdman`). The **SMB Version** row shows **SMBv1** and stays greyed: the SMB2 driver that builds before the rebuild carried has not been re-added yet, and a saved SMB2 choice from those builds is ignored. A server that answers only SMB2 or SMB3 lists no games on OPL's core.
 
-| Half | SMBv1 (default) | SMB2 |
-| --- | --- | --- |
-| Browsing the share in the menu (the **ETH Games** tab) | PS2SDK's `smbman.irx` | RiptOPL's `smb2man.irx`, built on libsmb2 |
-| Reading the disc image in-game | The SMB1 reader inside `cdvdman` | The SMB2 reader inside `cdvdman` |
+<a name="smb-neutrino"></a>
 
-Both drivers register the same `smb0:` device name, so every path elsewhere in OPL — the folder layout, the ETH prefix, the config keys — is identical whichever one is loaded. Only one is ever resident at a time.
+### SMB through Neutrino (experimental)
 
-**An SMBv1-only server lists no games under SMB2**
+A game whose **Loader Core** is **Neutrino**, or **Default** while the global Loader Core is Neutrino, launches from the share through Neutrino's own SMB driver instead: the backend [Ronnie Sahlberg](https://github.com/sahlberg) added to Neutrino ([ps2max32/neutrino PR #236](https://github.com/ps2max32/neutrino/pull/236), merged 2026-10-31), built on his [usmb2](https://github.com/sahlberg/usmb2) client. At launch RiptOPL writes the menu's network, server and share settings into `config/bsd-smb.toml` in the Neutrino folder, closes its own SMB session and starts Neutrino with `-bsd=smb`.
 
-The whole session is one dialect; there is no negotiation down. If you set **SMB Version** to **SMB2** and your server only speaks SMBv1 — which includes the bundled
-[PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) SMBv1 server — the **ETH Games** tab comes up completely empty. That looks like a broken build but it is a configuration mismatch: put the row back on **SMBv1**, or run a server that speaks SMB2. OPL pops a message box saying as much each time you change the row to SMB2.
+- Install the **complete latest Neutrino nightly** (with `config/bsd-smb.toml` and both SMB modules) on a memory card or USB, not on the share.
+- The server must offer **SMB 3.0** on TCP **445** with NTLM login and no signing or encryption, such as the PS2 Servers **SMBv3** card on port 445\. The **SMB Version** row does not apply.
+- Use plain ASCII user names and passwords of at most 31 characters.
+- A game with a VMC, a ZSO or UL image, a port other than 445, or a Neutrino folder without the SMB files launches on OPL's core with a warning instead.
+- The RetroAchievements kit's ORBIT runtime does not have this backend yet.
 
-**Changing the dialect needs a restart if the network stack is already up**
-
-Each network transport loads its IOP module chain once per boot, and the in-game reader latches its dialect when `cdvdman` starts. If a network stack has already been brought up this session, switching between SMBv1 and SMB2 (or changing **Protocol**) does nothing until you restart OPL — OPL shows the same restart notice it uses for a protocol change. From a cold boot the new dialect applies straight away.
-
-**SMB3 is deliberately not offered**
-
-**SMB3** exists as a reserved value in the code but is not selectable: it mandates packet signing, which this tree does not implement. Offering it would be a picker that silently did something else. The row lists exactly two choices, and an unrecognised saved value is clamped back to SMBv1.
-
-**Share browsing behaves differently on SMB2**
-
-If you leave the **Share** field empty, OPL asks the driver to enumerate the server's shares and lists those on the ETH tab so you can pick one instead of games. The SMB2 driver does not implement share enumeration yet and reports zero shares, so under SMB2 that list comes up empty. On SMB2, fill in the **Share** name exactly as the server publishes it.
+Full setup and limits: [SMB through Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#smb-through-neutrino-experimental). **Not tested on hardware.**
 
 <a name="folder-layout"></a>
 
@@ -202,9 +190,9 @@ Open **POPSTARTER Network Settings**, from **Settings → Network** or **Setting
 
 The screen shows what those files already contain, or says none were found. **Import from SMB POPS Directory** copies both from the connected share's `POPS` folder. On OK, only the values you changed are written, to the card the existing files came from, and replacing an existing configuration asks first. On a first setup, with neither file on the card, saving the SMB values writes `IPCONFIG.DAT` too, as DHCP unless a complete static IP is entered. If writing fails, OPL shows an error message.
 
-**The PS1 leg is SMBv1 regardless of the SMB Version row**
+**The PS1 leg is SMBv1**
 
-The **SMB Version** setting governs OPL's own browsing and its in-game reader. It does not reach POPSTARTER: the module set OPL checks for on the memory card is the SMBv1 one (`smbman.irx`), and POPSTARTER reads its own `SMBCONFIG.DAT`, not OPL's dialect choice. So a PS1 VCD launched over SMB still needs a server that answers **SMBv1**, even if you have set OPL to SMB2 for PS2 games. If your server is SMB2-only, PS2 games over SMB will work and PS1 VCDs over SMB will not.
+POPSTARTER uses its own SMBv1 modules (the module set OPL checks for on the memory card is `smbman.irx`) and reads its own `SMBCONFIG.DAT`. So a PS1 VCD launched over SMB needs a server that answers **SMBv1**, as PS2 games on OPL's core do. An SMBv3 card on port 445 that serves Neutrino games does not serve PS1 VCDs.
 
 For deeper PS1 coverage — cover art by PS1 disc ID, the four **PS2/PS1 Game Display** modes, and BDMA module equipping for block devices — see [PS1 Games (VCD)](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
@@ -233,12 +221,10 @@ The two approaches serve different use cases: SMB lets any device on the LAN (NA
 
 | Symptom | Likely cause \& fix |
 | --- | --- |
-| OPL shows "Network startup error: CONN" or similar | The PS2 cannot reach the server. Check: server IP is correct, server is on and reachable, the server answers the dialect selected in **SMB Version**, no firewall is blocking the configured port, and the PS2 IP is valid. With PS2 Servers, copy the protocol-specific IP and port shown by its launcher rather than assuming RiptOPL's default 1111\. |
+| OPL shows "Network startup error: CONN" or similar | The PS2 cannot reach the server. Check: server IP is correct, server is on and reachable, the server answers SMBv1, no firewall is blocking the configured port, and the PS2 IP is valid. With PS2 Servers, copy the protocol-specific IP and port shown by its launcher rather than assuming RiptOPL's default 1111\. |
 | OPL shows "LOGON" error | Wrong username or password. Try `GUEST` / empty password for a guest share, or confirm the account credentials. Check that the Samba user (if Linux) has been added with `smbpasswd`. |
 | OPL shows "SHARE" error (open share failed) | The share name does not match. Verify the exact share name on the server (case-sensitive on Linux). RiptOPL's default share name is `games` (stock OPL uses `PS2SMB`). |
 | Game list is empty even after connecting | Check that ISOs are in the correct subfolder (`DVD\` or `CD\`) and that the user has read access to those folders. On Windows, NTFS permissions and share permissions are separate — verify both. |
-| ETH Games tab lists nothing at all after switching to SMB2 | Almost always a dialect mismatch: the server only speaks SMBv1. The session does not negotiate down, so nothing is listed. Set **Network → SMB Version** back to **SMBv1** (required for the bundled PS2 Servers SMBv1 server), or point OPL at a server that speaks SMB2. If you just changed the row and nothing moved at all, restart OPL — see below. |
-| Changing SMB Version appears to do nothing | The SMB module chain loads once per boot and the in-game reader latches its dialect when the game starts, so the new dialect only applies after a restart if a network stack was already up this session. OPL shows a restart notice in that case; save and restart OPL. |
 | Games load slowly or stutter | Wired Ethernet is strongly recommended. If using a media bridge or powerline adapter, test with a direct cable run first. Neither dialect compresses or caches on OPL's side; all disc reads go across the wire in real time. |
 | DHCP fails / no IP assigned | OPL waits up to 30 seconds for a valid DHCP lease. If it times out, it logs "Unable to get valid IP address via DHCP." Switch to a static IP if your DHCP server is slow or if the PS2's MAC is not being offered a lease. |
 | PS1 VCD launch fails or hangs | Check that the four SMB IRX modules (`smbman.irx`, `ps2ip.irx`, `ps2smap.irx`, `ps2dev9.irx`) are present in `mc?:/POPSTARTER/`, and that the network config files (`IPCONFIG.DAT`, `SMBCONFIG.DAT`) have been written. Set them up from **POPSTARTER Network Settings** on **Settings → Network**. Note that this leg is SMBv1 whatever **SMB Version** is set to, so the server must still answer SMBv1 for PS1 VCDs. |
@@ -271,7 +257,7 @@ Two more keys affect SMB but live in `settings_riptopl.cfg` rather than `conf_ne
 
 | Key | Description |
 | --- | --- |
-| `smb_dialect` | The **SMB Version** row. `0` \= SMBv1 (default), `1` \= SMB2. `2` is reserved for SMB3 and is not selectable; any value other than `0` or `1` is clamped back to SMBv1 on load. |
+| `smb_dialect` | Written by the SMB Version row of builds before the rebuild (`1` \= SMB2). Current builds neither read nor write it and speak SMBv1. |
 | `eth_prefix` | The **ETH Prefix Path** subfolder inside the share — see below. |
 
 **What about eth\_prefix / ETH Prefix?**
@@ -300,5 +286,5 @@ The `eth_prefix` key (set via **Settings → Game Sources → ETH Prefix Path**)
 
 ---
 
-Source: [smb.html @ badeb5c843b3](https://github.com/NathanNeurotic/RiptOPL/blob/badeb5c843b368c46dbe1d008f4352937453f613/smb.html).
+Source: [smb.html @ 39863101c7aa](https://github.com/NathanNeurotic/RiptOPL/blob/39863101c7aabbef618aad3be7dbd39fdc600a6d/smb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/smb.html).

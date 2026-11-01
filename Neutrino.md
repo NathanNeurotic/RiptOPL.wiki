@@ -1,14 +1,14 @@
 **PSX DVR requires a separate Neutrino installation**
 
-The [DESR DVR ISO feature](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR) cannot use ordinary bundled [Neutrino](https://github.com/rickgaiser/neutrino); it requires [pcm720](https://github.com/pcm720)'s complete [`bsd-dvr` backend](https://github.com/pcm720/neutrino/tree/bsd-dvr), configured through Neutrino Path. This experimental flow remains awaiting real DESR console testing.
+The [DESR DVR ISO feature](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR) cannot use ordinary bundled [Neutrino](https://github.com/ps2max32/neutrino); it requires [pcm720](https://github.com/pcm720)'s complete [`bsd-dvr` backend](https://github.com/pcm720/neutrino/tree/bsd-dvr), configured through Neutrino Path. This experimental flow remains awaiting real DESR console testing.
 
 # Neutrino Core
 
 **RiptOPL may remain inside APPS/.** Its installation folder is independent of Neutrino. Automatic card lookup expects the complete Neutrino installation at `mc0:/neutrino/` or `mc1:/neutrino/`. If Neutrino is nested in another app folder, set its full ELF path explicitly; keep its configuration and modules alongside it.
 
-RiptOPL can hand any individual game to an **external [Neutrino](https://github.com/rickgaiser/neutrino) ELF** instead of OPL's built-in EE core. The choice is made **per game**, leaving other titles on the default OPL core untouched. This is useful for titles that boot more reliably under Neutrino, or when you want fine-grained control over Neutrino's own launch flags.
+RiptOPL can hand any individual game to an **external [Neutrino](https://github.com/ps2max32/neutrino) ELF** instead of OPL's built-in EE core. The choice is made **per game**, leaving other titles on the default OPL core untouched. This is useful for titles that boot more reliably under Neutrino, or when you want fine-grained control over Neutrino's own launch flags.
 
-**[Neutrino](https://github.com/rickgaiser/neutrino) is created by [rickgaiser](https://github.com/rickgaiser)** — a
+**[Neutrino](https://github.com/ps2max32/neutrino) is created by [rickgaiser](https://github.com/rickgaiser)** — a
 *"Small, Fast and Modular PS2 Device Emulator"*. The
 standard release package bundles the upstream development pre-release selected at publish time (or upstream latest when none is listed) as a required ready-to-use `neutrino/` folder
 under its **AFL-3.0** licence; see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits#special-thanks) for the full
@@ -332,5 +332,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ badeb5c843b3](https://github.com/NathanNeurotic/RiptOPL/blob/badeb5c843b368c46dbe1d008f4352937453f613/neutrino.html).
+Source: [neutrino.html @ 39863101c7aa](https://github.com/NathanNeurotic/RiptOPL/blob/39863101c7aabbef618aad3be7dbd39fdc600a6d/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

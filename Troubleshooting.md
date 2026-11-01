@@ -341,7 +341,7 @@ Attach `DIAG.TXT` too: open **Drive Status** from the main menu and press **Save
 It writes what RiptOPL noted about the pads, drives, MMCE cards, the boot and the last launches to the settings
 folder. See [Launch Diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics-Guide#drive-status-and-diagtxt).
 
-Report a RiptOPL UI, configuration or handoff regression in [RiptOPL's tracker](https://github.com/NathanNeurotic/RiptOPL/issues). If the game failure also reproduces in standalone Neutrino with the same arguments and files, report it to [Neutrino](https://github.com/rickgaiser/neutrino/issues) and link the related report. Include a known-good version comparison when available; a black screen alone does not identify the responsible component.
+Report a RiptOPL UI, configuration or handoff regression in [RiptOPL's tracker](https://github.com/NathanNeurotic/RiptOPL/issues). If the game failure also reproduces in standalone Neutrino with the same arguments and files, report it to [Neutrino](https://github.com/ps2max32/neutrino/issues) and link the related report. Include a known-good version comparison when available; a black screen alone does not identify the responsible component.
 
 <a name="setup-setup-questions-and-reporting-launch-failures"></a>
 
@@ -397,5 +397,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [troubleshooting.html @ badeb5c843b3](https://github.com/NathanNeurotic/RiptOPL/blob/badeb5c843b368c46dbe1d008f4352937453f613/troubleshooting.html).
+Source: [troubleshooting.html @ 39863101c7aa](https://github.com/NathanNeurotic/RiptOPL/blob/39863101c7aabbef618aad3be7dbd39fdc600a6d/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

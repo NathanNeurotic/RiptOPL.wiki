@@ -40,9 +40,9 @@ contributed code, ideas, or directly-ported features:
 | Project | Author(s) | What came from it | Source |
 | --- | --- | --- | --- |
 | **[rickgaiser](https://github.com/rickgaiser)'s OPL** | [rickgaiser](https://github.com/rickgaiser) | Various enhancements and modernisations used as a base | [GitHub](https://github.com/rickgaiser/Open-PS2-Loader) |
-| **Neutrino** | [rickgaiser](https://github.com/rickgaiser) | **Launched, not derived from** — see [Special Thanks](#special-thanks). The external EE/IOP game-loader core RiptOPL hands games to per game, and the core behind the UDPBD block-device transport and the UDPFS network transports (a loose-ISO filesystem device plus a UDPFSBD block device), with its own IRX chain. Bundled in the release package. | [GitHub](https://github.com/rickgaiser/neutrino) |
+| **Neutrino** | [rickgaiser](https://github.com/rickgaiser) | **Launched, not derived from** — see [Special Thanks](#special-thanks). The external EE/IOP game-loader core RiptOPL hands games to per game, and the core behind the UDPBD block-device transport and the UDPFS network transports (a loose-ISO filesystem device plus a UDPFSBD block device), with its own IRX chain. Bundled in the release package. | [GitHub](https://github.com/ps2max32/neutrino) |
 | **sOPL** (Stable OPL) | [mystyq](https://github.com/mystyq) | Stability fixes and polish fed into the shared lineage | [GitHub](https://github.com/mystyq/Stable-Open-PS2-Loader) |
-| **uOPL** / **wOPL** | [KrahJohlito](https://github.com/KrahJohlito) | The single biggest influence on this fork: [KrahJohlito](https://github.com/KrahJohlito)'s uOPL (Unofficial Open PS2 Loader) and its continuation [wOPL](https://github.com/KrahJohlito/wOPL), where the modern OPL experience was invented. The [Neutrino](https://github.com/rickgaiser/neutrino) external-core launcher and per-game Neutrino args; the Coverflow cover-art carousel; the Favorites tab and `favourites.bin` format; the PS2RD cheat-image loader | Historical project; public repository unavailable at the October 2026 audit |
+| **uOPL** / **wOPL** | [KrahJohlito](https://github.com/KrahJohlito) | The single biggest influence on this fork: [KrahJohlito](https://github.com/KrahJohlito)'s uOPL (Unofficial Open PS2 Loader) and its continuation [wOPL](https://github.com/KrahJohlito/wOPL), where the modern OPL experience was invented. The [Neutrino](https://github.com/ps2max32/neutrino) external-core launcher and per-game Neutrino args; the Coverflow cover-art carousel; the Favorites tab and `favourites.bin` format; the PS2RD cheat-image loader | Historical project; public repository unavailable at the October 2026 audit |
 | **uOPL fork** | [Wolf3s](https://github.com/Wolf3s) | An independent uOPL fork that kept unique features and unmerged upstream work alive; contributions across the wOPL effort and the wider OPL scene | [GitHub](https://github.com/Wolf3s) |
 | **OPL Daily Builds (OPL DB)** | [Jay-Jay-OPL](https://github.com/Jay-Jay-OPL) / community | Build-pipeline patterns and 10th-Anniversary extras | [GitHub](https://github.com/Jay-Jay-OPL/OPL-Daily-Builds) |
 | **POPSLoader** | [NathanNeurotic](https://github.com/NathanNeurotic) \& contributors | PS1/POPSTARTER launch chain; VCD listing; cover-art and GameID metadata integration | [GitHub](https://github.com/NathanNeurotic/POPSLoader) |
@@ -79,22 +79,22 @@ Author of the **MMCE (Memory Card Mass Storage)** protocol that makes SD-card ga
 through the PS2's memory-card slot possible. OPL's entire MMCE device path — and everything
 this fork builds on top of it — traces directly back to that work.
 
-**[rickgaiser](https://github.com/rickgaiser) — [Neutrino](https://github.com/rickgaiser/neutrino) (second PS2 core)**
+**[rickgaiser](https://github.com/rickgaiser) — [Neutrino](https://github.com/ps2max32/neutrino) (second PS2 core)**
 
-Author of **[Neutrino](https://github.com/rickgaiser/neutrino)**, a
+Author of **[Neutrino](https://github.com/ps2max32/neutrino)**, a
 *"Small, Fast and Modular PS2 Device Emulator"* — and RiptOPL's **second PS2 loader core**
 alongside OPL's own.
 Every release package bundles the official latest build, re-fetched from upstream at publish time, as
 a ready-to-use `neutrino/` folder.
 
 It is bundled under the **AFL-3.0** licence. One honest note on "unmodified": we add one
-file, `config/bsd-udpfsbd.toml` — [Neutrino](https://github.com/rickgaiser/neutrino) ships `udpfs_bd.irx` without a
+file, `config/bsd-udpfsbd.toml` — [Neutrino](https://github.com/ps2max32/neutrino) ships `udpfs_bd.irx` without a
 matching `-bsd` token, and RiptOPL launches UDPFS as `-bsd=udpfsbd`. We also replace
 the i.LINK pair, `modules/IEEE1394_bd_mini.irx` and `modules/iLinkman.irx`, with RiptOPL's
 builds of the same ps2sdk modules, which keep the drive's login across an IOP reset (**NOT tested** on
 hardware yet). Nothing else of [rickgaiser](https://github.com/rickgaiser)'s is altered or removed.
 
-[Neutrino](https://github.com/rickgaiser/neutrino) is deliberately **UI-agnostic** — it has no interface of its own, and that design
+[Neutrino](https://github.com/ps2max32/neutrino) is deliberately **UI-agnostic** — it has no interface of its own, and that design
 choice is precisely what makes front-ends like this one possible. RiptOPL is one of several:
 **[LUNA](https://github.com/dnunezx/LUNA)** by [darkladark](https://github.com/dnunezx)
 (our **#1 recommended alternative**, for lightweight, customized Neutrino gameplay), **[NHDDL](https://github.com/pcm720/nhddl)**,
@@ -268,7 +268,7 @@ PS2-Servers are **third-party projects**, independently maintained and not part 
 - **[PS2RD CHT Manager](https://github.com/TheRealNextria/PS2RD-CHT-Manager)** by **[TheRealNextria](https://github.com/TheRealNextria)** —
   manages the PS2RD `.cht` cheat files RiptOPL reads from a device's `CHT`
   folder. Shipped as `PS2RD-CHT-Manager.url`.
-- **[Neutrino](https://github.com/rickgaiser/neutrino)** by **[rickgaiser](https://github.com/rickgaiser)** — not a shortcut but a
+- **[Neutrino](https://github.com/ps2max32/neutrino)** by **[rickgaiser](https://github.com/rickgaiser)** — not a shortcut but a
   *bundle*: ships *inside* the package as a ready-to-use `neutrino/`
   folder. Ordinary memory-card placement is supported; for MMCE \+ GameID card switching, keep the
   complete folder on `mmceN:` (or under the MMCE Prefix Path) rather than the switched
@@ -336,7 +336,7 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/b6bd9460112d1030feb6e19ed270e6006305ee9c/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/b8f01d3e2c15dc39e6a712a273121ed96408b74a/LICENSE)
 file in the repository for the full terms.
 
 **Why a fork at all, rather than contributing upstream?**
@@ -352,5 +352,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ badeb5c843b3](https://github.com/NathanNeurotic/RiptOPL/blob/badeb5c843b368c46dbe1d008f4352937453f613/credits.html).
+Source: [credits.html @ 39863101c7aa](https://github.com/NathanNeurotic/RiptOPL/blob/39863101c7aabbef618aad3be7dbd39fdc600a6d/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).
