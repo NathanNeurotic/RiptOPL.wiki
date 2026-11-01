@@ -41,4 +41,4 @@ has been confirmed by this launch-contract work.
 
 ---
 
-Source: [docs/DESR-DVR.md @ 8bb7a5efdc15](https://github.com/NathanNeurotic/RiptOPL/blob/8bb7a5efdc15fcdebc6eda82698fbda9470126df/docs/DESR-DVR.md).
+Source: [docs/DESR-DVR.md @ f2b14a175c8b](https://github.com/NathanNeurotic/RiptOPL/blob/f2b14a175c8b162932597d06f57c29f192aae26d/docs/DESR-DVR.md).
