@@ -131,11 +131,11 @@ JPG support costs about 261 KB in the ELF (101 KB packed).
 
 - [Favourites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage) for how `favourites.bin` and `recents.bin` are saved.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for every setting's starting value.
-- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/02e9011db51e7ea85ed991e36674fd469e7e7474/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the RIPPS2 port.
+- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the RIPPS2 port.
 
 **Detailed reference:** [Game library reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference).
 
 ---
 
-Source: [library.html @ 39863101c7aa](https://github.com/NathanNeurotic/RiptOPL/blob/39863101c7aabbef618aad3be7dbd39fdc600a6d/library.html).
+Source: [library.html @ 6c083e74bbc8](https://github.com/NathanNeurotic/RiptOPL/blob/6c083e74bbc85825e304549263b34ab0571a4c02/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).

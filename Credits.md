@@ -336,7 +336,7 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/02e9011db51e7ea85ed991e36674fd469e7e7474/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/LICENSE)
 file in the repository for the full terms.
 
 **Why a fork at all, rather than contributing upstream?**
@@ -352,5 +352,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ 39863101c7aa](https://github.com/NathanNeurotic/RiptOPL/blob/39863101c7aabbef618aad3be7dbd39fdc600a6d/credits.html).
+Source: [credits.html @ 6c083e74bbc8](https://github.com/NathanNeurotic/RiptOPL/blob/6c083e74bbc85825e304549263b34ab0571a4c02/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).
