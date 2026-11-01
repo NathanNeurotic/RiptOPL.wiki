@@ -17,7 +17,7 @@ name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-3925.z
 loader ELFs, PSUs, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed names, so their download
 links never change. The release notes name the version at the top.
 
-Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/docs/PS2BUILD-MIGRATION.md),
+Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/docs/PS2BUILD-MIGRATION.md),
 then use the existing builder:
 
 ```sh
@@ -93,4 +93,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ 96852359da35](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ 0626aeff60a5](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/docs/BUILD-CONFIGURATIONS.md).

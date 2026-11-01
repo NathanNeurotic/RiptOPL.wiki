@@ -1,200 +1,200 @@
 # Complete repository guide
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Documentation-Index) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Documentation-Index) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="a-drive-shows-code-500-and-never-appears"></a>
 
-- [a drive shows code 500 and never appears](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#a-drive-shows-code-500-and-never-appears)
+- [a drive shows code 500 and never appears](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#a-drive-shows-code-500-and-never-appears)
 
 <a name="a-usb--mx4sio--exfat-page-lists-no-ps2-games"></a>
 
-- [a usb  mx4sio  exfat page lists no ps2 games](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#a-usb--mx4sio--exfat-page-lists-no-ps2-games)
+- [a usb  mx4sio  exfat page lists no ps2 games](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#a-usb--mx4sio--exfat-page-lists-no-ps2-games)
 
 <a name="acknowledgements"></a>
 
-- [acknowledgements](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#acknowledgements)
+- [acknowledgements](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#acknowledgements)
 
 <a name="akilluminati47-ak-ripps2-co-developer"></a>
 
-- [akilluminati47 ak ripps2 co developer](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#akilluminati47-ak-ripps2-co-developer)
+- [akilluminati47 ak ripps2 co developer](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#akilluminati47-ak-ripps2-co-developer)
 
 <a name="apps"></a>
 
-- [apps](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#apps)
+- [apps](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#apps)
 
 <a name="cheat-modes"></a>
 
-- [cheat modes](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#cheat-modes)
+- [cheat modes](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#cheat-modes)
 
 <a name="cheats"></a>
 
-- [cheats](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#cheats)
+- [cheats](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#cheats)
 
 <a name="community-contributors"></a>
 
-- [community contributors](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#community-contributors)
+- [community contributors](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#community-contributors)
 
 <a name="conf_appscfg-method-legacy"></a>
 
-- [conf_appscfg method legacy](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#conf_appscfg-method-legacy)
+- [conf_appscfg method legacy](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#conf_appscfg-method-legacy)
 
 <a name="controls-and-in-game-reset"></a>
 
-- [controls and in game reset](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#controls-and-in-game-reset)
+- [controls and in game reset](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#controls-and-in-game-reset)
 
 <a name="dnunezx-darkladark"></a>
 
-- [dnunezx darkladark](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#dnunezx-darkladark)
+- [dnunezx darkladark](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#dnunezx-darkladark)
 
 <a name="external-tools--services"></a>
 
-- [external tools  services](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#external-tools--services)
+- [external tools  services](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#external-tools--services)
 
 <a name="frequent-issues"></a>
 
-- [frequent issues](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#frequent-issues)
+- [frequent issues](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#frequent-issues)
 
 <a name="game-freezes-on-white-screen"></a>
 
-- [game freezes on white screen](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#game-freezes-on-white-screen)
+- [game freezes on white screen](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#game-freezes-on-white-screen)
 
 <a name="game-list"></a>
 
-- [game list](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#game-list)
+- [game list](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#game-list)
 
 <a name="hdd"></a>
 
-- [hdd](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#hdd)
+- [hdd](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#hdd)
 
 <a name="how-to-use"></a>
 
-- [how to use](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#how-to-use)
+- [how to use](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#how-to-use)
 
 <a name="introduction"></a>
 
-- [introduction](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#introduction)
+- [introduction](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#introduction)
 
 <a name="known-limitations"></a>
 
-- [known limitations](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#known-limitations)
+- [known limitations](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#known-limitations)
 
 <a name="leaving-a-running-game-in-game-reset"></a>
 
-- [leaving a running game in game reset](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#leaving-a-running-game-in-game-reset)
+- [leaving a running game in game reset](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#leaving-a-running-game-in-game-reset)
 
 <a name="major-features-overview"></a>
 
-- [major features overview](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#major-features-overview)
+- [major features overview](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#major-features-overview)
 
 <a name="minimal-startup-path"></a>
 
-- [minimal startup path](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#minimal-startup-path)
+- [minimal startup path](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#minimal-startup-path)
 
 <a name="nbd-server"></a>
 
-- [nbd server](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#nbd-server)
+- [nbd server](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#nbd-server)
 
 <a name="omrrexd-mrrexd"></a>
 
-- [omrrexd mrrexd](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#omrrexd-mrrexd)
+- [omrrexd mrrexd](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#omrrexd-mrrexd)
 
 <a name="opl-archive"></a>
 
-- [opl archive](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#opl-archive)
+- [opl archive](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#opl-archive)
 
 <a name="opl-does-not-display-anything-on-boot"></a>
 
-- [opl does not display anything on boot](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#opl-does-not-display-anything-on-boot)
+- [opl does not display anything on boot](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#opl-does-not-display-anything-on-boot)
 
 <a name="opl-freezes-on-logo-or-grey-screen"></a>
 
-- [opl freezes on logo or grey screen](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#opl-freezes-on-logo-or-grey-screen)
+- [opl freezes on logo or grey screen](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#opl-freezes-on-logo-or-grey-screen)
 
 <a name="ps1-games-two-cores-one-list"></a>
 
-- [ps1 games two cores one list](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#ps1-games-two-cores-one-list)
+- [ps1 games two cores one list](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#ps1-games-two-cores-one-list)
 
 <a name="ps3-bc"></a>
 
-- [ps3 bc](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#ps3-bc)
+- [ps3 bc](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#ps3-bc)
 
 <a name="quick-start"></a>
 
-- [quick start](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#quick-start)
+- [quick start](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#quick-start)
 
 <a name="real-hardware-testing-this-fork"></a>
 
-- [real hardware testing this fork](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#real-hardware-testing-this-fork)
+- [real hardware testing this fork](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#real-hardware-testing-this-fork)
 
 <a name="releases"></a>
 
-- [releases](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#releases)
+- [releases](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#releases)
 
 <a name="riptopl"></a>
 
-- [riptopl](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#riptopl)
+- [riptopl](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#riptopl)
 
 <a name="smb"></a>
 
-- [smb](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#smb)
+- [smb](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#smb)
 
 <a name="some-notes-for-devs"></a>
 
-- [some notes for devs](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#some-notes-for-devs)
+- [some notes for devs](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#some-notes-for-devs)
 
 <a name="the-internal-hdd-shows-code-402-or-formatted-no-in-another-tool"></a>
 
-- [the internal hdd shows code 402 or formatted no in another tool](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#the-internal-hdd-shows-code-402-or-formatted-no-in-another-tool)
+- [the internal hdd shows code 402 or formatted no in another tool](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#the-internal-hdd-shows-code-402-or-formatted-no-in-another-tool)
 
 <a name="the-menu-works-but-launching-a-game-loses-the-picture"></a>
 
-- [the menu works but launching a game loses the picture](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#the-menu-works-but-launching-a-game-loses-the-picture)
+- [the menu works but launching a game loses the picture](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#the-menu-works-but-launching-a-game-loses-the-picture)
 
 <a name="the-name-this-fork"></a>
 
-- [the name this fork](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#the-name-this-fork)
+- [the name this fork](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#the-name-this-fork)
 
 <a name="the-reboot-iop-prompt"></a>
 
-- [the reboot iop prompt](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#the-reboot-iop-prompt)
+- [the reboot iop prompt](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#the-reboot-iop-prompt)
 
 <a name="the-upstream-project"></a>
 
-- [the upstream project](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#the-upstream-project)
+- [the upstream project](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#the-upstream-project)
 
 <a name="the-wider-open-ps2-loader-team"></a>
 
-- [the wider open ps2 loader team](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#the-wider-open-ps2-loader-team)
+- [the wider open ps2 loader team](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#the-wider-open-ps2-loader-team)
 
 <a name="this-forks-additions"></a>
 
-- [this forks additions](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#this-forks-additions)
+- [this forks additions](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#this-forks-additions)
 
 <a name="titlecfg-method"></a>
 
-- [titlecfg method](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#titlecfg-method)
+- [titlecfg method](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#titlecfg-method)
 
 <a name="usbmmcemx4sioilink"></a>
 
-- [usbmmcemx4sioilink](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#usbmmcemx4sioilink)
+- [usbmmcemx4sioilink](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#usbmmcemx4sioilink)
 
 <a name="what-you-need"></a>
 
-- [what you need](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#what-you-need)
+- [what you need](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#what-you-need)
 
 <a name="where-your-files-live"></a>
 
-- [where your files live](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#where-your-files-live)
+- [where your files live](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#where-your-files-live)
 
 <a name="zso-format"></a>
 
-- [zso format](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md#zso-format)
+- [zso format](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md#zso-format)
 
 
 **Related guide:** [Project Overview](https://github.com/NathanNeurotic/RiptOPL/wiki/Project-Overview).
 
 ---
 
-Source: [README.md @ 96852359da35](https://github.com/NathanNeurotic/RiptOPL/blob/96852359da353a5de5a3244c2fdc611c7b3bd30a/README.md).
+Source: [README.md @ 0626aeff60a5](https://github.com/NathanNeurotic/RiptOPL/blob/0626aeff60a5d902216c06ccabc1a49a4c3a7b6a/README.md).
