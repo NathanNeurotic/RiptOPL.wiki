@@ -203,6 +203,14 @@ For [**udpfsd**](https://github.com/pcm720/udpfsd) and
 [**nhddl**](https://github.com/pcm720/nhddl), key foundations for modern PS2
 network streaming and Neutrino HDD-launch conventions.
 
+**[Ronnie Sahlberg](https://github.com/sahlberg) — [libsmb2](https://github.com/sahlberg/libsmb2) / [usmb2](https://github.com/sahlberg/usmb2)**
+
+For [**libsmb2**](https://github.com/sahlberg/libsmb2), the base of RiptOPL's SMB2 driver
+(see [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)), and for [**usmb2**](https://github.com/sahlberg/usmb2) and the SMB
+backend he added to [Neutrino](https://github.com/ps2max32/neutrino)
+([ps2max32/neutrino PR #236](https://github.com/ps2max32/neutrino/pull/236)), which lets RiptOPL launch
+SMB games on the Neutrino core. libsmb2 is used under the **GNU LGPL-2.1**; see [License](#license).
+
 **[Berion](https://www.psx-place.com/members/berion.1431) — Artwork \& Theme Design**
 
 Responsible for the UI design and artwork that has defined how OPL looks for years. The
@@ -336,8 +344,13 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/e51a2deecf2441493695c83d83d9c6435e7f03c2/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/LICENSE)
 file in the repository for the full terms.
+
+The SMB2 driver is built on [libsmb2](https://github.com/sahlberg/libsmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the
+**GNU Lesser General Public License version 2.1**. Every install kit and configuration zip carries its
+licence as `LICENSE-LIBSMB2.txt`, and each release publishes the same file beside the standalone
+loader; the vendored copy and its provenance are in [`modules/network/smb2man/libsmb2/`](https://github.com/NathanNeurotic/RiptOPL/tree/rebuild/main/modules/network/smb2man/libsmb2).
 
 **Why a fork at all, rather than contributing upstream?**
 
@@ -352,5 +365,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ 8fc97176ea2a](https://github.com/NathanNeurotic/RiptOPL/blob/8fc97176ea2a46dbe3e9ecbcccaeef0170f256fe/credits.html).
+Source: [credits.html @ 4e5df9c1e8c5](https://github.com/NathanNeurotic/RiptOPL/blob/4e5df9c1e8c59b8a12bc29ec43499688bc7ab582/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).

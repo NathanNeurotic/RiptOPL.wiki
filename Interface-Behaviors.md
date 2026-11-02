@@ -85,6 +85,26 @@ themes. The change shows on the next frame and is saved with your settings. Them
 
 ---
 
+## List Title and Description
+
+**Settings → Interface → List Title and Description.** Choose **Theme**, **On** or **Off**.
+
+Some themes show the `Title` and `Description` from each game's CFG beside the game list. **Theme**, the
+default, shows them the way the theme sets them, and a theme can leave them off its list pages with
+`list_cfg_text=0`. **On** shows them even then. **Off** hides them on every theme. The game info page shows
+them either way. The names in the list itself follow [Show CFG Titles in Game Lists](https://github.com/NathanNeurotic/RiptOPL/wiki/CFG-Titles)
+instead. The change shows on the next frame and is saved with your settings (`list_cfg_text` in
+`settings_riptopl.cfg`). The built-in themes show these two on the info page only, so on them the setting
+changes nothing.
+
+This comes from [RIPPS2](https://github.com/akilluminati47/RIPPS2) build 126, by
+[akilluminati47](https://github.com/akilluminati47). Theme authors can find the `list_cfg_text` key in the
+[Theme Engine reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference#other-global-keys).
+
+*Not yet tested on hardware.*
+
+---
+
 ## Menu video modes
 
 **Settings → Interface → Video Mode** sets the signal the **menu** uses. Games are not affected; they
@@ -236,4 +256,4 @@ volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/The
 
 ---
 
-Source: [docs/INTERFACE.md @ e51a2deecf24](https://github.com/NathanNeurotic/RiptOPL/blob/e51a2deecf2441493695c83d83d9c6435e7f03c2/docs/INTERFACE.md).
+Source: [docs/INTERFACE.md @ 50dc31d81bb3](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/INTERFACE.md).
