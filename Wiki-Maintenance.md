@@ -25,7 +25,7 @@ site checkouts must be clean. Existing working copies are also accepted by the b
 git clone --depth 1 --single-branch --branch rebuild/main https://github.com/NathanNeurotic/RiptOPL.git source
 git clone --depth 1 --single-branch --branch gh-pages https://github.com/NathanNeurotic/RiptOPL.git site
 git clone https://github.com/NathanNeurotic/RiptOPL.wiki.git wiki
-git -C source fetch origin d405376693abd895e781580a137f8e1d741a5547
+git -C source fetch origin dc6637f200671161df3afd1ccc12334685c14f5f
 git -C source checkout --detach FETCH_HEAD
 git -C site fetch origin 4e5df9c1e8c59b8a12bc29ec43499688bc7ab582
 git -C site checkout --detach FETCH_HEAD
@@ -56,7 +56,7 @@ publication job or additional credential configured by this setup.
 
 ## Coverage and source revisions
 
-- Source: [d405376693ab](https://github.com/NathanNeurotic/RiptOPL/commit/d405376693abd895e781580a137f8e1d741a5547)
+- Source: [dc6637f20067](https://github.com/NathanNeurotic/RiptOPL/commit/dc6637f200671161df3afd1ccc12334685c14f5f)
 - Website: [4e5df9c1e8c5](https://github.com/NathanNeurotic/RiptOPL/commit/4e5df9c1e8c59b8a12bc29ec43499688bc7ab582)
 - All website HTML pages are included, with explicit source-to-wiki mappings.
 - Current user/developer references are included. Overlapping references keep their old URLs and anchors as short indexes pointing to the current guide and pinned source sections.
