@@ -61,4 +61,4 @@ physical-console latency, network throughput, frame cost or achievement accuracy
 
 ---
 
-Source: [docs/RA-RUNTIME-BUDGETS.md @ 50dc31d81bb3](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/RA-RUNTIME-BUDGETS.md).
+Source: [docs/RA-RUNTIME-BUDGETS.md @ ef76b8155ff5](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/RA-RUNTIME-BUDGETS.md).

@@ -1,42 +1,42 @@
 # exFAT and APA-Jail reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="apa-jail-apapfs-and-exfat-on-the-same-disk"></a>
 
-- [apa jail apapfs and exfat on the same disk](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md#apa-jail-apapfs-and-exfat-on-the-same-disk)
+- [apa jail apapfs and exfat on the same disk](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md#apa-jail-apapfs-and-exfat-on-the-same-disk)
 
 <a name="benefits-and-limitations"></a>
 
-- [benefits and limitations](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md#benefits-and-limitations)
+- [benefits and limitations](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md#benefits-and-limitations)
 
 <a name="choose-the-layout"></a>
 
-- [choose the layout](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md#choose-the-layout)
+- [choose the layout](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md#choose-the-layout)
 
 <a name="exfat-storage-setup-benefits-and-limits"></a>
 
-- [exfat storage setup benefits and limits](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md#exfat-storage-setup-benefits-and-limits)
+- [exfat storage setup benefits and limits](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md#exfat-storage-setup-benefits-and-limits)
 
 <a name="games-and-settings-on-apa-jail"></a>
 
-- [games and settings on apa jail](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md#games-and-settings-on-apa-jail)
+- [games and settings on apa jail](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md#games-and-settings-on-apa-jail)
 
 <a name="hdd-detected-but-games-missing"></a>
 
-- [hdd detected but games missing](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md#hdd-detected-but-games-missing)
+- [hdd detected but games missing](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md#hdd-detected-but-games-missing)
 
 <a name="safety-and-troubleshooting"></a>
 
-- [safety and troubleshooting](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md#safety-and-troubleshooting)
+- [safety and troubleshooting](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md#safety-and-troubleshooting)
 
 <a name="set-up-an-internal-exfat-hdd"></a>
 
-- [set up an internal exfat hdd](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md#set-up-an-internal-exfat-hdd)
+- [set up an internal exfat hdd](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md#set-up-an-internal-exfat-hdd)
 
 
 ---
 
-Source: [docs/EXFAT.md @ 50dc31d81bb3](https://github.com/NathanNeurotic/RiptOPL/blob/50dc31d81bb365e33e9ecd8ac32bd74f027d5aa7/docs/EXFAT.md).
+Source: [docs/EXFAT.md @ ef76b8155ff5](https://github.com/NathanNeurotic/RiptOPL/blob/ef76b8155ff5a42b7916e112321ec502388336dc/docs/EXFAT.md).
