@@ -336,7 +336,8 @@ AFL-3.0): it checks the GIF and display state before it draws, which does not pr
 are safe. **Cards may flicker or freeze a game; if one does, turn the setting off. NOT TESTED on
 hardware.** POPStarter PS1 unlocks stay on the companion.
 
-The PC can also send **RAR1**, which leaves the game for the menu exactly as the IGR combo does.
+The PC can also send **RAR1**, which leaves the game for the menu exactly as the IGR combo does with
+the [In-Game Menu](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference#the-in-game-menu-beta) off. With it on, RAR1 still leaves at once and does not open it.
 Under Compatibility Mode 6, which has no IGR, the request is ignored.
 
 <a name="achievement-browser"></a>
@@ -456,7 +457,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/3c62c93d49c12287bdf4ca1968187af164e96dab/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/1d4fe0d6eaef4d93564fadc841b04bd193897d7b/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -577,5 +578,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 4e5df9c1e8c5](https://github.com/NathanNeurotic/RiptOPL/blob/4e5df9c1e8c59b8a12bc29ec43499688bc7ab582/retroachievements.html).
+Source: [retroachievements.html @ ef8c1d6e1953](https://github.com/NathanNeurotic/RiptOPL/blob/ef8c1d6e19537031307d2ad61bb56973a88f6155/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
