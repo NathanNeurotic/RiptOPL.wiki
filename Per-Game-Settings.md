@@ -1,5 +1,15 @@
 # Per-game Settings
 
+[![Per-game options](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)
+
+Per-game options
+
+[![Virtual memory card settings](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)
+
+Virtual memory card settings
+
+Real emulator captures using non-bootable documentation sample files.
+
 Every PS2 title in RiptOPL has its own configuration file stored in the `CFG/` folder on
 your game device. The **Game Settings** screen lets you tune compatibility, memory cards, cheats, video,
 and the loader core independently for each game — without touching any other title's settings.
@@ -351,5 +361,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ ef8c1d6e1953](https://github.com/NathanNeurotic/RiptOPL/blob/ef8c1d6e19537031307d2ad61bb56973a88f6155/per-game-settings.html).
+Source: [per-game-settings.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

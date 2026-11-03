@@ -20,6 +20,23 @@ the website's task guides and unique repository references. Overlapping source r
 as section indexes, so each subject has one main wiki reading page. Language support
 and translation maintenance are covered under [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages).
 
+## See the interface
+
+![RiptOPL five-cover sample library](https://github.com/NathanNeurotic/RiptOPL/raw/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/coverflow-five.png)
+
+Korium v1.2.0-Beta-4045, captured in RIPPCSX2 with a widescreen sample library.
+The 12 sample titles are non-bootable placeholders with matching cover artwork.
+[More screenshots and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+
+![Game information with matching screenshot artwork](https://github.com/NathanNeurotic/RiptOPL/raw/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-okami.png)
+
+<details>
+<summary>Watch the library views in motion (24-second GIF)</summary>
+
+![List, three-cover, five-cover and PSBBN Flow browsing](https://github.com/NathanNeurotic/RiptOPL/raw/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/library-tour.gif)
+
+</details>
+
 ## Choose a starting point
 
 | I want to… | Start here |
@@ -110,6 +127,7 @@ a guide does not establish hardware compatibility.
 ### Detailed repository references
 
 - [Documentation index](https://github.com/NathanNeurotic/RiptOPL/wiki/Documentation-Index)
+- [Interface screenshots and capture workflow](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures)
 - [Test builds and diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds)
 - [Launch diagnostics by package, core and transport](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics)
 - [Learning across PS2 loader projects](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Collaboration)

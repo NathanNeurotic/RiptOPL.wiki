@@ -2,6 +2,20 @@
 
 # Coverflow \& PSBBN Flow
 
+[![Five-cover carousel](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
+
+Five-cover carousel
+
+[![Three-cover carousel](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)
+
+Three-cover carousel
+
+[![PSBBN Flow](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
+
+PSBBN Flow
+
+Real emulator captures using non-bootable documentation sample files.
+
 Coverflow is RiptOPL's optional built-in centered carousel view — centered cover art with an alpha-faded
 reflection, animated scrolling between titles, and aspect-correct cover frames in both 4:3
 and widescreen. It is a **view of the built-in `<OPL>` theme**: no theme files to copy. Pick it under **Settings → Interface → Theme View**, or hold **L3** for half a second on the main page; fresh settings use the List view.
@@ -163,5 +177,5 @@ not appear in the Coverflow Settings menu.
 
 ---
 
-Source: [coverflow.html @ ef8c1d6e1953](https://github.com/NathanNeurotic/RiptOPL/blob/ef8c1d6e19537031307d2ad61bb56973a88f6155/coverflow.html).
+Source: [coverflow.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

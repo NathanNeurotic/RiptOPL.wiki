@@ -59,6 +59,7 @@
 **Detailed references**
 
 - [Documentation index](https://github.com/NathanNeurotic/RiptOPL/wiki/Documentation-Index)
+- [Interface screenshots and capture workflow](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures)
 - [Test builds and diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds)
 - [Launch diagnostics by package, core and transport](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics)
 - [Learning across PS2 loader projects](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Collaboration)

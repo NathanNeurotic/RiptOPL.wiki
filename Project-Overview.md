@@ -15,6 +15,52 @@ APA \& EXFAT
 [Launch your first game](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started)
 [Browse the full reference](#sections)
 
+<a name="interface-preview"></a>
+
+<a name="interface-preview-title"></a>
+
+## Your collection, your view
+
+A classic list, a cover carousel, or PSBBN Flow. Browse real RiptOPL menus with a complete sample collection and matching artwork.
+
+[![RiptOPL five-cover carousel with Okami and matching neighboring covers](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
+
+Five-cover carousel. Open any capture at full size.
+
+[![Classic list with matching cover art](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)
+
+Classic list with matching cover art
+
+[![Three-cover carousel](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)
+
+Three-cover carousel
+
+[![PSBBN Flow](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
+
+PSBBN Flow
+
+[![Per-game options](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)
+
+Per-game options
+
+[![Game information with description and two matching images](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)
+
+Game information with description and two matching images
+
+[![Shadow of the Colossus information and screenshot artwork](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-shadow-of-the-colossus.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-shadow-of-the-colossus.png)
+
+Shadow of the Colossus information and screenshot artwork
+
+**Watch the library views in motion**
+
+
+
+[Download the library tour](https://nathanneurotic.github.io/RiptOPL/assets/ui/library-tour.mp4).
+
+24 seconds, silent. [Animated GIF](https://nathanneurotic.github.io/RiptOPL/assets/ui/library-tour.gif).
+
+Korium v1.2.0-Beta-4045 in RIPPCSX2. These 12 sample titles use non-bootable placeholder files. [More screenshots, artwork credits and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+
 **New to OPL? Read this first**
 
 Open PS2 Loader (OPL) is a 100% open-source
@@ -227,5 +273,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ ef8c1d6e1953](https://github.com/NathanNeurotic/RiptOPL/blob/ef8c1d6e19537031307d2ad61bb56973a88f6155/index.html).
+Source: [index.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).
