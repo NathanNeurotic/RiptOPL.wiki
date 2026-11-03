@@ -11,30 +11,30 @@ are distributed or launched in the published media.
 
 ### Five-cover carousel
 
-![Five-cover carousel with Okami selected](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/coverflow-five.png)
+![Five-cover carousel with Okami selected](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/coverflow-five.png)
 
 ### Three-cover carousel
 
-![Three-cover carousel](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/coverflow-three.png)
+![Three-cover carousel](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/coverflow-three.png)
 
 ### PSBBN Flow
 
-![PSBBN Flow with Okami selected](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/psbbn-flow.png)
+![PSBBN Flow with Okami selected](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/psbbn-flow.png)
 
 ### Classic list
 
-![Classic list with matching Final Fantasy X cover](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/list.png)
+![Classic list with matching Final Fantasy X cover](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/list.png)
 
 ### Library in motion
 
 <details>
 <summary>Watch the 24-second library tour</summary>
 
-![List, three-cover, five-cover and PSBBN Flow navigation](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/library-tour.gif)
+![List, three-cover, five-cover and PSBBN Flow navigation](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/library-tour.gif)
 
 </details>
 
-[Silent MP4](https://github.com/NathanNeurotic/RiptOPL/blob/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/library-tour.mp4). Four authentic browsing takes joined with
+[Silent MP4](https://github.com/NathanNeurotic/RiptOPL/blob/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/library-tour.mp4). Four authentic browsing takes joined with
 straight cuts. PNGs preserve the complete 796 x 448 aspect-correct emulator output.
 The video is scaled to 960 x 540 at 20 fps; the GIF is 640 x 360 at 8 fps.
 The underlying interface is standard definition, not native HD.
@@ -46,84 +46,84 @@ release year, developer, an original description, video badges and two matching
 screenshot-art panels. These are real loader captures. Screenshot artwork is
 pre-existing OPL artwork displayed inside RiptOPL; no game was launched to capture it.
 
-![Okami game information with both artwork panels populated](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-okami.png)
+![Okami game information with both artwork panels populated](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-okami.png)
 
 <details>
 <summary>See all 12 completed Info pages</summary>
 
 **Final Fantasy X**
 
-![Final Fantasy X information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-final-fantasy-x.png)
+![Final Fantasy X information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-final-fantasy-x.png)
 
 **God of War II**
 
-![God of War II information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-god-of-war-ii.png)
+![God of War II information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-god-of-war-ii.png)
 
 **Gran Turismo 4**
 
-![Gran Turismo 4 information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-gran-turismo-4.png)
+![Gran Turismo 4 information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-gran-turismo-4.png)
 
 **ICO**
 
-![ICO information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-ico.png)
+![ICO information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-ico.png)
 
 **Katamari Damacy**
 
-![Katamari Damacy information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-katamari-damacy.png)
+![Katamari Damacy information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-katamari-damacy.png)
 
 **Kingdom Hearts II**
 
-![Kingdom Hearts II information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-kingdom-hearts-ii.png)
+![Kingdom Hearts II information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-kingdom-hearts-ii.png)
 
 **Metal Gear Solid 3 - Snake Eater**
 
-![Metal Gear Solid 3 - Snake Eater information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-metal-gear-solid-3-snake-eater.png)
+![Metal Gear Solid 3 - Snake Eater information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-metal-gear-solid-3-snake-eater.png)
 
 **Persona 4**
 
-![Persona 4 information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-persona-4.png)
+![Persona 4 information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-persona-4.png)
 
 **Ratchet and Clank - Up Your Arsenal**
 
-![Ratchet and Clank - Up Your Arsenal information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-ratchet-and-clank-up-your-arsenal.png)
+![Ratchet and Clank - Up Your Arsenal information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-ratchet-and-clank-up-your-arsenal.png)
 
 **Shadow of the Colossus**
 
-![Shadow of the Colossus information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-shadow-of-the-colossus.png)
+![Shadow of the Colossus information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-shadow-of-the-colossus.png)
 
 **Silent Hill 2**
 
-![Silent Hill 2 information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-silent-hill-2.png)
+![Silent Hill 2 information and matching screenshot artwork](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-silent-hill-2.png)
 
 </details>
 
 <details>
 <summary>Watch Info navigation (20-second GIF)</summary>
 
-![Navigate between completed game information pages](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-navigation.gif)
+![Navigate between completed game information pages](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-navigation.gif)
 
 </details>
 
-[30-second MP4](https://github.com/NathanNeurotic/RiptOPL/blob/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-navigation.mp4) | [Info capture and artwork manifest](https://github.com/NathanNeurotic/RiptOPL/blob/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-manifest.json).
+[30-second MP4](https://github.com/NathanNeurotic/RiptOPL/blob/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-navigation.mp4) | [Info capture and artwork manifest](https://github.com/NathanNeurotic/RiptOPL/blob/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-manifest.json).
 Release years use the North American PS2 releases. The video badges describe the
 staged 4:3/480i metadata, not every mode a game supports. Unmeasured file sizes and
 unassigned review ratings are not fabricated.
 
 ### Per-game controls
 
-![Per-game options for Okami](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/game-options.png)
+![Per-game options for Okami](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/game-options.png)
 
-![Virtual memory card settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/vmc-settings.png)
+![Virtual memory card settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/vmc-settings.png)
 
-![Game compatibility and loader settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/game-settings.png)
+![Game compatibility and loader settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/game-settings.png)
 
-![GSM display settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/gsm-settings.png)
+![GSM display settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/gsm-settings.png)
 
-![Controller emulation](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/controller-emulation.png)
+![Controller emulation](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/controller-emulation.png)
 
-![Controller macros](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/controller-macros.png)
+![Controller macros](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/controller-macros.png)
 
-![Cheat settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/cheat-settings.png)
+![Cheat settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/cheat-settings.png)
 
 These settings are capture examples, not compatibility recommendations for these games.
 
@@ -135,7 +135,7 @@ by serial against PCSX2's GameIndex. The original cover files remain in the loca
 while keeping a complete sample collection loaded. Published PNGs are not retouched.
 Artwork belongs to its respective owners.
 
-The [showcase manifest](https://github.com/NathanNeurotic/RiptOPL/blob/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/showcase-manifest.json) records source cover URLs,
+The [showcase manifest](https://github.com/NathanNeurotic/RiptOPL/blob/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/showcase-manifest.json) records source cover URLs,
 hashes, build identity, sample titles and exact capture steps. The Info screenshots
 use matching assets from the [OPL Manager artwork archive](https://github.com/Luden02/psx-ps2-opl-art-database),
 pinned to a specific commit in the Info manifest. A grid take with a visible edge
@@ -143,14 +143,14 @@ artifact is excluded; all 12 Info pages are complete and included.
 
 ## Settings overview
 
-![RiptOPL Settings overview](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/settings-overview.png)
+![RiptOPL Settings overview](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/settings-overview.png)
 
 The category menu brings Game Sources, Network, Interface, Game Launching,
 PS Emulation Settings, Controller Settings and Audio Settings into one place.
 
 ## Game Sources
 
-![RiptOPL Game Sources settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/game-sources.png)
+![RiptOPL Game Sources settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/game-sources.png)
 
 Configure which storage sources and library pages RiptOPL starts. The screenshot
 uses an isolated capture configuration with sources disabled; these values are
@@ -158,7 +158,7 @@ examples, not recommended settings for every installation.
 
 ## Interface
 
-![RiptOPL Interface settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/interface-settings.png)
+![RiptOPL Interface settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/interface-settings.png)
 
 The Interface page groups display, theme, library and artwork controls.
 The on-screen help describes the selected option.
@@ -168,11 +168,11 @@ The on-screen help describes the selected option.
 <details>
 <summary>Play the 14-second navigation GIF (2.3 MB)</summary>
 
-![Settings, Game Sources and Interface navigation](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/settings-navigation.gif)
+![Settings, Game Sources and Interface navigation](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/settings-navigation.gif)
 
 </details>
 
-The [silent MP4](https://github.com/NathanNeurotic/RiptOPL/blob/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/settings-navigation.mp4) shows the same sequence at
+The [silent MP4](https://github.com/NathanNeurotic/RiptOPL/blob/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/settings-navigation.mp4) shows the same sequence at
 640 x 480 and 20 frames per second, using about 315 KB. The GIF is 480 x 360 at
 five frames per second. The PNGs retain the unmodified 640 x 480 emulator frames.
 
@@ -185,7 +185,7 @@ five frames per second. The PNGs retain the unmodified 640 x 480 emulator frames
 - **Evidence:** menu rendering and navigation in an emulator. These captures do not establish
   physical-console, storage-device or gameplay acceptance.
 
-The [capture manifest](https://github.com/NathanNeurotic/RiptOPL/blob/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/capture-manifest.json) records the ELF and emulator
+The [capture manifest](https://github.com/NathanNeurotic/RiptOPL/blob/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/capture-manifest.json) records the ELF and emulator
 hashes, input sequence, media hashes and conversion settings. The media contains
 no BIOS, memory-card image, game image or account information.
 
@@ -223,4 +223,4 @@ sample library. Keep its placeholder status explicit when refreshing those sets.
 
 ---
 
-Source: [docs/UI-CAPTURES.md @ a64f1b92a632](https://github.com/NathanNeurotic/RiptOPL/blob/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/UI-CAPTURES.md).
+Source: [docs/UI-CAPTURES.md @ 118212871bf2](https://github.com/NathanNeurotic/RiptOPL/blob/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/UI-CAPTURES.md).

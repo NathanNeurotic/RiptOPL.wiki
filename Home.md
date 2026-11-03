@@ -22,18 +22,18 @@ and translation maintenance are covered under [Languages](https://github.com/Nat
 
 ## See the interface
 
-![RiptOPL five-cover sample library](https://github.com/NathanNeurotic/RiptOPL/raw/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/coverflow-five.png)
+![RiptOPL five-cover sample library](https://github.com/NathanNeurotic/RiptOPL/raw/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/coverflow-five.png)
 
 Korium v1.2.0-Beta-4045, captured in RIPPCSX2 with a widescreen sample library.
 The 12 sample titles are non-bootable placeholders with matching cover artwork.
 [More screenshots and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
-![Game information with matching screenshot artwork](https://github.com/NathanNeurotic/RiptOPL/raw/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/info-okami.png)
+![Game information with matching screenshot artwork](https://github.com/NathanNeurotic/RiptOPL/raw/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/info-okami.png)
 
 <details>
 <summary>Watch the library views in motion (24-second GIF)</summary>
 
-![List, three-cover, five-cover and PSBBN Flow browsing](https://github.com/NathanNeurotic/RiptOPL/raw/a64f1b92a632a0c00ffdb9f67cbbd047b49dbaf0/docs/assets/ui/library-tour.gif)
+![List, three-cover, five-cover and PSBBN Flow browsing](https://github.com/NathanNeurotic/RiptOPL/raw/118212871bf245f2a0a7bc7e9c61244235d0ce7b/docs/assets/ui/library-tour.gif)
 
 </details>
 
