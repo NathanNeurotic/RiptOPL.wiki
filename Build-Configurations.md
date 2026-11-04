@@ -4,6 +4,10 @@ This repository has one SDK and three release editions: Korium, RetroAchievement
 and IncebtIon. `--configuration` selects optional controller, diagnostic or debug
 settings within an edition. GCC and LLVM select compilers. Configuration
 candidates are not extra release channels and cannot replace standard release kits.
+The separate [RiptOPLLVM channel](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference#riptopllvm--independent-llvm-release)
+publishes the same Korium configuration bundles plus Korium RA and RiptOPLite
+from LLVM builds; its compiler-specific manifests, artifacts, checksums and tag
+remain isolated from the GCC release channels.
 
 Releases carry them for every theme, as the original did: the Korium and IncebtIon
 channels each publish `RIPTOPL-VARIANTS-<version>.zip` (`pademu0`, `ds5`, `extras`, `extras_ds5`)
@@ -11,7 +15,8 @@ and `RIPTOPL-DEBUG-<version>.zip` (every other nonstandard configuration), built
 theme, one folder per configuration with its GCC `RIPTOPL.ELF` and build manifest; the
 RetroAchievements channel publishes `RIPTOPL-RA-VARIANTS-<version>.zip` (`pademu0`, as `RIPTOPL-RA.ELF`)
 and `RIPTOPL-RA-VARIANTS-IncebtIon-<version>.zip` for its IncebtIon-theme kit. The
-publisher packs them only from builds of the released commit and SDK suite. The Korium and
+publisher packs them only from builds of the released commit and SDK suite. RiptOPLLVM enforces
+the same checks against the LLVM SDK suite and publishes its own verified bundles. The Korium and
 IncebtIon channels also publish `RIPTOPL-BUGREPORT-<version>.zip`: their `diag` build before
 compression, as `RIPTOPL-BUGREPORT.ELF`, with a README on what to send (see
 [Launch diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics#bug-report-build)). The publisher refuses one that is
@@ -24,7 +29,7 @@ name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-3925.z
 loader ELFs, PSUs, `LICENSE-LIBSMB2.txt`, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed
 names, so their download links never change. The release notes name the version at the top.
 
-Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/PS2BUILD-MIGRATION.md),
+Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/PS2BUILD-MIGRATION.md),
 then use the existing builder:
 
 ```sh
@@ -101,4 +106,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ 75dad1cc0a89](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ f898fa70e3cf](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/BUILD-CONFIGURATIONS.md).

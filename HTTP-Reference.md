@@ -1,48 +1,48 @@
 # HTTP reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="credits"></a>
 
-- [credits](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#credits)
+- [credits](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#credits)
 
 <a name="http"></a>
 
-- [http](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#http)
+- [http](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#http)
 
 <a name="notes-for-anyone-changing-this-code"></a>
 
-- [notes for anyone changing this code](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#notes-for-anyone-changing-this-code)
+- [notes for anyone changing this code](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#notes-for-anyone-changing-this-code)
 
 <a name="setting-it-up"></a>
 
-- [setting it up](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#setting-it-up)
+- [setting it up](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#setting-it-up)
 
 <a name="status"></a>
 
-- [status](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#status)
+- [status](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#status)
 
 <a name="the-catalog"></a>
 
-- [the catalog](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#the-catalog)
+- [the catalog](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#the-catalog)
 
 <a name="what-works-and-what-does-not"></a>
 
-- [what works and what does not](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#what-works-and-what-does-not)
+- [what works and what does not](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#what-works-and-what-does-not)
 
 <a name="when-something-goes-wrong"></a>
 
-- [when something goes wrong](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#when-something-goes-wrong)
+- [when something goes wrong](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#when-something-goes-wrong)
 
 <a name="where-per-game-data-lives"></a>
 
-- [where per game data lives](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md#where-per-game-data-lives)
+- [where per game data lives](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md#where-per-game-data-lives)
 
 
 **Related guide:** [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP).
 
 ---
 
-Source: [docs/HTTP.md @ 75dad1cc0a89](https://github.com/NathanNeurotic/RiptOPL/blob/75dad1cc0a89197f3683aed70cc8b893a02fd3bd/docs/HTTP.md).
+Source: [docs/HTTP.md @ f898fa70e3cf](https://github.com/NathanNeurotic/RiptOPL/blob/f898fa70e3cf3fa65b5bd730d8217eb50607e70d/docs/HTTP.md).
