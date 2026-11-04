@@ -32,6 +32,16 @@ page was disabled or removed.
 **Settings** on the Start menu opens a screen titled **Settings** that lists nine pages, then
 **Save Changes**.
 
+Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+
+[![Settings categories — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/settings-overview.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/settings-overview.png)
+
+Settings categories — Korium
+
+[![Settings categories — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/settings-overview.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/settings-overview.png)
+
+Settings categories — IncebtIon
+
 | Page | What is on it |
 | --- | --- |
 | [Game Sources](#game-sources) | Which devices are enabled and how each one starts; MMCE Settings |
@@ -61,6 +71,14 @@ Which storage devices are enabled, and when each one starts. Every device ships 
 boot lands on the Start menu with no tabs: enable exactly the devices your console has. The network
 protocol and addresses are on the [Network](#network-settings) page; prefix paths and cache
 sizes are on [General \& System](#general-settings).
+
+[![Game Sources — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)
+
+Game Sources — Korium
+
+[![Game Sources — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-sources.png)
+
+Game Sources — IncebtIon
 
 <a name="device-enable-modes"></a>
 
@@ -301,6 +319,14 @@ settings or saving the whole configuration.
 ## Interface
 
 How the menu looks: game display, theme, font size, artwork, colours, and screen position.
+
+[![Interface settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/interface-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/interface-settings.png)
+
+Interface settings — Korium
+
+[![Interface settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/interface-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/interface-settings.png)
+
+Interface settings — IncebtIon
 
 | Option | Values | Description |
 | --- | --- | --- |
@@ -555,5 +581,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/settings.html).
+Source: [settings.html @ 898a9f40e916](https://github.com/NathanNeurotic/RiptOPL/blob/898a9f40e916549cdaafdfb5a529d8c974a23601/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

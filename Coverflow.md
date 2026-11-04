@@ -2,20 +2,6 @@
 
 # Coverflow \& PSBBN Flow
 
-[![Five-cover carousel](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
-
-Five-cover carousel
-
-[![Three-cover carousel](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)
-
-Three-cover carousel
-
-[![PSBBN Flow](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
-
-PSBBN Flow
-
-Real emulator captures using non-bootable documentation sample files.
-
 Coverflow is RiptOPL's optional built-in centered carousel view — centered cover art with an alpha-faded
 reflection, animated scrolling between titles, and aspect-correct cover frames in both 4:3
 and widescreen. It is a **view of the built-in `<OPL>` theme**: no theme files to copy. Pick it under **Settings → Interface → Theme View**, or hold **L3** for half a second on the main page; fresh settings use the List view.
@@ -34,6 +20,24 @@ cover-art images centred on the screen. The currently selected title sits at the
 covers fan out to the left and right. Below each cover a mirrored, alpha-faded reflection is
 drawn automatically. Scrolling left or right slides the entire carousel with a smooth animation;
 the selection lands on the new title when the animation completes.
+
+Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+
+[![Five-cover carousel — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
+
+Five-cover carousel — Korium
+
+[![Five-cover carousel — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)
+
+Five-cover carousel — IncebtIon
+
+[![Three-cover carousel — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)
+
+Three-cover carousel — Korium
+
+[![Three-cover carousel — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-three.png)
+
+Three-cover carousel — IncebtIon
 
 Covers are drawn inside a **two-layer frame**: a plastic-case layer (`case`)
 sits over the raw cover art, and a second overlay layer (`case_overlay`) sits over
@@ -72,6 +76,14 @@ The view adapts **dnunezx / [darkladark](https://github.com/dnunezx)**'s [LUNA](
 [#977](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/977):
 a large focal cover on the right, a diminishing tail of up to six neighbors on the left,
 an outgoing foreground cover, a blue frame/footer and a 25-frame cubic glide.
+
+[![PSBBN Flow — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
+
+PSBBN Flow — Korium
+
+[![PSBBN Flow — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)
+
+PSBBN Flow — IncebtIon
 
 It uses the same native sources, selected rows, folders, Favorites, per-game settings and
 launch actions as Coverflow. **Left/Right browse covers; Up/Down change sources; R3 toggles Favorite.**
@@ -177,5 +189,5 @@ not appear in the Coverflow Settings menu.
 
 ---
 
-Source: [coverflow.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/coverflow.html).
+Source: [coverflow.html @ 898a9f40e916](https://github.com/NathanNeurotic/RiptOPL/blob/898a9f40e916549cdaafdfb5a529d8c974a23601/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

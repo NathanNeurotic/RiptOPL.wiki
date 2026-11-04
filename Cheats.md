@@ -145,6 +145,16 @@ lists known-working codes for specific titles.
 
 ## Enabling cheats for a game
 
+Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+
+[![Per-game Cheat Settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)
+
+Per-game Cheat Settings — Korium
+
+[![Per-game Cheat Settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/cheat-settings.png)
+
+Per-game Cheat Settings — IncebtIon
+
 ### Open Game Settings
 
 Highlight the game in any list and press **Triangle** to open the game menu, then choose
@@ -299,5 +309,5 @@ if the source is set to Global). The relevant config keys are:
 
 ---
 
-Source: [cheats.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/cheats.html).
+Source: [cheats.html @ 898a9f40e916](https://github.com/NathanNeurotic/RiptOPL/blob/898a9f40e916549cdaafdfb5a529d8c974a23601/cheats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/cheats.html).

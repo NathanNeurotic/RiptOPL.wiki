@@ -85,6 +85,16 @@ An APA-formatted internal HDD stores games as HDLoader partitions, **not** as fi
 
 These steps use USB as the example — the pattern is identical for every folder-based device.
 
+Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+
+[![Enable USB in Game Sources — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)
+
+Enable USB in Game Sources — Korium
+
+[![Enable USB in Game Sources — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-sources.png)
+
+Enable USB in Game Sources — IncebtIon
+
 ### 1\. Prepare the drive
 
 Format your USB drive as **FAT32** (single files below 4 GiB; larger games need splitting) or **exFAT** (large single ISO files). Use the default allocation unit size when formatting exFAT. Create a `DVD` folder at the root of the drive (or let RiptOPL create it when you turn USB on in step 3), then copy your game ISO into it:
@@ -194,5 +204,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/getting-started.html).
+Source: [getting-started.html @ 898a9f40e916](https://github.com/NathanNeurotic/RiptOPL/blob/898a9f40e916549cdaafdfb5a529d8c974a23601/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).

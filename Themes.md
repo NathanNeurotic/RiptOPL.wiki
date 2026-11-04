@@ -615,6 +615,16 @@ pixmap over the cover composite — it never takes corner coordinates.
 
 ## 7 · `attribute=` values
 
+Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+
+[![Info page displaying matching SCR artwork — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)
+
+Info page displaying matching SCR artwork — Korium
+
+[![Info page displaying matching SCR artwork — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/info-okami.png)
+
+Info page displaying matching SCR artwork — IncebtIon
+
 ### AttributeText (metadata text)
 
 For `type=AttributeText`, set `attribute=` to a metadata key. The label is
@@ -706,6 +716,14 @@ cover cache and `overlay`/corner system — but draws 3 or 5 covers fanned out a
 Either a `Coverflow` or `PSBBNFlow` element enables flow navigation on the main
 browse pages. **Coverflow Settings** tunes only the `Coverflow` renderer.
 
+[![Built-in five-cover view — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
+
+Built-in five-cover view — Korium
+
+[![Built-in five-cover view — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)
+
+Built-in five-cover view — IncebtIon
+
 ### Per-theme properties (in `conf_theme.cfg`)
 
 | Property | Notes |
@@ -795,6 +813,14 @@ and override slots using the usual contiguous-numbering rules. Adding either flo
 rotates Left/Right and Up/Down on every main browse page in that theme, including pages
 with a plain list; info and settings controls keep their normal layout.
 
+[![Built-in PSBBN Flow view — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
+
+Built-in PSBBN Flow view — Korium
+
+[![Built-in PSBBN Flow view — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)
+
+Built-in PSBBN Flow view — IncebtIon
+
 | Property | PSBBNFlow behavior |
 | --- | --- |
 | `x` | Right edge of the focal square slot; default is screen width minus 37\. Negative values anchor to the right edge. |
@@ -835,7 +861,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/118212871bf245f2a0a7bc7e9c61244235d0ce7b/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/ce03dafaf845a48854c5ed7ddbb0f165592ee9c8/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
@@ -1272,5 +1298,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/themes.html).
+Source: [themes.html @ 898a9f40e916](https://github.com/NathanNeurotic/RiptOPL/blob/898a9f40e916549cdaafdfb5a529d8c974a23601/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

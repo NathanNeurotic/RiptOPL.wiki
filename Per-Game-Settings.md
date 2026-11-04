@@ -1,15 +1,5 @@
 # Per-game Settings
 
-[![Per-game options](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)
-
-Per-game options
-
-[![Virtual memory card settings](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)
-
-Virtual memory card settings
-
-Real emulator captures using non-bootable documentation sample files.
-
 Every PS2 title in RiptOPL has its own configuration file stored in the `CFG/` folder on
 your game device. The **Game Settings** screen lets you tune compatibility, memory cards, cheats, video,
 and the loader core independently for each game — without touching any other title's settings.
@@ -19,6 +9,16 @@ and the loader core independently for each game — without touching any other t
 ## Opening Game Settings
 
 Highlight a game in any list and press the **Triangle** button. A small menu drops down with these entries:
+
+Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+
+[![Per-game options — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)
+
+Per-game options — Korium
+
+[![Per-game options — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-options.png)
+
+Per-game options — IncebtIon
 
 - **Game Settings** — Loader Core, DMA Mode, Game ID, Custom ELF, compatibility modes, Neutrino args \& video
 - **Cheat Settings** — enable/disable PS2RD cheats for this title
@@ -43,6 +43,14 @@ RiptOPL / OPL / wOPL builds that read from the same device; only the master sett
 ## Game Settings
 
 The **Game Settings** screen, the first entry in the Triangle menu, is the main per-game workhorse. It is split into several sections.
+
+[![Game Settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-settings.png)
+
+Game Settings — Korium
+
+[![Game Settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-settings.png)
+
+Game Settings — IncebtIon
 
 <a name="loader-core"></a>
 
@@ -174,6 +182,14 @@ The **VMC** screen assigns a Virtual Memory Card image to each of the two memory
 this title. Native OPL can activate both slots; the [Neutrino runtime has slot/geometry limits](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#neutrino-vmc). HTTP, PC CARD CF and DESR DVR do not support VMCs. VMC images are `.bin` files in the
 `VMC/` folder; they can range from 8 MB to 64 MB.
 
+[![Virtual memory card settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)
+
+Virtual memory card settings — Korium
+
+[![Virtual memory card settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/vmc-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/vmc-settings.png)
+
+Virtual memory card settings — IncebtIon
+
 For each slot you can:
 
 - Select an existing VMC image by name.
@@ -200,6 +216,14 @@ The **Cheat Settings** screen lets you enable or disable PS2RD cheat codes loade
 the codes itself, and a Neutrino game gets them handed over in `riptopl-cheats.toml`. With the
 Neutrino core only the **PS2RD Cheat Image** row is greyed — Neutrino has no cheat-image support.
 
+[![Cheat Settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)
+
+Cheat Settings — Korium
+
+[![Cheat Settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/cheat-settings.png)
+
+Cheat Settings — IncebtIon
+
 In **Select Game Cheats** mode the cheats you pick are remembered for that game, by name, and are already
 ticked the next time it launches, on either core.
 
@@ -213,6 +237,14 @@ For the cheat file format and a full how-to, see [Cheats](https://github.com/Nat
 **GSM** (Game Screen Mode) forces a specific video output mode for a game — useful for titles that
 output an unusual or unsupported signal. The per-game GSM screen is an **OPL core feature**; it is not
 available under Neutrino.
+
+[![Configure GSM — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/gsm-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/gsm-settings.png)
+
+Configure GSM — Korium
+
+[![Configure GSM — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/gsm-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/gsm-settings.png)
+
+Configure GSM — IncebtIon
 
 If the game's Loader Core is set to Neutrino, opening Configure GSM displays the message
 *"This setting is not used with the Neutrino core."* Use the **Neutrino Video** picker on the
@@ -228,6 +260,22 @@ Flipping, and how to recover a game that loses the picture.
 
 **PADEMU** enables DualShock 3 and DualShock 4 controller emulation for a game. It is an
 **OPL core feature** and is not available under Neutrino.
+
+[![Controller Emulation — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-emulation.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-emulation.png)
+
+Controller Emulation — Korium
+
+[![Controller Emulation — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/controller-emulation.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/controller-emulation.png)
+
+Controller Emulation — IncebtIon
+
+[![Controller Macros — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-macros.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-macros.png)
+
+Controller Macros — Korium
+
+[![Controller Macros — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/controller-macros.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/controller-macros.png)
+
+Controller Macros — IncebtIon
 
 If the game's Loader Core is set to Neutrino, opening Controller Emulation displays the message
 *"This setting is not used with the Neutrino core."*
@@ -361,5 +409,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/per-game-settings.html).
+Source: [per-game-settings.html @ 898a9f40e916](https://github.com/NathanNeurotic/RiptOPL/blob/898a9f40e916549cdaafdfb5a529d8c974a23601/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

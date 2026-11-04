@@ -21,45 +21,55 @@ APA \& EXFAT
 
 ## Your collection, your view
 
-A classic list, a cover carousel, or PSBBN Flow. Browse real RiptOPL menus with a complete sample collection and matching artwork.
+Korium and IncebtIon, together. The same sample collection, artwork and release source, shown in both editions. Open any capture at full size.
 
-[![RiptOPL five-cover carousel with Okami and matching neighboring covers](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
+[![Five-cover carousel — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
 
-Five-cover carousel. Open any capture at full size.
+Five-cover carousel — Korium
 
-[![Classic list with matching cover art](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)
+[![Five-cover carousel — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)
 
-Classic list with matching cover art
+Five-cover carousel — IncebtIon
 
-[![Three-cover carousel](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)
+**Compare the list, PSBBN Flow and game information**
 
-Three-cover carousel
+[![Classic list — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)
 
-[![PSBBN Flow](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
+Classic list — Korium
 
-PSBBN Flow
+[![Classic list — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/list.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/list.png)
 
-[![Per-game options](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)
+Classic list — IncebtIon
 
-Per-game options
+[![PSBBN Flow — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
 
-[![Game information with description and two matching images](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)
+PSBBN Flow — Korium
 
-Game information with description and two matching images
+[![PSBBN Flow — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)
 
-[![Shadow of the Colossus information and screenshot artwork](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-shadow-of-the-colossus.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-shadow-of-the-colossus.png)
+PSBBN Flow — IncebtIon
 
-Shadow of the Colossus information and screenshot artwork
+[![Game information — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)
+
+Game information — Korium
+
+[![Game information — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/info-okami.png)
+
+Game information — IncebtIon
+
+
 
 **Watch the library views in motion**
 
+[Download Korium tour](https://nathanneurotic.github.io/RiptOPL/assets/ui/library-tour.mp4).
 
+Korium — 24 seconds, silent. [GIF](https://nathanneurotic.github.io/RiptOPL/assets/ui/library-tour.gif).
 
-[Download the library tour](https://nathanneurotic.github.io/RiptOPL/assets/ui/library-tour.mp4).
+[Download IncebtIon tour](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/library-tour.mp4).
 
-24 seconds, silent. [Animated GIF](https://nathanneurotic.github.io/RiptOPL/assets/ui/library-tour.gif).
+IncebtIon — 24 seconds, silent. [GIF](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/library-tour.gif).
 
-Korium v1.2.0-Beta-4045 in RIPPCSX2. These 12 sample titles use non-bootable placeholder files. [More screenshots, artwork credits and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+v1.2.0-Beta-4052 in RIPPCSX2. Twelve non-bootable documentation sample titles. [All paired captures, artwork credits and recording notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
 **New to OPL? Read this first**
 
@@ -273,5 +283,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ a6475c8deb02](https://github.com/NathanNeurotic/RiptOPL/blob/a6475c8deb021489770f5bc880ba06614754cb15/index.html).
+Source: [index.html @ 898a9f40e916](https://github.com/NathanNeurotic/RiptOPL/blob/898a9f40e916549cdaafdfb5a529d8c974a23601/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).
