@@ -36,4 +36,4 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [docs/SETUP-QUESTIONS.md @ 076bbb9aab01](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/SETUP-QUESTIONS.md).
+Source: [docs/SETUP-QUESTIONS.md @ 703c309a8f97](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/SETUP-QUESTIONS.md).

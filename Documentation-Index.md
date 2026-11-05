@@ -1,13 +1,13 @@
 # RiptOPL documentation
 
-Current comparison: [Full ecosystem fork-gap refresh - October 29, 2026](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/FORK-GAP-FULL-REFRESH-2026-10-29.md) (301 provenance records; 152 stable families). Source/branch/release evidence and console acceptance are recorded separately.
+Current comparison: [Full ecosystem fork-gap refresh - October 29, 2026](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/FORK-GAP-FULL-REFRESH-2026-10-29.md) (301 provenance records; 152 stable families). Source/branch/release evidence and console acceptance are recorded separately.
 
 Start with [installation and first boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation)
 and [your first game](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started).
 The [website](https://nathanneurotic.github.io/RiptOPL/) provides searchable task guides.
 Use the references below for implementation details, exact limits and contributor workflows.
 
-- [October 29 ecosystem fork-gap reconciliation](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) — current refs/releases, merged and pending work, and every stable record.
+- [October 29 ecosystem fork-gap reconciliation](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) — current refs/releases, merged and pending work, and every stable record.
 
 ## Installation and troubleshooting
 
@@ -19,7 +19,7 @@ Use the references below for implementation details, exact limits and contributo
 | Diagnose setup or a failed launch | [Setup questions](https://github.com/NathanNeurotic/RiptOPL/wiki/Setup-Questions) · [Troubleshooting](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting) |
 | Separate package, core, transport and launch-stage failures | [Launch diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics) |
 | Recover a failed VMC creation | [VMC creation and recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/VMC-Recovery) · [Automatic VMC](https://github.com/NathanNeurotic/RiptOPL/wiki/Automatic-VMC) |
-| Copy, move or delete files, back up saves as PSU | [File Manager](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/FILE_MANAGER.md) |
+| Copy, move or delete files, back up saves as PSU | [File Manager](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/FILE_MANAGER.md) |
 | Diagnose an APA disk without formatting it | [APA safety](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety) · [Recovery tool](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Recovery-Tool) |
 
 ## Sources and game cores
@@ -45,13 +45,13 @@ Use the references below for implementation details, exact limits and contributo
 - [Game library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference): All Games, Recent, Sort Games, Random Game, Hide Game, Delete and JPG art.
 - [Favorites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage), [per-game parental locks](https://github.com/NathanNeurotic/RiptOPL/wiki/Parental-Lock) and [autolaunch/global settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Autolaunch).
 - [SIO2MAN compatibility](https://github.com/NathanNeurotic/RiptOPL/wiki/SIO2MAN-Compatibility) for contributors investigating VMC/pad hooks.
-- [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/PS2SDK-NOTES.md): the ps2sdk defects behind every IOP module RiptOPL builds or patches, with patches for ps2sdk.
+- [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/PS2SDK-NOTES.md): the ps2sdk defects behind every IOP module RiptOPL builds or patches, with patches for ps2sdk.
 
 ## Migration and history
 
-[ps2build migration](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/PS2BUILD-MIGRATION.md), the [C++ conversion plan](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/CPP-CONVERSION-PLAN.md) and the
-[parity ledger](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/UPSTREAM-PARITY-2026-10-12.md) record how RiptOPL tracks Open-PS2-Loader.
-[Fork-gap status: 2026-10-28](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/FORK-GAP-STATUS-2026-10-28.md) is the current summary: parity with the
+[ps2build migration](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/PS2BUILD-MIGRATION.md), the [C++ conversion plan](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/CPP-CONVERSION-PLAN.md) and the
+[parity ledger](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/UPSTREAM-PARITY-2026-10-12.md) record how RiptOPL tracks Open-PS2-Loader.
+[Fork-gap status: 2026-10-28](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/FORK-GAP-STATUS-2026-10-28.md) is the current summary: parity with the
 legacy edition, fixes landed in both, the RIPPS2 audit and port plan, and the open hardware checks.
 [Learning across PS2 loader projects](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Collaboration) says what evidence a candidate from
 another fork needs before it is ported, and [Maintaining documentation](https://github.com/NathanNeurotic/RiptOPL/wiki/Maintaining-Docs) says
@@ -59,11 +59,11 @@ where each page of the website, wiki and these references is edited and how the 
 
 Integration plans, dated audits and community-report handoffs are engineering history. Their old
 DONE/pending states, branches and package names describe that baseline; they are not current
-installation instructions. Historical records: [gap ledger](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/DOCUMENTATION-GAPS.md),
-[community reports](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/COMMUNITY_REPORTS_HANDOFF_2026-10-02.md), [contributor roadmap](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/TECH_CONTRIBUTOR_ROADMAP_2026-10-03.md),
-[Ember plan](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/EMBER-INTEGRATION-PLAN.md), [HTTP plan](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/HTTP-INTEGRATION-PLAN.md),
-[RA plan](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/RETROACHIEVEMENTS-INTEGRATION-PLAN.md), [VMC audit](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/VMC-AUDIT-2026-10-08.md) and [legacy changelog](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/OLD_DETAILED_CHANGELOG).
+installation instructions. Historical records: [gap ledger](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/DOCUMENTATION-GAPS.md),
+[community reports](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/COMMUNITY_REPORTS_HANDOFF_2026-10-02.md), [contributor roadmap](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/TECH_CONTRIBUTOR_ROADMAP_2026-10-03.md),
+[Ember plan](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/EMBER-INTEGRATION-PLAN.md), [HTTP plan](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/HTTP-INTEGRATION-PLAN.md),
+[RA plan](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/RETROACHIEVEMENTS-INTEGRATION-PLAN.md), [VMC audit](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/VMC-AUDIT-2026-10-08.md) and [legacy changelog](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/OLD_DETAILED_CHANGELOG).
 
 ---
 
-Source: [docs/README.md @ 076bbb9aab01](https://github.com/NathanNeurotic/RiptOPL/blob/076bbb9aab01a1ed62be7c97d686e50b328ae445/docs/README.md).
+Source: [docs/README.md @ 703c309a8f97](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/README.md).
