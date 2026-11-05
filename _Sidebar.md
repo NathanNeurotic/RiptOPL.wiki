@@ -66,6 +66,7 @@
 - [VMC creation and recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/VMC-Recovery)
 - [PC CARD CF implementation reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CARD-CF-Reference)
 - [DESR DVR implementation reference](https://github.com/NathanNeurotic/RiptOPL/wiki/DESR-DVR-Reference)
+- [Per-game console i.LINK ID](https://github.com/NathanNeurotic/RiptOPL/wiki/Console-iLINK-ID)
 - [Per-game parental lock](https://github.com/NathanNeurotic/RiptOPL/wiki/Parental-Lock)
 - [SIO2MAN hook compatibility](https://github.com/NathanNeurotic/RiptOPL/wiki/SIO2MAN-Compatibility)
 - [APA hard disk safety and code 402](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety)
