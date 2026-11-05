@@ -165,4 +165,4 @@ so nothing needs deleting; remove the file only to test a true first run.
 
 ---
 
-Source: [docs/AUTOLAUNCH-GLOBAL-SETTINGS.md @ fd31166f03f9](https://github.com/NathanNeurotic/RiptOPL/blob/fd31166f03f9824d7d1351fcdc1a76fc86adbf8e/docs/AUTOLAUNCH-GLOBAL-SETTINGS.md).
+Source: [docs/AUTOLAUNCH-GLOBAL-SETTINGS.md @ 43c526b487b0](https://github.com/NathanNeurotic/RiptOPL/blob/43c526b487b073d3857c1ce4527bf443771c90b0/docs/AUTOLAUNCH-GLOBAL-SETTINGS.md).
