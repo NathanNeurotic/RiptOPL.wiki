@@ -95,4 +95,4 @@ odd-size Neutrino cards retain their existing handling.
 
 ---
 
-Source: [docs/TEST-BUILDS.md @ 703c309a8f97](https://github.com/NathanNeurotic/RiptOPL/blob/703c309a8f9707d17e08d03d679690e8e8a3ca41/docs/TEST-BUILDS.md).
+Source: [docs/TEST-BUILDS.md @ 6d64f62a02ec](https://github.com/NathanNeurotic/RiptOPL/blob/6d64f62a02ec2a743b3d54e50bc3d4d8b51ff8ae/docs/TEST-BUILDS.md).
