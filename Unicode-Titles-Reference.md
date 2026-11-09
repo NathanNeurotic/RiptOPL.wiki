@@ -1,44 +1,44 @@
 # Unicode game titles reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="current-limits"></a>
 
-- [current limits](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md#current-limits)
+- [current limits](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md#current-limits)
 
 <a name="development-and-testing"></a>
 
-- [development and testing](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md#development-and-testing)
+- [development and testing](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md#development-and-testing)
 
 <a name="distinct-from-interface-translation-fonts"></a>
 
-- [distinct from interface translation fonts](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md#distinct-from-interface-translation-fonts)
+- [distinct from interface translation fonts](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md#distinct-from-interface-translation-fonts)
 
 <a name="enable-it"></a>
 
-- [enable it](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md#enable-it)
+- [enable it](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md#enable-it)
 
 <a name="show-cfg-titles-in-game-lists-optional"></a>
 
-- [show cfg titles in game lists optional](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md#show-cfg-titles-in-game-lists-optional)
+- [show cfg titles in game lists optional](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md#show-cfg-titles-in-game-lists-optional)
 
 <a name="troubleshooting"></a>
 
-- [troubleshooting](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md#troubleshooting)
+- [troubleshooting](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md#troubleshooting)
 
 <a name="unicode-and-japanese-game-titles"></a>
 
-- [unicode and japanese game titles](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md#unicode-and-japanese-game-titles)
+- [unicode and japanese game titles](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md#unicode-and-japanese-game-titles)
 
 <a name="what-it-supports"></a>
 
-- [what it supports](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md#what-it-supports)
+- [what it supports](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md#what-it-supports)
 
 
 **Related guide:** [Unicode Game Titles](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles).
 
 ---
 
-Source: [docs/UNICODE-GAME-TITLES.md @ 7c2062604253](https://github.com/NathanNeurotic/RiptOPL/blob/7c206260425366cf16afb6e9a8de9ad8e73495b8/docs/UNICODE-GAME-TITLES.md).
+Source: [docs/UNICODE-GAME-TITLES.md @ 9bb6c972b1e2](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UNICODE-GAME-TITLES.md).
