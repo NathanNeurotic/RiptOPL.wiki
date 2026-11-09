@@ -15,25 +15,25 @@ are distributed or launched in the published media.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Five-cover carousel with Okami selected — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/coverflow-five.png) | ![Five-cover carousel with Okami selected — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/coverflow-five.png) |
+| ![Five-cover carousel with Okami selected — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/coverflow-five.png) | ![Five-cover carousel with Okami selected — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/coverflow-five.png) |
 
 ### Three-cover carousel
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Three-cover carousel — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/coverflow-three.png) | ![Three-cover carousel — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/coverflow-three.png) |
+| ![Three-cover carousel — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/coverflow-three.png) | ![Three-cover carousel — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/coverflow-three.png) |
 
 ### PSBBN Flow
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![PSBBN Flow with Okami selected — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/psbbn-flow.png) | ![PSBBN Flow with Okami selected — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/psbbn-flow.png) |
+| ![PSBBN Flow with Okami selected — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/psbbn-flow.png) | ![PSBBN Flow with Okami selected — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/psbbn-flow.png) |
 
 ### Classic list
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Classic list with matching Final Fantasy X cover — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/list.png) | ![Classic list with matching Final Fantasy X cover — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/list.png) |
+| ![Classic list with matching Final Fantasy X cover — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/list.png) | ![Classic list with matching Final Fantasy X cover — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/list.png) |
 
 ### Library in motion
 
@@ -42,11 +42,11 @@ are distributed or launched in the published media.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![List, three-cover, five-cover and PSBBN Flow navigation — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/library-tour.gif) | ![List, three-cover, five-cover and PSBBN Flow navigation — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/library-tour.gif) |
+| ![List, three-cover, five-cover and PSBBN Flow navigation — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/library-tour.gif) | ![List, three-cover, five-cover and PSBBN Flow navigation — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/library-tour.gif) |
 
 </details>
 
-[Korium MP4](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/library-tour.mp4) / [IncebtIon MP4](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/library-tour.mp4). Four authentic browsing takes joined with
+[Korium MP4](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/library-tour.mp4) / [IncebtIon MP4](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/library-tour.mp4). Four authentic browsing takes joined with
 straight cuts. PNGs preserve the complete 796 x 448 aspect-correct emulator output.
 The video is scaled to 960 x 540 at 20 fps; the GIF is 640 x 360 at 8 fps.
 The underlying interface is standard definition, not native HD.
@@ -60,7 +60,7 @@ pre-existing OPL artwork displayed inside RiptOPL; no game was launched to captu
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Okami game information with both artwork panels populated — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-okami.png) | ![Okami game information with both artwork panels populated — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-okami.png) |
+| ![Okami game information with both artwork panels populated — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-okami.png) | ![Okami game information with both artwork panels populated — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-okami.png) |
 
 <details>
 <summary>See all 12 completed Info pages</summary>
@@ -69,67 +69,67 @@ pre-existing OPL artwork displayed inside RiptOPL; no game was launched to captu
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Final Fantasy X information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-final-fantasy-x.png) | ![Final Fantasy X information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-final-fantasy-x.png) |
+| ![Final Fantasy X information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-final-fantasy-x.png) | ![Final Fantasy X information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-final-fantasy-x.png) |
 
 **God of War II**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![God of War II information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-god-of-war-ii.png) | ![God of War II information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-god-of-war-ii.png) |
+| ![God of War II information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-god-of-war-ii.png) | ![God of War II information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-god-of-war-ii.png) |
 
 **Gran Turismo 4**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Gran Turismo 4 information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-gran-turismo-4.png) | ![Gran Turismo 4 information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-gran-turismo-4.png) |
+| ![Gran Turismo 4 information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-gran-turismo-4.png) | ![Gran Turismo 4 information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-gran-turismo-4.png) |
 
 **ICO**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![ICO information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-ico.png) | ![ICO information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-ico.png) |
+| ![ICO information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-ico.png) | ![ICO information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-ico.png) |
 
 **Katamari Damacy**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Katamari Damacy information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-katamari-damacy.png) | ![Katamari Damacy information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-katamari-damacy.png) |
+| ![Katamari Damacy information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-katamari-damacy.png) | ![Katamari Damacy information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-katamari-damacy.png) |
 
 **Kingdom Hearts II**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Kingdom Hearts II information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-kingdom-hearts-ii.png) | ![Kingdom Hearts II information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-kingdom-hearts-ii.png) |
+| ![Kingdom Hearts II information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-kingdom-hearts-ii.png) | ![Kingdom Hearts II information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-kingdom-hearts-ii.png) |
 
 **Metal Gear Solid 3 - Snake Eater**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Metal Gear Solid 3 - Snake Eater information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-metal-gear-solid-3-snake-eater.png) | ![Metal Gear Solid 3 - Snake Eater information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-metal-gear-solid-3-snake-eater.png) |
+| ![Metal Gear Solid 3 - Snake Eater information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-metal-gear-solid-3-snake-eater.png) | ![Metal Gear Solid 3 - Snake Eater information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-metal-gear-solid-3-snake-eater.png) |
 
 **Persona 4**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Persona 4 information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-persona-4.png) | ![Persona 4 information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-persona-4.png) |
+| ![Persona 4 information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-persona-4.png) | ![Persona 4 information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-persona-4.png) |
 
 **Ratchet and Clank - Up Your Arsenal**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Ratchet and Clank - Up Your Arsenal information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-ratchet-and-clank-up-your-arsenal.png) | ![Ratchet and Clank - Up Your Arsenal information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-ratchet-and-clank-up-your-arsenal.png) |
+| ![Ratchet and Clank - Up Your Arsenal information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-ratchet-and-clank-up-your-arsenal.png) | ![Ratchet and Clank - Up Your Arsenal information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-ratchet-and-clank-up-your-arsenal.png) |
 
 **Shadow of the Colossus**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Shadow of the Colossus information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-shadow-of-the-colossus.png) | ![Shadow of the Colossus information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-shadow-of-the-colossus.png) |
+| ![Shadow of the Colossus information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-shadow-of-the-colossus.png) | ![Shadow of the Colossus information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-shadow-of-the-colossus.png) |
 
 **Silent Hill 2**
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Silent Hill 2 information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-silent-hill-2.png) | ![Silent Hill 2 information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-silent-hill-2.png) |
+| ![Silent Hill 2 information and matching screenshot artwork — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-silent-hill-2.png) | ![Silent Hill 2 information and matching screenshot artwork — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-silent-hill-2.png) |
 
 </details>
 
@@ -138,11 +138,11 @@ pre-existing OPL artwork displayed inside RiptOPL; no game was launched to captu
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Navigate between completed game information pages — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-navigation.gif) | ![Navigate between completed game information pages — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-navigation.gif) |
+| ![Navigate between completed game information pages — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-navigation.gif) | ![Navigate between completed game information pages — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-navigation.gif) |
 
 </details>
 
-[Korium 30-second MP4](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-navigation.mp4) / [IncebtIon 30-second MP4](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/info-navigation.mp4) | [Info capture and artwork manifest](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/info-manifest.json).
+[Korium 30-second MP4](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-navigation.mp4) / [IncebtIon 30-second MP4](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/info-navigation.mp4) | [Info capture and artwork manifest](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/info-manifest.json).
 Release years use the North American PS2 releases. The video badges describe the
 staged 4:3/480i metadata, not every mode a game supports. Unmeasured file sizes and
 unassigned review ratings are not fabricated.
@@ -151,31 +151,31 @@ unassigned review ratings are not fabricated.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Per-game options for Okami — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/game-options.png) | ![Per-game options for Okami — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/game-options.png) |
+| ![Per-game options for Okami — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/game-options.png) | ![Per-game options for Okami — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/game-options.png) |
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Virtual memory card settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/vmc-settings.png) | ![Virtual memory card settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/vmc-settings.png) |
+| ![Virtual memory card settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/vmc-settings.png) | ![Virtual memory card settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/vmc-settings.png) |
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Game compatibility and loader settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/game-settings.png) | ![Game compatibility and loader settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/game-settings.png) |
+| ![Game compatibility and loader settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/game-settings.png) | ![Game compatibility and loader settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/game-settings.png) |
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![GSM display settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/gsm-settings.png) | ![GSM display settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/gsm-settings.png) |
+| ![GSM display settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/gsm-settings.png) | ![GSM display settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/gsm-settings.png) |
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Controller emulation — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/controller-emulation.png) | ![Controller emulation — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/controller-emulation.png) |
+| ![Controller emulation — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/controller-emulation.png) | ![Controller emulation — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/controller-emulation.png) |
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Controller macros — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/controller-macros.png) | ![Controller macros — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/controller-macros.png) |
+| ![Controller macros — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/controller-macros.png) | ![Controller macros — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/controller-macros.png) |
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Cheat settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/cheat-settings.png) | ![Cheat settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/cheat-settings.png) |
+| ![Cheat settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/cheat-settings.png) | ![Cheat settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/cheat-settings.png) |
 
 These settings are capture examples, not compatibility recommendations for these games.
 
@@ -187,7 +187,7 @@ by serial against PCSX2's GameIndex. The original cover files remain in the loca
 while keeping a complete sample collection loaded. Published PNGs are not retouched.
 Artwork belongs to its respective owners.
 
-The [showcase manifest](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/showcase-manifest.json) records source cover URLs,
+The [showcase manifest](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/showcase-manifest.json) records source cover URLs,
 hashes, build identity, sample titles and exact capture steps. The Info screenshots
 use matching assets from the [OPL Manager artwork archive](https://github.com/Luden02/psx-ps2-opl-art-database),
 pinned to a specific commit in the Info manifest. A grid take with a visible edge
@@ -197,7 +197,7 @@ artifact is excluded; all 12 Info pages are complete and included.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![RiptOPL Settings overview — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/settings-overview.png) | ![RiptOPL Settings overview — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/settings-overview.png) |
+| ![RiptOPL Settings overview — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/settings-overview.png) | ![RiptOPL Settings overview — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/settings-overview.png) |
 
 The category menu brings Game Sources, Network, Interface, Game Launching,
 PS Emulation Settings, Controller Settings and Audio Settings into one place.
@@ -206,7 +206,7 @@ PS Emulation Settings, Controller Settings and Audio Settings into one place.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![RiptOPL Game Sources settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/game-sources.png) | ![RiptOPL Game Sources settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/game-sources.png) |
+| ![RiptOPL Game Sources settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/game-sources.png) | ![RiptOPL Game Sources settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/game-sources.png) |
 
 Configure which storage sources and library pages RiptOPL starts. The screenshot
 uses an isolated capture configuration with USB enabled and other sources mostly
@@ -217,7 +217,7 @@ examples, not recommended settings for every installation.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![RiptOPL Interface settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/interface-settings.png) | ![RiptOPL Interface settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/interface-settings.png) |
+| ![RiptOPL Interface settings — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/interface-settings.png) | ![RiptOPL Interface settings — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/interface-settings.png) |
 
 The Interface page groups display, theme, library and artwork controls.
 The on-screen help describes the selected option.
@@ -229,12 +229,12 @@ The on-screen help describes the selected option.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Settings, Game Sources and Interface navigation — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/settings-navigation.gif) | ![Settings, Game Sources and Interface navigation — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/settings-navigation.gif) |
+| ![Settings, Game Sources and Interface navigation — Korium](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/settings-navigation.gif) | ![Settings, Game Sources and Interface navigation — IncebtIon](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/settings-navigation.gif) |
 
 </details>
 
-The [Korium MP4](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/settings-navigation.mp4) and
-[IncebtIon MP4](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/settings-navigation.mp4) show the same sequence at
+The [Korium MP4](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/settings-navigation.mp4) and
+[IncebtIon MP4](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/settings-navigation.mp4) show the same sequence at
 640 x 480 and 20 frames per second. The GIF is 480 x 360 at
 five frames per second. The PNGs retain the unmodified 640 x 480 emulator frames.
 
@@ -247,8 +247,8 @@ five frames per second. The PNGs retain the unmodified 640 x 480 emulator frames
 - **Evidence:** menu rendering and navigation in an emulator. These captures do not establish
   physical-console, storage-device or gameplay acceptance.
 
-The [Korium manifest](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/capture-manifest.json) and
-[IncebtIon manifest](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/assets/ui/incebtion/capture-manifest.json) record the ELF and emulator
+The [Korium manifest](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/capture-manifest.json) and
+[IncebtIon manifest](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/assets/ui/incebtion/capture-manifest.json) record the ELF and emulator
 hashes, input sequence, media hashes and conversion settings. The media contains
 no BIOS, memory-card image, game image or account information.
 
@@ -287,4 +287,4 @@ sample library. Keep its placeholder status explicit when refreshing those sets.
 
 ---
 
-Source: [docs/UI-CAPTURES.md @ 9bb6c972b1e2](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/docs/UI-CAPTURES.md).
+Source: [docs/UI-CAPTURES.md @ 07975dd25da6](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/docs/UI-CAPTURES.md).

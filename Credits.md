@@ -344,7 +344,7 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/9bb6c972b1e2ef17576faf3b57f8f91f76c18015/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/07975dd25da67c485e31ab3a9b59c02978ff4f96/LICENSE)
 file in the repository for the full terms.
 
 The SMB2 driver is built on [libsmb2](https://github.com/sahlberg/libsmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the
