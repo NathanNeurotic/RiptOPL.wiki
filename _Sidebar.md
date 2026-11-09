@@ -83,5 +83,6 @@
 - [CFG titles in game lists](https://github.com/NathanNeurotic/RiptOPL/wiki/CFG-Titles)
 - [RA watch-list and snapshot budgets](https://github.com/NathanNeurotic/RiptOPL/wiki/RA-Runtime-Budgets)
 - [Maintaining the documentation](https://github.com/NathanNeurotic/RiptOPL/wiki/Maintaining-Docs)
+- [Where every setting lives](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings-Map)
 
 [Wiki maintenance](https://github.com/NathanNeurotic/RiptOPL/wiki/Wiki-Maintenance)
