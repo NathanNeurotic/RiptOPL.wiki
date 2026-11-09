@@ -280,5 +280,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ 29563b767644](https://github.com/NathanNeurotic/RiptOPL/blob/29563b767644a880e376c9a88d81e87ae0671fd0/install.html).
+Source: [install.html @ b2af08d5a9cf](https://github.com/NathanNeurotic/RiptOPL/blob/b2af08d5a9cf22b5e20fc72109f9acadf18628b6/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).
