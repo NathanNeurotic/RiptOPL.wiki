@@ -15,8 +15,8 @@
 - [Internal HDD: APA and exFAT](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD)
 - [PSX DESR DVR (experimental)](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR)
 - [PC CARD CompactFlash (experimental)](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CARD-CompactFlash)
-- [SMB shares](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)
-- [Network boot: UDPFS and UDPBD](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
+- [SMB (moved to Network)](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)
+- [Network: SMB, UDPFS and UDPBD](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 - [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP)
 - [NBD server](https://github.com/NathanNeurotic/RiptOPL/wiki/NBD-Server)
 
