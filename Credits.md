@@ -96,8 +96,7 @@ hardware yet). Nothing else of [rickgaiser](https://github.com/rickgaiser)'s is 
 
 [Neutrino](https://github.com/ps2max32/neutrino) is deliberately **UI-agnostic** — it has no interface of its own, and that design
 choice is precisely what makes front-ends like this one possible. RiptOPL is one of several:
-**[LUNA](https://github.com/dnunezx/LUNA)** by [darkladark](https://github.com/dnunezx)
-(our **#1 recommended alternative**, for lightweight, customized Neutrino gameplay), **[NHDDL](https://github.com/pcm720/nhddl)**,
+**[LUNA](https://github.com/dnunezx/LUNA)** by [darkladark](https://github.com/dnunezx), **[NHDDL](https://github.com/pcm720/nhddl)**,
 **XEB\+ Plugin**, **RETROLauncher**, **OSD-XMB** and **PSBBN/BBNL** drive the
 same core, and are worth a look if you want a different shape of launcher over it. Please report
 *launching* problems to
@@ -152,8 +151,7 @@ by testing on a real PlayStation 2\. That contribution is part of the reason the
 
 Creator of **[LUNA](https://github.com/dnunezx/LUNA)** (*Lightweight Unified Neutrino
 Access*), his own visual loader built on NHDDL and Neutrino, with a PS2-inspired glass interface
-and four switchable library views. LUNA is **our #1 recommended alternative to RiptOPL** for
-lightweight, customized Neutrino gameplay: if RiptOPL is more loader than you need, start there.
+and four switchable library views.
 
 He also contributes to RiptOPL directly: his
 [#733](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/733) contributed LUNA's Collection display.
@@ -344,14 +342,14 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/b2e43c281ef9d838cb7fcc285f2e467fb6c353c4/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/9a81897fdb8f3446f671abef7b284f3b222052cf/LICENSE)
 file in the repository for the full terms.
 
 The SMB2 browse driver (`smb2man.irx`, which every loader embeds) is built on [usmb2](https://github.com/sahlberg/usmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the
 **MIT** licence. Every install kit and bundle zip carries that licence as `LICENSE-USMB2.txt`, configuration and
 bug-report builds carry it under `licenses/usmb2/`, and each release publishes the same file beside the standalone
 loader. The vendored copy, its upstream commit and RiptOPL's small local changes are in
-[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/b2e43c281ef9d838cb7fcc285f2e467fb6c353c4/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
+[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/9a81897fdb8f3446f671abef7b284f3b222052cf/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
 The in-game SMB2 reader is RiptOPL's own code under the Academic Free License 3.0. Builds from before the switch to
 usmb2 embedded [libsmb2](https://github.com/sahlberg/libsmb2) instead, under the GNU LGPL-2.1, and carried
 its licence as `LICENSE-LIBSMB2.txt`.
@@ -369,5 +367,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/credits.html).
+Source: [credits.html @ e88917e783d7](https://github.com/NathanNeurotic/RiptOPL/blob/e88917e783d71821b3939ec9a99ec5302fcfb174/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).
