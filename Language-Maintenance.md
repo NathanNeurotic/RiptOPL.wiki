@@ -153,4 +153,4 @@ does not apply to UDPFS IMG or UDPBD disk-image roots.
 
 ---
 
-Source: [docs/LANGUAGES.md @ ba34ecb4f94e](https://github.com/NathanNeurotic/RiptOPL/blob/ba34ecb4f94ef12ca5e63dee7e375c8b019b45bd/docs/LANGUAGES.md).
+Source: [docs/LANGUAGES.md @ c636cbd2384d](https://github.com/NathanNeurotic/RiptOPL/blob/c636cbd2384decc6ef6df5460f251f05eed842e7/docs/LANGUAGES.md).
