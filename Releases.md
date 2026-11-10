@@ -168,5 +168,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 84930deb4437](https://github.com/NathanNeurotic/RiptOPL/blob/84930deb443715ae1a1d8efc163dd62221e95214/releases.html).
+Source: [releases.html @ 47820dda3c42](https://github.com/NathanNeurotic/RiptOPL/blob/47820dda3c42729011f075822dc5f880112573a8/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

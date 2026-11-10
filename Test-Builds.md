@@ -9,11 +9,11 @@ sign into GitHub, then download the requested ZIP from Artifacts. Expired artifa
 | Rolling Release | `release-korium`, `release-ra`, `release-incebtion`, `release-ra_incebtion` | The complete install kit and every channel asset for that edition (the last is the IncebtIon-theme RA kit) |
 | Rolling Release | `variant-<edition>-<configuration>` | One configuration build (ELF, manifest and licences); the VARIANTS, DEBUG, BUGREPORT and RA-VARIANTS release zips are made from these |
 | ps2build-configurations | `configuration-<edition>-<configuration>-<gcc or llvm>` | One configuration build per compiler, with its manifest, resolved definition and licences |
-| ps2build | `riptopl-ps2build-gcc`, `riptopl-ps2build-llvm` | The bare packed loader from the compiler gate, with `LICENSE-LIBSMB2.txt` and `CREDITS` |
+| ps2build | `riptopl-ps2build-gcc`, `riptopl-ps2build-llvm` | The bare packed loader from the compiler gate, with `LICENSE-USMB2.txt` and `CREDITS` |
 
-Every loader embeds [libsmb2](https://github.com/sahlberg/libsmb2), by
-[Ronnie Sahlberg](https://github.com/sahlberg), used under the GNU LGPL-2.1, so every artifact
-that holds a loader also holds that licence (`LICENSE-LIBSMB2.txt`, or `licenses/libsmb2/` in a
+Every loader embeds [usmb2](https://github.com/sahlberg/usmb2), by
+[Ronnie Sahlberg](https://github.com/sahlberg), used under the MIT licence, so every artifact
+that holds a loader also holds that licence (`LICENSE-USMB2.txt`, or `licenses/usmb2/` in a
 configuration build) and `CREDITS`, which says so.
 
 Each configuration is described in [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations). For
@@ -95,4 +95,4 @@ odd-size Neutrino cards retain their existing handling.
 
 ---
 
-Source: [docs/TEST-BUILDS.md @ b0685d3d036a](https://github.com/NathanNeurotic/RiptOPL/blob/b0685d3d036a243a2c7908d1ba3702b1f0005768/docs/TEST-BUILDS.md).
+Source: [docs/TEST-BUILDS.md @ c737131c67ef](https://github.com/NathanNeurotic/RiptOPL/blob/c737131c67efc3e49c59250a89f973f795ff8e02/docs/TEST-BUILDS.md).
