@@ -161,10 +161,6 @@ Jump straight in, or use the search box up top to find any device, setting, or t
 
 
 
-- [SMB Network share](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)
-
-
-
 - [Internal HDD APA/PFS \& exFAT (BDMA)](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD)
 
 
@@ -177,7 +173,7 @@ Jump straight in, or use the search box up top to find any device, setting, or t
 
 
 
-- [Network Boot UDPBD \& UDPFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
+- [Network SMB, UDPFS \& UDPBD](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
@@ -283,5 +279,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/index.html).
+Source: [index.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

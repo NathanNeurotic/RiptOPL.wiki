@@ -117,9 +117,9 @@ If yes, the filesystem/mount layer is proven working, so "but it works in anothe
 
 **Both (L3)** switches separate PS2 and PS1 views. **Mixed** combines them and L3 cycles Mixed / PS2 / PS1. The locked **PS2** and **PS1** modes intentionally make L3 fully inert; choose PS1 to pin the PS1 view without L3.
 
-### Check the folder — root, not your games prefix
+### Check the folder — on BDM devices, the root, not your games prefix
 
-VCDs are scanned from `<device-root>:/POPS/*.VCD`. The game-folder prefix (`usb_prefix` etc.) is deliberately **not** applied, because POPSTARTER itself only reads `/POPS` at the root. A `POPS` folder inside your games subfolder will never be found.
+On BDM devices (USB, MMCE, MX4SIO, iLink, exFAT HDD), VCDs are scanned from `<device-root>:/POPS/*.VCD`. The game-folder prefix (`usb_prefix` etc.) is deliberately **not** applied, because POPSTARTER itself only reads `/POPS` at the root. On those devices a `POPS` folder inside your games subfolder will never be found. Ember games follow the same rule there: `<device-root>:/EMBER/games/<Game Name>/`. On SMB both `POPS` and `EMBER` sit in the share's game folder, under the ETH prefix if one is set. On an APA HDD, VCDs sit at the root of a `__.POPS` (or `__.POPS0`…`__.POPS9`) partition and Ember games in `EMBER/games/` on a `__.EMBER` (or `__.EMBER0`…`__.EMBER9`) partition.
 
 ### Check the filename
 
@@ -240,8 +240,8 @@ POPSTARTER's built-in path handles ordinary USB FAT32; the other supported block
 
 - If **PS2/PS1 Game Display** is **PS2** or **PS1**, L3 is completely disabled by design — no hint, sound, notification, pause, or response. Choose **Both (L3)** or **Mixed** on either **Interface** or **PS Emulation Settings** to enable an L3 ring.
 - Under **Both (L3)**, L3 switches PS2 / PS1. Under **Mixed**, it cycles Mixed / PS2 / PS1. A setting change queues the affected lists automatically; a separate restart is not required.
-- If the PS1 list still appears empty, confirm the `*.VCD` files are in a `POPS/` folder at the device root (USB / MMCE / MX4SIO / iLink / SMB) or, for the internal APA HDD, inside the correct `__.POPS` / `__.POPS0`–`__.POPS9` partitions. Files in any other location are not scanned.
-- For exFAT HDD, confirm **Internal HDD (exFAT)** is enabled in **Game Sources** and that the HDD has mounted — the game list should show an **HDD Games** entry. VCDs on the exFAT HDD live in `massN:/POPS/`.
+- If the PS1 list still appears empty, confirm the `*.VCD` files are in a `POPS/` folder at the device root (USB / MMCE / MX4SIO / iLink), in the share's game folder on SMB (under the ETH prefix if one is set), or, for the internal APA HDD, inside the correct `__.POPS` / `__.POPS0`–`__.POPS9` partitions. Ember games belong in `EMBER/games/<Game Name>/` (on APA, inside a `__.EMBER` / `__.EMBER0`–`__.EMBER9` partition), and a game folder with no `.cue`, `.exe` or `.bin` at its top level is skipped. Files in any other location are not scanned.
+- For exFAT HDD, confirm **Internal HDD (exFAT)** is enabled in **Game Sources** and that the HDD has mounted — the game list should show an **HDD Games** entry. VCDs on the exFAT HDD live in `massN:/POPS/`, Ember games in `massN:/EMBER/games/`.
 
 **PS1 over UDPFS versus UDPBD**
 
@@ -285,7 +285,7 @@ Boot combos only. For every button RiptOPL responds to — the game list, menus,
 
 
 
-- [Network Boot UDPBD / UDPFS setup and common errors](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
+- [Network SMB / UDPFS / UDPBD setup and common errors](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
@@ -397,5 +397,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [troubleshooting.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/troubleshooting.html).
+Source: [troubleshooting.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

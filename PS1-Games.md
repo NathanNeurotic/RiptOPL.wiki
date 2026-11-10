@@ -206,9 +206,36 @@ Ember rows, and every ordinary device's POPSTARTER library lists exactly as befo
 
 | Device | Location |
 | --- | --- |
-| USB / MMCE / MX4SIO / iLink / SMB | A `POPS/` folder at the device root, containing `POPSTARTER.ELF` and your `*.VCD` files. |
+| USB / MMCE / MX4SIO / iLink / SMB | A `POPS/` folder at the device root, containing `POPSTARTER.ELF` and your `*.VCD` files (on SMB, beside `CD/` and `DVD/` in the share's game folder). |
 | Internal HDD (APA/PFS) | The dedicated APA partitions `__.POPS`, `__.POPS0` … `__.POPS9`. Each partition holds its `*.VCD` files at the partition root. |
 | Internal HDD (exFAT / BDM) | `massN:/POPS/` — the same layout as USB, accessed through the BDM mass-device namespace. Requires the [BDMA exFAT equip](#bdma). |
+
+<a name="ember-layout"></a>
+
+### Where to put your Ember games
+
+Ember's library is an `EMBER/` folder, the peer of `POPS/`, found the same way. Ember does
+not reset the IOP, so it needs no BDMA equip and no memory-card driver pair on any device.
+
+| Device | Location |
+| --- | --- |
+| USB / MMCE / MX4SIO / iLink / exFAT HDD | An `EMBER/` folder at the device root, beside `POPS/`. |
+| SMB / UDPFS Files | An `EMBER/` folder in the share's game folder, beside `CD/` and `DVD/`. |
+| UDPBD / UDPFS IMG | An `EMBER/` folder at the served disk image's root, even when a BDM prefix puts `CD/` and `DVD/` in a subfolder. For PS1 games, these two list Ember games only. |
+| Internal HDD (APA/PFS) | An exact `__.EMBER`, `__.EMBER0` … `__.EMBER9` partition holding an `EMBER/` folder. |
+
+| Inside `EMBER/` | What it is |
+| --- | --- |
+| `ember.elf` | Ember itself, shipped in the release's `EMBER/` folder |
+| `bios.bin` | **Your own** 512 KB PS1 BIOS; never shipped |
+| `settings.txt` | Ember's global settings; RiptOPL writes the PS Emulation Settings rows here |
+| `games/<Game Name>/` | One folder per game holding its `*.cue`, `*.exe` or `*.bin` (top level only, no subfolders). The folder name is the title and the settings key; artwork tries the disc ID first, then the folder name |
+| `games/<Game Name>/discs.txt` | Optional: the CUE files of a multi-disc game, in disc order |
+| `games/<Game Name>/settings.txt` | Per-game Ember settings, written by **Ember Game Settings** |
+| `games/<Game Name>/MC1.vmc`, `MC2.vmc` | The game's memory cards, created by Ember, so the device must be writable |
+
+A folder with no `.cue`, `.exe` or `.bin` at its top level is not listed, and neither is a
+folder name longer than 160 bytes. CF (PC CARD) does not list PS1 games.
 
 **Cover art and per-game config by disc ID**
 
@@ -495,5 +522,5 @@ re-documented here:
 
 ---
 
-Source: [ps1-vcd.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/ps1-vcd.html).
+Source: [ps1-vcd.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/ps1-vcd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).

@@ -40,7 +40,7 @@ Choose a source that matches your hardware and game core:
 | **MX4SIO** | MX4SIO adapter \+ SD card in the memory-card slot (FAT32 or exFAT) | [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) |
 | **MMCE** | SD2PSX, MemCard PRO2, or compatible MMCE device in the memory-card slot | [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE) |
 | **iLink** | IEEE 1394 (FireWire) SBP2 storage device | [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) |
-| **SMB** | A network share on a PC or NAS (SMBv1 or SMB2: pick it with the **SMB Version** setting in Network; SMBv1 is the default. The experimental Neutrino SMB path uses SMB 3.0 on port 445); PS2 needs a network adapter | [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB) |
+| **SMB** | A network share on a PC or NAS (SMBv1 or SMB2: pick it with the **SMB Version** setting in Network; SMBv1 is the default. The experimental Neutrino SMB path uses SMB 3.0 on port 445); PS2 needs a network adapter | [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb) |
 | **Internal HDD (APA)** | Internal ATA HDD formatted with APA/PFS — classic PS2 HDD setup | [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) |
 | **Internal HDD (exFAT)** | Internal ATA HDD formatted exFAT — BDM path, same folder layout as USB | [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) |
 | **Network boot (UDPBD / UDPFS)** | PS2 network adapter \+ a PC running the server; Neutrino by default (UDPBD and UDPFS can also use the OPL core) | [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) |
@@ -164,15 +164,11 @@ You have a working game. Here are the most common things to set up next:
 
 
 
-- [SMB Stream games from a PC share](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)
-
-
-
 - [Internal HDD APA/PFS and exFAT HDD setup](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD)
 
 
 
-- [Network Boot UDPBD and UDPFS over LAN](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
+- [Network SMB, UDPFS and UDPBD over LAN](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
@@ -204,5 +200,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/getting-started.html).
+Source: [getting-started.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).

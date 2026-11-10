@@ -306,7 +306,7 @@ UDPBD and UDPFS stream games from a PC over the LAN as network block devices. Th
 
 Full setup, server instructions, and the UDPBD vs UDPFS protocol comparison are on the [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) page.
 
-- [Network Boot UDPBD \& UDPFS setup, server requirements, static IP](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
+- [Network SMB, UDPFS \& UDPBD setup, server requirements, static IP](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
@@ -332,5 +332,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/neutrino.html).
+Source: [neutrino.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

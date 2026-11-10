@@ -28,7 +28,7 @@ Every channel is a development build. Publication checks the source commit, clea
 | `APP_RIPTOPL.psu` (`APP_RIPTOPL-RA.psu`) | The app's own files as one memory-card save, for a PS2 save manager. |
 | `RIPTOPL-LANGS-<version>.zip` | Every translation and the font its script needs, one folder per language. See [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages). |
 | `RIPTOPL-src-<version>.zip` | Git's source archive of the exact built commit. |
-| `LICENSE-USMB2.txt` | The MIT licence of [usmb2](https://github.com/sahlberg/usmb2), by [Ronnie Sahlberg](https://github.com/sahlberg), which every loader embeds for SMB2 browsing (see [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)). The kit and every bundle zip below carry the same text. A `LICENSE-LIBSMB2.txt` still listed on a release is left over from builds before the switch to usmb2; the current loader does not contain libsmb2. |
+| `LICENSE-USMB2.txt` | The MIT licence of [usmb2](https://github.com/sahlberg/usmb2), by [Ronnie Sahlberg](https://github.com/sahlberg), which every loader embeds for SMB2 browsing (see [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb)). The kit and every bundle zip below carry the same text. A `LICENSE-LIBSMB2.txt` still listed on a release is left over from builds before the switch to usmb2; the current loader does not contain libsmb2. |
 | `BUILD-MANIFEST.json`, `SHA256SUMS.txt` | Build identity and asset checksums. |
 
 Every channel carries extra builds, built with its own theme, each as one folder per configuration with its own `RIPTOPL.ELF` and manifest,
@@ -168,5 +168,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/releases.html).
+Source: [releases.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

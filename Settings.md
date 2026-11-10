@@ -137,7 +137,7 @@ cache sizes.
 | Parental Lock Password | text (password) | Blank disables the lock. See [Parental lock](#parental-lock) below. |
 | Debug Colors | Off / On | Coloured debug overlays, for developers. Off by default. |
 | BDM Prefix Path | text (path) | Subfolder that holds the OPL folder tree on BDM devices (USB, MX4SIO, iLink, exFAT HDD), instead of the drive root. See [BDM Prefix](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink#prefix). |
-| ETH Prefix Path | text (path) | The same for an SMB share. See [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB). |
+| ETH Prefix Path | text (path) | The same for an SMB share. See [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb). |
 | HDD Spindown | 0–20 (minutes) | Spins the internal HDD down after this many idle minutes. 0 disables it. Default 20\. |
 | Cache Game List (HDD APA) | Off / On | Caches the APA HDD game list to speed up later scans. Off by default. |
 | BDM Cache | 0–32 | Read-ahead cache size in sectors for BDM devices. Default 16\. Larger values can smooth streaming but use more IOP RAM. |
@@ -253,7 +253,7 @@ hidden.
 | --- | --- | --- |
 | Protocol | SMB / UDPFS / UDPBD / HTTP | Also shown, indented under Network Connectivity, on [Game Sources](#game-sources); it is one setting. Only one protocol can own the network adapter in a session. First activation can start live; changing an already loaded protocol needs a restart. UDPFS and UDPBD need a static PS2 IP. See [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) and [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP). |
 | Access | Files / IMG | *Files* serves loose ISOs from a folder (`-bsd=udpfs`); *IMG* serves a disk image as a block device (`-bsd=udpfsbd`). Only UDPFS lets you choose: SMB and HTTP lock it to *Files*, UDPBD to *IMG*. |
-| SMB Version | SMBv1 / SMB2 | Which SMB dialect OPL's core speaks, for browsing and in game. *SMBv1* is the default; *SMB2* means SMB 2.0.2 or 2.1, with an unsigned SMB 3.0 fallback. Greyed unless *Protocol* is SMB, but the value is kept. Changing it while an SMB driver is loaded offers a restart. Neutrino's experimental SMB path uses SMB 3.0 instead. See [SMB Version](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB#smb-version). |
+| SMB Version | SMBv1 / SMB2 | Which SMB dialect OPL's core speaks, for browsing and in game. *SMBv1* is the default; *SMB2* means SMB 2.0.2 or 2.1, with an unsigned SMB 3.0 fallback. Greyed unless *Protocol* is SMB, but the value is kept. Changing it while an SMB driver is loaded offers a restart. Neutrino's experimental SMB path uses SMB 3.0 instead. See [SMB Version](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb-version). |
 | Advanced Options | Off / On | Makes *Ethernet Link Mode* and the SMB *Port* editable. On by default in RiptOPL. |
 | Ethernet Link Mode | Auto / 100Mbit Full-duplex / 100Mbit Half-duplex / 10Mbit Full-duplex / 10Mbit Half-duplex | Forces a link speed and duplex. *Auto* negotiates. |
 | IP Address Type | Static / DHCP | How the PS2 gets its address. **UDPBD and UDPFS require Static**: they do not use the SMB stack, so DHCP is never resolved for them. While either is the Protocol, this row is locked to Static with the address fields enabled; your DHCP choice is kept as the SMB/HTTP preference and comes back when you switch protocol. |
@@ -581,5 +581,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/settings.html).
+Source: [settings.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

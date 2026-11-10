@@ -83,8 +83,9 @@ format tool. Choosing a non-default cluster size can cause compatibility issues.
 OPL expects the following directory structure at the root of the drive (or inside the optional
 [BDM Prefix](#prefix) subfolder). OPL creates most of these folders for you the first time it
 initialises the device *after you have enabled it in Game Sources* — not on first boot, and never
-for a device you have not turned on. `POPS/` is the exception: OPL never creates it, so make it
-yourself if you want PS1/VCD games.
+for a device you have not turned on. It never creates `EMBER/`: copy the release's `EMBER/`
+folder to the device root and add your own BIOS. `POPS/` and `EMBER/` are read from the
+**device root** even when you use a BDM Prefix.
 
 ```
 DVD/        PS2 DVD5/DVD9 ISO and ZSO images (also supports >4 GB on exFAT)
@@ -102,10 +103,11 @@ EMBER/      Ember PS1 emulator, BIOS, settings, and game folders
 
 **i PS1 games on USB / MX4SIO / iLink**
 
-Put your `*.VCD` files in the `POPS/` folder. **PS2/PS1 Game Display** can show
+Put your `*.VCD` files in the `POPS/` folder, and Ember games in
+`EMBER/games/<Game Name>/`. **PS2/PS1 Game Display** can show
 separate PS2 / PS1 pages, a combined list, or one locked type; L3 is available only in **Both (L3)**
-and **Mixed**. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) for the full setup — you will
-also need POPSTARTER on the same device. For iLink, keep the loose
+and **Mixed**. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) for the full setup — VCD games
+also need POPSTARTER on the same device (Ember games launch through `ember.elf` instead). For iLink, keep the loose
 `usbd.irx.ilink` \+ `usbhdfsd.irx.ilink` pair in that `POPS/`
 folder; RiptOPL strips `.ilink` only when copying the pair to the memory card and launches
 with the normal `mass:/POPS/XX.<game>.ELF` selector.
@@ -252,5 +254,5 @@ is SBP-2 compliant.
 
 ---
 
-Source: [usb.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/usb.html).
+Source: [usb.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/usb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/usb.html).

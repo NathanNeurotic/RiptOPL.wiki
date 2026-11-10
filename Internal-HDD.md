@@ -163,7 +163,8 @@ namespace alongside any USB/MX4SIO devices.
   `DVD/` or `CD/` folder, just like a USB drive.
 - **MBR up to 2 TB; GPT can address larger disks** — if your drive is larger than 2 TB, GPT breaks the APA ceiling.
 - **PS1 VCDs on the same drive** — put `*.VCD` files in the `POPS/` folder and they list
-  under L3 PS1 view exactly like a USB drive (with the BDMA equip for POPSTARTER — see below).
+  under L3 PS1 view exactly like a USB drive (with the BDMA equip for POPSTARTER — see below). Ember games in
+  `EMBER/games/<Game Name>/` list the same way and need no BDMA equip.
 
 <a name="exfat-format"></a>
 
@@ -222,6 +223,7 @@ The exFAT HDD uses the same folder structure as USB/MMCE/MX4SIO:
 | `DVD/` | PS2 DVD-format game ISOs / ZSOs |
 | `CD/` | PS2 CD-format game ISOs / ZSOs |
 | `POPS/` | PS1 `*.VCD` files \+ `POPSTARTER.ELF` |
+| `EMBER/` | Ember PS1 core: `ember.elf`, your `bios.bin`, `settings.txt` and `games/<Game Name>/` folders (see [Ember layout](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#ember-layout)) |
 | `ART/` | Cover art images |
 | `CFG/` | Per-game config files |
 | `VMC/` | Virtual memory card images |
@@ -404,7 +406,7 @@ The internal exFAT HDD mounts into the shared `massN:` namespace. `mass0:` does 
 - **Fragmentation still matters:** native OPL shares a bounded 64-entry fragment table across image parts. Neutrino's BDM mapping budget includes the ISO and VMCs together. Copy files sequentially with adequate free space; a fresh copy can help, but deleting and recopying is not guaranteed to make a file contiguous.
 - **VMCs have additional write constraints:** native OPL's FAT32/exFAT VMC backing must be contiguous. Neutrino supports multiple extents within its shared budget. Back up cards containing saves before attempting repairs. See [VMC creation and recovery](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards).
 - **Booting and loading games are different:** support for an exFAT game disk does not make that disk a FreeHDBoot/APA boot installation. Launch RiptOPL using an available boot method, then use its BDM list.
-- **PS1 uses a separate runtime:** place VCDs in `POPS/` and use the matching BDMA exFAT setup for POPSTARTER. PS2 exFAT support alone does not install that runtime. See [VCD setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
+- **PS1 uses a separate runtime:** place VCDs in `POPS/` and use the matching BDMA exFAT setup for POPSTARTER. PS2 exFAT support alone does not install that runtime. Ember games go in `EMBER/games/<Game Name>/` at the volume root, with `EMBER/ember.elf` and your `EMBER/bios.bin`; Ember needs no BDMA setup. See [VCD setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
 <a name="guide-apa-jail-apapfs-and-exfat-on-the-same-disk"></a>
 
@@ -427,7 +429,7 @@ The last row is an **APA-driver limitation, not a ban on GPT**. The current APA 
 
 ### Games and settings on APA-Jail
 
-Games stored as files on the exFAT side belong in its `DVD/`, `CD/` and `POPS/` folders and appear through **BDM → Internal HDD (exFAT)**. The **HDD (APA)** list is for HDLoader game partitions; it does not list those exFAT files. RiptOPL may itself be launched from the APA side without moving the game files there.
+Games stored as files on the exFAT side belong in its `DVD/`, `CD/`, `POPS/` and `EMBER/` folders and appear through **BDM → Internal HDD (exFAT)**. The **HDD (APA)** list is for HDLoader game partitions; it does not list those exFAT files. RiptOPL may itself be launched from the APA side without moving the game files there.
 
 For an APA launch on a recognized hybrid, RiptOPL normally adopts the mounted exFAT volume as its settings home:
 
@@ -454,7 +456,7 @@ Check the game list and path before changing the disk:
 
 1. Verify you are viewing the **BDM HDD (exFAT)** source, rather than the APA HDD source. Both use an HDD icon.
 2. Check BDM start mode, the internal-HDD transport toggle, and **BDM Prefix Path**. An old configuration can point at a subfolder even when your files are at the root.
-3. Check the actual `DVD/` and `CD/` contents, image names/extensions, and the selected PS2/PS1 view. A VCD in `POPS/` belongs in the PS1 view.
+3. Check the actual `DVD/` and `CD/` contents, image names/extensions, and the selected PS2/PS1 view. A VCD in `POPS/` or an Ember game in `EMBER/games/` belongs in the PS1 view.
 4. Refresh the source after applying settings. If the disk does not mount at all, check its partition/filesystem and sector size separately from game enumeration.
 5. Record the exact build suffix, core, settings and unchanged disk layout when comparing builds. Back up your settings before trying a clean configuration; deleting all settings loses useful evidence and is not a required installation step.
 
@@ -464,5 +466,5 @@ The fixes in [PR #894](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/89
 
 ---
 
-Source: [hdd.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/hdd.html).
+Source: [hdd.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/hdd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/hdd.html).

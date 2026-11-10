@@ -20,7 +20,8 @@ hides them. Back and L1/R1 keep edits for the session; **Save Changes** keeps th
 
 ## Theme selection
 
-**Settings → Interface → Theme** picks the theme: `<OPL>` or a disk theme from `THM/`.
+**Settings → Interface → Theme** picks the theme: `<OPL>` or a disk theme from `THM/`, a `thm_<Name>` folder
+or one `thm_<Name>.tar` file (see [Theme engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Theme-Engine-Reference), one-file themes).
 **Theme View** picks how it draws your games: **List**, **Coverflow (3)** or **Coverflow (5)** (the
 centered carousel with 3 or 5 covers), **PSBBN Flow** (the PSBBN Definitive Project Game Collection look) or **Grid** (rows and columns of
 covers; Up/Down move one row). `<OPL>` offers all of them; a disk
@@ -276,4 +277,4 @@ volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/The
 
 ---
 
-Source: [docs/INTERFACE.md @ 2f351a484759](https://github.com/NathanNeurotic/RiptOPL/blob/2f351a48475955d379ed61e6238ce740487b667d/docs/INTERFACE.md).
+Source: [docs/INTERFACE.md @ 9bd25cbe89ff](https://github.com/NathanNeurotic/RiptOPL/blob/9bd25cbe89ff603883d26f472b783f8558ff54df/docs/INTERFACE.md).

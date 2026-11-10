@@ -206,7 +206,7 @@ network streaming and Neutrino HDD-launch conventions.
 **[Ronnie Sahlberg](https://github.com/sahlberg) — [usmb2](https://github.com/sahlberg/usmb2) / [libsmb2](https://github.com/sahlberg/libsmb2)**
 
 For [**usmb2**](https://github.com/sahlberg/usmb2), the tiny SMB2 client under RiptOPL's SMB2 browse
-driver (see [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)), for [**libsmb2**](https://github.com/sahlberg/libsmb2), which that
+driver (see [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb)), for [**libsmb2**](https://github.com/sahlberg/libsmb2), which that
 driver was built on before, and for the SMB backend he added to [Neutrino](https://github.com/ps2max32/neutrino)
 ([ps2max32/neutrino PR #236](https://github.com/ps2max32/neutrino/pull/236)), which lets RiptOPL launch
 SMB games on the Neutrino core. usmb2 is used under the **MIT** licence; see [License](#license).
@@ -344,14 +344,14 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/2f351a48475955d379ed61e6238ce740487b667d/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/9bd25cbe89ff603883d26f472b783f8558ff54df/LICENSE)
 file in the repository for the full terms.
 
 The SMB2 browse driver (`smb2man.irx`, which every loader embeds) is built on [usmb2](https://github.com/sahlberg/usmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the
 **MIT** licence. Every install kit and bundle zip carries that licence as `LICENSE-USMB2.txt`, configuration and
 bug-report builds carry it under `licenses/usmb2/`, and each release publishes the same file beside the standalone
 loader. The vendored copy, its upstream commit and RiptOPL's small local changes are in
-[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/2f351a48475955d379ed61e6238ce740487b667d/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
+[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/9bd25cbe89ff603883d26f472b783f8558ff54df/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
 The in-game SMB2 reader is RiptOPL's own code under the Academic Free License 3.0. Builds from before the switch to
 usmb2 embedded [libsmb2](https://github.com/sahlberg/libsmb2) instead, under the GNU LGPL-2.1, and carried
 its licence as `LICENSE-LIBSMB2.txt`.
@@ -369,5 +369,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ 9431f983c2d5](https://github.com/NathanNeurotic/RiptOPL/blob/9431f983c2d507b63967bca1ef70bdc8565840e1/credits.html).
+Source: [credits.html @ 01e69eba20fb](https://github.com/NathanNeurotic/RiptOPL/blob/01e69eba20fb7e6a5517543fe494377d99f2f378/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).
