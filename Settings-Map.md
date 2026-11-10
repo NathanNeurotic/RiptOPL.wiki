@@ -106,7 +106,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 | --- | --- | --- |
 | Protocol | SMB, UDPFS, UDPBD or HTTP. | `network_protocol`, `net_protocol_pick` |
 | Access | UDPFS only: read-only or read/write. | `udpfs_access` |
-| SMB Version | SMB only: SMBv1 or SMB2. | `smb_dialect` |
+| SMB Version | SMB only: SMB2 (new installs) or SMBv1. | `smb_dialect` |
 | Advanced Options | Unlocks Ethernet Link Mode and the SMB port. Not saved. | |
 | Ethernet Link Mode | Auto or a fixed speed and duplex. | `eth_linkmode` *(net)* |
 | IP Address Type | DHCP or static. | `ps2_ip_use_dhcp` *(net)* |
@@ -225,4 +225,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 601c69460f45](https://github.com/NathanNeurotic/RiptOPL/blob/601c69460f450a6f3b43eaaa311cd2d54d5fc304/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ ba34ecb4f94e](https://github.com/NathanNeurotic/RiptOPL/blob/ba34ecb4f94ef12ca5e63dee7e375c8b019b45bd/docs/SETTINGS.md).
