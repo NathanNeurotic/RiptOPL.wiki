@@ -253,7 +253,7 @@ hidden.
 | --- | --- | --- |
 | Protocol | SMB / UDPFS / UDPBD / HTTP | Also shown, indented under Network Connectivity, on [Game Sources](#game-sources); it is one setting. Only one protocol can own the network adapter in a session. First activation can start live; changing an already loaded protocol needs a restart. UDPFS and UDPBD need a static PS2 IP. See [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) and [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP). |
 | Access | Files / IMG | *Files* serves loose ISOs from a folder (`-bsd=udpfs`); *IMG* serves a disk image as a block device (`-bsd=udpfsbd`). Only UDPFS lets you choose: SMB and HTTP lock it to *Files*, UDPBD to *IMG*. |
-| SMB Version | SMBv1 / SMB2 | Which SMB dialect OPL's core speaks, for browsing and in game. *SMBv1* is the default; *SMB2* means SMB 2.0.2 or 2.1. Greyed unless *Protocol* is SMB, but the value is kept. Changing it while an SMB driver is loaded offers a restart. Neutrino's experimental SMB path uses SMB 3.0 instead. See [SMB Version](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB#smb-version). |
+| SMB Version | SMBv1 / SMB2 | Which SMB dialect OPL's core speaks, for browsing and in game. *SMBv1* is the default; *SMB2* means SMB 2.0.2 or 2.1, with an unsigned SMB 3.0 fallback. Greyed unless *Protocol* is SMB, but the value is kept. Changing it while an SMB driver is loaded offers a restart. Neutrino's experimental SMB path uses SMB 3.0 instead. See [SMB Version](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB#smb-version). |
 | Advanced Options | Off / On | Makes *Ethernet Link Mode* and the SMB *Port* editable. On by default in RiptOPL. |
 | Ethernet Link Mode | Auto / 100Mbit Full-duplex / 100Mbit Half-duplex / 10Mbit Full-duplex / 10Mbit Half-duplex | Forces a link speed and duplex. *Auto* negotiates. |
 | IP Address Type | Static / DHCP | How the PS2 gets its address. **UDPBD and UDPFS require Static**: they do not use the SMB stack, so DHCP is never resolved for them. While either is the Protocol, this row is locked to Static with the address fields enabled; your DHCP choice is kept as the SMB/HTTP preference and comes back when you switch protocol. |
@@ -271,7 +271,7 @@ hidden.
 | Address Type | IP / NetBIOS | Whether the server is addressed by IP or by NetBIOS name. |
 | Address | text or four octets | Server IP or NetBIOS hostname. |
 | Port | 0–65535 (default 1111\) | SMB port. RiptOPL defaults to `1111` (was 445); the server and client must match. [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) currently defaults to `1111`; enter the protocol-specific value its launcher displays. Standard Samba/native shares commonly use `445`. |
-| Share | text (default `games`) | Share name on the server. Leave blank to list available shares. |
+| Share | text (default `games`) | Share name on the server. With SMB Version on SMBv1, leave blank to list available shares; SMB2 cannot list shares, so type the name. |
 | User | text (default `guest`) | SMB username. |
 | Password | text | SMB password. Leave blank for guest authentication. |
 
@@ -581,5 +581,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ 47820dda3c42](https://github.com/NathanNeurotic/RiptOPL/blob/47820dda3c42729011f075822dc5f880112573a8/settings.html).
+Source: [settings.html @ 3956af632caa](https://github.com/NathanNeurotic/RiptOPL/blob/3956af632caaa48e9bf02460b3567346509195a2/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

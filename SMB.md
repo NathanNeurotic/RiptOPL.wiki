@@ -22,7 +22,8 @@ visit [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers), choose its S
 select your games folder and follow the protocol-specific IP, port, share and credential values the
 launcher displays. It implements the OPL-compatible SMBv1 subset directly and does not require you
 to enable Windows' built-in SMB1 feature. Use its SMBv1 card with **SMB Version** on **SMBv1**, or its SMBv2 card (SMB up to 2.1) with
-**SMB2**; its SMBv3 card is for the Neutrino SMB path. Samba/NAS users may need
+**SMB2**. With **SMB2** OPL's core falls back to SMB 3.0 when a server refuses 2.x, so an SMBv3 card that does not require
+signing answers too; its SMBv3 card on port 445 is also what the Neutrino SMB path needs. Samba/NAS users may need
 `min protocol = NT1` if their server defaults have been tightened.
 
 <a name="share-setup"></a>
@@ -140,8 +141,8 @@ The **SMB Version** row picks the dialect for the whole SMB session on OPL's cor
 
 | Half | SMBv1 (default) | SMB2 |
 | --- | --- | --- |
-| Browsing the share in the menu (the **ETH Games** tab) | PS2SDK's `smbman.irx` | RiptOPL's `smb2man.irx`, built on [libsmb2](https://github.com/sahlberg/libsmb2) by [Ronnie Sahlberg](https://github.com/sahlberg) |
-| Reading the disc image in game | The SMB1 reader inside `cdvdman` | The SMB2 reader inside `cdvdman` (SMB 2.0.2 and 2.1) |
+| Browsing the share in the menu (the **ETH Games** tab) | PS2SDK's `smbman.irx` | RiptOPL's `smb2man.irx`, built on [usmb2](https://github.com/sahlberg/usmb2) by [Ronnie Sahlberg](https://github.com/sahlberg) (MIT; see [License](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits#license)) |
+| Reading the disc image in game | The SMB1 reader inside `cdvdman` | RiptOPL's own SMB2 reader inside `cdvdman` |
 
 Both drivers register the same `smb0:` device, so the folder layout, the ETH prefix and the config keys are the same whichever one is loaded. Only one is resident at a time, and the game always uses the dialect the menu is browsing with. If the SMB2 driver cannot load, browsing falls back to SMBv1. SMB2 logs on with NTLMv2 (guest and anonymous logons work too) and signs its requests when the server requires signing, as Windows 11 24H2 does by default. **Not tested on hardware.**
 
@@ -149,9 +150,12 @@ Both drivers register the same `smb0:` device, so the folder layout, the ETH pre
 
 The session does not negotiate between SMBv1 and SMB2. Under **SMB2**, an SMBv1-only server (such as the [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) SMBv1 card) lists no games; under **SMBv1**, a server with SMB1 turned off lists none. Put the row on the dialect your server answers.
 
-**SMB 3.x is not offered on OPL's core**
+**What SMB2 on OPL's core speaks, and its limits**
 
-SMB2 here means SMB 2.0.2 and 2.1. A server set to accept SMB 3 only is not reached: browsing fails to log on, and a game launched against it keeps retrying. Windows, Samba and the PS2 Servers SMBv2 card all still offer 2.x.
+- **Dialects:** SMB 2.0.2 and 2.1 first; if the server refuses those, SMB 3.0 and 3.0.2, unsigned. A server that accepts only SMB 3.1.1 is not reached, and neither is a server that refuses 2.x and requires signing on SMB 3.x (SMB 3.x signs with AES-CMAC, which RiptOPL does not implement): browsing fails to log on. Windows, Samba and the PS2 Servers SMBv2 card all still offer 2.x, and over 2.x a server that requires signing (Windows 11 24H2) is signed for.
+- **Server address:** the driver connects to an IPv4 address. A NetBIOS name (Address Type) still works, because the menu looks it up before connecting; DNS host names are not supported.
+- **No share list:** SMB2 cannot list the server's shares, so the **Share** name must be typed in on the Network page.
+- **User name and password:** Latin-1 characters only (nothing above U\+00FF); a credential with other characters is refused at logon rather than sent wrongly. The Network page keeps up to 31 bytes of each.
 
 **Changing the dialect needs a restart if an SMB driver is loaded**
 
@@ -241,7 +245,7 @@ The two approaches serve different use cases: SMB lets any device on the LAN (NA
 | Symptom | Likely cause \& fix |
 | --- | --- |
 | OPL shows "Network startup error: CONN" or similar | The PS2 cannot reach the server. Check: server IP is correct, server is on and reachable, the server answers the dialect selected in **SMB Version**, no firewall is blocking the configured port, and the PS2 IP is valid. With PS2 Servers, copy the protocol-specific IP and port shown by its launcher rather than assuming RiptOPL's default 1111\. |
-| ETH Games tab lists nothing at all after switching to SMB2 | Usually a dialect mismatch: the server speaks only SMBv1, or only SMB 3\. The session does not negotiate between them. Set **Network → SMB Version** back to **SMBv1** (needed for the PS2 Servers SMBv1 card), or use a server that offers SMB 2.0.2 or 2.1, such as the PS2 Servers SMBv2 card. If an SMB driver was already loaded when you changed the row, accept the restart. |
+| ETH Games tab lists nothing at all after switching to SMB2 | Usually a dialect mismatch: the server speaks only SMBv1, or only SMB 3.1.1, or refuses SMB 2.x and requires signing on SMB 3.x. The session does not negotiate between SMBv1 and SMB2. Set **Network → SMB Version** back to **SMBv1** (needed for the PS2 Servers SMBv1 card), or use a server that offers SMB 2.0.2 or 2.1, such as the PS2 Servers SMBv2 card. If an SMB driver was already loaded when you changed the row, accept the restart. |
 | OPL shows "LOGON" error | Wrong username or password. Try `GUEST` / empty password for a guest share, or confirm the account credentials. Check that the Samba user (if Linux) has been added with `smbpasswd`. |
 | OPL shows "SHARE" error (open share failed) | The share name does not match. Verify the exact share name on the server (case-sensitive on Linux). RiptOPL's default share name is `games` (stock OPL uses `PS2SMB`). |
 | Game list is empty even after connecting | Check that ISOs are in the correct subfolder (`DVD\` or `CD\`) and that the user has read access to those folders. On Windows, NTFS permissions and share permissions are separate — verify both. |
@@ -306,5 +310,5 @@ The `eth_prefix` key (set via **Settings → Game Sources → ETH Prefix Path**)
 
 ---
 
-Source: [smb.html @ 47820dda3c42](https://github.com/NathanNeurotic/RiptOPL/blob/47820dda3c42729011f075822dc5f880112573a8/smb.html).
+Source: [smb.html @ 3956af632caa](https://github.com/NathanNeurotic/RiptOPL/blob/3956af632caaa48e9bf02460b3567346509195a2/smb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/smb.html).

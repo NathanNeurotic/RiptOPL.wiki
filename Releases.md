@@ -23,12 +23,12 @@ Every channel is a development build. Publication checks the source commit, clea
 
 | Asset | What it is |
 | --- | --- |
-| `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip` | The full install kit: `APPS/` with the ready app, matching `ART/`, the app PSU, `POPS/` with every BDMA pair, the licensed `EMBER/` core, the official Neutrino release as `neutrino/` with RiptOPL's UDPFS config and i.LINK pair (the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) in the RetroAchievements kits), external-tool shortcuts, license, credits, the libsmb2 licence and build manifest. |
+| `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip` | The full install kit: `APPS/` with the ready app, matching `ART/`, the app PSU, `POPS/` with every BDMA pair, the licensed `EMBER/` core, the official Neutrino release as `neutrino/` with RiptOPL's UDPFS config and i.LINK pair (the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) in the RetroAchievements kits), external-tool shortcuts, license, credits, the usmb2 licence and build manifest. |
 | `RIPTOPL.ELF` (`RIPTOPL-RA.ELF` in RetroAchievements) | The exact loader used in that kit, under a name and link that never change. Use it to update an existing install. |
 | `APP_RIPTOPL.psu` (`APP_RIPTOPL-RA.psu`) | The app's own files as one memory-card save, for a PS2 save manager. |
 | `RIPTOPL-LANGS-<version>.zip` | Every translation and the font its script needs, one folder per language. See [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages). |
 | `RIPTOPL-src-<version>.zip` | Git's source archive of the exact built commit. |
-| `LICENSE-LIBSMB2.txt` | The GNU LGPL-2.1 licence of [libsmb2](https://github.com/sahlberg/libsmb2), by [Ronnie Sahlberg](https://github.com/sahlberg), which every loader embeds for SMB2 browsing (see [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)). The kit and every configuration zip below carry the same text. |
+| `LICENSE-USMB2.txt` | The MIT licence of [usmb2](https://github.com/sahlberg/usmb2), by [Ronnie Sahlberg](https://github.com/sahlberg), which every loader embeds for SMB2 browsing (see [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB)). The kit and every bundle zip below carry the same text. A `LICENSE-LIBSMB2.txt` still listed on a release is left over from builds before the switch to usmb2; the current loader does not contain libsmb2. |
 | `BUILD-MANIFEST.json`, `SHA256SUMS.txt` | Build identity and asset checksums. |
 
 Every channel carries extra builds, built with its own theme, each as one folder per configuration with its own `RIPTOPL.ELF` and manifest,
@@ -63,7 +63,7 @@ Report the edition, source commit, SDK component versions and compiler from `BUI
 
 ## Stable download links
 
-Every ZIP name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-3925.zip`, and the release notes name that version at the top, so a download always says which build it is. The loader ELF, the app `.psu`, `LICENSE-LIBSMB2.txt`, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed names, so these links always fetch the newest published build of that edition:
+Every ZIP name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-3925.zip`, and the release notes name that version at the top, so a download always says which build it is. The loader ELF, the app `.psu`, `LICENSE-USMB2.txt`, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed names, so these links always fetch the newest published build of that edition:
 
 | Edition | Install kit | Loader only |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ The editions are `korium`, `ra`, `incebtion` and `ra_incebtion`. See
 
 ## Source and licenses
 
-Each channel includes a source snapshot, credits, licensing and the exact build manifest. Companion binaries retain their own licenses. Every loader embeds [libsmb2](https://github.com/sahlberg/libsmb2), used under the GNU LGPL-2.1, so every kit and configuration zip carries its licence, and each channel publishes the same file beside the standalone loader.
+Each channel includes a source snapshot, credits, licensing and the exact build manifest. Companion binaries retain their own licenses. Every loader embeds [usmb2](https://github.com/sahlberg/usmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the MIT licence, so every kit and bundle zip carries its licence, and each channel publishes the same file beside the standalone loader.
 
 <a name="two-toolchains"></a>
 
@@ -168,5 +168,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 47820dda3c42](https://github.com/NathanNeurotic/RiptOPL/blob/47820dda3c42729011f075822dc5f880112573a8/releases.html).
+Source: [releases.html @ 3956af632caa](https://github.com/NathanNeurotic/RiptOPL/blob/3956af632caaa48e9bf02460b3567346509195a2/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

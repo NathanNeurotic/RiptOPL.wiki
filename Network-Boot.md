@@ -67,7 +67,7 @@ which only fits a server exporting a single raw ISO.
 
 ## SMB Version
 
-When **Protocol** \= **SMB**, the **SMB Version** row selects the dialect OPL's core speaks: **SMBv1** (the default) or **SMB2** (SMB 2.0.2 or 2.1). It applies to **both** halves of SMB, browsing the share from the menu and reading the game in game. The row is greyed unless Protocol is SMB, and its value is kept while greyed. SMB 3.x is not offered on OPL's core. The server must speak the dialect you pick: an SMBv1-only server lists nothing under SMB2, and an SMB2/3-only server lists nothing under SMBv1. A game on the Neutrino core does not use this row: Neutrino logs in with its own SMB 3.0 client on TCP 445 (see [SMB through Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB#smb-neutrino)).
+When **Protocol** \= **SMB**, the **SMB Version** row selects the dialect OPL's core speaks: **SMBv1** (the default) or **SMB2** (SMB 2.0.2 or 2.1, with an unsigned SMB 3.0 fallback). It applies to **both** halves of SMB, browsing the share from the menu and reading the game in game. The row is greyed unless Protocol is SMB, and its value is kept while greyed. SMB 3.x is not a separate choice: under SMB2, SMB 3.0 is tried only when the server refuses 2.x, and a server that accepts only SMB 3.1.1, or refuses 2.x and requires signing on SMB 3.x, is not reached. The server must speak the dialect you pick: an SMBv1-only server lists nothing under SMB2, and an SMB2/3-only server lists nothing under SMBv1. A game on the Neutrino core does not use this row: Neutrino logs in with its own SMB 3.0 client on TCP 445 (see [SMB through Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/SMB#smb-neutrino)).
 
 <a name="saved-protocol-switching"></a>
 
@@ -393,5 +393,5 @@ the OPL built-in core and does not require Neutrino).
 
 ---
 
-Source: [network-boot.html @ 47820dda3c42](https://github.com/NathanNeurotic/RiptOPL/blob/47820dda3c42729011f075822dc5f880112573a8/network-boot.html).
+Source: [network-boot.html @ 3956af632caa](https://github.com/NathanNeurotic/RiptOPL/blob/3956af632caaa48e9bf02460b3567346509195a2/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).
