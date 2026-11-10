@@ -40,7 +40,7 @@ FMVs and card removal must still be verified on actual early consoles.
 
 ## DESR DVR switch
 
-**DESR DVR ISOs (experimental)** is also off by default. Enable it and the HDD
+**DESR DVR (experimental)** is also off by default. Enable it and the HDD
 source to permit the existing read-only DESR scanner. Hardware detection remains
 mandatory; the toggle cannot make a normal PS2 a DESR. Launch still requires the
 external DVR-capable Neutrino described in DESR-DVR.md.
@@ -62,4 +62,4 @@ PC CARD network adapter. An IOP reset alone does not release CF bus ownership.
 
 ---
 
-Source: [docs/PC-CARD-CF.md @ 1d37487cdcef](https://github.com/NathanNeurotic/RiptOPL/blob/1d37487cdcef3fc97369e544b582377ab0c8f0b3/docs/PC-CARD-CF.md).
+Source: [docs/PC-CARD-CF.md @ b2e43c281ef9](https://github.com/NathanNeurotic/RiptOPL/blob/b2e43c281ef9d838cb7fcc285f2e467fb6c353c4/docs/PC-CARD-CF.md).
