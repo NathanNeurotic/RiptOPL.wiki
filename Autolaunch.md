@@ -29,6 +29,11 @@ arg = bdm
 
 `conf_opl.cfg` and `conf_game.cfg` sit at the root of the exFAT volume, next to the games.
 
+The last argument may also be `ata` instead of `bdm`. Everything else stays the same, but
+RiptOPL then loads only the internal HDD (ATA) driver and skips USB, iLink and MX4SIO, so the
+game starts sooner. Use it only when the game and the settings are on the internal exFAT drive.
+`bdm` still loads every BDM driver, as before. (Suggested by CosmicScale.)
+
 ## The disk layout
 
 PSBBN's installer builds an **"APA-Jail"** disk. Sector 0 is a valid, checksummed APA header
@@ -165,4 +170,4 @@ so nothing needs deleting; remove the file only to test a true first run.
 
 ---
 
-Source: [docs/AUTOLAUNCH-GLOBAL-SETTINGS.md @ 6faabe3b3808](https://github.com/NathanNeurotic/RiptOPL/blob/6faabe3b3808cc6c3c9fb555e1d5b099daba3768/docs/AUTOLAUNCH-GLOBAL-SETTINGS.md).
+Source: [docs/AUTOLAUNCH-GLOBAL-SETTINGS.md @ b8ae45f89571](https://github.com/NathanNeurotic/RiptOPL/blob/b8ae45f895712d420b3e00d9d1b6e5bd6e35d839/docs/AUTOLAUNCH-GLOBAL-SETTINGS.md).
