@@ -24,6 +24,7 @@ Settings row, the page it is on and the key it is saved under, see
 | Sound effects, boot sound, background music | Off; stored volume 90 | Settings → Audio Settings |
 | Controller Vibration in Menus | Off | Settings → Controller Settings |
 | Remember last played | Off | Settings → General \& System |
+| Exit To (main menu's Exit) | Console Menu (the console's own exit) | Settings → General \& System |
 | Automatic VMC creation | Off | Settings → Game Launching |
 | All Games List | Off | Settings → Game Sources |
 | Show Hidden Games | Off | Settings → Game Sources |
@@ -58,10 +59,10 @@ Menu video settings do not force the same video mode in games. **Triangle \+ Cro
 at boot selects the explicit 480p menu-recovery override; **Triangle \+ Circle**
 selects Auto/interlaced recovery. Use the override suitable for the connected display.
 
-Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/203f67193ae5c742c7d768b61f050460ea182a58/src/core/settings.cpp),
-[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/203f67193ae5c742c7d768b61f050460ea182a58/src/app/settingsio.cpp),
-[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/203f67193ae5c742c7d768b61f050460ea182a58/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/203f67193ae5c742c7d768b61f050460ea182a58/include/themecatalog.h),
-and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/203f67193ae5c742c7d768b61f050460ea182a58/src/gfx/coverflow.cpp).
+Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/3c0b80a58453df37ebb91f577d30021403846683/src/core/settings.cpp),
+[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/3c0b80a58453df37ebb91f577d30021403846683/src/app/settingsio.cpp),
+[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/3c0b80a58453df37ebb91f577d30021403846683/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/3c0b80a58453df37ebb91f577d30021403846683/include/themecatalog.h),
+and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/3c0b80a58453df37ebb91f577d30021403846683/src/gfx/coverflow.cpp).
 
 These match the original Open-PS2-Loader's fresh-start defaults (4:3, audio and
 menu rumble off, center scale 45). Saved settings are untouched, so an existing
@@ -71,5 +72,5 @@ installation keeps its own choices.
 
 ---
 
-Source: [defaults.html @ ef63258dc816](https://github.com/NathanNeurotic/RiptOPL/blob/ef63258dc816cda6c5344587a0bc73bdb74035a3/defaults.html).
+Source: [defaults.html @ a4ffce2134ab](https://github.com/NathanNeurotic/RiptOPL/blob/a4ffce2134ab28bce17f4db7f69519f867dfd0b2/defaults.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/defaults.html).

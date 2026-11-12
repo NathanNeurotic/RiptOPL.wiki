@@ -38,7 +38,7 @@ release notes for the exact build.
 | --- | --- | --- |
 | **Korium** | [`rolling-korium`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | The standard loader with the Korium Komblete theme. Also carries `RIPTOPL-VARIANTS-<version>.zip` and `RIPTOPL-DEBUG-<version>.zip`. |
 | **IncebtIon** | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | The standard loader with the IncebtIon theme. GitHub marks it as Latest. Also carries `RIPTOPL-VARIANTS-<version>.zip` and `RIPTOPL-DEBUG-<version>.zip`. |
-| **RetroAchievements** | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium with the RetroAchievements runtime and the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) in place of upstream Neutrino, plus the same kit built with the IncebtIon theme. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). |
+| **RetroAchievements** | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium with the RetroAchievements runtime and the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12) in place of upstream Neutrino, plus the same kit built with the IncebtIon theme. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). |
 
 Download your edition's install kit (`RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip` or
 `RIPTOPL-RetroAchievements-<version>.zip`), unzip it, and either copy its ready app folder
@@ -72,7 +72,7 @@ Each `RIPTOPL-<edition>.zip` contains:
 - `EMBER/`: the bundled Ember PS1 core, unmodified and ready for your own BIOS and games.
 - `neutrino/`: the official Neutrino release, extracted as a drag-and-drop folder (`neutrino.elf` \+
   `config/` \+ `modules/`) with RiptOPL's UDPFS config added and its i.LINK pair replaced by RiptOPL's
-  builds (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The RetroAchievements kit carries the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2)
+  builds (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The RetroAchievements kit carries the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12)
   instead (see [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)); an ELF-only update does not install it. It is used by per-game Neutrino launching and
   **network boot (UDPBD/UDPFS)**. Copy the **whole folder**; see step 3 below.
 - `BUILD-MANIFEST.json`, `LICENSE`, `CREDITS` and `README.md`.
@@ -280,5 +280,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ ef63258dc816](https://github.com/NathanNeurotic/RiptOPL/blob/ef63258dc816cda6c5344587a0bc73bdb74035a3/install.html).
+Source: [install.html @ a4ffce2134ab](https://github.com/NathanNeurotic/RiptOPL/blob/a4ffce2134ab28bce17f4db7f69519f867dfd0b2/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

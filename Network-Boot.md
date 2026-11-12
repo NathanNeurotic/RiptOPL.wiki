@@ -565,7 +565,7 @@ A game whose **Loader Core** is **Neutrino**, or **Default** while the global Lo
 - The server must offer **SMB 3.0** on TCP **445** with NTLM login and no signing or encryption, such as the PS2 Servers **SMBv3** card on port 445\. The **SMB Version** row does not apply.
 - Use plain ASCII user names and passwords of at most 31 characters.
 - A game with a VMC, a ZSO or UL image, a port other than 445, or a Neutrino folder without the SMB files launches on OPL's core with a warning instead.
-- The RetroAchievements kit's ORBIT runtime does not have this backend yet.
+- The RetroAchievements kit's NULD (formerly ORBIT) runtime does not have this backend yet.
 
 Full setup and limits: [SMB through Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#smb-through-neutrino-experimental). **Not tested on hardware.**
 
@@ -701,5 +701,5 @@ The `eth_prefix` key (set via **Settings → Game Sources → ETH Prefix Path**)
 
 ---
 
-Source: [network-boot.html @ ef63258dc816](https://github.com/NathanNeurotic/RiptOPL/blob/ef63258dc816cda6c5344587a0bc73bdb74035a3/network-boot.html).
+Source: [network-boot.html @ a4ffce2134ab](https://github.com/NathanNeurotic/RiptOPL/blob/a4ffce2134ab28bce17f4db7f69519f867dfd0b2/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

@@ -64,7 +64,7 @@ case-sensitive. The other old choices load as *\<not set\>*.
 
 ### One complete runtime for local and network games
 
-The bundled `neutrino/` serves both per-game and UDPFS/UDPBD launches. Copy the whole installation to a resolver location. The RA edition instead requires its pinned ORBIT runtime; see [the RA guide](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). DESR DVR needs the separate [DVR-capable runtime](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR).
+The bundled `neutrino/` serves both per-game and UDPFS/UDPBD launches. Copy the whole installation to a resolver location. The RA edition instead requires its pinned NULD (formerly ORBIT) runtime; see [the RA guide](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). DESR DVR needs the separate [DVR-capable runtime](https://github.com/NathanNeurotic/RiptOPL/wiki/PSX-DVR).
 
 <a name="per-game-core"></a>
 
@@ -94,7 +94,7 @@ Save. The selection is written as `$CoreLoader` in that game's `.cfg` file.
 | Internal HDD (APA partition → HDL) | Yes |
 | MMCE (SD2PSX / MemCard PRO2) | Yes |
 | UDPBD / UDPFS (network block device) | Yes — the default. UDPBD and UDPFS (Files and IMG) can also run on `<OPL>` per game (see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#neutrino-only)). Both work on a real PS2; the UDPBD test (2026-09-26) used every Neutrino setting at its default. |
-| SMB / Ethernet | Yes, with the latest complete Neutrino nightly ([SMB backend merged 2026-10-31](https://github.com/ps2max32/neutrino/pull/236)). **Default** follows the global Loader Core; per-game Neutrino / \<OPL\> choices override it. Uses SMB 3.0 on TCP 445, one plain ISO, no VMC on the share. Unsupported setups warn and fall back to \<OPL\>. Keep Neutrino on a local device. The RA kit's pinned ORBIT runtime needs its own SMB update. [Setup and limits](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#smb-through-neutrino-experimental). **Not tested on hardware.** |
+| SMB / Ethernet | Yes, with the latest complete Neutrino nightly ([SMB backend merged 2026-10-31](https://github.com/ps2max32/neutrino/pull/236)). **Default** follows the global Loader Core; per-game Neutrino / \<OPL\> choices override it. Uses SMB 3.0 on TCP 445, one plain ISO, no VMC on the share. Unsupported setups warn and fall back to \<OPL\>. Keep Neutrino on a local device. The RA kit's pinned NULD (formerly ORBIT) runtime needs its own SMB update. [Setup and limits](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#smb-through-neutrino-experimental). **Not tested on hardware.** |
 | USB Extreme split images (`.ul`) | No — falls back to `<OPL>` |
 | Compressed ISO (`.zso`) | No — falls back to `<OPL>` |
 
@@ -332,5 +332,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ ef63258dc816](https://github.com/NathanNeurotic/RiptOPL/blob/ef63258dc816cda6c5344587a0bc73bdb74035a3/neutrino.html).
+Source: [neutrino.html @ a4ffce2134ab](https://github.com/NathanNeurotic/RiptOPL/blob/a4ffce2134ab28bce17f4db7f69519f867dfd0b2/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

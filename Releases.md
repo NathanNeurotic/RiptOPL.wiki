@@ -22,7 +22,7 @@ variant, debug and bug-report builds, RiptOPLite single-device loaders and the L
 | Edition | Channel | Contents |
 | --- | --- | --- |
 | Korium | [rolling-korium](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | Standard loader with Korium Komblete graphics and layout. Also carries the variant and debug builds. |
-| RetroAchievements | [rolling-ra](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium theme with the RetroAchievements runtime, the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) (in place of upstream Neutrino) and the xeRAbora client shortcut, plus the same kit built with the IncebtIon theme. |
+| RetroAchievements | [rolling-ra](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium theme with the RetroAchievements runtime, the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12) (in place of upstream Neutrino) and the xeRAbora client shortcut, plus the same kit built with the IncebtIon theme. |
 | IncebtIon | [rolling-incebtion](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | Standard loader with the IncebtIon built-in theme. Also carries the variant and debug builds. GitHub marks this channel as Latest. |
 | RiptOPLite | [rolling-lite](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) | One Korium loader per game device (USB, MX4SIO, iLink, HDD, SMB, UDPBD, UDPFS, MMCE), smaller and with less to load at start-up, plus a RetroAchievements ZIP per device. No install kit: it goes onto an existing Korium or RetroAchievements install. See [RiptOPLite](#riptoplite). |
 | RiptOPLLVM | [rolling-llvm](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-llvm) | rebuild/main built with the LLVM/Clang toolchain: Korium and Korium RetroAchievements kits, their ELFs, PSUs, variant, debug and bug-report builds, and every RiptOPLite build. No IncebtIon. Marked pre-release, never Latest. See [RiptOPLLVM](#riptopllvm). |
@@ -37,7 +37,7 @@ Every channel is a development build. Publication checks the source commit, clea
 
 | Asset | What it is |
 | --- | --- |
-| `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip` | The full install kit: `APPS/` with the ready app, matching `ART/`, the app PSU, `POPS/` with every BDMA pair, the licensed `EMBER/` core, the official Neutrino release as `neutrino/` with RiptOPL's UDPFS config and i.LINK pair (the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) in the RetroAchievements kits), external-tool shortcuts, license, credits, the usmb2 licence and build manifest. |
+| `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip` | The full install kit: `APPS/` with the ready app, matching `ART/`, the app PSU, `POPS/` with every BDMA pair, the licensed `EMBER/` core, the official Neutrino release as `neutrino/` with RiptOPL's UDPFS config and i.LINK pair (the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12) in the RetroAchievements kits), external-tool shortcuts, license, credits, the usmb2 licence and build manifest. |
 | `RIPTOPL.ELF` (`RIPTOPL-RA.ELF` in RetroAchievements) | The exact loader used in that kit, under a name and link that never change. Use it to update an existing install. |
 | `APP_RIPTOPL.psu` (`APP_RIPTOPL-RA.psu`) | The app's own files as one memory-card save, for a PS2 save manager. |
 | `RIPTOPL-LANGS-<version>.zip` | Every translation and the font its script needs, one folder per language. See [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages). |
@@ -81,11 +81,11 @@ keep everything RetroAchievements uses on any device.
 | MMCE | `RIPTOPLITE-MMCE.ELF` | `RIPTOPLITE-RA-MMCE-<version>.zip` |
 
 HTTP and PC Card CF have no lite build. A Korium lite ELF replaces `RIPTOPL.ELF` in an existing Korium install and needs
-nothing else. RetroAchievements needs files outside the loader (the ORBIT Neutrino RA runtime), so each RA lite download is a ZIP with the
+nothing else. RetroAchievements needs files outside the loader (NULD's Neutrino RA runtime, formerly ORBIT), so each RA lite download is a ZIP with the
 ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying where each goes. A lite loader shares the full
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt` and
-`LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/203f67193ae5c742c7d768b61f050460ea182a58/docs/RIPTOPLITE.md).
+`LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/3c0b80a58453df37ebb91f577d30021403846683/docs/RIPTOPLITE.md).
 
 <a name="riptopllvm"></a>
 
@@ -143,7 +143,7 @@ sha256sum -c --ignore-missing SHA256SUMS.txt
 The Korium and IncebtIon kits carry the newest build of [ps2max32/neutrino](https://github.com/ps2max32/neutrino/releases)'s
 `latest` development release at the time the kit was built (each channel's release notes name the included build, for example `v1.8.0-61-g7be8de2`), unmodified apart from RiptOPL's UDPFS config and i.LINK pair
 (see [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)). It is newer than Neutrino v1.8.0, which is what text cheats under Neutrino need
-(see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino)). The RetroAchievements kits carry the [ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2) instead, which is built on
+(see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino)). The RetroAchievements kits carry the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12) instead, which is built on
 Neutrino v1.8.0 (see [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)). An ELF-only update never changes the
 `neutrino/` folder; copy it from the kit when the release notes say it changed.
 
@@ -234,5 +234,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ ef63258dc816](https://github.com/NathanNeurotic/RiptOPL/blob/ef63258dc816cda6c5344587a0bc73bdb74035a3/releases.html).
+Source: [releases.html @ a4ffce2134ab](https://github.com/NathanNeurotic/RiptOPL/blob/a4ffce2134ab28bce17f4db7f69519f867dfd0b2/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).
