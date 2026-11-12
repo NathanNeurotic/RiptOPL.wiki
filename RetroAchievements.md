@@ -175,7 +175,7 @@ VCD carries its own reader into POPStarter (see [PS1 through USB POPStarter](#ps
 
 ### Neutrino in the RA edition
 
-The RetroAchievements kit's `neutrino/` is **[ORBIT v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2)**'s
+The RetroAchievements kit's `neutrino/` is **[ORBIT (now NULD) v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12)**'s
 RA-Neutrino by **Daniel / [danielnuld](https://github.com/danielnuld)**, based on [Neutrino](https://github.com/ps2max32/neutrino) by **[Maximus32](https://github.com/rickgaiser)**, with an achievement agent
 (`raagent.irx`) that speaks **[hacan359](https://github.com/hacan359) / [xeRAbora](https://github.com/hacan359/xerabora)**'s protocol. Its AFL-3.0 licence, source commit and
 archive SHA-256 ship beside it (`neutrino/ORBIT-RA.json`). Standard kits keep ordinary upstream Neutrino,
@@ -195,9 +195,11 @@ The agent sends each snapshot in one packet, so a set whose **direct values exce
 tracked. It reads the direct entries only and ignores a pointer-chain tail, as xeRAbora's protocol defines
 for an agent without chain support: chain-based achievements do not unlock on Neutrino launches while the
 rest of the set does. A game without a watch list launches quietly; any other reason the handoff cannot be
-made (no ORBIT runtime, no companion address, a failed write, or the two arguments pushing the launch past
-Neutrino's 256-byte budget) launches the game without achievements and says so. **Console unlock cards and
-remote reset are not provided by this runtime**; unlocks appear on the companion. **NOT TESTED on hardware.**
+made (no NULD runtime, no companion address, a failed write, or the two arguments pushing the launch past
+Neutrino's 256-byte budget) launches the game without achievements and says so. **RiptOPL does not claim
+console unlock cards, and remote reset is not provided by this runtime**; unlocks appear on the companion.
+NULD v1.2.12 can show an unlock box and pause the game for about 2.5 s when the client sends `RAU1`; RiptOPL
+hands over no titles for it, and client support for `RAU1` is unverified. **NOT TESTED on hardware.**
 
 <a name="do-not-expect-a-game-with-achievements-to-run-from-a-network-share"></a>
 
@@ -434,7 +436,7 @@ switching between RA and a standard edition needs no clean step. See
 
 The `rolling-ra` channel publishes the kit as **`RIPTOPL-RetroAchievements-<version>.zip`**, built to the same
 shape as the standard kit: `POPS/`, `EMBER/`, `neutrino/` (here the
-[ORBIT Neutrino RA runtime v1.0.2](https://github.com/danielnuld/ps2-launcher/releases/tag/v1.0.2), see
+[NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12), see
 [Neutrino in the RA edition](#neutrino-in-the-ra-edition)) and the PC-tool shortcuts, with
 `APPS/APP_RIPTOPL-RA/RIPTOPL-RA.ELF`, matching `ART/RIPTOPL-RA.ELF_*.png` artwork, and
 `APP_RIPTOPL-RA.psu`. The PSU contains only the direct files of `APP_RIPTOPL-RA`; import it with a
@@ -457,7 +459,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/17fc93ab1af8ef55acdbf5c3a03511b4b7837d91/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/e663de883df9dc2950a9efe6138e0b6cd2cf906d/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -578,5 +580,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 560ffd69dd47](https://github.com/NathanNeurotic/RiptOPL/blob/560ffd69dd4701c90e7c5b9010f58c55dd6ba921/retroachievements.html).
+Source: [retroachievements.html @ ef63258dc816](https://github.com/NathanNeurotic/RiptOPL/blob/ef63258dc816cda6c5344587a0bc73bdb74035a3/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).

@@ -225,4 +225,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 17fc93ab1af8](https://github.com/NathanNeurotic/RiptOPL/blob/17fc93ab1af8ef55acdbf5c3a03511b4b7837d91/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ e663de883df9](https://github.com/NathanNeurotic/RiptOPL/blob/e663de883df9dc2950a9efe6138e0b6cd2cf906d/docs/SETTINGS.md).

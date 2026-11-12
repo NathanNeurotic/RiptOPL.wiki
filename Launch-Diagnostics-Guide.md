@@ -13,7 +13,7 @@ Neutrino, POPStarter, Ember or an achievements runtime on that transport.
 | Installation | What to preserve and check |
 | --- | --- |
 | Standard complete kit | Keep its supplied `neutrino/`, `EMBER/`, POPS support files and notices together. The loose loader ELF alone does not refresh them |
-| RetroAchievements complete kit | Use its paired companion and pinned ORBIT Neutrino runtime; see [RA setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements-Reference). A newer companion release is not automatically the tested pairing |
+| RetroAchievements complete kit | Use its paired companion and pinned NULD (formerly ORBIT) Neutrino runtime; see [RA setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements-Reference). A newer companion release is not automatically the tested pairing |
 | PR/Actions artifact | Record PR, commit, workflow, edition, configuration and artifact name. Read the artifact's contents rather than assuming it is a full install kit; see [test builds](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds) |
 | External or older runtime | Record the runtime version and actual path. RiptOPL's argument-length checks do not establish that an arbitrary runtime recognizes every option |
 
@@ -140,5 +140,5 @@ for how candidates become small, credited changes with appropriate checks.
 
 ---
 
-Source: [launch-diagnostics.html @ 560ffd69dd47](https://github.com/NathanNeurotic/RiptOPL/blob/560ffd69dd4701c90e7c5b9010f58c55dd6ba921/launch-diagnostics.html).
+Source: [launch-diagnostics.html @ ef63258dc816](https://github.com/NathanNeurotic/RiptOPL/blob/ef63258dc816cda6c5344587a0bc73bdb74035a3/launch-diagnostics.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/launch-diagnostics.html).
