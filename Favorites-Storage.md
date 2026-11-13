@@ -68,4 +68,4 @@ for what reads it. NOT TESTED on hardware.
 
 ---
 
-Source: [docs/FAVORITES-STORAGE.md @ 8273c8f00d20](https://github.com/NathanNeurotic/RiptOPL/blob/8273c8f00d20c5420eb82a419a18868467bf1575/docs/FAVORITES-STORAGE.md).
+Source: [docs/FAVORITES-STORAGE.md @ d58b3125f2c7](https://github.com/NathanNeurotic/RiptOPL/blob/d58b3125f2c72d0293475c0733fc195cfe052d5d/docs/FAVORITES-STORAGE.md).
