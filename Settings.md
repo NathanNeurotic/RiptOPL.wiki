@@ -133,12 +133,13 @@ cache sizes.
 | IGR Path | text (path) | An ELF to boot after an in-game reset, instead of exiting to the PS2 browser; give it RiptOPL's own ELF to come back to RiptOPL. Keep it on the memory card (`mc0:`/`mc1:`) or a FAT32 USB drive (`mass:/…`): the post-reset loader cannot reach MMCE, so for MMCE chain through a memory-card loader such as PS2BBL. A USB path needs `USBD.IRX` and `USBHDFSD.IRX` in the card's `SYS-CONF` folder; if they are missing, RiptOPL offers to copy them the first time you launch a game on the OPL core from the menu (Auto Loading launches can't ask), and without them the reset drops to the PS2 browser. See [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#where-reset-goes). |
 | Exit To | Console Menu / PS2 Browser / PS2 Browser (Skip Card Update) | Where the main menu's Exit goes. **Console Menu** (default) is the console's own exit, as before (FMCB or OSDMenu if installed). **PS2 Browser** asks for the Browser; a card menu program may open first. **PS2 Browser (Skip Card Update)** opens the Browser without the card's menu program, whose entries return at the next power-on. On a LoadBOOTer card, PS2 Browser skips the card update too so it reaches the Browser; RiptOPL only reads the card to tell. Restarts and IGR Path are not affected. Saved as `exit_menu`. |
 | Custom Settings Path | text (path) | Saves settings to a folder you choose, for example `mass0:/OPL`. Blank uses the folder RiptOPL booted from. The device is loaded on demand, so it need not be mounted when you type the path. |
+| Date and Time | \[Modify\] | Sets the console's clock. The dialog opens at the current local time; OK writes the date and time (seconds 0\) in the console's own time zone and daylight-saving setting, and Cancel changes nothing. Years 2000–2099. Nothing is saved to RiptOPL's settings. **Check for Updates** needs the clock set to check GitHub's certificates. A clock that resets after the console is unplugged points to a flat clock battery. **Not tested on hardware.** |
 | GSM Defaults (All Games) | \[sub-screen\] | The global GSM video settings every game inherits unless it sets its own. Also on Interface and Game Launching. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 | Write Operations | Off / On | Allows RiptOPL to rename and delete titles and create VMC images. On by default. It never allows edits to an APA partition table; see [Disk safety](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD#disk-safety). |
 | Parental Lock Password | text (password) | Blank disables the lock. See [Parental lock](#parental-lock) below. |
 | Debug Colors | Off / On | Coloured debug overlays, for developers. Off by default. |
 | BDM Prefix Path | text (path) | Subfolder that holds the OPL folder tree on BDM devices (USB, MX4SIO, iLink, exFAT HDD), instead of the drive root. See [BDM Prefix](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink#prefix). |
-| ETH Prefix Path | text (path) | The same for an SMB share. See [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb). |
+| ETH Prefix Path | text (path) | The same for an SMB share or an NFS export. See [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb) and [NFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#nfs). |
 | HDD Spindown | 0–20 (minutes) | Spins the internal HDD down after this many idle minutes. 0 disables it. Default 20\. |
 | Cache Game List (HDD APA) | Off / On | Caches the APA HDD game list to speed up later scans. Off by default. |
 | BDM Cache | 0–32 | Read-ahead cache size in sectors for BDM devices. Default 16\. Larger values can smooth streaming but use more IOP RAM. |
@@ -252,12 +253,12 @@ hidden.
 
 | Option | Values | Description |
 | --- | --- | --- |
-| Protocol | SMB / UDPFS / UDPBD / HTTP | Also shown, indented under Network Connectivity, on [Game Sources](#game-sources); it is one setting. Only one protocol can own the network adapter in a session. First activation can start live; changing an already loaded protocol needs a restart. UDPFS and UDPBD need a static PS2 IP. See [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) and [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP). |
-| Access | Files / IMG | *Files* serves loose ISOs from a folder (`-bsd=udpfs`); *IMG* serves a disk image as a block device (`-bsd=udpfsbd`). Only UDPFS lets you choose: SMB and HTTP lock it to *Files*, UDPBD to *IMG*. |
-| SMB Version | SMBv1 / SMB2 | Which SMB dialect OPL's core speaks, for browsing and in game. *SMBv1* is the default; *SMB2* means SMB 2.0.2 or 2.1, with an unsigned SMB 3.0 fallback. Greyed unless *Protocol* is SMB, but the value is kept. Changing it while an SMB driver is loaded offers a restart. Neutrino's experimental SMB path uses SMB 3.0 instead. See [SMB Version](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb-version). |
+| Protocol | SMB / UDPFS / UDPBD / HTTP / NFS | Also shown, indented under Network Connectivity, on [Game Sources](#game-sources); it is one setting. Only one protocol can own the network adapter in a session. First activation can start live; changing an already loaded protocol needs a restart. UDPFS and UDPBD need a static PS2 IP. See [Network](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) and [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP). |
+| Access | Files / IMG | *Files* serves loose ISOs from a folder (`-bsd=udpfs`); *IMG* serves a disk image as a block device (`-bsd=udpfsbd`). Only UDPFS lets you choose: SMB, HTTP and NFS lock it to *Files*, UDPBD to *IMG*. |
+| SMB Version | SMBv1 / SMB2/3 | Which SMB dialect OPL's core speaks, for browsing and in game. A new install starts on *SMB2/3*, which means SMB 2.0.2 or 2.1, with an unsigned SMB 3.0 fallback; a settings file from before this row keeps *SMBv1*. Greyed unless *Protocol* is SMB, but the value is kept. Changing it while an SMB driver is loaded offers a restart. Neutrino's experimental SMB path uses SMB 3.0 instead. See [SMB Version](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb-version). |
 | Advanced Options | Off / On | Makes *Ethernet Link Mode* and the SMB *Port* editable. On by default in RiptOPL. |
 | Ethernet Link Mode | Auto / 100Mbit Full-duplex / 100Mbit Half-duplex / 10Mbit Full-duplex / 10Mbit Half-duplex | Forces a link speed and duplex. *Auto* negotiates. |
-| IP Address Type | Static / DHCP | How the PS2 gets its address. **UDPBD and UDPFS require Static**: they do not use the SMB stack, so DHCP is never resolved for them. While either is the Protocol, this row is locked to Static with the address fields enabled; your DHCP choice is kept as the SMB/HTTP preference and comes back when you switch protocol. |
+| IP Address Type | Static / DHCP | How the PS2 gets its address. **UDPBD and UDPFS require Static**: they do not use the SMB stack, so DHCP is never resolved for them. While either is the Protocol, this row is locked to Static with the address fields enabled; your DHCP choice is kept as the SMB/NFS/HTTP preference and comes back when you switch protocol. |
 | IP Address | four octets | The PS2's static IP address. |
 | Mask | four octets | Subnet mask. |
 | Gateway | four octets | Default gateway. |
@@ -265,16 +266,21 @@ hidden.
 
 <a name="network-smb"></a>
 
-### SMB Server
+### SMB Server (NFS Server)
+
+While **Protocol** is NFS this section is headed **\- NFS Server \-** and shows only Address Type and
+Address, then **NFS Export** and **NFS Writes**: NFS has no port, user or password.
 
 | Option | Values | Description |
 | --- | --- | --- |
 | Address Type | IP / NetBIOS | Whether the server is addressed by IP or by NetBIOS name. |
 | Address | text or four octets | Server IP or NetBIOS hostname. |
-| Port | 0–65535 (default 1111\) | SMB port. RiptOPL defaults to `1111` (was 445); the server and client must match. [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) currently defaults to `1111`; enter the protocol-specific value its launcher displays. Standard Samba/native shares commonly use `445`. |
-| Share | text (default `games`) | Share name on the server. With SMB Version on SMBv1, leave blank to list available shares; SMB2 cannot list shares, so type the name. |
+| Port | 0–65535 (default 445\) | SMB port. A new install starts on `445`, the standard port Windows, Samba and NAS shares use; a saved port is kept. The server and client must match. [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) defaults to `1445` on its SMBv2 and SMBv3 cards and `1025` on its desktop SMBv1 card; enter the value its launcher displays. |
+| Share | text (default `games`) | Share name on the server. With SMB Version on SMBv1, leave blank to list available shares; SMB2/3 cannot list shares, so type the name. |
 | User | text (default `guest`) | SMB username. |
 | Password | text | SMB password. Leave blank for guest authentication. |
+| NFS Export | text (default `/`) | NFS only: the exported folder, for example `/srv/ps2`, or `/` for the whole server. NFS version 4.0 on TCP 2049\. See [NFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#nfs). |
+| NFS Writes | Off / On | NFS only. *Off* (the default): read only, no Rename or Delete, no VMC on the export, game settings kept next to RiptOPL's own. *On*: writes where the server allows them. |
 
 <a name="http-settings"></a>
 
@@ -582,5 +588,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ 587fe6d8d3b9](https://github.com/NathanNeurotic/RiptOPL/blob/587fe6d8d3b9831e849d4aeb5216b9306df71de9/settings.html).
+Source: [settings.html @ 11f435f27b94](https://github.com/NathanNeurotic/RiptOPL/blob/11f435f27b9477e69553fcc8acb36c8c1541bf65/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

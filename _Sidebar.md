@@ -84,5 +84,6 @@
 - [RA watch-list and snapshot budgets](https://github.com/NathanNeurotic/RiptOPL/wiki/RA-Runtime-Budgets)
 - [Maintaining the documentation](https://github.com/NathanNeurotic/RiptOPL/wiki/Maintaining-Docs)
 - [Where every setting lives](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings-Map)
+- [Check for Updates](https://github.com/NathanNeurotic/RiptOPL/wiki/Check-For-Updates)
 
 [Wiki maintenance](https://github.com/NathanNeurotic/RiptOPL/wiki/Wiki-Maintenance)

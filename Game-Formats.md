@@ -29,7 +29,7 @@ image; a PS1 CHD does not become a PS2 game because the container is readable.
 ## Direct ZSO playback
 
 Use the built-in OPL core for direct ZSO playback on supported USB, MX4SIO,
-iLink, MMCE, SMB and internal-HDD paths. Ordinary file-based installations use
+iLink, MMCE, SMB, NFS and internal-HDD paths. Ordinary file-based installations use
 the same `CD/` or `DVD/` placement and naming rules as ISO. APA installations
 require an appropriate installer rather than copying a file into a folder.
 
@@ -80,8 +80,8 @@ HTTP to skip CHD. ZSO is passed through unchanged by PS2-Servers; RiptOPL lists
 but refuses direct ZSO HTTP entries. Use ISO or UDPFS server decoding for ZSO.
 See the [HTTP reference](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Reference) for catalog, range and launch constraints.
 
-**SMB:** do not assume the UDPFS/HTTP conversion applies to an ordinary SMB
-share. Use ISO or native OPL ZSO as appropriate for the selected core. Sharing
+**SMB and NFS:** do not assume the UDPFS/HTTP conversion applies to an ordinary SMB
+share or NFS export. Use ISO or native OPL ZSO as appropriate for the selected core. Sharing
 the folder alone does not make CHD or CSO playable.
 
 **UDPBD:** exports block-device contents. Select a supported disk/filesystem
@@ -146,5 +146,5 @@ and [edition guide](https://github.com/NathanNeurotic/PS2-Servers/blob/main/docs
 
 ---
 
-Source: [game-formats.html @ 587fe6d8d3b9](https://github.com/NathanNeurotic/RiptOPL/blob/587fe6d8d3b9831e849d4aeb5216b9306df71de9/game-formats.html).
+Source: [game-formats.html @ 11f435f27b94](https://github.com/NathanNeurotic/RiptOPL/blob/11f435f27b9477e69553fcc8acb36c8c1541bf65/game-formats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/game-formats.html).

@@ -24,7 +24,7 @@ and translation maintenance are covered under [Languages](https://github.com/Nat
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![RiptOPL five-cover sample library — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/2ee71687283492dac56c0255d62b8a30b9555379/docs/assets/ui/coverflow-five.png) | ![RiptOPL five-cover sample library — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/2ee71687283492dac56c0255d62b8a30b9555379/docs/assets/ui/incebtion/coverflow-five.png) |
+| ![RiptOPL five-cover sample library — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/8273c8f00d20c5420eb82a419a18868467bf1575/docs/assets/ui/coverflow-five.png) | ![RiptOPL five-cover sample library — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/8273c8f00d20c5420eb82a419a18868467bf1575/docs/assets/ui/incebtion/coverflow-five.png) |
 
 Korium and IncebtIon v1.2.0-Beta-4052, captured in RIPPCSX2 with a widescreen sample library.
 The 12 sample titles are non-bootable placeholders with matching cover artwork.
@@ -32,14 +32,14 @@ The 12 sample titles are non-bootable placeholders with matching cover artwork.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Okami game information with matching screenshot artwork — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/2ee71687283492dac56c0255d62b8a30b9555379/docs/assets/ui/info-okami.png) | ![Okami game information with matching screenshot artwork — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/2ee71687283492dac56c0255d62b8a30b9555379/docs/assets/ui/incebtion/info-okami.png) |
+| ![Okami game information with matching screenshot artwork — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/8273c8f00d20c5420eb82a419a18868467bf1575/docs/assets/ui/info-okami.png) | ![Okami game information with matching screenshot artwork — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/8273c8f00d20c5420eb82a419a18868467bf1575/docs/assets/ui/incebtion/info-okami.png) |
 
 <details>
 <summary>Watch the library views in motion (24-second GIF)</summary>
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![List, three-cover, five-cover and PSBBN Flow browsing — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/2ee71687283492dac56c0255d62b8a30b9555379/docs/assets/ui/library-tour.gif) | ![List, three-cover, five-cover and PSBBN Flow browsing — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/2ee71687283492dac56c0255d62b8a30b9555379/docs/assets/ui/incebtion/library-tour.gif) |
+| ![List, three-cover, five-cover and PSBBN Flow browsing — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/8273c8f00d20c5420eb82a419a18868467bf1575/docs/assets/ui/library-tour.gif) | ![List, three-cover, five-cover and PSBBN Flow browsing — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/8273c8f00d20c5420eb82a419a18868467bf1575/docs/assets/ui/incebtion/library-tour.gif) |
 
 </details>
 
@@ -158,5 +158,6 @@ a guide does not establish hardware compatibility.
 - [RA watch-list and snapshot budgets](https://github.com/NathanNeurotic/RiptOPL/wiki/RA-Runtime-Budgets)
 - [Maintaining the documentation](https://github.com/NathanNeurotic/RiptOPL/wiki/Maintaining-Docs)
 - [Where every setting lives](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings-Map)
+- [Check for Updates](https://github.com/NathanNeurotic/RiptOPL/wiki/Check-For-Updates)
 
 For documentation corrections and rebuilding this wiki, see [Wiki maintenance](https://github.com/NathanNeurotic/RiptOPL/wiki/Wiki-Maintenance).

@@ -94,7 +94,8 @@ Save. The selection is written as `$CoreLoader` in that game's `.cfg` file.
 | Internal HDD (APA partition → HDL) | Yes |
 | MMCE (SD2PSX / MemCard PRO2) | Yes |
 | UDPBD / UDPFS (network block device) | Yes — the default. UDPBD and UDPFS (Files and IMG) can also run on `<OPL>` per game (see [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#neutrino-only)). Both work on a real PS2; the UDPBD test (2026-09-26) used every Neutrino setting at its default. |
-| SMB / Ethernet | Yes, with the latest complete Neutrino nightly ([SMB backend merged 2026-10-31](https://github.com/ps2max32/neutrino/pull/236)). **Default** follows the global Loader Core; per-game Neutrino / \<OPL\> choices override it. Uses SMB 3.0 on TCP 445, one plain ISO, no VMC on the share. Unsupported setups warn and fall back to \<OPL\>. Keep Neutrino on a local device. The RA kit's pinned NULD (formerly ORBIT) runtime needs its own SMB update. [Setup and limits](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#smb-through-neutrino-experimental). **Not tested on hardware.** |
+| SMB / Ethernet | Yes, with a complete Neutrino built after its [SMB backend](https://github.com/ps2max32/neutrino/pull/236) was merged (2026-10-31). The development build the kits bundle (v1.8.0-61-g7be8de2, 2026-08-31) is older, so with the kit as shipped these games run on \<OPL\> with a warning. **Default** follows the global Loader Core; per-game Neutrino / \<OPL\> choices override it. Uses SMB 3.0 on TCP 445, one plain ISO, no VMC on the share. Unsupported setups warn and fall back to \<OPL\>. Keep Neutrino on a local device. The RA kit's pinned NULD (formerly ORBIT) runtime needs its own SMB update. [Setup and limits](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#smb-through-neutrino-experimental). **Not tested on hardware.** |
+| NFS | Yes, with a complete Neutrino built after its [NFS backend](https://github.com/ps2max32/neutrino/pull/240) was merged (2026-11-12); no Neutrino release or development build has it yet, so these games run on \<OPL\> with a warning for now. **Default** follows the global Loader Core. Uses `-bsd=nfs` and `config/bsd-nfs.toml`, one plain ISO, read-only, no VMC. Keep Neutrino on a local device. [Setup and limits](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#nfs-neutrino). **Not tested on hardware.** |
 | USB Extreme split images (`.ul`) | No — falls back to `<OPL>` |
 | Compressed ISO (`.zso`) | No — falls back to `<OPL>` |
 
@@ -306,7 +307,7 @@ UDPBD and UDPFS stream games from a PC over the LAN as network block devices. Th
 
 Full setup, server instructions, and the UDPBD vs UDPFS protocol comparison are on the [Network Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) page.
 
-- [Network SMB, UDPFS \& UDPBD setup, server requirements, static IP](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
+- [Network SMB, NFS, UDPFS \& UDPBD setup, server requirements, static IP](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
@@ -332,5 +333,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ 587fe6d8d3b9](https://github.com/NathanNeurotic/RiptOPL/blob/587fe6d8d3b9831e849d4aeb5216b9306df71de9/neutrino.html).
+Source: [neutrino.html @ 11f435f27b94](https://github.com/NathanNeurotic/RiptOPL/blob/11f435f27b9477e69553fcc8acb36c8c1541bf65/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

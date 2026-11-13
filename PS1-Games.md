@@ -43,7 +43,7 @@ covers, favorites, and per-game settings — rather than separate device tabs.
 
 **POPS UDPFS and Ember network libraries**
 
-**UDPFS Files** lists uppercase `POPS/*.VCD` and `POPS/*.cue` games alongside Ember titles and launches them through [Okeanos's UDPFS Assault TEST](https://github.com/Okeanos86/BDMAssault/releases/tag/UDPFS_TEST) pre-release, which serves every POPSTARTER file and VMC save from the server and builds a VCD from a cue sheet on the fly. No USB device is involved. See [setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). The VCD handoff has not been tested on a real console. UDPBD and UDPFS IMG remain Ember-only.
+**UDPFS Files** lists uppercase `POPS/*.VCD` and `POPS/*.cue` games alongside Ember titles and launches them through [Okeanos's UDPFS Assault 1.0.1](https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.1), which serves every POPSTARTER file and VMC save from the server and builds a VCD from a cue sheet on the fly. No USB device is involved. See [setup, supplied files and credits](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs). The VCD handoff has not been tested on a real console. UDPBD, UDPFS IMG and NFS remain Ember-only.
 
 <a name="default-game-view"></a>
 
@@ -194,9 +194,12 @@ Timing, Dithering, Shading and Controller can be overridden per game; Display Mo
 
 ### Device support
 
-Ember titles are supported on **USB, MX4SIO, iLink, exFAT-ATA, MMCE, SMB, APA/PFS HDD,
+Ember titles are supported on **USB, MX4SIO, iLink, exFAT-ATA, MMCE, SMB, NFS, APA/PFS HDD,
 UDPFS and UDPBD**. Ordinary device pages merge Ember folders with their POPSTARTER rows.
-UDPFS Files also lists uppercase `POPS/*.VCD`; UDPBD and UDPFS IMG remain Ember-only.
+UDPFS Files also lists uppercase `POPS/*.VCD`; UDPBD, UDPFS IMG and NFS remain Ember-only.
+Over NFS with **NFS Writes** Off, Ember's game settings and Rename are hidden and a warning says Ember
+cannot keep memory card saves in the game's folder ([PS1 over NFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#nfs-ps1)).
+**Not tested on hardware.**
 A device with no `EMBER/` library simply contributes no
 Ember rows, and every ordinary device's POPSTARTER library lists exactly as before.
 
@@ -220,7 +223,7 @@ not reset the IOP, so it needs no BDMA equip and no memory-card driver pair on a
 | Device | Location |
 | --- | --- |
 | USB / MMCE / MX4SIO / iLink / exFAT HDD | An `EMBER/` folder at the device root, beside `POPS/`. |
-| SMB / UDPFS Files | An `EMBER/` folder in the share's game folder, beside `CD/` and `DVD/`. |
+| SMB / NFS / UDPFS Files | An `EMBER/` folder in the share's (or export's) game folder, beside `CD/` and `DVD/`. NFS lists Ember games only. |
 | UDPBD / UDPFS IMG | An `EMBER/` folder at the served disk image's root, even when a BDM prefix puts `CD/` and `DVD/` in a subfolder. For PS1 games, these two list Ember games only. |
 | Internal HDD (APA/PFS) | An exact `__.EMBER`, `__.EMBER0` … `__.EMBER9` partition holding an `EMBER/` folder. |
 
@@ -265,18 +268,18 @@ From [RIPPS2](https://github.com/akilluminati47/RIPPS2) builds 85, 89 and 115 by
 
 ## POPS UDPFS with BDM-UDPFS Assault
 
-RiptOPL uses [Okeanos's UDPFS Assault TEST](https://github.com/Okeanos86/BDMAssault/releases/tag/UDPFS_TEST) pre-release (2026-10-28; it replaces
+RiptOPL uses [Okeanos's UDPFS Assault 1.0.1](https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.1) (2026-11-08; it replaces the 2026-10-28 TEST pre-release and
 [1.0.0](https://github.com/Okeanos86/BDMAssault/releases/tag/1.0.0)) as its only POPSTARTER UDPFS BDMA driver. It serves every `mass:` request from the UDPFS server, including POPS dependencies
 and VMC writes. **USB is not required.** The older Alpha driver, which tried USB first and only
 fetched VCDs from the network, is no longer bundled or selected. The driver starts again after POPSTARTER
 resets the IOP, independently of RiptOPL's own UDPFS connection, and is separate from Neutrino's PS2 UDPFS
 loader.
 
-**BDMA Mode → UDPFS** uses `POPS/usbd.irx.udpfs` (the unmodified 51,029-byte
+**BDMA Mode → UDPFS** uses `POPS/usbd.irx.udpfs` (the unmodified 61,949-byte
 `udp_fs_assault.irx`) and `POPS/usbhdfsd.irx.udpfs` (the 34,508-byte
 `usbd_bd_assault.irx`). They install as `mc?:/POPSTARTER/usbd.irx` and
 `usbhdfsd.irx`. With **VCD BDMA Apply on Launch** enabled, a UDPFS game equips this pair
-automatically; a matching installed pair is not copied again, and a 1.0.0 or Alpha pair counts as stale and is replaced. With
+automatically; a matching installed pair is not copied again, and a TEST, 1.0.0, Alpha or USB-first pair counts as stale and is replaced. With
 automatic equip disabled, equip **UDPFS** manually before launching.
 
 Keep all support files in `POPS/` under the server's shared root (`udpfs:/POPS/` while
@@ -292,7 +295,7 @@ name always wins, and the list shows that game once. One `.bin` per disc or one 
 both work. Upstream limits: track 1 must be MODE2/2352, no PREGAP/POSTGAP, every track needs INDEX 01,
 `.bin` sizes must be multiples of 2352, cue sheets up to 16 KiB and 99 tracks, images under 4 GiB.
 The driver opens each `.bin` once at start (about 10 ms per file) and uses about 46 KB more IOP RAM
-than 1.0.0. A cue game's disc ID is not read from the image in the list or for the RetroGEM barcode; name
+than 1.0.0; the 1.0.1 module file is also 10,920 bytes larger than the TEST one. A cue game's disc ID is not read from the image in the list or for the RetroGEM barcode; name
 the file `SLUS_123.45.Title.cue` if you want the ID shown. **NOT TESTED** on a real console.
 
 | Optional file in the server's `POPS/` | Memory-card destination | Contents |
@@ -443,6 +446,11 @@ The SMB modules themselves ship in the release's `POPS/` folder — copy them to
 `mc?:/POPSTARTER/`. If they are missing, an SMB VCD launch warns you rather than
 hanging silently.
 
+**NFS:** POPSTARTER cannot launch over NFS, because it restarts the I/O processor and has no NFS
+driver (on the network it reaches SMB, and UDPFS Files through UDPFS Assault), so the NFS page lists Ember games
+only; use SMB for `.VCD` games. Ember games launch over NFS as
+they do over SMB. See [PS1 over NFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#nfs-ps1).
+
 <a name="hdd-ps1"></a>
 
 ## Internal HDD — APA partitions and exFAT
@@ -522,5 +530,5 @@ re-documented here:
 
 ---
 
-Source: [ps1-vcd.html @ 587fe6d8d3b9](https://github.com/NathanNeurotic/RiptOPL/blob/587fe6d8d3b9831e849d4aeb5216b9306df71de9/ps1-vcd.html).
+Source: [ps1-vcd.html @ 11f435f27b94](https://github.com/NathanNeurotic/RiptOPL/blob/11f435f27b9477e69553fcc8acb36c8c1541bf65/ps1-vcd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).

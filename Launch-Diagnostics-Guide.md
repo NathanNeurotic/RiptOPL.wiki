@@ -44,6 +44,7 @@ loader build and transport: that makes a useful before/after comparison difficul
 | MMCE | Device/firmware, slot, source mode, GameID and IGR bootcard settings, and where the loader/runtime resides. A GameID switch changes the emulated `mcN:` card contents; keep the runtime accessible after switching |
 | APA HDD | Console/adapter, APA installation and per-core VMC support. Preserve the disk; use [APA safety](https://github.com/NathanNeurotic/RiptOPL/wiki/APA-Safety) before repair or repartitioning |
 | SMB | Server implementation/version, share and prefix, credentials, negotiated SMB version, wired topology and core |
+| NFS | Server implementation/version (NFS version 4.0 on TCP 2049), export and prefix, NFS Writes and the server's own write switch, wired topology and core |
 | UDPFS / UDPBD | Protocol and server version, Core/standalone server mode, generated runtime configuration and selected device. Do not infer UDPBD behavior from a UDPFS result |
 | HTTP | Server profile, catalogue and range support; see [HTTP limits](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP-Reference). Host conformance does not establish real-console game compatibility |
 
@@ -140,5 +141,5 @@ for how candidates become small, credited changes with appropriate checks.
 
 ---
 
-Source: [launch-diagnostics.html @ 587fe6d8d3b9](https://github.com/NathanNeurotic/RiptOPL/blob/587fe6d8d3b9831e849d4aeb5216b9306df71de9/launch-diagnostics.html).
+Source: [launch-diagnostics.html @ 11f435f27b94](https://github.com/NathanNeurotic/RiptOPL/blob/11f435f27b9477e69553fcc8acb36c8c1541bf65/launch-diagnostics.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/launch-diagnostics.html).

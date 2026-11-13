@@ -11,7 +11,7 @@ NEUTRINO CORE
 FAVORITES
 PS1 POPSTARTER \+ EMBER
 
-SMB / UDPFS / UDPBD / HTTP
+SMB / NFS / UDPFS / UDPBD / HTTP
 APA \& EXFAT
 
 [Launch your first game](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started)
@@ -115,7 +115,7 @@ The settings home follows boot-directory discovery or **Custom Settings Path**; 
   every device, with its own PS2, PS1, ELF, All in One and Recent views. See the one-way migration note above.
 - **Neutrino external core (per-game)** — hand a game to an external `neutrino.elf` instead of OPL's
   built-in core, with a full **Neutrino Path** setting and a structured **Launch Args** screen.
-- **[Network libraries](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)** — SMB, UDPFS Files or IMG, and UDPBD, plus [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) ISO catalogs. UDPFS and UDPBD default to Neutrino and also support OPL per game; HTTP uses OPL. Available formats, VMC support and validation differ by source.
+- **[Network libraries](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)** — SMB, NFS, UDPFS Files or IMG, and UDPBD, plus [HTTP](https://github.com/NathanNeurotic/RiptOPL/wiki/HTTP) ISO catalogs. UDPFS and UDPBD default to Neutrino and also support OPL per game; SMB and NFS follow the global Loader Core (\<OPL\> unless you change it) unless a game picks its own; HTTP uses OPL. Available formats, VMC support and validation differ by source.
 - **[PS1 games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games)** — POPSTARTER and Ember share one library, with separate PS2/PS1 views or a mixed list. POPSTARTER uses VCDs; Ember uses CUE/BIN images. POPS UDPFS also plays CUE/BIN with no manual conversion step through Okeanos's UDPFS Assault driver. That CUE/BIN playback is NOT TESTED on a real console. Setup, companion files and supported sources depend on the core.
 - **Category settings layout** — organised category pages (Game Sources, General \& System, Network, Interface, Game Launching, PS Emulation Settings, Controller Settings, Audio Settings, Language) instead of one flat list.
 - **[Library organization](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library)** — per-device pages or All Games, optional folder browsing, hidden games and mixed PS2/PS1 displays.
@@ -158,7 +158,7 @@ Jump straight in, or use the search box up top to find any device, setting, or t
 
 
 
-- [Network SMB, UDPFS \& UDPBD](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
+- [Network SMB, NFS, UDPFS \& UDPBD](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot)
 
 
 
@@ -232,7 +232,7 @@ Jump straight in, or use the search box up top to find any device, setting, or t
 
 **External Tools \& Services**
 
-**[PS2-Servers](https://github.com/NathanNeurotic/PS2-Servers)** by **[Ripto](https://github.com/NathanNeurotic)** — all-in-one PC server launcher for **SMB, UDPFS, UDPBD and HTTP**.\
+**[PS2-Servers](https://github.com/NathanNeurotic/PS2-Servers)** by **[Ripto](https://github.com/NathanNeurotic)** — all-in-one PC server launcher for **SMB, NFS, UDPFS, UDPBD and HTTP**.\
 **[udpfs-server](https://github.com/YouKnow-sys/udpfs-server)** by **[YouKnow-sys](https://github.com/YouKnow-sys)** — the same idea from a phone: an **Android** app that shares folders and disk images to the PS2 over **UDPFS**, found by broadcast so there is no server address to type in on the console. Built on [udpfsd](https://github.com/pcm720/udpfsd) by [pcm720](https://github.com/pcm720); MIT licensed.\
 **[OrbitPS2 Manager](https://github.com/Luden02/OrbitPS2-Manager)** by **[Luden](https://github.com/Luden02)** — cross-platform PC library manager for importing discs, artwork/screenshots, ZSO compression, per-game settings and VMC management.\
 **[RIPPS2](https://github.com/akilluminati47/RIPPS2)** by **[Akilluminati47](https://github.com/akilluminati47)** — a PS2 front end and loader developed in collaboration with RiptOPL, with its own interface, game libraries, Memory Files browser and save tools. Built on the RiptOPL legacy C tree; see its [releases](https://github.com/akilluminati47/RIPPS2/releases) for current PS2 builds.\
@@ -263,5 +263,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 587fe6d8d3b9](https://github.com/NathanNeurotic/RiptOPL/blob/587fe6d8d3b9831e849d4aeb5216b9306df71de9/index.html).
+Source: [index.html @ 11f435f27b94](https://github.com/NathanNeurotic/RiptOPL/blob/11f435f27b9477e69553fcc8acb36c8c1541bf65/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

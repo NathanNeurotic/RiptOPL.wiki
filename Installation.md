@@ -56,6 +56,14 @@ your settings stay where they are. Use the full kit instead if companion folders
 companion cores or modules: replacing only the loader does not update Neutrino or Ember. Back up your configuration and save cards
 before updating.
 
+The Korium, IncebtIon, RetroAchievements and LLVM builds can also do this themselves: **Check for Updates**, just above About
+in the main menu, asks the build's own rolling release for a newer build and, when you press OK, replaces the running ELF after
+checking its SHA-256. It needs RiptOPL started from a memory card or a USB/exFAT drive, a network connection with internet
+access, and the console clock set (**Settings → General \& System → Date and Time**). It replaces only the ELF.
+RiptOPLite, debug and variant builds do not have it. See
+[Check for Updates](https://github.com/NathanNeurotic/RiptOPL/wiki/Check-For-Updates).
+**Not tested on hardware yet.**
+
 **What is inside the install kit?**
 
 Each `RIPTOPL-<edition>.zip` contains:
@@ -280,5 +288,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ 587fe6d8d3b9](https://github.com/NathanNeurotic/RiptOPL/blob/587fe6d8d3b9831e849d4aeb5216b9306df71de9/install.html).
+Source: [install.html @ 11f435f27b94](https://github.com/NathanNeurotic/RiptOPL/blob/11f435f27b9477e69553fcc8acb36c8c1541bf65/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).
