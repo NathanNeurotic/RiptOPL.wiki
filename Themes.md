@@ -861,7 +861,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/02068338336fe40f9d313042405debcc723bb0d7/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/99a24c7569c6c9056afaa0bc53635b11428c9dd7/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
@@ -1298,5 +1298,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ a5f615b01055](https://github.com/NathanNeurotic/RiptOPL/blob/a5f615b01055b6e6d6850be27482f731e6156839/themes.html).
+Source: [themes.html @ b72a5a926149](https://github.com/NathanNeurotic/RiptOPL/blob/b72a5a926149ef6fe4a04559a8c1c084c52862af/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

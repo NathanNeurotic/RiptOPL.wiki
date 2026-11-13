@@ -60,4 +60,4 @@ hardware or in PCSX2: the real GitHub certificate chains, the memory card rename
 
 ---
 
-Source: [docs/CHECK-FOR-UPDATES.md @ 02068338336f](https://github.com/NathanNeurotic/RiptOPL/blob/02068338336fe40f9d313042405debcc723bb0d7/docs/CHECK-FOR-UPDATES.md).
+Source: [docs/CHECK-FOR-UPDATES.md @ 99a24c7569c6](https://github.com/NathanNeurotic/RiptOPL/blob/99a24c7569c6c9056afaa0bc53635b11428c9dd7/docs/CHECK-FOR-UPDATES.md).
