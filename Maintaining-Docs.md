@@ -107,4 +107,4 @@ after new UI labels are appended and before claiming any language is fully trans
 
 ---
 
-Source: [docs/MAINTAINING-DOCS.md @ d58b3125f2c7](https://github.com/NathanNeurotic/RiptOPL/blob/d58b3125f2c72d0293475c0733fc195cfe052d5d/docs/MAINTAINING-DOCS.md).
+Source: [docs/MAINTAINING-DOCS.md @ af32624e7d2f](https://github.com/NathanNeurotic/RiptOPL/blob/af32624e7d2fe5d3b357a7ec7efa2180ac1559bd/docs/MAINTAINING-DOCS.md).
