@@ -85,7 +85,7 @@ nothing else. RetroAchievements needs files outside the loader (NULD's Neutrino 
 ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying where each goes. A lite loader shares the full
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt` and
-`LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/17183b1ce5d001c62d54280fe5040032719f9888/docs/RIPTOPLITE.md).
+`LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/569e5df5bc94e54096ab801487d6cba687c74ef8/docs/RIPTOPLITE.md).
 
 <a name="riptopllvm"></a>
 
@@ -234,5 +234,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 11f435f27b94](https://github.com/NathanNeurotic/RiptOPL/blob/11f435f27b9477e69553fcc8acb36c8c1541bf65/releases.html).
+Source: [releases.html @ a5f615b01055](https://github.com/NathanNeurotic/RiptOPL/blob/a5f615b01055b6e6d6850be27482f731e6156839/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).
