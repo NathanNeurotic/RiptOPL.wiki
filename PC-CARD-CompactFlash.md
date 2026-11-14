@@ -43,5 +43,5 @@ Read the [technical notes](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CAR
 
 ---
 
-Source: [pc-card-cf.html @ b72a5a926149](https://github.com/NathanNeurotic/RiptOPL/blob/b72a5a926149ef6fe4a04559a8c1c084c52862af/pc-card-cf.html).
+Source: [pc-card-cf.html @ b6459c2f90bd](https://github.com/NathanNeurotic/RiptOPL/blob/b6459c2f90bdacff99cbbea522a71a633399cf91/pc-card-cf.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/pc-card-cf.html).
