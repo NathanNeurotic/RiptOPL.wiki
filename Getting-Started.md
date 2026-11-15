@@ -201,5 +201,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ b6459c2f90bd](https://github.com/NathanNeurotic/RiptOPL/blob/b6459c2f90bdacff99cbbea522a71a633399cf91/getting-started.html).
+Source: [getting-started.html @ e88737ef1115](https://github.com/NathanNeurotic/RiptOPL/blob/e88737ef1115e397099656b48d67f29434fdbd4b/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).
