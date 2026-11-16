@@ -277,4 +277,4 @@ volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/The
 
 ---
 
-Source: [docs/INTERFACE.md @ d19314003629](https://github.com/NathanNeurotic/RiptOPL/blob/d19314003629ac32457eb04f4ae9f5f0e2f9e8ae/docs/INTERFACE.md).
+Source: [docs/INTERFACE.md @ 434bf01e1fb0](https://github.com/NathanNeurotic/RiptOPL/blob/434bf01e1fb05852ac2a226e5c3cf82f0669cf1b/docs/INTERFACE.md).
