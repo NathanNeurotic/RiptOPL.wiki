@@ -309,5 +309,5 @@ if the source is set to Global). The relevant config keys are:
 
 ---
 
-Source: [cheats.html @ 53b3bb9abbe1](https://github.com/NathanNeurotic/RiptOPL/blob/53b3bb9abbe18c0e47fb634b0a49bae346b04d95/cheats.html).
+Source: [cheats.html @ 2e6dafac320f](https://github.com/NathanNeurotic/RiptOPL/blob/2e6dafac320f515737849a3e15feaccecd3ce520/cheats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/cheats.html).

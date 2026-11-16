@@ -97,5 +97,5 @@ name that is already there; here nothing is ever replaced.
 
 ---
 
-Source: [file-manager.html @ 53b3bb9abbe1](https://github.com/NathanNeurotic/RiptOPL/blob/53b3bb9abbe18c0e47fb634b0a49bae346b04d95/file-manager.html).
+Source: [file-manager.html @ 2e6dafac320f](https://github.com/NathanNeurotic/RiptOPL/blob/2e6dafac320f515737849a3e15feaccecd3ce520/file-manager.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/file-manager.html).

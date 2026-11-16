@@ -30,7 +30,7 @@ name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-3925.z
 loader ELFs, PSUs, `LICENSE-USMB2.txt`, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed
 names, so their download links never change. The release notes name the version at the top.
 
-Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/56e841da9f78d6361af931eea1383b428d471397/docs/PS2BUILD-MIGRATION.md),
+Prepare the SDK/ports and assets as described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/5c496037ba2a15db74836a5d41f26a29406dd6cf/docs/PS2BUILD-MIGRATION.md),
 then use the existing builder:
 
 ```sh
@@ -84,10 +84,11 @@ reserved for standard release packaging. Both the packager and publisher reject
 a manifest naming a nonstandard configuration, even if its checksums are valid.
 Historical standard manifests without this new field remain verifiable.
 
-The `ps2build-configurations` workflow covers all 14 nonstandard configurations
-on Korium, plus RA without PADEMU, RA with in-game UDP debug, and IncebtIon with
-extras/DS5, on both compilers. This is 34 selected builds, not every possible
-edition/configuration cross-product. Host tests cover definition/ABI isolation
+Every pull request and push builds all 14 nonstandard configurations on Korium, RA without
+PADEMU and IncebtIon with extras/DS5 with GCC (Rolling Release) and the 14 Korium ones plus RA
+without PADEMU with LLVM (RiptOPLLVM). The `ps2build-configurations` workflow adds only the three
+builds those two do not make: RA with in-game UDP debug on both compilers, and IncebtIon with
+extras/DS5 on LLVM. This is not every possible edition/configuration cross-product. Host tests cover definition/ABI isolation
 across all three editions and all 15 configurations, separate stage paths and
 negative packaging/publishing cases.
 
@@ -107,4 +108,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ 56e841da9f78](https://github.com/NathanNeurotic/RiptOPL/blob/56e841da9f78d6361af931eea1383b428d471397/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ 5c496037ba2a](https://github.com/NathanNeurotic/RiptOPL/blob/5c496037ba2a15db74836a5d41f26a29406dd6cf/docs/BUILD-CONFIGURATIONS.md).
