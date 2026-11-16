@@ -24,7 +24,7 @@ and translation maintenance are covered under [Languages](https://github.com/Nat
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![RiptOPL five-cover sample library — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/2584d8ff6a62b7e9a0c6e726e7c0fb72eae63622/docs/assets/ui/coverflow-five.png) | ![RiptOPL five-cover sample library — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/2584d8ff6a62b7e9a0c6e726e7c0fb72eae63622/docs/assets/ui/incebtion/coverflow-five.png) |
+| ![RiptOPL five-cover sample library — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/e6c8b79f820a38974653d0a387a0cf9012f83352/docs/assets/ui/coverflow-five.png) | ![RiptOPL five-cover sample library — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/e6c8b79f820a38974653d0a387a0cf9012f83352/docs/assets/ui/incebtion/coverflow-five.png) |
 
 Korium and IncebtIon v1.2.0-Beta-4052, captured in RIPPCSX2 with a widescreen sample library.
 The 12 sample titles are non-bootable placeholders with matching cover artwork.
@@ -32,14 +32,14 @@ The 12 sample titles are non-bootable placeholders with matching cover artwork.
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![Okami game information with matching screenshot artwork — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/2584d8ff6a62b7e9a0c6e726e7c0fb72eae63622/docs/assets/ui/info-okami.png) | ![Okami game information with matching screenshot artwork — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/2584d8ff6a62b7e9a0c6e726e7c0fb72eae63622/docs/assets/ui/incebtion/info-okami.png) |
+| ![Okami game information with matching screenshot artwork — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/e6c8b79f820a38974653d0a387a0cf9012f83352/docs/assets/ui/info-okami.png) | ![Okami game information with matching screenshot artwork — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/e6c8b79f820a38974653d0a387a0cf9012f83352/docs/assets/ui/incebtion/info-okami.png) |
 
 <details>
 <summary>Watch the library views in motion (24-second GIF)</summary>
 
 | Korium | IncebtIon |
 | --- | --- |
-| ![List, three-cover, five-cover and PSBBN Flow browsing — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/2584d8ff6a62b7e9a0c6e726e7c0fb72eae63622/docs/assets/ui/library-tour.gif) | ![List, three-cover, five-cover and PSBBN Flow browsing — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/2584d8ff6a62b7e9a0c6e726e7c0fb72eae63622/docs/assets/ui/incebtion/library-tour.gif) |
+| ![List, three-cover, five-cover and PSBBN Flow browsing — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/e6c8b79f820a38974653d0a387a0cf9012f83352/docs/assets/ui/library-tour.gif) | ![List, three-cover, five-cover and PSBBN Flow browsing — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/e6c8b79f820a38974653d0a387a0cf9012f83352/docs/assets/ui/incebtion/library-tour.gif) |
 
 </details>
 
