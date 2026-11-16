@@ -60,4 +60,4 @@ hardware or in PCSX2: the real GitHub certificate chains, the in-place write to 
 
 ---
 
-Source: [docs/CHECK-FOR-UPDATES.md @ e6c8b79f820a](https://github.com/NathanNeurotic/RiptOPL/blob/e6c8b79f820a38974653d0a387a0cf9012f83352/docs/CHECK-FOR-UPDATES.md).
+Source: [docs/CHECK-FOR-UPDATES.md @ d19314003629](https://github.com/NathanNeurotic/RiptOPL/blob/d19314003629ac32457eb04f4ae9f5f0e2f9e8ae/docs/CHECK-FOR-UPDATES.md).
