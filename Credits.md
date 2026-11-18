@@ -230,13 +230,13 @@ work described on this page would have been possible. Everything starts here.
 
 ## The Name
 
-**[Akilluminati47](https://github.com/akilluminati47) — [RIPPS2](https://github.com/akilluminati47/RIPPS2) co-developer and the name RiptOPL**
+**[Akilluminati47](https://gitlab.com/akilluminati247) — [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) co-developer and the name RiptOPL**
 
 **RiptOPL is developed in partnership and collaboration with the
-[RIPPS2 Project](https://github.com/akilluminati47/RIPPS2) by [Akilluminati47](https://github.com/akilluminati47).**
-The RIPPS2 fixes and features in RiptOPL (each commit names its RIPPS2 build) are his work.
+[RIPPS2 Project](https://gitlab.com/akilluminati247/RIPPS2) by [Akilluminati47](https://gitlab.com/akilluminati247).**
+The [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) fixes and features in RiptOPL (each commit names its [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) build) are his work.
 
-**RiptOPL is named by [Akilluminati47](https://github.com/akilluminati47).** He came up
+**RiptOPL is named by [Akilluminati47](https://gitlab.com/akilluminati247).** He came up
 with it before the project existed, and it stuck. Every release, every build and every thread
 carries a name he thought of first — which is the sort of contribution that is easy to forget
 precisely because it is on everything.

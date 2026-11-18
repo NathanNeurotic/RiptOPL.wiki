@@ -113,7 +113,7 @@ one control state, not two different bindings.
 A row that cannot be changed right now is drawn at half strength, label included, and a row whose controls
 are all hidden takes no line. A page too long for the screen shows a scroll bar. The **right stick** slides
 the page to look further down without moving the cursor; the D-pad or the first confirm brings the cursor back
-into view. Backing out of a submenu lands on the button that opened it. From [RIPPS2](https://github.com/akilluminati47/RIPPS2) by [akilluminati47](https://github.com/akilluminati47);
+into view. Backing out of a submenu lands on the button that opened it. From [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) by [akilluminati47](https://gitlab.com/akilluminati247);
 NOT TESTED on hardware.
 
 <a name="settings-screens"></a>

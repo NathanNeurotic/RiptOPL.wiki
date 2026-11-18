@@ -262,7 +262,7 @@ Before a PS1 launch from USB, MX4SIO, iLink, an exFAT HDD or MMCE, RiptOPL check
   copied, nothing already there is overwritten, and a copy that fails part way is removed.
 - **No full set, or you decline**: RiptOPL names what is missing and asks whether to launch anyway.
 
-From [RIPPS2](https://github.com/akilluminati47/RIPPS2) builds 85, 89 and 115 by [akilluminati47](https://github.com/akilluminati47). NOT TESTED on hardware.
+From [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) builds 85, 89 and 115 by [akilluminati47](https://gitlab.com/akilluminati247). NOT TESTED on hardware.
 
 <a name="pops-udpfs"></a>
 

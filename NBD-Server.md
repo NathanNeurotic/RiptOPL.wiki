@@ -43,7 +43,7 @@ Disconnect the client first, then dismiss the "NBD Server running…" message bo
 
 Stopping the server resets the IOP. Before, USB, iLink, MX4SIO, the exFAT HDD, PC CARD CF, UDPBD, the APA HDD,
 MMCE and UDPFS then stayed unloaded until a reboot. Their modules now load again when their pages are used.
-From [RIPPS2](https://github.com/akilluminati47/RIPPS2) by [akilluminati47](https://github.com/akilluminati47); NOT TESTED on hardware.
+From [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) by [akilluminati47](https://gitlab.com/akilluminati247); NOT TESTED on hardware.
 
 **Audio is suspended while the server runs**
 

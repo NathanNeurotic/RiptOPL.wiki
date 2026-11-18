@@ -336,7 +336,7 @@ Colours are 8 bits per channel in hex; alpha is fixed internally (the parser set
 | `font1` … `font15` | font file path | Extra fonts; each defaults to `default_font` if not set. |
 | `default_font_size` | int (px) | Size for the default font (defaults to the system default if ≤ 0). |
 | `font1_size` … `font15_size` | int (px) | Per-font sizes. |
-| `default_font_weight` | 100–900 | Draws the default font heavier. A variable font follows its `wght` axis within its range. A static font, or a weight past a variable font's range, has its outlines grown in code (about 1 px at 18 px for every 300 units). Omit the key for the font's own weight. From RIPPS2 build 114\. |
+| `default_font_weight` | 100–900 | Draws the default font heavier. A variable font follows its `wght` axis within its range. A static font, or a weight past a variable font's range, has its outlines grown in code (about 1 px at 18 px for every 300 units). Omit the key for the font's own weight. From [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) build 114\. |
 | `font1_weight` … `font15_weight` | 100–900 | The same, per font. |
 
 Reference a font from an element with `font=N` (0 \= default). `font1=builtin` is
@@ -358,12 +358,12 @@ all, since font loading is skipped for buffer-loaded built-in themes).
 
 ### Button hints and glyphs
 
-These keys come from [RIPPS2](https://github.com/akilluminati47/RIPPS2) ([akilluminati47](https://github.com/akilluminati47), build 90). A theme that sets none of them draws the hint bar
+These keys come from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) ([akilluminati47](https://gitlab.com/akilluminati247), build 90). A theme that sets none of them draws the hint bar
 exactly as before. NOT TESTED on hardware.
 
 | Key | Value | Meaning |
 | --- | --- | --- |
-| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two sets built into the ELF, drawn from RIPPS2's Adapt and Grunge themes. **Settings → Interface → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
+| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two sets built into the ELF, drawn from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s Adapt and Grunge themes. **Settings → Interface → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
 | `hints_hide` | hint list | Hints the theme leaves off the bar, e.g. `hints_hide=star,view`. |
 | `hints_order` | hint list | These hints come first, in this order. The rest follow in the order the page adds them. Example: `hints_order=run,info,menu`. |
 | `hints_labels` | 0 / 1 | `0` draws the glyphs alone, without the labels. `1` (the default) draws a glyph and its label. |
@@ -883,7 +883,7 @@ over to its back cover (`COV2`), the way the stick leans; it stays turned until 
 *Settings → Interface → Coverflow Settings → Grid Layout* swaps the theme's shape for 4 × 2, 5 × 2, 3 × 2 Large or
 6 × 3 Compact (6 × 2, 7 × 2, 5 × 2 and 8 × 3 on a 16:9 picture), and *Dim Side Covers* there makes the vignette full
 strength. Idea: [KrahJohlito](https://github.com/KrahJohlito) (multi-view themes); the pages, slide, selection, vignette, case flip, sidebar, tiles and layouts
-follow [RIPPS2](https://github.com/akilluminati47/RIPPS2)'s grid ([akilluminati47](https://github.com/akilluminati47)).
+follow [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s grid ([akilluminati47](https://gitlab.com/akilluminati247)).
 Added in [RiptOPL #121](https://github.com/NathanNeurotic/RiptOPL/pull/121); NOT TESTED on hardware. Sidebar, slide, flip, vignette, tiles and Grid Layout: [RiptOPL #196](https://github.com/NathanNeurotic/RiptOPL/pull/196); NOT TESTED on hardware.
 
 | Property | Grid behaviour |

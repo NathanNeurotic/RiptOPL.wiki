@@ -26,7 +26,7 @@ and translation maintenance are covered under [Languages](https://github.com/Nat
 | --- | --- |
 | ![RiptOPL five-cover sample library — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/assets/ui/coverflow-five.png) | ![RiptOPL five-cover sample library — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/assets/ui/incebtion/coverflow-five.png) |
 
-Korium and IncebtIon v1.2.0-Beta-4052, captured in RIPPCSX2 with a widescreen sample library.
+Korium and IncebtIon v1.2.0-Beta-4052, captured in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2) with a widescreen sample library.
 The 12 sample titles are non-bootable placeholders with matching cover artwork.
 [More screenshots and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
