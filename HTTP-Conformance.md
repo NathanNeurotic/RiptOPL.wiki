@@ -1,6 +1,6 @@
 # HTTP catalog and range conformance
 
-Phase 1 of [docs/HTTP-INTEGRATION-PLAN.md](https://github.com/NathanNeurotic/RiptOPL/blob/c3938afce3588d8d0c38f4bea1f60250b4e797db/tools/docs/HTTP-INTEGRATION-PLAN.md): the contract the
+Phase 1 of [docs/HTTP-INTEGRATION-PLAN.md](https://github.com/NathanNeurotic/RiptOPL/blob/abc819d853bd321edb67c2440525efda901e8e72/tools/docs/HTTP-INTEGRATION-PLAN.md): the contract the
 console client must implement, written down and made executable *before* any of it is ported to C.
 
 Nothing here ships to a PlayStation 2. These are host-side tools.
@@ -71,4 +71,4 @@ not reasoned about.
 
 ---
 
-Source: [tools/pc/http/README.md @ c3938afce358](https://github.com/NathanNeurotic/RiptOPL/blob/c3938afce3588d8d0c38f4bea1f60250b4e797db/tools/pc/http/README.md).
+Source: [tools/pc/http/README.md @ abc819d853bd](https://github.com/NathanNeurotic/RiptOPL/blob/abc819d853bd321edb67c2440525efda901e8e72/tools/pc/http/README.md).
