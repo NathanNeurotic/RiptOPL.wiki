@@ -77,11 +77,17 @@ The `TRANSLATIONS` list in the `Makefile` decides which `lang_<Language>.lng` fi
 language exists upstream as `lng_src/<Language>.yml`; to ship it, add its name to that list.
 
 - **Fonts.** A language that needs glyphs the built-in font lacks has a `font_<Language>.ttf` (or
-  `.otf`) in the upstream repo's `thirdparty/` folder. `tools/lng_pack.sh` copies it beside the
-  `.lng` in the `RIPTOPL-LANGS` pack, and the loader picks it up from the same folder.
+  `.otf`) in the upstream repo's `thirdparty/` folder. `tools/package_edition.py` copies it beside the
+  `.lng` in the `RIPTOPL-LANGS` pack, and the loader picks it up from the same folder. (The old
+  `tools/lng_pack.sh` is no longer run by any build and does not carry the Japanese font below.)
 - **Serbian** has no font upstream, and the built-in font has no `č`, `ć` or `đ`. Serbian Latin uses
-  exactly Croatian's letters, so `lng_pack.sh` ships `font_Croatian.ttf` as `font_Serbian.ttf`.
+  exactly Croatian's letters, so the pack ships `font_Croatian.ttf` as `font_Serbian.ttf`.
   Check a new language's characters against the built-in font before assuming it needs no font.
+- **Japanese** ships `third_party/fonts/MPLUS1p-Regular-JIS.ttf` (M PLUS 1p, SIL OFL 1.1, licence in
+  `MPLUS1P-OFL.txt`, packed beside it) as `font_Japanese.ttf`, not upstream's `font_Japanese.otf`: that one
+  holds only the 325 characters the menu uses, so game titles drew boxes. It covers all of JIS X 0208 (about
+  1.3 MB; the Chinese fonts are 5.4 MB) and is rebuilt by `tools/japanese_font_subset.py`. The loader tries
+  `.ttf` before `.otf`, so an old `font_Japanese.otf` left in `LNG/` is not used.
 - **Fork strings.** A language with no `lng/fork/<Language>.yml` shows
   the fork's own strings in English until someone adds that file.
 
@@ -153,4 +159,4 @@ does not apply to UDPFS IMG or UDPBD disk-image roots.
 
 ---
 
-Source: [docs/LANGUAGES.md @ 4506074e5130](https://github.com/NathanNeurotic/RiptOPL/blob/4506074e513015bc4cb413e3bfc33db9d26b6bc3/docs/LANGUAGES.md).
+Source: [docs/LANGUAGES.md @ fd9a619f89e8](https://github.com/NathanNeurotic/RiptOPL/blob/fd9a619f89e8346664f06e68c2d0d7a066fee252/docs/LANGUAGES.md).
