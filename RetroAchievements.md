@@ -12,7 +12,7 @@ else — talking to the RetroAchievements servers, deciding what unlocked, your 
 PC.
 
 Based on the RetroAchievements implementation by **[hacan359 (yoba)](https://github.com/hacan359/Open-PS2-Loader/pull/1)**.
-Use the upstream **[xeRAbora PC client](https://github.com/hacan359/xerabora)** with RiptOPL's RA build. Download **[v2.0.0](https://github.com/hacan359/xerabora/releases/tag/v2.0.0)**; v1.0.1 (alpha.17 or later) also works. After moving to v2.0.0, run **RA: check game support** again for every game you play: v2.0.0 sends a new pointer-chain format (RAN2) that RiptOPL reads alongside the old one (RANL), and an old watch file lacks the reads v2.0.0 adds.
+Use **[xeRAbora v2.2.0](https://github.com/hacan359/xerabora/releases/tag/v2.2.0)** with the matching RiptOPL RA build. Install both updates, then run **RA: check game support** again for the games you play. The client can compile Remember/Recall reads into RAN2 chains. The native PS2 runtime accepts up to 512 nodes, and USB POPStarter accepts up to 256\. The same snapshot byte limit applies.
 
 RiptOPL's real-hardware stabilization was contributed by **[oMrRexD](https://github.com/oMrRexD)** through
 PRs **#702–#705**, covering the ee\_core stack squeeze, MMCE DEV9 dependency, cold-launch network
@@ -42,7 +42,7 @@ as finished.
 
 | Part | State |
 | --- | --- |
-| RetroAchievements editions (`ra`, `ra_incebtion`) | done |
+| RetroAchievements edition (`ra`) | done |
 | In-game telemetry (`raudp`, ee\_core snapshots) | **hardware-tested** from MMCE and USB, static IP (#702–#704) |
 | Watch-list loading from `<device>/RA/<serial>.wl` | done |
 | Image hashing (ISO9660 walk \+ MD5) | done; images on a share and on a USB stick hashed to matching values on hardware ([hacan359](https://github.com/hacan359), 2026-09-10) |
@@ -64,9 +64,8 @@ as finished.
 
 ### First tracked game
 
-1. Start **RIPTOPL-RA.ELF** from the RetroAchievements kit (`rolling-ra`). The Korium and
-   IncebtIon kits have no achievement telemetry and need no companion PC.
-2. Run **xeRAbora v2.0.0** (or v1.0.1, alpha.17 or later) on the companion PC and sign in to your RetroAchievements
+1. Start **RIPTOPL-RA.ELF** from the RetroAchievements kit (`rolling-ra`). The standard RiptOPL kit runs without achievement telemetry or a companion PC.
+2. Run **xeRAbora v2.2.0** on the companion PC and sign in to your RetroAchievements
    account in its Settings page. Keep it running.
 3. In **Settings → Network**, leave **RA Mode** on **Xerabora**, turn **RetroAchievements
    telemetry** on and save. Telemetry is Off on a fresh start. Give the PS2 working network
@@ -175,7 +174,7 @@ VCD carries its own reader into POPStarter (see [PS1 through USB POPStarter](#ps
 
 ### Neutrino in the RA edition
 
-The RetroAchievements kit's `neutrino/` is **[ORBIT (now NULD) v1.2.13](https://github.com/danielnuld/nuld/releases/tag/v1.2.13)**'s
+The RetroAchievements kit's `neutrino/` is **[ORBIT (now NULD) v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14)**'s
 RA-Neutrino by **Daniel / [danielnuld](https://github.com/danielnuld)**, based on [Neutrino](https://github.com/ps2max32/neutrino) by **[Maximus32](https://github.com/rickgaiser)**, with an achievement agent
 (`raagent.irx`) that speaks **[hacan359](https://github.com/hacan359) / [xeRAbora](https://github.com/hacan359/xerabora)**'s protocol. Its AFL-3.0 licence, source commit and
 archive SHA-256 ship beside it (`neutrino/ORBIT-RA.json`). Standard kits keep ordinary upstream Neutrino,
@@ -198,7 +197,7 @@ rest of the set does. A game without a watch list launches quietly; any other re
 made (no NULD runtime, no companion address, a failed write, or the two arguments pushing the launch past
 Neutrino's 256-byte budget) launches the game without achievements and says so. **RiptOPL does not claim
 console unlock cards, and remote reset is not provided by this runtime**; unlocks appear on the companion.
-NULD v1.2.13 can show an unlock box and pause the game for about 2.5 s when the client sends `RAU1`; RiptOPL
+NULD v1.2.14 can show an unlock box and pause the game for about 2.5 s when the client sends `RAU1`; RiptOPL
 hands over no titles for it, and client support for `RAU1` is unverified. **NOT TESTED on hardware.**
 
 <a name="do-not-expect-a-game-with-achievements-to-run-from-a-network-share"></a>
@@ -387,7 +386,7 @@ was already in RiptOPL: the `RAC1` header ends at the length and its one space i
 Updating the external client alone does not update the telemetry code in your ELF.
 
 - **Pointer chains:** xeRAbora compiles pointer chains into nodes (parent, static offset, read size) sent as a tail after the watch addresses. `ee_core` walks the nodes once per frame and appends the dynamic `(address, value)` pair per node. A base that resolves to 0 (a null pointer or an out-of-range parent) sends address 0 instead of reading through it.
-- **Larger achievement sets:** up to 4,096 direct watches and 128 pointer-chain nodes, subject to the snapshot byte limit. The block in module storage is sized to the actual set, so ee\_core's limited memory carries no tables.
+- **Larger achievement sets:** up to 4,096 direct watches and 512 pointer-chain nodes on the native PS2 runtime (256 on USB POPStarter), subject to the snapshot byte limit. The block in module storage is sized to the actual set, so ee\_core's limited memory carries no tables.
 - **Bounded telemetry cadence:** up to three snapshot packets per video frame on average. Sets needing four to six parts are sampled every second frame, seven to nine parts every third frame; smaller sets every frame.
 - **Read-cost diagnostics:** the PC receives the COP0 ticks spent reading a snapshot and the ticks per video frame.
 - **Watch-list validation and read safety:** only 1-, 2- and 4-byte entries with an exact declared byte sum are accepted. Addresses outside `0x00080000..0x02000000` (some sets, like X-Men Origins, carry `0x00000000`) are never read from the VBlank handler, where they took a TLB miss and hung the game; they are sent as 0 so the snapshot keeps its shape.
@@ -397,7 +396,7 @@ Updating the external client alone does not update the telemetry code in your EL
 
 **Important**
 
-Use **[xeRAbora v2.0.0](https://github.com/hacan359/xerabora/releases/tag/v2.0.0)** or v1.0.1 (alpha.17 or later) with this build. v2.0.0 changes only the pointer-chain tail of the watch list (RANL to RAN2, adding shift, width and scale per node; source review of xeRAbora `7b90aa7...b0c0ed0` and its console fork `a162ae3e...37c5b2f9`); **v2.0.0 is NOT TESTED on hardware with this build.** For v1.0.1: The console wire protocol is unchanged since alpha.10. Since alpha.17 the client has only gained a setting that keeps unlock notices off the TV (it then sends nothing) and reads optional link counters from the snapshot header. That is from a source review of xeRAbora `v0.1.0-alpha.17...v1.0.1` and its console fork `fa2d2e42...a9f97397`; **v1.0.1 is NOT TESTED on hardware with this build.** Host tests and successful builds do not establish console timing or game compatibility; the alpha.10 hardware report above is historical evidence, not validation of this update.
+Older watch files still load. xeRAbora v2.0.0 introduced RAN2, which adds shift, width and scale to the earlier RANL nodes. v2.1.0 added the RAH1 image hash. v2.2.0 keeps that format and raises the PS2 node limit. Host tests cover both node formats, the optional hash, and the new capacity. The v2.2.0 RiptOPL port still needs console testing for timing, game compatibility and unlocks. [Upstream console change](https://github.com/hacan359/Open-PS2-Loader/commit/03cc1879424c03fef99d3a43da1614e3ac4c17b4)
 
 ---
 
@@ -426,8 +425,7 @@ remains available for a normal disc boot.
 ## Building
 
 ```
-python tools/build_edition.py ra             # Korium theme
-python tools/build_edition.py ra_incebtion   # IncebtIon theme
+python tools/build_edition.py ra
 ```
 
 Each edition build regenerates its assets and objects under `build/editions/<edition>-gcc`, so
@@ -436,17 +434,15 @@ switching between RA and a standard edition needs no clean step. See
 
 The `rolling-ra` channel publishes the kit as **`RIPTOPL-RetroAchievements-<version>.zip`**, built to the same
 shape as the standard kit: `POPS/`, `EMBER/`, `neutrino/` (here the
-[NULD (formerly ORBIT) Neutrino RA runtime v1.2.13](https://github.com/danielnuld/nuld/releases/tag/v1.2.13), see
+[NULD (formerly ORBIT) Neutrino RA runtime v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14), see
 [Neutrino in the RA edition](#neutrino-in-the-ra-edition)) and the PC-tool shortcuts, with
 `APPS/APP_RIPTOPL-RA/RIPTOPL-RA.ELF`, matching `ART/RIPTOPL-RA.ELF_*.png` artwork, and
 `APP_RIPTOPL-RA.psu`. The PSU contains only the direct files of `APP_RIPTOPL-RA`; import it with a
 PS2 save manager for a memory-card installation, then copy the other folders separately.
 
-The same channel carries the IncebtIon-theme kit (`RIPTOPL-RetroAchievements-IncebtIon-<version>.zip`, with
-`RIPTOPL-RA-IncebtIon.ELF` and `APP_RIPTOPL-RA-IncebtIon.psu`; inside it the app is still
-`APP_RIPTOPL-RA`), and `RIPTOPL-RA-VARIANTS-<version>.zip` with the `pademu0` loader (pad emulation compiled
-out) and the standard and `pademu0` loaders unpacked (`standard-unpacked/`, `pademu0-unpacked/`: no decompression step at start); `RIPTOPL-RA-VARIANTS-IncebtIon-<version>.zip` is the same loader with the IncebtIon theme. The kit also carries **`xeRAbora.url`** (pointing directly to the paired
-[v2.0.0 release](https://github.com/hacan359/xerabora/releases/tag/v2.0.0)),
+The channel also carries `RIPTOPL-RA-VARIANTS-<version>.zip` with a `pademu0` loader (pad emulation
+compiled out) and unpacked standard and `pademu0` loaders. The kit also carries **`xeRAbora.url`** (pointing directly to the paired
+[v2.2.0 release](https://github.com/hacan359/xerabora/releases/tag/v2.2.0)),
 because the loader does nothing without the PC client.
 
 The standard editions are unaffected: every RA source file and call site is behind
@@ -459,7 +455,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -580,5 +576,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 2e6dafac320f](https://github.com/NathanNeurotic/RiptOPL/blob/2e6dafac320f515737849a3e15feaccecd3ce520/retroachievements.html).
+Source: [retroachievements.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).

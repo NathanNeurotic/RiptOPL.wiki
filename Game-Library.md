@@ -21,8 +21,7 @@ These library features came from [RIPPS2](https://gitlab.com/akilluminati247/RIP
 
 ## All Games list
 
-Turn it on with **Settings → Interface → Library: All Games List** (right under Theme View, and it works
-with every view) or **Game Sources → All Games List**; both are the same setting.
+Turn it on with **Settings → Interface → Library: All Games List** (it works with every view) or **Game Sources → All Games List**; both are the same setting.
 With **All Games List** on, the Favourites page becomes **All Games**: one list of the PS2 games,
 PS1 games and apps of every device that is started. Device tabs whose games are on it step aside,
 and so does the Apps tab once the apps are on it. All Games starts the apps itself when
@@ -131,11 +130,11 @@ JPG support costs about 261 KB in the ELF (101 KB packed).
 
 - [Favourites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage) for how `favourites.bin` and `recents.bin` are saved.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for every setting's starting value.
-- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) port.
+- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) port.
 
 **Detailed reference:** [Game library reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference).
 
 ---
 
-Source: [library.html @ 2e6dafac320f](https://github.com/NathanNeurotic/RiptOPL/blob/2e6dafac320f515737849a3e15feaccecd3ce520/library.html).
+Source: [library.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).

@@ -57,7 +57,7 @@ hardware: it needs an SD2PSX with sd2psXtd firmware.
 
 ## Bug-report build
 
-The Korium and IncebtIon releases carry `RIPTOPL-BUGREPORT-<version>.zip`. It holds
+The standard RiptOPL channel carries `RIPTOPL-BUGREPORT-<version>.zip`. It holds
 `RIPTOPL-BUGREPORT.ELF`, the release's `diag` build, a README on what to send, and the licences
 (`LICENSE`, `CREDITS`, `licenses/usmb2/` for the embedded smb2man driver). Use it when
 RiptOPL will not start, stops on a black screen or freezes in the menu:
@@ -123,4 +123,4 @@ for how candidates become small, credited changes with appropriate checks.
 
 ---
 
-Source: [docs/LAUNCH-DIAGNOSTICS.md @ 5a835fbb0373](https://github.com/NathanNeurotic/RiptOPL/blob/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/LAUNCH-DIAGNOSTICS.md).
+Source: [docs/LAUNCH-DIAGNOSTICS.md @ 5c8a22c92b47](https://github.com/NathanNeurotic/RiptOPL/blob/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/LAUNCH-DIAGNOSTICS.md).

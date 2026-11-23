@@ -22,26 +22,20 @@ and translation maintenance are covered under [Languages](https://github.com/Nat
 
 ## See the interface
 
-| Korium | IncebtIon |
+| List | Grid |
 | --- | --- |
-| ![RiptOPL five-cover sample library — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/assets/ui/coverflow-five.png) | ![RiptOPL five-cover sample library — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/assets/ui/incebtion/coverflow-five.png) |
+| ![RiptOPL List view](https://github.com/NathanNeurotic/RiptOPL/raw/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/assets/ui/list.png) | ![RiptOPL Grid view](https://github.com/NathanNeurotic/RiptOPL/raw/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/assets/ui/grid.png) |
 
-Korium and IncebtIon v1.2.0-Beta-4052, captured in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2) with a widescreen sample library.
-The 12 sample titles are non-bootable placeholders with matching cover artwork.
+| Coverflow (3) | Coverflow (5) |
+| --- | --- |
+| ![RiptOPL three-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/assets/ui/coverflow-three.png) | ![RiptOPL five-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/assets/ui/coverflow-five.png) |
+
+| PSBBN Flow | Grid (7×2) |
+| --- | --- |
+| ![RiptOPL PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/raw/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/assets/ui/psbbn-flow.png) | ![RiptOPL Grid with seven columns](https://github.com/NathanNeurotic/RiptOPL/raw/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/assets/ui/grid-7x2.png) |
+
+The built-in PSBBN theme uses the same library across all six views. Captured in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2).
 [More screenshots and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
-
-| Korium | IncebtIon |
-| --- | --- |
-| ![Okami game information with matching screenshot artwork — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/assets/ui/info-okami.png) | ![Okami game information with matching screenshot artwork — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/assets/ui/incebtion/info-okami.png) |
-
-<details>
-<summary>Watch the library views in motion (24-second GIF)</summary>
-
-| Korium | IncebtIon |
-| --- | --- |
-| ![List, three-cover, five-cover and PSBBN Flow browsing — Korium](https://github.com/NathanNeurotic/RiptOPL/raw/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/assets/ui/library-tour.gif) | ![List, three-cover, five-cover and PSBBN Flow browsing — IncebtIon](https://github.com/NathanNeurotic/RiptOPL/raw/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/assets/ui/incebtion/library-tour.gif) |
-
-</details>
 
 ## Choose a starting point
 

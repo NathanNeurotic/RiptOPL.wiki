@@ -2,7 +2,7 @@
 
 ## Which build should I download?
 
-Every RiptOPL build uses one SDK, ps2build, so there is no toolchain flavour to choose. Pick an edition: **Korium** (the default theme), **IncebtIon** (the IncebtIon theme) or **RetroAchievements** (Korium with the achievements runtime and its own kit). The Korium and IncebtIon releases also carry `RIPTOPL-VARIANTS-<version>.zip` (pad emulation off, DualSense and extras builds) and `RIPTOPL-DEBUG-<version>.zip` (debug and diagnostic builds); see [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations).
+Start with the full **RiptOPL** kit (`rolling`, LLVM/Clang). Choose **RetroAchievements** (`rolling-ra`, GCC) for the bundled RA runtime, or **RiptOPLite** (`rolling-lite`, GCC) when you already have the full kit and want a smaller loader for one device. All share the built-in PSBBN theme. See [release channels and packaging](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference) and [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations).
 
 Use builds from the same release when comparing behavior. Record the complete version string, which names a nonstandard configuration; a successful build does not prove that it boots on your console. Keep the disk, configuration and selected core unchanged during a comparison. A failure in one configuration is evidence to investigate, not proof by itself of a defect in that configuration.
 
@@ -36,4 +36,4 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [docs/SETUP-QUESTIONS.md @ 5a835fbb0373](https://github.com/NathanNeurotic/RiptOPL/blob/5a835fbb03732e3ae6cfe068590ab9003d4e386f/docs/SETUP-QUESTIONS.md).
+Source: [docs/SETUP-QUESTIONS.md @ 5c8a22c92b47](https://github.com/NathanNeurotic/RiptOPL/blob/5c8a22c92b47b0001afbf523cc2a7e2cb7a27379/docs/SETUP-QUESTIONS.md).
