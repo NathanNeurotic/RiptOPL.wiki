@@ -26,7 +26,7 @@ picker. Inside the folder, all the artwork/fonts sit alongside a single `conf_th
 THM/
   thm_MyTheme/
     conf_theme.cfg      ← the layout (this page)
-    incebtion.png       ← background, fonts, case art, screenshots… (any names you reference)
+    background.png      ← background, fonts, case art, screenshots… (any names you reference)
     case.png
     myfont.ttf
 ```
@@ -36,7 +36,7 @@ the List, the optional Coverflow carousel, the optional PSBBN Flow fan and the o
 Their sources are `misc/conf_theme_OPL.cfg`, `misc/theme_coverflow.cfg`,
 `misc/theme_psbbn_flow.cfg` and `misc/theme_grid.cfg` in the repository — the traditional layouts and PSBBN Flow authoring example are documented below.
 
-Fresh configurations use a 4:3 menu and Auto video mode. Pick the Coverflow, PSBBN Flow or Grid view under **Settings → Interface → Theme View** (or hold L3 on the main page)
+Fresh configurations use a 4:3 menu and Auto video mode. Pick the Coverflow, PSBBN Flow or Grid view under **Settings → Theme Settings → Theme View** (or hold L3 on the main page)
 and, if wanted, Widescreen under **Settings → Interface**, then apply and save.
 An ELF update retains saved theme and display choices. See [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation#opinionated-defaults).
 
@@ -153,7 +153,7 @@ sharing its cover cache. Give it a fourth and it gets its own.
 
 One `conf_theme.cfg` can describe several **views** of the main and info pages: `list`,
 `coverflow`, `psbbn` and `grid`. The user picks a view
-under **Settings → Interface → [Theme View](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#theme-view)**, or holds **L3** for half a second on the
+under **Settings → Theme Settings → [Theme View](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#theme-view)**, or holds **L3** for half a second on the
 main page to switch to the next view the theme offers (a tap on L3 still cycles the library view). Idea and design:
 [KrahJohlito](https://github.com/KrahJohlito). Added in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
 
@@ -285,7 +285,7 @@ Full reference: [THEME\_ENGINE.md, SD and HD layouts](https://github.com/NathanN
 ### Alternate background (`alt=`) — *this fork*
 
 A theme can ship a second background in the same `conf_theme.cfg`, and the user picks it with
-**Settings → Interface → Alternate Background** (Off by default). Idea: [KrahJohlito](https://github.com/KrahJohlito) ("one theme, a toggle switch").
+**Settings → Theme Settings → Alternate Background** (Off by default). Idea: [KrahJohlito](https://github.com/KrahJohlito) ("one theme, a toggle switch").
 
 ```
 alt=bg_night              # top level: the alternate picture for every Background element
@@ -363,7 +363,7 @@ exactly as before. NOT TESTED on hardware.
 
 | Key | Value | Meaning |
 | --- | --- | --- |
-| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two sets built into the ELF, drawn from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s Adapt and Grunge themes. **Settings → Interface → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
+| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two sets built into the ELF, drawn from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s Adapt and Grunge themes. **Settings → Theme Settings → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
 | `hints_hide` | hint list | Hints the theme leaves off the bar, e.g. `hints_hide=star,view`. |
 | `hints_order` | hint list | These hints come first, in this order. The rest follow in the order the page adds them. Example: `hints_order=run,info,menu`. |
 | `hints_labels` | 0 / 1 | `0` draws the glyphs alone, without the labels. `1` (the default) draws a glyph and its label. |
@@ -447,12 +447,12 @@ by art declared after it.
 
 Images keyed on the **`ICO`** suffix — an `ItemIcon`, a `GameImage` with
 `pattern=ICO`, or an `ItemsList` with `decorator=ICO` — are the theme's disc art.
-The user can hide them with **Disc Artwork** (*Settings → Interface → Artwork Settings*, on by
+The user can hide them with **Disc Artwork** (*Settings → Theme Settings*, on by
 default), and that removes the element's `default=` image as well, so plan a layout that still
 reads without them. Art keyed on any other suffix, such as `COV` covers and `BG`
 backgrounds, is unaffected; a `Background` with `pattern=ICO` is hidden too.
 
-**Logo Artwork** independently gates `LGO` images, theme placeholders and LGO decorators, including custom Coverflow patterns. It is On by default and does not control the game-launch PS2 Logo. See [Artwork Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#artwork-settings).
+**Logo Artwork** independently gates `LGO` images, theme placeholders and LGO decorators, including custom Coverflow patterns. It is On by default and does not control the game-launch PS2 Logo. See [artwork controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#artwork-settings).
 
 ### Text-element extras
 
@@ -615,15 +615,11 @@ pixmap over the cover composite — it never takes corner coordinates.
 
 ## 7 · `attribute=` values
 
-Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
-[![Info page displaying matching SCR artwork — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)
+[![Info page displaying matching SCR artwork](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)
 
-Info page displaying matching SCR artwork — Korium
-
-[![Info page displaying matching SCR artwork — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/info-okami.png)
-
-Info page displaying matching SCR artwork — IncebtIon
+Info page displaying matching SCR artwork
 
 ### AttributeText (metadata text)
 
@@ -698,7 +694,7 @@ needed. (For a theme folder, a same-named file overrides the built-in.)
 | Buttons | `cross`, `circle`, `triangle`, `square`, `left`, `right`, `select`, `start` |
 | Loading frames | `load0` … `load7` |
 | Boot logo | `logo`, `logo0` … `logo6` (animated frames) |
-| Backgrounds | `incebtion` (default theme bg), `ip` |
+| Backgrounds | `psbbn_bg` (built-in PSBBN background) |
 | Format icons | `ELF`, `HDL`, `ISO`, `ZSO`, `UL` |
 | Media / console | `APP`, `CD`, `DVD`, `PS1`, `PS2` |
 | Aspect / Scan / Vmode / Rating | the badge sets listed in §7 |
@@ -714,15 +710,11 @@ were removed in this fork — use the device icons and `Index_*` above.
 reflection and slide animation. It behaves like a `GameImage` — it uses the same `COV`
 cover cache and `overlay`/corner system — but draws 3 or 5 covers fanned out around the selection.
 Either a `Coverflow` or `PSBBNFlow` element enables flow navigation on the main
-browse pages. **Coverflow Settings** tunes only the `Coverflow` renderer.
+browse pages. **Layout Settings** tunes only the `Coverflow` renderer.
 
-[![Built-in five-cover view — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
+[![Built-in five-cover view](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
 
-Built-in five-cover view — Korium
-
-[![Built-in five-cover view — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)
-
-Built-in five-cover view — IncebtIon
+Built-in five-cover view
 
 ### Per-theme properties (in `conf_theme.cfg`)
 
@@ -790,7 +782,7 @@ vcdMain2:
 
 ### Global Coverflow tuning (NOT in the theme)
 
-These live in `settings_riptopl.cfg` and are exposed in **Settings → Interface → Coverflow Settings**. They can be edited before selecting a theme and affect `Coverflow` elements. PSBBN Flow uses its fixed layout and animation. They apply to *any* Coverflow theme and are clamped on load:
+These live in `settings_riptopl.cfg` and are exposed in **Settings → Theme Settings → Layout Settings**. They can be edited before selecting a theme and affect `Coverflow` elements. PSBBN Flow uses its fixed layout and animation. They apply to *any* Coverflow theme and are clamped on load:
 
 | Config key | Values | Effect |
 | --- | --- | --- |
@@ -813,13 +805,9 @@ and override slots using the usual contiguous-numbering rules. Adding either flo
 rotates Left/Right and Up/Down on every main browse page in that theme, including pages
 with a plain list; info and settings controls keep their normal layout.
 
-[![Built-in PSBBN Flow view — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
+[![Built-in PSBBN Flow view](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
 
-Built-in PSBBN Flow view — Korium
-
-[![Built-in PSBBN Flow view — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)
-
-Built-in PSBBN Flow view — IncebtIon
+Built-in PSBBN Flow view
 
 | Property | PSBBNFlow behavior |
 | --- | --- |
@@ -869,18 +857,18 @@ See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob
 
 Use `type=Grid` for the page's covers in rows and columns. The selected cover is drawn 12% larger and last,
 over its neighbours, inside a soft glow and a 2-pixel frame in the selected-text colour; the others are a step darker under
-a vignette. Left/Right step one cover; Up/Down step one row and keep the column (a short last row takes its last cover),
-and stop at the top and bottom rows. L1/R1 turn a whole page, the cursor keeping its place on it (on a short last page, a place past the last cover takes
+a vignette. Left/Right step one cover; Up/Down step one row and keep the column (a short last row takes its last cover).
+With the device sidebar, they wrap between the first and last rows; with `<block>_devices=0`, they switch device page from the top or bottom row. L1/R1 turn a whole page, the cursor keeping its place on it (on a short last page, a place past the last cover takes
 the last cover), and wrap at either end as they do in the list; with every cover on one page they do nothing. The grid shows whole pages: the page holding the selection stays still while the cursor moves on it,
 a new page slides in as the old one slides out (at Coverflow's Animation Speed; Off turns the slide off), and a short last
 page keeps its covers in their cells from the top. A position counter (`12/40`) sits under the grid's lower right
 corner.
 
 The devices sit in a slim sidebar on the left, one glyph each, the page on screen lit. Left from the grid's first column
-opens it into a drawer with the devices' names; Up/Down there switch device (the grid shows that device at once), and
-Right, Cross or Circle go back to the covers. Hold the right stick to one side for half a second and the selected case turns
+opens it into a drawer with the devices' names; Up/Down there only moves the highlight. Cross activates an inactive highlighted
+device and returns to its covers; on the active device it only returns to the covers. Right or Circle also returns without activation. Hold the right stick to one side for half a second and the selected case turns
 over to its back cover (`COV2`), the way the stick leans; it stays turned until the stick turns it home.
-*Settings → Interface → Coverflow Settings → Grid Layout* swaps the theme's shape for 4 × 2, 5 × 2, 3 × 2 Large or
+*Settings → Theme Settings → Layout Settings → Grid Layout* swaps the theme's shape for 4 × 2, 5 × 2, 3 × 2 Large or
 6 × 3 Compact (6 × 2, 7 × 2, 5 × 2 and 8 × 3 on a 16:9 picture), and *Dim Side Covers* there makes the vignette full
 strength. Idea: [KrahJohlito](https://github.com/KrahJohlito) (multi-view themes); the pages, slide, selection, vignette, case flip, sidebar, tiles and layouts
 follow [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s grid ([akilluminati47](https://gitlab.com/akilluminati247)).
@@ -914,7 +902,7 @@ on the pages whose family has a `Grid` element (a family without one, such as `a
 ```
 main0:
     type=Background
-    default=incebtion
+    default=psbbn_bg
     aligned=0
     width=DIM_INF
     height=DIM_INF
@@ -951,8 +939,7 @@ browser shows — spinning, and moving too when the icon is animated. It comes f
 (64×64 by default) give the box the whole icon fits in, at every angle of its turn; `scaled=1` (the
 default) narrows it on a 16:9 screen like any image. Lighting comes from the save's own `icon.sys`.
 
-It draws **nothing** while the user's **3D Save Icons** setting is off (*Settings → Interface → Artwork
-Settings*, off by default), on an app row, or when the game has no readable
+It draws **nothing** while the user's **3D Save Icons** setting is off (*Settings → Theme Settings*, off by default), on an app row, or when the game has no readable
 save. A theme can place it unconditionally, but should not put anything under it that depends on it being there. The
 cards are read only once the cursor has rested on a game for a quarter of a second, on the worker that also loads
 cover art.
@@ -1068,7 +1055,7 @@ main0:                    # element 0 MUST be the Background
     pattern=BG            # plasma background
 main1:
     type=StaticImage
-    default=incebtion     # embedded background art
+    default=psbbn_bg     # embedded background art
     aligned=0
     scaled=0
     width=DIM_INF         # fill the screen
@@ -1135,7 +1122,7 @@ info0:
     pattern=BG
 info1:
     type=StaticImage
-    default=incebtion
+    default=psbbn_bg
     aligned=0
     scaled=0
     width=DIM_INF
@@ -1298,5 +1285,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/themes.html).
+Source: [themes.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

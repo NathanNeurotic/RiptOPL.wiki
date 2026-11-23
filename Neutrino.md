@@ -179,10 +179,10 @@ OPL always builds the **mandatory Neutrino arguments** automatically from the ga
 | `-bsdfs=<exfat\|hdl\|bd>` | Only when the game's **Neutrino Filesystem** is set off Auto, or when you type `-bsdfs=` into the arguments — a typed one wins over the picker (per-game arguments over global ones, the last one wins, nothing after `--b`). Block devices only, never MMCE/UDPFS. `hdl`/`bd` also reshape `-dvd` to `hdl:`/`bdfs:`, and a typed `-dvd=` wins if it is forwarded (a long argument list can drop it). `bd` names the drive as `<driver><N>p0` (a second USB stick is `usb1p0`) from the device number the drive reported; if it never reported one, the launch is refused while the menu is still up rather than guessed as device 0 — whether `bd` was picked or typed, even beside a typed `-dvd=`. ATA is exempt (one device, always 0). |
 | `-dvd=<path>` / `-dvd=hdl:<partition>` | Always (the game image or partition) |
 | `-elf=cdrom0:\<startup>;1` | When **Auto Boot ELF (-elf)** is on (the default, **Settings → Game Launching → Neutrino Defaults**) and you have not forwarded an `-elf=` yourself. Neutrino uses it to find a per-title config. |
-| `-qb` | USB, iLink, UDPBD and both UDPFS legs — the same set NHDDL uses (every mode except HDL). RiptOPL's no-reset bridge preserves the mounted BDM/UDPFS environment; quick boot enters Neutrino's load environment without resetting that inherited stack away. Without it, a UDPBD launch reconnected on its own after the reset, read the image's partition table and never reached the game. An active user-supplied copy is never duplicated. |
+| `-qb` | USB (including raw-BD launches), i.LINK, filesystem-backed internal ATA/exFAT, UDPBD and both UDPFS modes. Quick boot uses the existing mount to enter Neutrino’s load environment. Only ATA HDL and ATA raw-BD modes use the regular loader path. A user-supplied active flag is forwarded once. |
 | `-gc=<modes>` | Only when OPL compat modes are set for the game |
 | `-dbc` | Only when **Debug Colors** is enabled |
-| `-logo` | Only when **PS2 Logo** is enabled |
+| `-logo` | When **PS2 Logo** is enabled. Automatic logo forwarding is suppressed on MMCE, UDPBD, DVR and both UDPFS modes because the logo pass can reset the resident backend stack. Manually adding the flag bypasses that suppression and carries the same risk. Internal ATA/exFAT supports the flag with quick boot, with a console retest pending. |
 | `-gsm=<mode>` | Only when a **Neutrino Video** mode resolves — the per-game picker, or the global **Settings → Game Launching → Neutrino Defaults → Neutrino Video** default when the per-game picker is “Default” (see §5) |
 | `-mc0=<path>` / `-mc1=<path>` | Only when a per-game VMC is configured for that slot |
 | `-cfg=riptopl-cheats` | Only when cheats are on for the game and at least one code is enabled. The codes are written to `riptopl-cheats.toml` first (see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino)). It goes after your own options; Neutrino keeps only the last `-cfg`, so a `-cfg=` you forward still loads, through that file's `depends`. |
@@ -214,7 +214,7 @@ Both the **global** entry (**Settings → Game Launching → Neutrino Defaults �
 
 | Field | Argument emitted | Notes |
 | --- | --- | --- |
-| Quick Boot (-qb) | `-qb` | Enter Neutrino's load environment directly; emitted first if enabled and supplied automatically for USB, iLink, UDPBD and UDPFS |
+| Quick Boot (-qb) | `-qb` | Enter Neutrino's load environment directly; emitted first if enabled and supplied automatically for USB, iLink, filesystem-backed internal ATA/exFAT, UDPBD and UDPFS |
 | Debug Colors (-dbc) | `-dbc` | Neutrino's debug colour output; forwarding it here suppresses OPL's own auto-emitted copy |
 | PS2 Logo (-logo) | `-logo` | Show the PS2 logo; forwarding it here suppresses OPL's own auto-emitted copy |
 | Working Dir (-cwd) | `-cwd=<path>` | Override Neutrino's working directory |
@@ -333,5 +333,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/neutrino.html).
+Source: [neutrino.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

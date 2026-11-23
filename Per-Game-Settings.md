@@ -10,15 +10,11 @@ and the loader core independently for each game — without touching any other t
 
 Highlight a game in any list and press the **Triangle** button. A small menu drops down with these entries:
 
-Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
-[![Per-game options — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)
+[![Per-game options](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)
 
-Per-game options — Korium
-
-[![Per-game options — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-options.png)
-
-Per-game options — IncebtIon
+Per-game options
 
 - **Game Settings** — Loader Core, DMA Mode, Game ID, Custom ELF, compatibility modes, Neutrino args \& video
 - **Cheat Settings** — enable/disable PS2RD cheats for this title
@@ -44,13 +40,9 @@ RiptOPL / OPL / wOPL builds that read from the same device; only the master sett
 
 The **Game Settings** screen, the first entry in the Triangle menu, is the main per-game workhorse. It is split into several sections.
 
-[![Game Settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-settings.png)
+[![Game Settings](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-settings.png)
 
-Game Settings — Korium
-
-[![Game Settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-settings.png)
-
-Game Settings — IncebtIon
+Game Settings
 
 <a name="loader-core"></a>
 
@@ -182,13 +174,9 @@ The **VMC** screen assigns a Virtual Memory Card image to each of the two memory
 this title. Native OPL can activate both slots; the [Neutrino runtime has slot/geometry limits](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#neutrino-vmc). HTTP, PC CARD CF and DESR DVR do not support VMCs. VMC images are `.bin` files in the
 `VMC/` folder; they can range from 8 MB to 64 MB.
 
-[![Virtual memory card settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)
+[![Virtual memory card settings](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/vmc-settings.png)
 
-Virtual memory card settings — Korium
-
-[![Virtual memory card settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/vmc-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/vmc-settings.png)
-
-Virtual memory card settings — IncebtIon
+Virtual memory card settings
 
 For each slot you can:
 
@@ -216,13 +204,9 @@ The **Cheat Settings** screen lets you enable or disable PS2RD cheat codes loade
 the codes itself, and a Neutrino game gets them handed over in `riptopl-cheats.toml`. With the
 Neutrino core only the **PS2RD Cheat Image** row is greyed — Neutrino has no cheat-image support.
 
-[![Cheat Settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)
+[![Cheat Settings](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)
 
-Cheat Settings — Korium
-
-[![Cheat Settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/cheat-settings.png)
-
-Cheat Settings — IncebtIon
+Cheat Settings
 
 In **Select Game Cheats** mode the cheats you pick are remembered for that game, by name, and are already
 ticked the next time it launches, on either core.
@@ -238,13 +222,9 @@ For the cheat file format and a full how-to, see [Cheats](https://github.com/Nat
 output an unusual or unsupported signal. The per-game GSM screen is an **OPL core feature**; it is not
 available under Neutrino.
 
-[![Configure GSM — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/gsm-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/gsm-settings.png)
+[![Configure GSM](https://nathanneurotic.github.io/RiptOPL/assets/ui/gsm-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/gsm-settings.png)
 
-Configure GSM — Korium
-
-[![Configure GSM — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/gsm-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/gsm-settings.png)
-
-Configure GSM — IncebtIon
+Configure GSM
 
 If the game's Loader Core is set to Neutrino, opening Configure GSM displays the message
 *"This setting is not used with the Neutrino core."* Use the **Neutrino Video** picker on the
@@ -261,27 +241,19 @@ Flipping, and how to recover a game that loses the picture.
 **PADEMU** enables DualShock 3 and DualShock 4 controller emulation for a game. It is an
 **OPL core feature** and is not available under Neutrino.
 
-[![Controller Emulation — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-emulation.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-emulation.png)
+[![Controller Emulation](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-emulation.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-emulation.png)
 
-Controller Emulation — Korium
+Controller Emulation
 
-[![Controller Emulation — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/controller-emulation.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/controller-emulation.png)
+[![Controller Macros](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-macros.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-macros.png)
 
-Controller Emulation — IncebtIon
-
-[![Controller Macros — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-macros.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/controller-macros.png)
-
-Controller Macros — Korium
-
-[![Controller Macros — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/controller-macros.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/controller-macros.png)
-
-Controller Macros — IncebtIon
+Controller Macros
 
 If the game's Loader Core is set to Neutrino, opening Controller Emulation displays the message
 *"This setting is not used with the Neutrino core."*
 
 DualSense / DualShock 5 (USB) support is off in the default builds, but you do not have to build it
-yourself: the Korium and IncebtIon releases' `RIPTOPL-VARIANTS-<version>.zip` has `ds5` and `extras_ds5` loaders. See the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
+yourself: the standard RiptOPL channel's `RIPTOPL-VARIANTS-<version>.zip` has `ds5` and `extras_ds5` loaders. See the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
 
 The PADEMU screen is covered in full on the [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU) page: USB and Bluetooth
 modes, per-port emulation and vibration, multitap, and the fake-DS3 workaround.
@@ -409,5 +381,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/per-game-settings.html).
+Source: [per-game-settings.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

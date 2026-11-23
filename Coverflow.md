@@ -4,12 +4,12 @@
 
 Coverflow is RiptOPL's optional built-in centered carousel view — centered cover art with an alpha-faded
 reflection, animated scrolling between titles, and aspect-correct cover frames in both 4:3
-and widescreen. It is a **view of the built-in `<OPL>` theme**: no theme files to copy. Pick it under **Settings → Interface → Theme View**, or hold **L3** for half a second on the main page; fresh settings use the List view.
+and widescreen. It is a **view of the built-in `<OPL>` theme**: no theme files to copy. Pick it under **Settings → Theme Settings → Theme View**, or hold **L3** for half a second on the main page; fresh settings use the List view.
 For the Collection-style perspective fan, see [PSBBN Flow](#psbbn-flow) below.
 
 **A view of \<OPL\>, not a THM folder theme**
 
-List, Coverflow, PSBBN Flow and [Grid](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#grid) are the four [views](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) of the built-in `<OPL>` theme. Pick one under **Settings → Interface → Theme View**, apply and save, or hold **L3** for half a second on the main page to step to the next one. The theme list shows `<OPL>` and any custom `THM/` themes; a disk theme offers the views its author declared. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view. The **Coverflow Settings** button in **Interface** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation. Fresh configurations start with `<OPL>` in the List view, a 4:3 menu and Auto video mode. Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence. Views arrived in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
+List, Coverflow (3), Coverflow (5), PSBBN Flow, [Grid and Grid (7×2)](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#grid) are the six [views](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) of the built-in `<OPL>` theme. Pick one under **Settings → Theme Settings → Theme View**, apply and save, or hold **L3** for half a second on the main page to step to the next one. The theme list shows `<OPL>` and any custom `THM/` themes; a disk theme offers the views its author declared. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view. The **Layout Settings** button in **Theme Settings** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation. Fresh configurations start with `<OPL>` in the List view, a 4:3 menu and Auto video mode. Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence. Views arrived in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
 
 <a name="how-it-works"></a>
 
@@ -21,23 +21,15 @@ covers fan out to the left and right. Below each cover a mirrored, alpha-faded r
 drawn automatically. Scrolling left or right slides the entire carousel with a smooth animation;
 the selection lands on the new title when the animation completes.
 
-Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
-[![Five-cover carousel — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
+[![Five-cover carousel](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
 
-Five-cover carousel — Korium
+Five-cover carousel
 
-[![Five-cover carousel — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)
+[![Three-cover carousel](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)
 
-Five-cover carousel — IncebtIon
-
-[![Three-cover carousel — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)
-
-Three-cover carousel — Korium
-
-[![Three-cover carousel — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-three.png)
-
-Three-cover carousel — IncebtIon
+Three-cover carousel
 
 Covers are drawn inside a **two-layer frame**: a plastic-case layer (`case`)
 sits over the raw cover art, and a second overlay layer (`case_overlay`) sits over
@@ -70,20 +62,16 @@ share one baseline and their reflections start together. See
 
 ## PSBBN Flow
 
-Select **Settings → Interface → Theme View → PSBBN Flow** (theme `<OPL>`), apply and save, or hold **L3** for half a second on the main page until it appears.
+Select **Settings → Theme Settings → Theme View → PSBBN Flow** (theme `<OPL>`), apply and save, or hold **L3** for half a second on the main page until it appears.
 The view adapts **dnunezx / [darkladark](https://github.com/dnunezx)**'s [LUNA](https://github.com/dnunezx/LUNA) Collection display from
 [#733](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/733), as superseded by the original's
 [#977](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/977):
 a large focal cover on the right, a diminishing tail of up to six neighbors on the left,
 an outgoing foreground cover, a blue frame/footer and a 25-frame cubic glide.
 
-[![PSBBN Flow — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
+[![PSBBN Flow](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
 
-PSBBN Flow — Korium
-
-[![PSBBN Flow — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)
-
-PSBBN Flow — IncebtIon
+PSBBN Flow
 
 It uses the same native sources, selected rows, folders, Favorites, per-game settings and
 launch actions as Coverflow. **Left/Right browse covers; Up/Down change sources; R3 toggles Favorite.**
@@ -104,14 +92,14 @@ See [PSBBNFlow authoring](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#
 
 <a name="coverflow-settings"></a>
 
-## Coverflow Settings
+## Layout Settings
 
-Open **Interface** and press the **Coverflow Settings** button. These options affect `Coverflow` elements,
+Open **Theme Settings** and select **Layout Settings**. These options affect `Coverflow` elements,
 including those in custom themes. PSBBN Flow uses its fixed layout and animation. Four options are available:
 
 | Setting | Options | What it does |
 | --- | --- | --- |
-| **Cover Count** | 3 / 5 | Number of covers shown simultaneously. **3** \= one centre \+ one each side; **5** \= one centre \+ two each side. This is now picked as the **Coverflow (3)** or **Coverflow (5)** entry of [Theme View](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#theme-view) (or with a held L3); it is no longer a row of Coverflow Settings. [RiptOPL #199](https://github.com/NathanNeurotic/RiptOPL/pull/199). |
+| **Cover Count** | 3 / 5 | Number of covers shown simultaneously. **3** \= one centre \+ one each side; **5** \= one centre \+ two each side. This is now picked as the **Coverflow (3)** or **Coverflow (5)** entry of [Theme View](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#theme-view) (or with a held L3); it is no longer a row of Layout Settings. [RiptOPL #199](https://github.com/NathanNeurotic/RiptOPL/pull/199). |
 | **Center Scale** | None / Small / Medium / Large | How much the centre cover grows relative to the side covers. **None** \= all covers the same size. |
 | **Animation Speed** | Off / Fast / Normal / Slow | Duration of the slide animation when the selection changes. **Off** \= instant snap (0 ms); **Fast** \= 100 ms; **Normal** \= 200 ms; **Slow** \= 400 ms. |
 | **Dim Side Covers** | On / Off | When on, non-centre covers are drawn darker to focus attention on the selected title. |
@@ -168,7 +156,7 @@ complete working reference you can copy and modify.
 
 ## Config key reference
 
-The Coverflow Settings are stored in `settings_riptopl.cfg`. For completeness,
+The Layout Settings are stored in `settings_riptopl.cfg`. For completeness,
 the underlying keys and their value ranges:
 
 | Config key | Type | Values | Notes |
@@ -185,9 +173,9 @@ inside the theme's `conf_theme.cfg`, not in `settings_riptopl.cfg`. It shifts
 the entire carousel left or right (range −1024 to 1024, default 0). The built-in
 Coverflow view sets it to `0`. If you author a custom theme and
 need to reposition the carousel horizontally, set this in your `conf_theme.cfg` — it does
-not appear in the Coverflow Settings menu.
+not appear in the Layout Settings menu.
 
 ---
 
-Source: [coverflow.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/coverflow.html).
+Source: [coverflow.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

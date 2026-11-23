@@ -62,7 +62,7 @@ automatically on first launch.
 | `LNG/` | Language packs |
 | `EMBER/` | Ember PS1 emulator, BIOS, settings, and game folders |
 
-The device prefix is `mmce0:/` (slot 0\) or `mmce1:/` (slot 1). In
+Physical Slot 1 is `mmce0:/` and physical Slot 2 is `mmce1:/`. In
 `conf_apps.cfg`, reference ELFs on the MMCE card as `mmce:APPS/MYAPP.ELF`.
 
 <a name="device-settings"></a>
@@ -75,14 +75,14 @@ The device prefix is `mmce0:/` (slot 0\) or `mmce1:/` (slot 1). In
 
 **MMCE Start Mode** is in **Settings → Game Sources**, alongside the other device start
 modes. Everything else is on the **MMCE Settings** screen, opened from the **MMCE Settings** row just
-below it: **MMCE Slot**, **IGR Bootcard Slot(s)**, **Send GameID on Launch**,
+below it: **IGR Bootcard Slot(s)**, **Send GameID on Launch**,
 **Wait cycles after /ACK low**, **Use timeout alarms** and **MMCE Prefix Path**.
 
 <a name="start-mode"></a>
 
 ### MMCE Start Mode
 
-Controls when OPL loads the MMCE driver and shows the MMCE Games tab.
+Controls when OPL loads the MMCE driver and shows a library page for each detected MMCE card.
 
 | Value | Behaviour |
 | --- | --- |
@@ -95,15 +95,9 @@ you enable exactly what your rig has. A saved config overrides the shipped defau
 
 <a name="slot"></a>
 
-### MMCE Slot
+### Using both memory-card slots
 
-Selects which memory-card slot the MMCE device occupies.
-
-| Value | Meaning |
-| --- | --- |
-| **0** | Memory-card slot 1 (port 2 internally); fixed. |
-| **1** | Memory-card slot 2 (port 3 internally); fixed. |
-| **Auto** | OPL probes both slots and uses the first one that responds. Default. |
+RiptOPL detects both MMCE cards automatically and shows their games on separate pages, like separate USB devices. Open the page for the card that holds the game. The save-card target is set independently in **Send GameID on Launch**.
 
 <a name="prefix-path"></a>
 
@@ -116,7 +110,9 @@ Useful when your SD card serves multiple purposes and you want to keep OPL files
 
 <a name="gameid-wait"></a>
 
-### Send GameID on Launch: waiting for the card
+### Send GameID on Launch
+
+Choose **0** for physical Slot 1, **1** for physical Slot 2, **Both** for both cards, or **Off** (the default). For example, launch an ISO from Slot 2 and choose **0** to switch the save card in Slot 1 to the game's profile. The adapter must be configured to accept Game ID changes.
 
 sd2psXtd starts the card switch a moment after it is asked, so a launch could start the game while the card
 was still switching ([RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) reported a Burnout 3 hang). RiptOPL now waits up to 2 seconds to see the card go
@@ -187,8 +183,9 @@ separate PS2 / PS1 views, a combined list, or one locked type; L3 is available o
 and **Mixed**. See [PS1 Games (VCD)](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) for the full setup walkthrough and cover-art
 fallback chain.
 
-MMCE is also a supported BDMA source for the exFAT POPSTARTER equip (BDMA Mode → **MMCE (exFAT)**),
-meaning POPSTARTER can read BDMA module files from the MMCE card when you use an exFAT-formatted SD.
+POPStarter's MMCE BDMA driver reads the first present MMCE. With both connected, launch a POPStarter title from Slot 1\. For a Slot 2 POPStarter title, remove the Slot 1 MMCE before launching. Ember can use either slot with both connected.
+
+RiptOPL reads and installs the BDMA module pair under `mc0:/POPSTARTER/` whenever a card occupies Slot 1\. It uses `mc1:/POPSTARTER/` when Slot 1 is empty. See [BDMA equip](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#bdma).
 
 <a name="neutrino"></a>
 
@@ -264,5 +261,5 @@ save.
 
 ---
 
-Source: [mmce.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/mmce.html).
+Source: [mmce.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/mmce.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/mmce.html).

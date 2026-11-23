@@ -19,12 +19,12 @@ If `RIPTOPL.ELF` is already on your PS2 and booting, skip ahead to
 - A PlayStation 2 (any model) or a backward-compatible PlayStation 3\.
 - A way to launch homebrew ELFs — Free McBoot (FMCB), Free HD Boot (FHDB), a modchip, or equivalent.
 - At least one storage option: USB drive, MMCE / MX4SIO SD card, iLink storage, SMB network share, or an internal HDD.
-- A complete RiptOPL install kit — download `RIPTOPL-Korium-<version>.zip` (or `RIPTOPL-IncebtIon-<version>.zip`, or the RetroAchievements kit) from the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
+- A complete RiptOPL install kit — download `RIPTOPL-<version>.zip` for the standard loader, or the RetroAchievements kit from the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
 - At least one PS2 game image in ISO or ZSO format.
 
 **Which release should I download?**
 
-RiptOPL publishes three editions, each rebuilt from `rebuild/main` on every push: **Korium** (`rolling-korium`, the Korium Komblete theme), **IncebtIon** (`rolling-incebtion`, the IncebtIon theme) and **RetroAchievements** (`rolling-ra`, Korium or IncebtIon theme with the RA runtime). They are development builds and may occasionally be unstable. Each edition's install kit (`RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip`) contains the ready app `APPS/APP_RIPTOPL/`, its artwork, one canonical `POPS/` folder (every loose BDMA pair, including the iLink `.ilink` pair), `EMBER/`, and an extracted `neutrino/` folder. No duplicate release-root `POPSTARTER/` folder or embedded BDMA pair is used. Translations are the separate `RIPTOPL-LANGS-<version>.zip` asset. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for details.
+Use the [standard RiptOPL kit](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling) for the walkthrough below. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for the RetroAchievements kit and device-specific RiptOPLite loaders.
 
 
 
@@ -86,15 +86,11 @@ An APA-formatted internal HDD stores games as HDLoader partitions, **not** as fi
 
 These steps use USB as the example — the pattern is identical for every folder-based device.
 
-Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
-[![Enable USB in Game Sources — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)
+[![Enable USB in Game Sources](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)
 
-Enable USB in Game Sources — Korium
-
-[![Enable USB in Game Sources — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-sources.png)
-
-Enable USB in Game Sources — IncebtIon
+Enable USB in Game Sources
 
 ### 1\. Prepare the drive
 
@@ -122,7 +118,7 @@ On a fresh install, enable your storage options under **Game Sources**:
 
 The game list refreshes and your title should now appear in the active theme. Fresh settings use
 `<OPL>`, 4:3 and Auto menu video mode. For an optional cover-art view, choose
-**Coverflow**, **PSBBN Flow** or **Grid** under **Settings → Interface → Theme View** (or hold L3 on the main page), apply and save.
+**Coverflow**, **PSBBN Flow** or **Grid** under **Settings → Theme Settings → Theme View** (or hold L3 on the main page), apply and save.
 Enable Widescreen separately if you want 16:9. Existing saved settings override these defaults.
 
 ### 4\. Launch a test game
@@ -201,5 +197,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/getting-started.html).
+Source: [getting-started.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).

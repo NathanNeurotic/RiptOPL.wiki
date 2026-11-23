@@ -32,15 +32,11 @@ page was disabled or removed.
 **Settings** on the Start menu opens a screen titled **Settings** that lists nine pages, then
 **Save Changes**.
 
-Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
-[![Settings categories — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/settings-overview.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/settings-overview.png)
+[![Settings categories](https://nathanneurotic.github.io/RiptOPL/assets/ui/settings-overview.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/settings-overview.png)
 
-Settings categories — Korium
-
-[![Settings categories — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/settings-overview.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/settings-overview.png)
-
-Settings categories — IncebtIon
+Settings categories
 
 | Page | What is on it |
 | --- | --- |
@@ -48,7 +44,8 @@ Settings categories — IncebtIon
 | [General \& System](#general-settings) | Last-played, folders, IGR path, settings home, Write Operations, the parental lock, prefix paths, caches |
 | [Language](#language-settings) | Menu language and the separate OSD defaults handed to games |
 | [Network](#network-settings) | Protocol, the PS2's address, the SMB and HTTP servers, POPSTARTER's network files |
-| [Interface](#display-settings) | Game display, theme, font size, Coverflow, artwork, colours, screen position |
+| [Interface](#display-settings) | Library behaviour, font size, button legend and menu video |
+| [Theme Settings](#theme-settings) | Theme, layout, artwork, colours and button glyphs |
 | [Game Launching](#game-launching) | PS2 logo, default core, GSM defaults, Neutrino defaults |
 | [PS Emulation Settings](#vcd-settings) | POPSTARTER and Ember, the PS1 list, BDMA driver equip |
 | [Controller Settings](#controller-settings) | Scrolling, confirm button, stick sensitivity, menu vibration, pad emulation |
@@ -72,13 +69,9 @@ boot lands on the Start menu with no tabs: enable exactly the devices your conso
 protocol and addresses are on the [Network](#network-settings) page; prefix paths and cache
 sizes are on [General \& System](#general-settings).
 
-[![Game Sources — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)
+[![Game Sources](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)
 
-Game Sources — Korium
-
-[![Game Sources — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/game-sources.png)
-
-Game Sources — IncebtIon
+Game Sources
 
 <a name="device-enable-modes"></a>
 
@@ -111,9 +104,8 @@ Opened from **MMCE Settings** on Game Sources. Settings for SD2PSX / MemCard PRO
 
 | Option | Values | Description |
 | --- | --- | --- |
-| MMCE Slot | 0 / 1 / Auto | Which memory-card slot the MMCE adapter is in. |
 | IGR Bootcard Slot(s) | NONE / 0 / 1 / BOTH | Slot(s) sent the "switch to bootcard" command on an in-game reset. See [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset). |
-| Send GameID on Launch | Off / On | Sends the Game ID to the MMCE adapter when a game launches, for adapters that switch memory-card profiles by game. |
+| Send GameID on Launch | Off / 0 / 1 / Both | Choose the card that receives the Game ID independently of the device that holds the game. 0 is physical Slot 1 and 1 is physical Slot 2\. See [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE#gameid-wait). |
 | Wait cycles after /ACK low | 0–5 | Extra wait cycles after the /ACK signal goes low. Lower values may improve performance but can make some adapters unstable. |
 | Use timeout alarms | OFF / ON | MMCE timeout alarms. Off may help performance, but a timeout then freezes instead of failing cleanly. |
 | MMCE Prefix Path | text (path) | Subfolder on the MMCE card that holds the OPL folder tree, instead of the card root. |
@@ -121,6 +113,8 @@ Opened from **MMCE Settings** on Game Sources. Settings for SD2PSX / MemCard PRO
 <a name="general-settings"></a>
 
 ## General \& System
+
+Open **Date and Time** in the main menu, directly below **Check for Updates**. Enter the time manually or choose **Set from Internet**. The manual editor uses the console’s time zone and daylight-saving setting. Check for Updates offers to open it when the clock is unset.
 
 One page: general behaviour first, then Write Operations and the parental lock, then prefix paths and
 cache sizes.
@@ -131,9 +125,8 @@ cache sizes.
 | Auto Start | 0–9 (seconds) | Launches the last played game after this many seconds. Shown only when *Remember Last Played Game* is on; 0 disables the countdown. |
 | Browse Folders in Game List | Off / On | Shows subfolders of `CD/` and `DVD/` as browsable entries. Off by default, and **not supported on every device**; see [Folder browsing](#folder-browsing). |
 | IGR Path | text (path) | An ELF to boot after an in-game reset, instead of exiting to the PS2 browser; give it RiptOPL's own ELF to come back to RiptOPL. Keep it on the memory card (`mc0:`/`mc1:`) or a FAT32 USB drive (`mass:/…`): the post-reset loader cannot reach MMCE, so for MMCE chain through a memory-card loader such as PS2BBL. A USB path needs `USBD.IRX` and `USBHDFSD.IRX` in the card's `SYS-CONF` folder; if they are missing, RiptOPL offers to copy them the first time you launch a game on the OPL core from the menu (Auto Loading launches can't ask), and without them the reset drops to the PS2 browser. See [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#where-reset-goes). |
-| Exit To | Console Menu / PS2 Browser / PS2 Browser (Skip Card Update) | Where the main menu's Exit goes. **Console Menu** (default) is the console's own exit, as before (FMCB or OSDMenu if installed). **PS2 Browser** asks for the Browser; a card menu program may open first. **PS2 Browser (Skip Card Update)** opens the Browser without the card's menu program, whose entries return at the next power-on. On a LoadBOOTer card, PS2 Browser skips the card update too so it reaches the Browser; RiptOPL only reads the card to tell. Restarts and IGR Path are not affected. Saved as `exit_menu`. |
+| Exit To | PS2 Browser / OSDSYS (Skip Update) / OSDSYS (With Update) / BOOT2.ELF / BOOT.ELF | Controls the main menu’s Exit. OSDSYS (With Update) is the default. A BOOT choice searches `mc0:/BOOT/` then `mc1:/BOOT/` for the named ELF. If neither has the file, RiptOPL opens the PS2 Browser. See the [settings reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings-Map#general--system) for FMCB behavior. |
 | Custom Settings Path | text (path) | Saves settings to a folder you choose, for example `mass0:/OPL`. Blank uses the folder RiptOPL booted from. The device is loaded on demand, so it need not be mounted when you type the path. |
-| Date and Time | \[Modify\] | Sets the console's clock. The dialog opens at the current local time; OK writes the date and time (seconds 0\) in the console's own time zone and daylight-saving setting, and Cancel changes nothing. Years 2000–2099. Nothing is saved to RiptOPL's settings. **Check for Updates** needs the clock set to check GitHub's certificates. A clock that resets after the console is unplugged points to a flat clock battery. **Not tested on hardware.** |
 | GSM Defaults (All Games) | \[sub-screen\] | The global GSM video settings every game inherits unless it sets its own. Also on Interface and Game Launching. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 | Write Operations | Off / On | Allows RiptOPL to rename and delete titles and create VMC images. On by default. It never allows edits to an APA partition table; see [Disk safety](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD#disk-safety). |
 | Parental Lock Password | text (password) | Blank disables the lock. See [Parental lock](#parental-lock) below. |
@@ -325,42 +318,31 @@ settings or saving the whole configuration.
 
 ## Interface
 
-How the menu looks: game display, theme, font size, artwork, colours, and screen position.
+Controls what the library shows, menu readability, and video output.
 
-[![Interface settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/interface-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/interface-settings.png)
+[![Interface settings](https://nathanneurotic.github.io/RiptOPL/assets/ui/interface-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/interface-settings.png)
 
-Interface settings — Korium
-
-[![Interface settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/interface-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/interface-settings.png)
-
-Interface settings — IncebtIon
+Interface settings
 
 | Option | Values | Description |
 | --- | --- | --- |
-| PS2/PS1 Game Display | Both (L3) / Mixed / PS2 / PS1 | *Both (L3)* keeps separate PS2 and PS1 pages toggled with L3. *Mixed* combines them and L3 cycles Mixed / PS2 / PS1. *PS2* or *PS1* shows only that type and fully disables L3. APPS and Favorites use their own rules. See [PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games). |
+| PS2/PS1 Game Display | Both (L3) / Mixed / PS2 / PS1 | *Both (L3)* keeps separate PS2 and PS1 pages toggled with L3. *Mixed* combines them and L3 cycles Mixed / PS2 / PS1. *PS2* or *PS1* fixes the filter to that type. APPS and Favorites use their own rules. See [PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games). |
 | Applications Display | Mixed / Apps / PS1ELF (L3) | *Mixed* shows every ELF in one APPS list with L3 disabled. *Apps / PS1ELF (L3)* moves titles containing `[PS1]` to a second L3 page; launch behaviour is unchanged. |
-| Show \[PS1\]/\[PS2\] Labels | Off / On | Starts each disc-game row with `[PS1]` or `[PS2]`, which helps in the *Mixed* view. Off by default. Display only: names, sorting, renames and favourites are unchanged, and app and folder rows are never labelled. |
-| Show CFG Titles in Game Lists | Off / On | Shows the `Title=` line from each game's CFG instead of its file name, and sorts by it. Off by default: every list refresh then reads every game's CFG, so large SMB, MMCE and MX4SIO libraries load slower. Display only: renames, favourites, art and launching keep the file name. See [Unicode game titles](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles#cfg-titles). |
 | Video Mode | Auto / PAL / NTSC / … | Output mode for the **menu**. *Auto* follows the console. Besides the standard interlaced and progressive modes the list has the sharper 704-wide *HIRES* modes (the interlaced ones keep the menu inside a 4:3 safe area), 720p and 1080i (always 16:9), and 224p/256p. The two *FLICKER-FREE* 640-wide modes send the same 480i/576i signal but show the same lines in both fields, so thin lines and font edges stop strobing on a CRT, at the cost of half the vertical detail; the three *HIRES, FLICKER FILTER* modes at the end of the list instead show each line mixed half-and-half with the one below, keeping the full detail (new, not tested on hardware). H-POS, V-POS and Overscan are kept for each mode. After a change, **hold** Accept to keep the new mode; a tap does nothing, and Back or 10 seconds restores the old one (see [Keeping a new video mode](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls#keep-video-mode)). Games use GSM instead; see [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
-| Theme | *built-in and installed themes* | A fresh configuration starts with `<OPL>`. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view, and the next save writes `theme_view=`. Saved theme choices override the default. External themes are read from `THM/` on each device. See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes). |
-| <a name="theme-view"></a>Theme View | Default / List / Coverflow (3) / Coverflow (5) / PSBBN Flow / Grid | How the theme draws your games. `<OPL>` offers all of them; a disk theme offers the views its author declared (both Coverflow entries when it has a Coverflow view) and shows its default view for any other pick. Coverflow (3) and Coverflow (5) are the centered carousel with 3 or 5 covers; they are saved as `theme_view=coverflow` plus `coverflow_count=3` or `5`, so older configurations keep their count ([RiptOPL #199](https://github.com/NathanNeurotic/RiptOPL/pull/199), idea: [KrahJohlito](https://github.com/KrahJohlito)). **Default** uses the theme's own default (List for `<OPL>`). Holding **L3** for half a second on the main page switches to the next view the theme offers, in the order List, Coverflow (3), Coverflow (5), PSBBN Flow, Grid; save your settings to keep it. The choice is one setting for every theme (`theme_view=`). Both flow views use Left/Right to browse covers; Grid moves one cover with Left/Right and one row with Up/Down. All keep R3 as Favorite. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow), [PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow) and [Grid](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#grid) and [multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views). [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware. |
-| <a name="library-row"></a>Library | Pages / All Games List | Right under Theme View. *Pages* keeps a tab for every device; *All Games List* puts the games of every started device on one page. It works with every view and is the same `all_games` setting as **Game Sources → All Games List**. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library#all-games-list). [RiptOPL #199](https://github.com/NathanNeurotic/RiptOPL/pull/199); NOT TESTED on hardware. |
-| <a name="alt-background"></a>Alternate Background | Off / On | Shows the theme's second background (`alt=` in its `conf_theme.cfg`) instead of its default one, so one theme can ship two looks. A theme without `alt=` looks the same either way. Saved as `theme_alt_bg=`. See [alternate background](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#alt-background). Idea: [KrahJohlito](https://github.com/KrahJohlito). [RiptOPL #220](https://github.com/NathanNeurotic/RiptOPL/pull/220); NOT TESTED on hardware. |
-| Font Size | Small / Default / Large | Standard menu text at 15 / 17 / 19 pixels, with matching list and dialog spacing. Theme fonts with other point sizes keep their own size. |
-| Button Glyphs | Theme / Built-in / Standard / White | The button pictures in the hint bar. *Theme* (the default) uses the theme's own glyphs, or the set its `glyph_set` key names; the others replace them on every theme. Standard and White come from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) by [akilluminati47](https://gitlab.com/akilluminati247). See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#hint-glyphs). |
-| Coverflow Settings | \[sub-screen\] | See [Coverflow Settings](#coverflow-settings). |
-| Artwork Settings | \[sub-screen\] | See [Artwork Settings](#artwork-settings). |
-| Colors | \[sub-screen\] | See [Colors](#colors-settings). |
-| VCD Games List Settings | \[sub-screen\] | How the PS1 list is shown. See [VCD Games List Settings](#vcd-list-settings). |
+| <a name="library-row"></a>Library | Pages / All Games List | *Pages* keeps a tab for every device; *All Games List* puts the games of every started device on one page. It works with every view and is the same `all_games` setting as **Game Sources → All Games List**. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library#all-games-list). [RiptOPL #199](https://github.com/NathanNeurotic/RiptOPL/pull/199); NOT TESTED on hardware. |
+| Show Legend | Off / On | Shows the button labels in the library and game information screens. |
+| Font Size | 50–150% in 5% steps | Adjusts menu text and its spacing. The default is 100%, based on 17 px. Theme fonts at other sizes keep their own size. See the [font size reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors#menu-font-size). |
 | Notifications | Off / On | Brief on-screen notices when a config, theme or language file loads, or a partition mounts. On by default. |
 | Sort Games | Off / A to Z / Last played | *A to Z* (the default) sorts game lists by title. *Last played* puts the last 10 games played first, newest first, with the rest A to Z beneath. *Off* keeps the order they were found. Replaces Sort Games Alphabetically; an old On reads as A to Z. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library#recent-games-and-sort-games). |
 | Automatic Refresh | Off / On | Re-scans for newly connected devices and adds their games without a manual refresh. Off by default. |
+| Show CFG Titles in Game Lists | Off / On | Shows the `Title=` line from each game's CFG instead of its file name, and sorts by it. Off by default: every list refresh then reads every game's CFG, so large SMB, MMCE and MX4SIO libraries load slower. Display only: renames, favourites, art and launching keep the file name. See [Unicode game titles](https://github.com/NathanNeurotic/RiptOPL/wiki/Unicode-Game-Titles#cfg-titles). |
+| PS1 Duplicates | Both / Ember / POPSTARTER | Chooses which entry to show when the same PS1 game exists for both loaders. |
+| Show \[PS1\]/\[PS2\] Labels | Off / On | Starts each disc-game row with `[PS1]` or `[PS2]`, which helps in the *Mixed* view. Off by default. Display only: names, sorting, renames and favourites are unchanged, and app and folder rows are never labelled. |
 | Widescreen | Off / On | Draws the menu for a 16:9 screen when On. Fresh configurations start Off (4:3); saved choices override this. Selecting either flow theme does not enable widescreen. |
 | H-POS | −300–300 | Horizontal screen offset. |
 | V-POS | −300–300 | Vertical screen offset. |
 | Overscan | 0–100 | Shrinks the drawn area inward to compensate for overscan. |
 | Show GameID Barcode (Pixel FX) | On (All) / On (POPSTARTER only) / On (PS2 only) / Off | Draws a game-ID barcode as a game launches, read by Pixel FX / RetroGEM / PS2Digital devices to switch profiles, for PS2 games, PS1 VCDs or both. Its PS1 half is the same setting as *RetroGEM Game ID* on PS Emulation Settings. |
-| GSM Defaults (All Games) | \[sub-screen\] | The global GSM settings. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 
 **i Remembered L3 views**
 
@@ -372,9 +354,31 @@ a position rides along with a write that already happens — launching a game, o
 toggling and then powering off without doing either is the one case that is not kept. A remembered view
 the display pickers above no longer allow is discarded, not forced.
 
+<a name="theme-settings"></a>
+
+## Theme Settings
+
+Open Theme Settings from the Settings index or press **R1** from Interface. Artwork controls are on the page.
+
+[![Theme Settings with the artwork controls](https://nathanneurotic.github.io/RiptOPL/assets/ui/theme-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/theme-settings.png)
+
+Theme Settings
+
+| Option | Values | Description |
+| --- | --- | --- |
+| Theme | *built-in and installed themes* | A fresh configuration starts with `<OPL>`. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view, and the next save writes `theme_view=`. Saved theme choices override the default. External themes are read from `THM/` on each device. See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes). |
+| <a name="theme-view"></a>Theme View | Default / List / Coverflow (3) / Coverflow (5) / PSBBN Flow / Grid / Grid (7×2) | How the theme draws your games. `<OPL>` offers all of them; a disk theme offers the views its author declared (both Coverflow entries when it has a Coverflow view) and shows its default view for any other pick. Coverflow (3) and Coverflow (5) are the centered carousel with 3 or 5 covers; they are saved as `theme_view=coverflow` plus `coverflow_count=3` or `5`, so older configurations keep their count ([RiptOPL #199](https://github.com/NathanNeurotic/RiptOPL/pull/199), idea: [KrahJohlito](https://github.com/KrahJohlito)). **Default** uses the theme's own default (List for `<OPL>`). Holding **L3** for half a second on the main page switches to the next view the theme offers, in the order List, Coverflow (3), Coverflow (5), PSBBN Flow, Grid or Grid (7×2); save your settings to keep it. The choice is one setting for every theme (`theme_view=`). Both flow views use Left/Right to browse covers; Grid moves one cover with Left/Right and one row with Up/Down. All keep R3 as Favorite. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow), [PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow) and [Grid](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#grid) and [multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views). [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware. |
+| Layout Settings | \[sub-screen\] | See [Layout Settings](#coverflow-settings). |
+| <a name="alt-background"></a>Alternate Background | Off / On | Shows the theme's second background (`alt=` in its `conf_theme.cfg`) instead of its default one, so one theme can ship two looks. A theme without `alt=` looks the same either way. Saved as `theme_alt_bg=`. See [alternate background](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#alt-background). Idea: [KrahJohlito](https://github.com/KrahJohlito). [RiptOPL #220](https://github.com/NathanNeurotic/RiptOPL/pull/220); NOT TESTED on hardware. |
+| User Wallpaper | Off / On | Uses `wallpaper.png` from the settings folder behind the library. See the [wallpaper requirements](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors#theme-selection). |
+| Colors | \[sub-screen\] | See [Colors](#colors-settings). |
+| Button Glyphs | Theme / Built-in / Standard / White | The button pictures in the hint bar. *Theme* (the default) uses the theme's own glyphs, or the set its `glyph_set` key names; the others replace them on every theme. Standard and White come from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) by [akilluminati47](https://gitlab.com/akilluminati247). See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#hint-glyphs). |
+| List Title and Description | Theme / On / Off | Controls the extra CFG title and description in supported list layouts. Theme uses the theme author’s default. |
+| Boot Theme Wait | 0–10 seconds | Time to wait at startup for the drive holding the saved theme. 0 opens the menu immediately. |
+
 <a name="coverflow-settings"></a>
 
-### Coverflow Settings
+### Layout Settings
 
 These options tune `Coverflow` elements, including custom themes, and can be edited before selecting a theme. The number of covers is no longer a row here: pick **Coverflow (3)** or **Coverflow (5)** under [Theme View](#theme-view). PSBBN Flow retains its fixed perspective layout, distance shading and 25-frame animation. See [Coverflow \& PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow) for full detail.
 
@@ -387,14 +391,14 @@ These options tune `Coverflow` elements, including custom themes, and can be edi
 
 <a name="artwork-settings"></a>
 
-### Artwork Settings
+### Artwork controls on Theme Settings
 
 | Option | Values | Description |
 | --- | --- | --- |
 | Cover Art | Off / On | Loads cover art. When off, no art images are loaded even if present. On by default. |
 | Logo Artwork | Off / On | Shows LGO images such as `<ID>_LGO.png`, including theme placeholders and LGO list decorators. Independent of ICO disc art and the game-launch PS2 Logo. On by default. |
 | Disc Artwork | Off / On | Shows the theme's disc art: every image keyed on the `ICO` suffix (`<ID>_ICO` in `ART/`), including the theme's own placeholder for it. Turn it off to hide the disc while keeping covers and backgrounds. On by default. |
-| Background Art | Off / On | Shows a game's background image (`<ID>_BG` in `ART/`) when the theme uses one. On by default. |
+| Background Art | Off / On | Shows a game's background image (`<ID>_BG` in `ART/`) when the theme uses one. Off by default. |
 | 3D Save Icons | Off / On | Shows a save icon where the theme has a spot for it (the List and Coverflow views of `<OPL>` do; its PSBBN Flow view does not place one). PS2 titles use the assigned VMC first, then memory cards. PS1 titles read the 2D save icon from POPSTARTER's SLOT0.VMC/SLOT1.VMC or Ember's MC1.vmc/MC2.vmc in the game's save folder; those cards appear after the emulator creates them. Off by default. Themes place it with the [SaveIcon element](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#saveicon). |
 | Cover Art .tar Archive | Off / On | Also reads art from an `ART/art.tar` archive alongside the loose image files. Off by default. |
 | Art Delay | 0 (Instant) / 2 (Fast) / 5 (Medium) / 8 (Standard) | How many frames the cursor must rest on a title before its art starts loading. *0*, the default, loads straight away; a higher value skips art for titles you scroll past. |
@@ -588,5 +592,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/settings.html).
+Source: [settings.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

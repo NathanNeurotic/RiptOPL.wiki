@@ -144,11 +144,11 @@ Two conditions gate it, and both catch people out:
 
 **You do not have to build it yourself**
 
-The Korium and IncebtIon releases also publish IGS-enabled loaders. `RIPTOPL-VARIANTS-<version>.zip` has an
+The standard RiptOPL channel also publishes IGS-enabled loaders. `RIPTOPL-VARIANTS-<version>.zip` has an
 `extras` folder (in-game screenshots and right-to-left language support) and an
 `extras_ds5` folder (the same plus USB DualSense), each with its own `RIPTOPL.ELF`
 and build manifest. Building from source:
-`python tools/build_edition.py korium --configuration extras`. See
+`python tools/build_edition.py riptopl --configuration extras`. See
 [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 
 **RetroAchievements and IGS are mutually exclusive**
@@ -258,5 +258,5 @@ normal play can trigger IGR by accident. Set **Mode 6 — Disable IGR** for that
 
 ---
 
-Source: [igr.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/igr.html).
+Source: [igr.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/igr.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/igr.html).

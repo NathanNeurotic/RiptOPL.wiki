@@ -186,8 +186,8 @@ image. RiptOPL's C\+\+ builds have **NOT been tested** on iLink hardware.
   `mc?:/POPSTARTER/bdma_config.txt` contains exactly `ilink`,
   `usbd.irx` is 48,500 bytes (SHA-256
   `5EA4818BA1CF5207F6D7CADB4C13B5AFA88C37C260750C21155B079A8C18F369`), and
-  `usbhdfsd.irx` is 23,452 bytes (SHA-256
-  `145CF1C0AF130EA7AC5CEC6696AA7E60B5C66A2AC46B8DEA94DB17BB3B911BCC`). A mismatch is on
+  `usbhdfsd.irx` is 27,833 bytes (SHA-256
+  `A5C741565A9015283610E400401C3BBDEA94D3E9C54CE483897F6DBA725AB544`). A mismatch is on
   RiptOPL's external-equip leg; exact files narrow the failure to POPSTARTER/BDMA after handoff.
 - **Native OPL:** the existing iLink alias and dependency corrections are present, but the
   revision 2692 failures show they were not sufficient. No regular IOP module is replaced by this
@@ -351,7 +351,7 @@ Report a RiptOPL UI, configuration or handoff regression in [RiptOPL's tracker](
 
 ## Which build should I download?
 
-Every RiptOPL build uses one SDK, ps2build, so there is no toolchain flavour to choose. Pick an edition: **Korium** (the default theme), **IncebtIon** (the IncebtIon theme) or **RetroAchievements** (Korium with the achievements runtime and its own kit). The Korium and IncebtIon releases also carry `RIPTOPL-VARIANTS-<version>.zip` (pad emulation off, DualSense and extras builds) and `RIPTOPL-DEBUG-<version>.zip` (debug and diagnostic builds).
+Start with the full RiptOPL kit on [`rolling`](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases#channels). Use the RetroAchievements kit if you need achievements, or RiptOPLite for an existing single-device setup. When reporting a problem, include the compiler and source commit from `BUILD-MANIFEST.json`.
 
 Use builds from the same release when comparing behavior. Record the complete version string, which names a nonstandard configuration; a successful build does not prove that it boots on your console. Keep the disk, configuration and selected core unchanged during a comparison. A failure in one configuration is evidence to investigate, not proof by itself of a defect in that configuration.
 
@@ -397,5 +397,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [troubleshooting.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/troubleshooting.html).
+Source: [troubleshooting.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

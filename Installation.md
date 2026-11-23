@@ -12,7 +12,7 @@ built with one SDK, ps2build, into a single PS2 ELF. It is the main line of this
 GSM video-mode handling (including the forced-progressive 1080p mode), DS3/DS4 pad emulation (PADEMU), Virtual Memory Cards,
 PS2RD cheats and parental controls in one file. **In-game screenshots (IGS) and right-to-left (RTL) language support are not in
 the standard loader**; they belong to the `extras` configuration. USB DualSense support is the `ds5`
-configuration. Ready-made loaders for both are in the Korium and IncebtIon releases' `RIPTOPL-VARIANTS-<version>.zip` (see
+configuration. Ready-made loaders for both are in the RiptOPL channel's `RIPTOPL-VARIANTS-<version>.zip` (see
 [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases)). The 1080p picker is gated behind a triple confirmation, and holding **Triangle \+ Cross**
 during console boot forces 480p for the menu only, on displays and connections that accept it.
 
@@ -28,45 +28,23 @@ do not assume it is always `mc0:/OPL/`.
 
 <a name="release-channels"></a>
 
-## Editions
+## Which package to install
 
-RiptOPL publishes three editions, each with its own release channel. They are development builds from
-`rebuild/main`: every build is verified before publication, but none is a compatibility guarantee, so check the
-release notes for the exact build.
+- **Most installations:** download `RIPTOPL-<version>.zip` from [RiptOPL](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling).
+- **RetroAchievements:** download `RIPTOPL-RetroAchievements-<version>.zip` from [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) and follow the [RA setup guide](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
+- **One game device:** once the full kit is installed, [RiptOPLite](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) offers a smaller device-specific loader.
 
-| Edition | Tag | What it is |
-| --- | --- | --- |
-| **Korium** | [`rolling-korium`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | The standard loader with the Korium Komblete theme. Also carries `RIPTOPL-VARIANTS-<version>.zip` and `RIPTOPL-DEBUG-<version>.zip`. |
-| **IncebtIon** | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | The standard loader with the IncebtIon theme. GitHub marks it as Latest. Also carries `RIPTOPL-VARIANTS-<version>.zip` and `RIPTOPL-DEBUG-<version>.zip`. |
-| **RetroAchievements** | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium with the RetroAchievements runtime and the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12) in place of upstream Neutrino, plus the same kit built with the IncebtIon theme. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). |
+Extract the kit to the root of your chosen device. The app is in `APPS/APP_RIPTOPL/` or `APPS/APP_RIPTOPL-RA/`. To install the app on a memory card, import the kit's matching `.psu` with a PS2 save manager. The PSU holds the app files. Put any companion folders required by your selected cores on supported storage.
 
-Download your edition's install kit (`RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip` or
-`RIPTOPL-RetroAchievements-<version>.zip`), unzip it, and either copy its ready app folder
-(`APPS/APP_RIPTOPL/`) to a device or import `APP_RIPTOPL.psu` onto a memory card. See
-[Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for the full asset list.
+**Updating an existing installation**
 
-**Already have RiptOPL installed?**
+From a retired Korium, IncebtIon or RiptOPLLVM channel, install the current full kit once to move to the new channel. Back up your settings and saves. Copy updated `POPS/`, `EMBER/` and `neutrino/` files from the matching kit if you use those cores.
 
-This page is for a **first** install. To update, each channel carries a loose loader whose name and link never change:
-[`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/RIPTOPL.ELF) for Korium,
-[`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-incebtion/RIPTOPL.ELF) for IncebtIon and
-[`RIPTOPL-RA.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF) for RetroAchievements. It is the exact
-loader inside that kit. Overwrite the ELF you already have; `POPS/`, `EMBER/`, `neutrino/` and
-your settings stay where they are. Use the full kit instead if companion folders are missing or the release notes announce updated
-companion cores or modules: replacing only the loader does not update Neutrino or Ember. Back up your configuration and save cards
-before updating.
-
-The Korium, IncebtIon, RetroAchievements and LLVM builds can also do this themselves: **Check for Updates**, just above About
-in the main menu, asks the build's own rolling release for a newer build and, when you press OK, replaces the running ELF after
-checking its SHA-256. It needs RiptOPL started from a memory card or a USB/exFAT drive, a network connection with internet
-access, and the console clock set (**Settings → General \& System → Date and Time**). It replaces only the ELF.
-RiptOPLite, debug and variant builds do not have it. See
-[Check for Updates](https://github.com/NathanNeurotic/RiptOPL/wiki/Check-For-Updates).
-**Not tested on hardware yet.**
+The standard RiptOPL and RetroAchievements main menus offer **Check for Updates** when launched from a memory card or USB/exFAT drive. You need internet access and the correct console clock. The updater checks the loader ELF against the published SHA-256. Companion updates come from the kit. See [Check for Updates](https://github.com/NathanNeurotic/RiptOPL/wiki/Check-For-Updates) for the SHA-256 verification and recovery steps.
 
 **What is inside the install kit?**
 
-Each `RIPTOPL-<edition>.zip` contains:
+Each full install kit contains:
 
 - `APPS/APP_RIPTOPL/` (`APP_RIPTOPL-RA/` in the RetroAchievements kit): the ready-to-install app,
   `RIPTOPL.ELF` with its icons, `title.cfg` and music. Copy the folder into a device's `APPS/`.
@@ -80,7 +58,7 @@ Each `RIPTOPL-<edition>.zip` contains:
 - `EMBER/`: the bundled Ember PS1 core, unmodified and ready for your own BIOS and games.
 - `neutrino/`: the official Neutrino release, extracted as a drag-and-drop folder (`neutrino.elf` \+
   `config/` \+ `modules/`) with RiptOPL's UDPFS config added and its i.LINK pair replaced by RiptOPL's
-  builds (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The RetroAchievements kit carries the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12)
+  builds (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The RetroAchievements kit carries the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14)
   instead (see [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)); an ELF-only update does not install it. It is used by per-game Neutrino launching and
   **network boot (UDPBD/UDPFS)**. Copy the **whole folder**; see step 3 below.
 - `BUILD-MANIFEST.json`, `LICENSE`, `CREDITS` and `README.md`.
@@ -105,11 +83,11 @@ RiptOPL requires a way to boot unsigned ELFs on the PS2. The two most common are
 
 ### 1\. Download the package
 
-Go to the [Releases page](https://github.com/NathanNeurotic/RiptOPL/releases), pick an [edition](#release-channels), and download its install kit: `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip` or `RIPTOPL-RetroAchievements-<version>.zip`. Unzip it locally.
+Go to the [Releases page](https://github.com/NathanNeurotic/RiptOPL/releases), pick an [edition](#release-channels), and download its install kit: `RIPTOPL-<version>.zip` or `RIPTOPL-RetroAchievements-<version>.zip`. Unzip it locally.
 
-### 2\. Copy RIPTOPL.ELF to your boot location
+### 2\. Copy the loader to your boot location
 
-The loader is `APPS/APP_RIPTOPL/RIPTOPL.ELF` inside the kit. The simplest install is to copy the whole `APPS/APP_RIPTOPL/` folder into a device's `APPS/` (or import `APP_RIPTOPL.psu` onto a memory card) and point your launcher at the `RIPTOPL.ELF` inside it. Where the ELF goes depends on your boot method:
+For the standard kit, the loader is `APPS/APP_RIPTOPL/RIPTOPL.ELF`. The simplest standard install is to copy the whole `APPS/APP_RIPTOPL/` folder into a device's `APPS/` or import `APP_RIPTOPL.psu` onto a memory card. For the RetroAchievements kit, use `APPS/APP_RIPTOPL-RA/RIPTOPL-RA.ELF`, the matching `APPS/APP_RIPTOPL-RA/` folder and `APP_RIPTOPL-RA.psu` instead. Point your launcher at the ELF from the package you downloaded. Where the ELF goes depends on your boot method:
 
 - **FMCB** — copy `RIPTOPL.ELF` to a folder on a device that your launcher can access, such as a USB drive or memory card, then add a FMCB menu entry pointing to it. A common convention is `mass:/APPS/RIPTOPL/RIPTOPL.ELF` or `mc0:/RIPTOPL/RIPTOPL.ELF`.
 - **FHDB** — copy into an HDD partition the same way FHDB expects its launch targets.
@@ -180,10 +158,10 @@ defaults. Existing saved settings override them, and updating the ELF does not r
 | Setting | Default | Where to change |
 | --- | --- | --- |
 | Menu aspect ratio | 4:3 (Widescreen off) | Interface |
-| Theme | \<OPL\> (built-in) | Interface |
-| Theme View | Default (List for \<OPL\>); Coverflow, PSBBN Flow and Grid are optional views | Interface, or hold L3 |
-| Cover Art | On | Interface → Artwork Settings |
-| Per-game background art | Off in Korium and RetroAchievements; On in IncebtIon | Interface → Artwork Settings |
+| Theme | \<OPL\> (built-in) | Theme Settings |
+| Theme View | Default (List for \<OPL\>); Coverflow, PSBBN Flow and Grid are optional views | Theme Settings, or hold L3 |
+| Cover Art | On | Theme Settings |
+| Per-game background art | Off | Theme Settings |
 | Notifications (popups) | On | Interface |
 | PS2 Logo | On | Game Launching |
 | Sound effects, boot sound, background music | Off (stored volume 90\) | Audio Settings |
@@ -288,5 +266,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/install.html).
+Source: [install.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

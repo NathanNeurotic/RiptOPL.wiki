@@ -1,75 +1,37 @@
 # Releases and packages
 
-Three editions and five release channels, one SDK: ps2build. Every channel is rebuilt from
-`rebuild/main` and verified before it is published; channels can briefly differ while builds run, so match source commits from each
-release's notes or `BUILD-MANIFEST.json`. GCC builds the Korium, RetroAchievements, IncebtIon and
-RiptOPLite channels; RiptOPLLVM is a separate LLVM/Clang pre-release.
-
-<a name="recommended"></a>
-
-**Which download do I want?**
-
-Take the **full install kit** of one edition:
-[`RIPTOPL-Korium-<version>.zip`](#how-to-pull), `RIPTOPL-IncebtIon-<version>.zip` or, for achievements,
-`RIPTOPL-RetroAchievements-<version>.zip`. The Korium, RetroAchievements and IncebtIon release notes open with a **Recommended download** line
-that links that kit. Everything else on a release is optional: a loader ELF to update an existing install, a memory-card PSU,
-variant, debug and bug-report builds, RiptOPLite single-device loaders and the LLVM pre-release.
+For a first installation, choose the full [RiptOPL kit](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling). Choose the [RetroAchievements kit](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) if you use xeRAbora. The [RiptOPLite channel](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) supplies smaller loaders for existing installations that use one game device. All three channels use the built-in PSBBN theme, with List, Grid, Coverflow and PSBBN Flow views.
 
 <a name="channels"></a>
 
 ## Editions and channels
 
-| Edition | Channel | Contents |
+| Edition | Channel | Download |
 | --- | --- | --- |
-| Korium | [rolling-korium](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) | Standard loader with Korium Komblete graphics and layout. Also carries the variant and debug builds. |
-| RetroAchievements | [rolling-ra](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Korium theme with the RetroAchievements runtime, the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12) (in place of upstream Neutrino) and the xeRAbora client shortcut, plus the same kit built with the IncebtIon theme. |
-| IncebtIon | [rolling-incebtion](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) | Standard loader with the IncebtIon built-in theme. Also carries the variant and debug builds. GitHub marks this channel as Latest. |
-| RiptOPLite | [rolling-lite](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) | One Korium loader per game device (USB, MX4SIO, iLink, HDD, SMB, UDPBD, UDPFS, MMCE), smaller and with less to load at start-up, plus a RetroAchievements ZIP per device. No install kit: it goes onto an existing Korium or RetroAchievements install. See [RiptOPLite](#riptoplite). |
-| RiptOPLLVM | [rolling-llvm](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-llvm) | rebuild/main built with the LLVM/Clang toolchain: Korium and Korium RetroAchievements kits, their ELFs, PSUs, variant, debug and bug-report builds, and every RiptOPLite build. No IncebtIon. Marked pre-release, never Latest. See [RiptOPLLVM](#riptopllvm). |
-
-**Development builds**
-
-Every channel is a development build. Publication checks the source commit, clean state, SDK consistency, file inventory and checksums, but a passing build does not mean it has been tested on your console, storage and settings. Check the release notes for the exact commit. Builds that are not published yet are in the [Rolling Release](https://github.com/NathanNeurotic/RiptOPL/actions/workflows/rolling-release.yml) runs as workflow artifacts.
+| RiptOPL | [`rolling`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling) | Standard full kit, built with LLVM/Clang and marked Latest. Choose `RIPTOPL-<version>.zip`. |
+| RetroAchievements | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Full GCC kit with the pinned NULD runtime and a xeRAbora shortcut. Choose `RIPTOPL-RetroAchievements-<version>.zip`. |
+| RiptOPLite and RiptOPLite RA | [`rolling-lite`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) | GCC loaders for individual game devices. The standard loaders are ELFs, and RA loaders come in ZIPs with the matching runtime. |
 
 <a name="rolling-assets"></a>
 
 ## What each channel carries
 
-| Asset | What it is |
-| --- | --- |
-| `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-IncebtIon-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip` | The full install kit: `APPS/` with the ready app, matching `ART/`, the app PSU, `POPS/` with every BDMA pair, the licensed `EMBER/` core, the official Neutrino release as `neutrino/` with RiptOPL's UDPFS config and i.LINK pair (the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12) in the RetroAchievements kits), external-tool shortcuts, license, credits, the usmb2 licence and build manifest. |
-| `RIPTOPL.ELF` (`RIPTOPL-RA.ELF` in RetroAchievements) | The exact loader used in that kit, under a name and link that never change. Use it to update an existing install. |
-| `APP_RIPTOPL.psu` (`APP_RIPTOPL-RA.psu`) | The app's own files as one memory-card save, for a PS2 save manager. |
-| `RIPTOPL-LANGS-<version>.zip` | Every translation and the font its script needs, one folder per language. See [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages). |
-| `RIPTOPL-src-<version>.zip` | Git's source archive of the exact built commit. |
-| `LICENSE-USMB2.txt` | The MIT licence of [usmb2](https://github.com/sahlberg/usmb2), by [Ronnie Sahlberg](https://github.com/sahlberg), which every loader embeds for SMB2 browsing (see [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb)). The kit and every bundle zip below carry the same text. A `LICENSE-LIBSMB2.txt` still listed on a release is left over from builds before the switch to usmb2; the current loader does not contain libsmb2. |
-| `BUILD-MANIFEST.json`, `SHA256SUMS.txt` | Build identity and asset checksums. |
+Both full kits include the matching app under `APPS/`, artwork, a PSU app save, `POPS/` drivers, `EMBER/`, the bundled Neutrino runtime, licenses and credits. Both channels publish the packed ELF, source snapshot, language pack, build manifest and SHA-256 checksums. Sony BIOS and emulator files must be supplied separately where required.
 
-Every channel carries extra builds, built with its own theme, each as one folder per configuration with its own `RIPTOPL.ELF` and manifest,
-built from the same commit and SDK as the kit:
+- **RiptOPL:** `RIPTOPL-VARIANTS-<version>.zip` contains `pademu0`, `ds5`, `extras` and `extras_ds5`. `RIPTOPL-DEBUG-<version>.zip` contains diagnostic configurations. `RIPTOPL-BUGREPORT-<version>.zip` contains the unpacked diagnostic loader and reporting instructions.
+- **RetroAchievements:** `RIPTOPL-RA-VARIANTS-<version>.zip` contains `pademu0` and unpacked loader builds. Use the runtime packaged with the RA release.
 
-- **Korium** and **IncebtIon**: `RIPTOPL-VARIANTS-<version>.zip` with `pademu0` (pad emulation compiled out), `ds5`
-  (USB DualSense), `extras` (in-game screenshots and right-to-left languages) and `extras_ds5`; and
-  `RIPTOPL-DEBUG-<version>.zip` with every debug and diagnostic configuration (`dtl`, `diag`,
-  `debug`, `debug_uart`, `ingame_debug`, `iopcore_debug`, `eesio_debug`,
-  `ingame_debug_uart`, `iopcore_debug_uart`, `ingamediag`).
-- **RetroAchievements**: `RIPTOPL-RA-VARIANTS-<version>.zip` with `pademu0`, and the IncebtIon-theme kit as
-  `RIPTOPL-RetroAchievements-IncebtIon-<version>.zip`, `RIPTOPL-RA-IncebtIon.ELF`,
-  `APP_RIPTOPL-RA-IncebtIon.psu` and `RIPTOPL-RA-VARIANTS-IncebtIon-<version>.zip`. Inside that kit the app is still `APP_RIPTOPL-RA`.
-
-The **Korium** and **IncebtIon** channels also carry `RIPTOPL-BUGREPORT-<version>.zip`: their `diag` build before compression, with a README on what to send. See [Launch diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics-Guide#bug-report-build).
-
-Standard kits never include RetroAchievements resources. No BIOS or Sony emulator file is distributed.
+For the supported options and exact toolchains, see [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations) and the [release contract](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference).
 
 <a name="riptoplite"></a>
 
 ## RiptOPLite: one loader per game device
 
-[rolling-lite](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) is for consoles that play from one device only. Each build is the Korium edition with
-that device's game drivers alone; the memory card (MMCE) and network modules stay in every build, and the RetroAchievements builds also
+[rolling-lite](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) is for consoles that play from one device only. Each standard build includes
+the game drivers for its chosen device; the memory card (MMCE) and network modules stay in every build, and the RetroAchievements builds also
 keep everything RetroAchievements uses on any device.
 
-| Device | Korium | RetroAchievements |
+| Device | Standard | RetroAchievements |
 | --- | --- | --- |
 | USB | `RIPTOPLITE-USB.ELF` | `RIPTOPLITE-RA-USB-<version>.zip` |
 | MX4SIO | `RIPTOPLITE-MX4SIO.ELF` | `RIPTOPLITE-RA-MX4SIO-<version>.zip` |
@@ -80,8 +42,7 @@ keep everything RetroAchievements uses on any device.
 | UDPFS (Files and IMG) | `RIPTOPLITE-UDPFS.ELF` | `RIPTOPLITE-RA-UDPFS-<version>.zip` |
 | MMCE | `RIPTOPLITE-MMCE.ELF` | `RIPTOPLITE-RA-MMCE-<version>.zip` |
 
-HTTP and PC Card CF have no lite build. A Korium lite ELF replaces `RIPTOPL.ELF` in an existing Korium install and needs
-nothing else. RetroAchievements needs files outside the loader (NULD's Neutrino RA runtime, formerly ORBIT), so each RA lite download is a ZIP with the
+HTTP and PC Card CF have no lite build. A standard Lite ELF can replace `RIPTOPL.ELF` in an existing RiptOPL installation. Keep the companion folders for any cores you use. RetroAchievements needs files outside the loader (NULD's Neutrino RA runtime, formerly ORBIT), so each RA lite download is a ZIP with the
 ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying where each goes. A lite loader shares the full
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt` and
@@ -89,75 +50,39 @@ on its own device, a memory card or a USB stick. The channel also carries `BUILD
 
 <a name="riptopllvm"></a>
 
-## RiptOPLLVM: the LLVM pre-release
+## Moving from an earlier edition
 
-[rolling-llvm](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-llvm) builds `rebuild/main` with the GCC channels' SDK pin, using
-the pinned ps2build LLVM/Clang toolchain and matching LLVM ports; its notes name the commit it was built from. It carries `RIPTOPL-Korium-<version>.zip`,
-`RIPTOPL-RetroAchievements-<version>.zip`, `RIPTOPL.ELF`, `RIPTOPL-RA.ELF`, both PSUs,
-`RIPTOPL-VARIANTS`, `RIPTOPL-DEBUG`, `RIPTOPL-BUGREPORT` and `RIPTOPL-RA-VARIANTS` zips,
-all sixteen RiptOPLite builds, separate Korium and RetroAchievements language packs (`RIPTOPL-LANGS`, `RIPTOPL-RA-LANGS`),
-a source snapshot, one `BUILD-MANIFEST.json` for every LLVM build and `SHA256SUMS.txt`. Every manifest must show
-`compiler: llvm` before it publishes. It replaces no GCC asset or tag. Start with the GCC kits unless you want to test LLVM:
-it has not been shown to behave the same as GCC on hardware.
+Older Korium, IncebtIon and RiptOPLLVM installations use earlier channel names. Switch once by downloading and installing the full current kit manually. Back up your settings and saves first. Copy the companion folders with the new kit so the installed loader, Neutrino and POPStarter drivers agree. The standard RiptOPL kit now uses LLVM/Clang.
 
 <a name="install"></a>
 
-## Installing
+## Installing and updating
 
-Use the edition's full install ZIP, extract it to the device root, and launch its app from `APPS/`. The accompanying PSU contains only the app and its direct metadata files for memory-card installation. Keep the bundled POPS, EMBER and neutrino folders beside APPS when using those cores; supply your own required BIOS/emulator components. See [Installation](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation) and [PS1 games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
+Use [Install \& First Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation) to copy the app and companion files. Standard RiptOPL and RetroAchievements can check their own channels from the main menu after that first manual migration. The updater replaces the ELF. Read the release notes to see when to update the companion folders separately.
 
 <a name="identity"></a>
 
 ## Identify a tested build
 
-Report the edition, source commit, SDK component versions and compiler from `BUILD-MANIFEST.json`, plus your hardware, storage backend and relevant settings. Verify downloads against `SHA256SUMS.txt`. The in-loader version names the edition, and any nonstandard configuration. The older ps2dev/official pinned and rolling SDK flavours belong to the [legacy Open-PS2-Loader edition's release history](https://github.com/NathanNeurotic/Open-PS2-Loader/releases); they are not built here.
+Report the source commit, edition, configuration and compiler from `BUILD-MANIFEST.json`, plus your PS2 model, storage device, launch core and exact result. Verify the download with its channel's `SHA256SUMS.txt`.
 
 <a name="how-to-pull"></a>
 
 ## Stable download links
 
-Every ZIP name ends with the build version, for example `RIPTOPL-Korium-v1.2.0-Beta-4229.zip`, and the release notes name that version at the top, so a download always says which build it is. The loader ELF, the app `.psu`, `LICENSE-USMB2.txt`, `BUILD-MANIFEST.json` and `SHA256SUMS.txt` keep fixed names, so these links always fetch the newest published build of that edition:
-
-| Edition | Install kit | Loader only |
-| --- | --- | --- |
-| Korium | [`rolling-korium`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) → `RIPTOPL-Korium-<version>.zip` | [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/RIPTOPL.ELF) |
-| IncebtIon | [`rolling-incebtion`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) → `RIPTOPL-IncebtIon-<version>.zip` | [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-incebtion/RIPTOPL.ELF) |
-| RetroAchievements | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) → `RIPTOPL-RetroAchievements-<version>.zip` | [`RIPTOPL-RA.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF) |
-| RetroAchievements, IncebtIon theme | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) → `RIPTOPL-RetroAchievements-IncebtIon-<version>.zip` | [`RIPTOPL-RA-IncebtIon.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA-IncebtIon.ELF) |
-| RiptOPLite | [`rolling-lite`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) → `RIPTOPLITE-RA-<DEVICE>-<version>.zip` (RA only) | `RIPTOPLITE-<DEVICE>.ELF` (fixed name, same `download/rolling-lite/` path) |
-| RiptOPLLVM | [`rolling-llvm`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-llvm) → `RIPTOPL-Korium-<version>.zip`, `RIPTOPL-RetroAchievements-<version>.zip` | [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-llvm/RIPTOPL.ELF), [`RIPTOPL-RA.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-llvm/RIPTOPL-RA.ELF) |
-
-For a script, fetch `SHA256SUMS.txt` from the channel, read the kit's current name from it and check the download against it, for example
-
-```
-curl -LO https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/SHA256SUMS.txt
-kit=$(grep -o 'RIPTOPL-Korium-v[^ ]*\.zip' SHA256SUMS.txt)
-curl -LO "https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-korium/$kit"
-sha256sum -c --ignore-missing SHA256SUMS.txt
-```
+Install ZIP names include the version. For a loader-only replacement, use [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling/RIPTOPL.ELF) or [`RIPTOPL-RA.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF). Match the loader to the kit already installed.
 
 <a name="bundled-neutrino"></a>
 
 ## Bundled Neutrino core
 
-The Korium and IncebtIon kits carry the newest build of [ps2max32/neutrino](https://github.com/ps2max32/neutrino/releases)'s
-`latest` development release at the time the kit was built (each channel's release notes name the included build, for example `v1.8.0-61-g7be8de2`), unmodified apart from RiptOPL's UDPFS config and i.LINK pair
-(see [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino)). It is newer than Neutrino v1.8.0, which is what text cheats under Neutrino need
-(see [Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/Cheats#neutrino)). The RetroAchievements kits carry the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.12](https://github.com/danielnuld/nuld/releases/tag/v1.2.12) instead, which is built on
-Neutrino v1.8.0 (see [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)). An ELF-only update never changes the
-`neutrino/` folder; copy it from the kit when the release notes say it changed.
+The standard kit uses the [Neutrino development release](https://github.com/ps2max32/neutrino/releases/tag/latest) selected at packaging time, with RiptOPL's UDPFS configuration and i.LINK drivers. The RetroAchievements kit uses [NULD v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14) (formerly ORBIT). Use each kit's own `neutrino/` folder. See [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) and [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
 
 <a name="test-artifacts"></a>
 
 ## Download a PR or Actions test build
 
-A test build belongs to one GitHub Actions run and commit, separate from the release channels. Open the run you were given,
-check its commit, sign in to GitHub and download the requested ZIP under **Artifacts**: `release-<edition>` is a
-complete install kit, `variant-<edition>-<configuration>` is one configuration's ELF, manifest, licences and `CREDITS`,
-and `lite-<device>` or `lite_ra-<device>` is one RiptOPLite build. The [RiptOPLLVM](https://github.com/NathanNeurotic/RiptOPL/actions/workflows/rolling-llvm.yml)
-workflow has its own runs. Artifacts
-expire; an expired one needs a new run. See [Test builds](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds)
-for every artifact name and what a useful report contains.
+Open the supplied Actions run and verify the commit. Under Artifacts, `release-riptopl-attempt<run>` and `release-ra-attempt<run>` contain their full kits. Variant and Lite artifacts carry individual loader builds. Test artifacts expire. See [Test builds](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds) for artifact names and report details.
 
 <a name="changes"></a>
 
@@ -184,12 +109,12 @@ With ps2build installed, run from the repository root:
 ```
 python tools/assets.py fetch
 python tools/assets.py lang
-python tools/build_edition.py korium
-python tools/build_edition.py korium --configuration extras
+python tools/build_edition.py riptopl
+python tools/build_edition.py riptopl --configuration extras
 ```
 
-The editions are `korium`, `ra`, `incebtion` and `ra_incebtion`, and
-`lite` and `lite_ra` with `--device <device>` for RiptOPLite. Add `--toolchain llvm` for an LLVM build. See
+Build `riptopl` for the standard LLVM loader, `ra` for GCC RetroAchievements, or
+`lite` and `lite_ra` with `--device <device>` for RiptOPLite. See
 [ROLLING\_RELEASE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference) and
 [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations).
 
@@ -234,5 +159,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/releases.html).
+Source: [releases.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

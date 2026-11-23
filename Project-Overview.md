@@ -21,57 +21,35 @@ APA \& EXFAT
 
 <a name="interface-preview-title"></a>
 
-## Your collection, your view
+## The built-in PSBBN theme
 
-Korium and IncebtIon, together. The same sample collection, artwork and release source, shown in both editions. Open any capture at full size.
+Use **Settings → Theme Settings → Theme View** or hold **L3** to switch layouts while browsing the same library. The button bar stays in the same position across layouts and labels L3 **View/Filter**. Tap it to cycle the library filters.
 
-[![Five-cover carousel — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
+[![List](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)
 
-Five-cover carousel — Korium
+List
 
-[![Five-cover carousel — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/coverflow-five.png)
+[![Coverflow (3)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-three.png)
 
-Five-cover carousel — IncebtIon
+Coverflow (3)
 
-**Compare the list, PSBBN Flow and game information**
+[![Coverflow (5)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/coverflow-five.png)
 
-[![Classic list — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/list.png)
+Coverflow (5)
 
-Classic list — Korium
+[![PSBBN Flow](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
 
-[![Classic list — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/list.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/list.png)
+PSBBN Flow
 
-Classic list — IncebtIon
+[![Grid](https://nathanneurotic.github.io/RiptOPL/assets/ui/grid.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/grid.png)
 
-[![PSBBN Flow — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/psbbn-flow.png)
+Grid
 
-PSBBN Flow — Korium
+[![Grid (7×2)](https://nathanneurotic.github.io/RiptOPL/assets/ui/grid-7x2.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/grid-7x2.png)
 
-[![PSBBN Flow — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/psbbn-flow.png)
+Grid (7×2)
 
-PSBBN Flow — IncebtIon
-
-[![Game information — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)
-
-Game information — Korium
-
-[![Game information — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/info-okami.png)
-
-Game information — IncebtIon
-
-
-
-**Watch the library views in motion**
-
-[Download Korium tour](https://nathanneurotic.github.io/RiptOPL/assets/ui/library-tour.mp4).
-
-Korium — 24 seconds, silent. [GIF](https://nathanneurotic.github.io/RiptOPL/assets/ui/library-tour.gif).
-
-[Download IncebtIon tour](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/library-tour.mp4).
-
-IncebtIon — 24 seconds, silent. [GIF](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/library-tour.gif).
-
-v1.2.0-Beta-4052 in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2). Twelve non-bootable documentation sample titles. [All paired captures, artwork credits and recording notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2). See [menu screenshots, capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
 <a name="first-boot"></a>
 
@@ -93,9 +71,11 @@ The settings home follows boot-directory discovery or **Custom Settings Path**; 
 
 **Choose your download**
 
-[Korium](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-korium) and [IncebtIon](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-incebtion) are the standard full kits with different built-in themes. The [RetroAchievements channel](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) offers either theme with the achievement runtime; follow the [RA setup guide and limits](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements). Installing the other RA theme replaces the same `APP_RIPTOPL-RA` app.
+- [**RiptOPL**](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling) — standard LLVM/Clang install kit.
+- [**RetroAchievements**](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) — full GCC kit with the achievement runtime and [PC companion setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
+- [**RiptOPLite**](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) — smaller GCC loaders for one game device, with and without RetroAchievements.
 
-[RiptOPLite](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) offers smaller, single-device loaders. [RiptOPLLVM](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-llvm) is the separate LLVM/Clang pre-release channel for Korium, Korium RA and Lite builds. Start with the standard GCC kits unless you specifically want to test LLVM. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for packages and installation details.
+Install the current full kit once when moving from an older edition. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for package contents.
 
 <a name="ripps2"></a>
 
@@ -107,10 +87,10 @@ The settings home follows boot-directory discovery or **Custom Settings Path**; 
 
 ## Explore RiptOPL
 
-- **Coverflow view (optional)** — a centered cover-art carousel with reflection, animated scrolling, three- or five-cover views, and aspect-correct covers in 4:3 and widescreen. Tunable live under **Coverflow Settings**.
+- **Coverflow view (optional)** — a centered cover-art carousel with reflection, animated scrolling, three- or five-cover views, and aspect-correct covers in 4:3 and widescreen. Tunable live under **Layout Settings**.
 - **[Optional PSBBN Flow view](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow)** — [darkladark](https://github.com/dnunezx)'s Collection-style perspective fan, with a large focal cover on the right and a diminishing tail on the left. Pick it under Theme View or hold L3; sources, artwork and launch actions are shared, and R3 remains Favorite.
 - **[In-Game Menu (beta)](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu)** — from [akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2): the reset combination pauses an OPL-core game under a panel with Resume, live Cheats, Achievements (RetroAchievements editions), Exit Game and Power Off, with a silent pause and the exact picture back on Resume. Off by default under Settings → Game Launching. NOT TESTED on hardware.
-- **[Multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views)** — one theme can offer List, Coverflow, PSBBN Flow and Grid views (Grid arranges covers in rows and columns). Pick one under **Settings → Interface → Theme View**, or hold L3 for half a second on the main page. Idea and design: [KrahJohlito](https://github.com/KrahJohlito).
+- **[Multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views)** — one theme can offer List, Coverflow, PSBBN Flow and Grid views (Grid arranges covers in rows and columns). Pick one under **Settings → Theme Settings → Theme View**, or hold L3 for half a second on the main page. Idea and design: [KrahJohlito](https://github.com/KrahJohlito).
 - **Favorites tab** — press **R3** to star any game; a virtual Favorites page gathers starred games from
   every device, with its own PS2, PS1, ELF, All in One and Recent views. See the one-way migration note above.
 - **Neutrino external core (per-game)** — hand a game to an external `neutrino.elf` instead of OPL's
@@ -263,5 +243,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/index.html).
+Source: [index.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

@@ -7,7 +7,7 @@ game, and at boot.
 
 **Select Button** (*Settings → Controller Settings*) swaps which face button confirms. The tables use
 **Cross \= confirm, Circle \= back**, which is the default everywhere except **Japanese consoles**, where RiptOPL starts with Circle as confirm to match the regional convention. Saved preferences override that. Swap the two in these tables when Circle is selected, including on Settings screens, and follow the on-screen hints.\
-**Coverflow and PSBBN Flow** (*Settings → Interface → Theme*) rotate the navigation axis on the game list. Both layouts
+**Coverflow and PSBBN Flow** (*Settings → Theme Settings → Theme View*) rotate the navigation axis on the game list. Both layouts
 are given below.
 
 <a name="game-list"></a>
@@ -22,10 +22,10 @@ are given below.
 | **Circle** | Go up one folder level *(or launch, if Circle is your select button)* |
 | **Triangle** | Per-game settings for the selected title |
 | **Square** | Game info page — cover, screenshots, size, disc type |
-| **L1 / R1** | Previous / next page of the list; both wrap around at the ends |
+| **L1 / R1** | Previous / next page in List and Grid. Jump 15 titles in Coverflow and PSBBN Flow. Wraps at either end. |
 | **L2** | Jump to the first page |
 | **R2** | Jump to the last page |
-| **L3** | Tap: cycle this page's library view (PS2 / PS1 / Both / …; All, PS2, PS1, Apps, Favorites and Recent on All Games). Hold for half a second: switch to the next [theme view](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) (List, Coverflow (3), Coverflow (5), PSBBN Flow, Grid) when the theme offers more than one; the tap then acts on release. |
+| **L3** | **View/Filter**. Tap to cycle the library filters (such as PS2, PS1 and Mixed). On All Games the cycle also includes Apps, Favorites and Recent. Hold for half a second to switch to the next [theme view](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) when the theme offers more than one. In that case, a tap acts on release. The **Hold for Theme** and **Tap for Filter** tips show the L3 icon when the other action is available. |
 | **R3** | Star or un-star the selected title as a Favorite (also on All Games and Recent rows) |
 | **Start** | Open the main menu |
 | **Select** | Refresh the current device list |
@@ -43,14 +43,16 @@ every menu keep the standard layout.
 
 | Button | List view, such as \<OPL\> | Coverflow / PSBBN Flow | Grid |
 | --- | --- | --- | --- |
-| **Up / Down** | Move through the list | Switch device page | Move one row, keeping the column; stops at the top and bottom rows |
+| **Up / Down** | Move through the list | Switch device page; Coverflow uses its left vertical device list | Move one row, keeping the column. With the device sidebar, wrap between the first and last rows; with `<block>_devices=0`, switch device page from the top or bottom row |
 | **Left / Right** | Switch device page | Move through the carousel | Move one cover; Left on the first column opens the device sidebar, when the theme shows one |
-| **L1 / R1** | Page up / down the list | Page up / down the list | Turn a whole page of covers, keeping your place on it (or the last cover, on a short last page); wraps at either end, and does nothing when every cover fits on one page |
+| **L1 / R1** | Page up / down the list | Jump 15 titles, wrapping at the ends | Turn a whole page of covers, keeping your place on it (or the last cover, on a short last page); wraps at either end, and does nothing when every cover fits on one page |
 | **Right stick** | — | — | Hold to one side: turn the selected case over to its back cover, and back |
 
-In Grid's device sidebar, **Up / Down** switch device page (the grid follows at once) and **Right**, **Cross** or **Circle** go back to the covers. A theme can drop the sidebar (`<block>_devices=0`); Up/Down then switch device page from the top and bottom rows, and Left on the first column goes to the last cover of the row above.
+In Grid's device sidebar, **Up / Down** only moves the highlight. **Cross** activates an inactive highlighted device and returns to its covers; on the active device it only returns to the covers. **Right** or **Circle** also returns without activating a different device. A theme can drop the sidebar (`<block>_devices=0`); Up/Down then switch device page from the top and bottom rows, and Left stops at the first column.
 
-Every other button is unchanged, including **R3 \= toggle Favorite**. Choose PSBBN Flow in the Theme picker; R3 does not switch displays. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow).
+Coverflow shows devices in a left vertical list. **Up / Down** switches the active device immediately; **Left / Right** stays with the covers. No focus change or Cross press is needed.
+
+Other controls include **R3 \= toggle Favorite**. Choose PSBBN Flow under Settings → Theme Settings → Theme View; R3 does not switch displays. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow).
 
 <a name="button-notes"></a>
 
@@ -255,5 +257,5 @@ This is menu rumble only, and is independent of in-game vibration, which is the 
 
 ---
 
-Source: [controls.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/controls.html).
+Source: [controls.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/controls.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/controls.html).

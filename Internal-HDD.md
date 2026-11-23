@@ -240,6 +240,12 @@ In `conf_apps.cfg`, use `mass:` as the device prefix (the same as USB).
 
 APA-Jail lets APA/PFS system storage coexist with an MBR exFAT game area. Games stored as files appear through the exFAT BDM list. For an APA launch, RiptOPL normally uses exFAT for settings, with existing settings and explicit redirects deciding the final home. See the [complete APA-Jail guide below](#guide-apa-jail-apapfs-and-exfat-on-the-same-disk) for migration, exceptions, supported layouts and safety.
 
+<a name="exfat-launch"></a>
+
+### Native OPL and Neutrino launches
+
+The internal ATA exFAT launch hang in the LLVM build was fixed and the native OPL path was retested on a physical PS2. Neutrino uses quick boot with the drive already mounted to map the ISO before the reset. You can leave **PS2 Logo** enabled for this path. Neutrino with the logo enabled still needs a physical-console retest. [Native ATA fix](https://github.com/NathanNeurotic/RiptOPL/pull/481) · [Neutrino setup](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
+
 <a name="exfat-ps1"></a>
 
 ### PS1 games on exFAT (BDMA equip)
@@ -466,5 +472,5 @@ The fixes in [PR #894](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/89
 
 ---
 
-Source: [hdd.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/hdd.html).
+Source: [hdd.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/hdd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/hdd.html).

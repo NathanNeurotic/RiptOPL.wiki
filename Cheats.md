@@ -145,15 +145,11 @@ lists known-working codes for specific titles.
 
 ## Enabling cheats for a game
 
-Paired emulator captures: Korium and IncebtIon Beta-4052, using the same non-bootable documentation samples. [Capture notes and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
-[![Per-game Cheat Settings — Korium](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)
+[![Per-game Cheat Settings](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/cheat-settings.png)
 
-Per-game Cheat Settings — Korium
-
-[![Per-game Cheat Settings — IncebtIon](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/cheat-settings.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/incebtion/cheat-settings.png)
-
-Per-game Cheat Settings — IncebtIon
+Per-game Cheat Settings
 
 ### Open Game Settings
 
@@ -309,5 +305,5 @@ if the source is set to Global). The relevant config keys are:
 
 ---
 
-Source: [cheats.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/cheats.html).
+Source: [cheats.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/cheats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/cheats.html).

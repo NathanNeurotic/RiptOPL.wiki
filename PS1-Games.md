@@ -344,7 +344,7 @@ license notices and verified hashes accompany the drivers in `POPS/UDPFS-NOTICES
 POPSTARTER's stock driver handles ordinary USB FAT32. USB exFAT and the MX4SIO, MMCE, ATA and
 iLink transports need matching external block-device modules (the BDMAssault / "BDMA" drivers). RiptOPL
 *equips* them onto your memory card from **Settings → PS Emulation Settings** — you supply the module
-files, RiptOPL copies the right pair to `mc?:/POPSTARTER/`. **VCD BDMA Apply on Launch**
+files. RiptOPL uses `mc0:/POPSTARTER/` for BDMA whenever Slot 1 has a card, creating the folder there when needed. It uses `mc1:/POPSTARTER/` only when Slot 1 is empty. **VCD BDMA Apply on Launch**
 ships **On**, so by default the matching pair is equipped automatically immediately before each VCD
 launch and the manual **BDMA Source** / **BDMA Mode** pickers stay hidden; turn it **Off** to
 equip by hand instead.
@@ -367,10 +367,12 @@ copies them to the card as `usbd.irx` \+ `usbhdfsd.irx`.
 The card should contain `mc?:/POPSTARTER/bdma_config.txt` with exactly `ilink`,
 `usbd.irx` at 48,500 bytes (SHA-256
 `5EA4818BA1CF5207F6D7CADB4C13B5AFA88C37C260750C21155B079A8C18F369`), and
-`usbhdfsd.irx` at 23,452 bytes (SHA-256
-`145CF1C0AF130EA7AC5CEC6696AA7E60B5C66A2AC46B8DEA94DB17BB3B911BCC`). Missing or different
+`usbhdfsd.irx` at 27,833 bytes (SHA-256
+`A5C741565A9015283610E400401C3BBDEA94D3E9C54CE483897F6DBA725AB544`). Missing or different
 files identify RiptOPL's external-equip leg; exact files narrow the remaining failure to the
 POPSTARTER/BDMA reinitialization leg.
+
+The bundled i.LINK driver retries transient configuration ROM reads after reset. Update the drive's `POPS/` folder from the current kit. See the [i.LINK hardware retest](https://github.com/NathanNeurotic/RiptOPL/issues/86) for current status.
 
 ### BDMA Mode
 
@@ -524,11 +526,11 @@ re-documented here:
 
 ## PS1 save icons
 
-**Artwork Settings → 3D Save Icons** also displays PS1 save artwork, using the card's 2D icon. POPSTARTER cards are `SLOT0.VMC`/`SLOT1.VMC` in the VCD's accompanying save folder; Ember cards are `MC1.vmc`/`MC2.vmc` inside the listed game folder. Launch the game and create a save first. These emulator cards are separate from the PS2 `VMC/<name>.bin` assignments.
+**Theme Settings → 3D Save Icons** also displays PS1 save artwork, using the card's 2D icon. POPSTARTER cards are `SLOT0.VMC`/`SLOT1.VMC` in the VCD's accompanying save folder; Ember cards are `MC1.vmc`/`MC2.vmc` inside the listed game folder. Launch the game and create a save first. These emulator cards are separate from the PS2 `VMC/<name>.bin` assignments.
 
 **Detailed reference:** [PS1/VCD reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference).
 
 ---
 
-Source: [ps1-vcd.html @ 626e3c3adfe3](https://github.com/NathanNeurotic/RiptOPL/blob/626e3c3adfe374bd24bb03b14cdf8f123a62f712/ps1-vcd.html).
+Source: [ps1-vcd.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/ps1-vcd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).
