@@ -224,5 +224,5 @@ then reports a disc error. It will not sit there reconnecting forever.
 
 ---
 
-Source: [http.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/http.html).
+Source: [http.html @ a1017fcd3853](https://github.com/NathanNeurotic/RiptOPL/blob/a1017fcd3853c3b1cb75d3c088f69f06ea0bd644/http.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/http.html).

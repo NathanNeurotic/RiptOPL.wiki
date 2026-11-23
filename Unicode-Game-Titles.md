@@ -90,5 +90,5 @@ Source reference: [full documentation](https://github.com/NathanNeurotic/RiptOPL
 
 ---
 
-Source: [unicode-titles.html @ fb3a960acbb8](https://github.com/NathanNeurotic/RiptOPL/blob/fb3a960acbb877e63497d3c0b79707ac6d85fb34/unicode-titles.html).
+Source: [unicode-titles.html @ a1017fcd3853](https://github.com/NathanNeurotic/RiptOPL/blob/a1017fcd3853c3b1cb75d3c088f69f06ea0bd644/unicode-titles.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/unicode-titles.html).
