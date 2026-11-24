@@ -1,28 +1,28 @@
 # Rolling release reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/ROLLING_RELEASE.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/ROLLING_RELEASE.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="build-and-package"></a>
 
-- [build and package](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/ROLLING_RELEASE.md#build-and-package)
+- [build and package](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/ROLLING_RELEASE.md#build-and-package)
 
 <a name="download-contract"></a>
 
-- [download contract](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/ROLLING_RELEASE.md#download-contract)
+- [download contract](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/ROLLING_RELEASE.md#download-contract)
 
 <a name="preview-and-publication"></a>
 
-- [preview and publication](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/ROLLING_RELEASE.md#preview-and-publication)
+- [preview and publication](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/ROLLING_RELEASE.md#preview-and-publication)
 
 <a name="riptopl-releases-on-ps2build"></a>
 
-- [riptopl releases on ps2build](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/ROLLING_RELEASE.md#riptopl-releases-on-ps2build)
+- [riptopl releases on ps2build](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/ROLLING_RELEASE.md#riptopl-releases-on-ps2build)
 
 
 **Related guide:** [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 
 ---
 
-Source: [ROLLING_RELEASE.md @ 670e5d2cda39](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/ROLLING_RELEASE.md).
+Source: [ROLLING_RELEASE.md @ 3ad3cef306e1](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/ROLLING_RELEASE.md).

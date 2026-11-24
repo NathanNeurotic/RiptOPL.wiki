@@ -211,7 +211,7 @@ RiptOPL's NFS browse driver, and for the SMB and NFS backends he added to [Neutr
 [PR #240](https://github.com/ps2max32/neutrino/pull/240)), which let RiptOPL launch
 SMB and NFS games on the Neutrino core. usmb2 is used under the **MIT** licence (see [License](#license)),
 and unfs4 under the **BSD 2-Clause** licence, reproduced in
-[`CREDITS`](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/CREDITS).
+[`CREDITS`](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/CREDITS).
 
 **[Berion](https://www.psx-place.com/members/berion.1431) — Artwork \& Theme Design**
 
@@ -225,24 +225,6 @@ CREDITS file.
 The **original Open PS2 Loader authors** (copyright 2009). Without their decision to write
 OPL in the open — and license it under the Academic Free License — none of the downstream
 work described on this page would have been possible. Everything starts here.
-
-<a name="the-name"></a>
-
-## The Name
-
-**[Akilluminati47](https://gitlab.com/akilluminati247) — [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) co-developer and the name RiptOPL**
-
-**RiptOPL is developed in partnership and collaboration with the
-[RIPPS2 Project](https://gitlab.com/akilluminati247/RIPPS2) by [Akilluminati47](https://gitlab.com/akilluminati247).**
-The [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) fixes and features in RiptOPL (each commit names its [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) build) are his work.
-
-**RiptOPL is named by [Akilluminati47](https://gitlab.com/akilluminati247).** He came up
-with it before the project existed, and it stuck. Every release, every build and every thread
-carries a name he thought of first — which is the sort of contribution that is easy to forget
-precisely because it is on everything.
-
-He also **funds this fork's development** — a generosity that keeps the rolling builds
-coming and is deeply appreciated.
 
 <a name="companion-tools"></a>
 
@@ -346,14 +328,14 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/LICENSE)
 file in the repository for the full terms.
 
 The SMB2 browse driver (`smb2man.irx`, which every loader embeds) is built on [usmb2](https://github.com/sahlberg/usmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the
 **MIT** licence. Every install kit and bundle zip carries that licence as `LICENSE-USMB2.txt`, configuration and
 bug-report builds carry it under `licenses/usmb2/`, and each release publishes the same file beside the standalone
 loader. The vendored copy, its upstream commit and RiptOPL's small local changes are in
-[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
+[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/3ad3cef306e132f4c4fcbadc9f52633dd9ad66ec/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
 The in-game SMB2 reader is RiptOPL's own code under the Academic Free License 3.0. Builds from before the switch to
 usmb2 embedded [libsmb2](https://github.com/sahlberg/libsmb2) instead, under the GNU LGPL-2.1, and carried
 its licence as `LICENSE-LIBSMB2.txt`.
@@ -371,5 +353,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ 0f313756b564](https://github.com/NathanNeurotic/RiptOPL/blob/0f313756b5643cc6b77cff2bd3802742f31e3c4a/credits.html).
+Source: [credits.html @ 9ae08b186a59](https://github.com/NathanNeurotic/RiptOPL/blob/9ae08b186a590c13f91607b4dcb87de9c7ff2fa1/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).
