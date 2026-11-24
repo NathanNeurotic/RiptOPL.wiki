@@ -1,16 +1,16 @@
 # Fresh-start defaults and saved settings
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/d333052fe44bf29c3a2ca934601a1f7577a70e7f/docs/DEFAULTS.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/6b318b3f00cb2ed4347f89a44e915968faa1c603/docs/DEFAULTS.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="fresh-start-defaults"></a>
 
-- [fresh start defaults](https://github.com/NathanNeurotic/RiptOPL/blob/d333052fe44bf29c3a2ca934601a1f7577a70e7f/docs/DEFAULTS.md#fresh-start-defaults)
+- [fresh start defaults](https://github.com/NathanNeurotic/RiptOPL/blob/6b318b3f00cb2ed4347f89a44e915968faa1c603/docs/DEFAULTS.md#fresh-start-defaults)
 
 
 **Related guide:** [Fresh Start Guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide).
 
 ---
 
-Source: [docs/DEFAULTS.md @ d333052fe44b](https://github.com/NathanNeurotic/RiptOPL/blob/d333052fe44bf29c3a2ca934601a1f7577a70e7f/docs/DEFAULTS.md).
+Source: [docs/DEFAULTS.md @ 6b318b3f00cb](https://github.com/NathanNeurotic/RiptOPL/blob/6b318b3f00cb2ed4347f89a44e915968faa1c603/docs/DEFAULTS.md).
