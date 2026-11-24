@@ -2,7 +2,7 @@
 
 `apa_recover.py` diagnoses, and optionally repairs, a PS2 APA hard disk whose partition table root was damaged. That's the state wLaunchELF shows as **"Connected: YES / Formatted: NO"**, and RiptOPL reports as **code 402**.
 
-In that state the games are almost always still on the disk. Every APA partition has its own header, and the partitions form a linked chain. When the chain is intact, the `__mbr` header at LBA 0 can be rebuilt from it. Background: [docs/APA-SAFETY.md](https://github.com/NathanNeurotic/RiptOPL/blob/a8ad06ab14673584b48c917b361b5c09ef88fb75/tools/docs/APA-SAFETY.md).
+In that state the games are almost always still on the disk. Every APA partition has its own header, and the partitions form a linked chain. When the chain is intact, the `__mbr` header at LBA 0 can be rebuilt from it. Background: [docs/APA-SAFETY.md](https://github.com/NathanNeurotic/RiptOPL/blob/bb42575c19a5a4864e9310914e89eabbd6d1341f/tools/docs/APA-SAFETY.md).
 
 **Do not format the disk.** Image it first if you can.
 
@@ -67,4 +67,4 @@ Image-file operation has been tested on Linux and Windows. Raw-device access (`\
 
 ---
 
-Source: [tools/pc/apa-recovery/README.md @ a8ad06ab1467](https://github.com/NathanNeurotic/RiptOPL/blob/a8ad06ab14673584b48c917b361b5c09ef88fb75/tools/pc/apa-recovery/README.md).
+Source: [tools/pc/apa-recovery/README.md @ bb42575c19a5](https://github.com/NathanNeurotic/RiptOPL/blob/bb42575c19a5a4864e9310914e89eabbd6d1341f/tools/pc/apa-recovery/README.md).
