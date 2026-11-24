@@ -46,7 +46,7 @@ HTTP and PC Card CF have no lite build. A standard Lite ELF can replace `RIPTOPL
 ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying where each goes. A lite loader shares the full
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt` and
-`LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/404fba903cb7ee912b2203469c2bdd1419e60e51/docs/RIPTOPLITE.md).
+`LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/670e5d2cda3925c5eeffeeb94d234e6784896d2e/docs/RIPTOPLITE.md).
 
 <a name="riptopllvm"></a>
 
@@ -159,5 +159,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ d5f0f05a8490](https://github.com/NathanNeurotic/RiptOPL/blob/d5f0f05a84900a0801164d921007998a76b448a6/releases.html).
+Source: [releases.html @ 0f313756b564](https://github.com/NathanNeurotic/RiptOPL/blob/0f313756b5643cc6b77cff2bd3802742f31e3c4a/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).
