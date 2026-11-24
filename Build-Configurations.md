@@ -16,7 +16,7 @@ and `RIPTOPL-BUGREPORT-<version>.zip` for the unpacked `diag` build.
 supported PADEMU0 and unpacked loaders. All archives preserve their
 applicable manifest, licensing, source and compiler provenance.
 
-Install the SDK described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/8b751291787f4c6666c571848e2582263113f209/docs/PS2BUILD-MIGRATION.md)
+Install the SDK described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/3b12d0724a993b3a094c403b09b08419141cdadb/docs/PS2BUILD-MIGRATION.md)
 and use the standard edition builder:
 
 ```sh
@@ -96,4 +96,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ 8b751291787f](https://github.com/NathanNeurotic/RiptOPL/blob/8b751291787f4c6666c571848e2582263113f209/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ 3b12d0724a99](https://github.com/NathanNeurotic/RiptOPL/blob/3b12d0724a993b3a094c403b09b08419141cdadb/docs/BUILD-CONFIGURATIONS.md).
