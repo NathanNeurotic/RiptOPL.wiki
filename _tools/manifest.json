@@ -1,5 +1,5 @@
 {
-  "source_commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
+  "source_commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
   "site_commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
   "website_pages": 41,
   "repository_documents": 44,
@@ -9,14 +9,14 @@
     "APA-Recovery-Tool": {
       "kind": "source",
       "path": "tools/pc/apa-recovery/README.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "8a069a543ff5699d9aa7d895e3ca51f2c94bf6304e415362aad0332fc70f48de"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "c292d0afe232dcf870a7788a8d2d8d862720e26ad16b1553231e0d75d69741b8"
     },
     "APA-Safety": {
       "kind": "source",
       "path": "docs/APA-SAFETY.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "689a049db8d5be7169e5a4ce4f5263ccac7b8f3b679f7191778a175227b3886f"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "6c56fb54e84adb5139abf65169f7270de1877e89291edd3f33505ed516f74a62"
     },
     "Apps": {
       "kind": "site",
@@ -27,26 +27,26 @@
     "Autolaunch": {
       "kind": "source",
       "path": "docs/AUTOLAUNCH-GLOBAL-SETTINGS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "8a8e1ffab93711e51a95edd610a0a4ff418e633d8d1b50ffd9907e49e2877c8c"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "cb5214ed9ed62efacadf87eb578521af80fc632fd676440f98c5a9d3eb0bee0f"
     },
     "Automatic-VMC": {
       "kind": "source",
       "path": "docs/AUTOMATIC-VMC.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "38788243b6f517e0b239513a592129b36588a4489c8faf9539402206adb0d3b1"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "d3419e8789b9303e86a7ce63b58ee0d850b34ff0ca5275080c4e27ef9332d686"
     },
     "Build-Configurations": {
       "kind": "source",
       "path": "docs/BUILD-CONFIGURATIONS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "48a42bf7a96bdeb062e8005c5078641a3d388d40a213dbf42c02b70f906ea503"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "e18b8470a8042d947b7e52011b179c7ece59eb002839072504178ddfc5fcbc4f"
     },
     "CFG-Titles": {
       "kind": "source",
       "path": "docs/CFG-TITLES.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "6f2763f386451614a3e6f80721aaa1ba970c03e752b38245e20dff611ca01bfb"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "b55a84add4b1ba06cb226fd0b01f669f19f1a60f4e7f6529754428bf1814d0b5"
     },
     "Cheats": {
       "kind": "site",
@@ -57,20 +57,20 @@
     "Check-For-Updates": {
       "kind": "source",
       "path": "docs/CHECK-FOR-UPDATES.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "765193f8fe2da5f226a155155e7590ac779f06342ae1152f25f9ed4685d290b2"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "a23609ee3d67bab6e70c62455a6441e6562d2d9dd35993d2a29de9c8e1c0d409"
     },
     "Compressed-Images": {
       "kind": "source",
       "path": "docs/COMPRESSED-IMAGES.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "33f2a4d47bb12a13e4b0482de9a646b0b7108ad7a9de2343ad9363ccc99f6919"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "2d607bd9e0e545d02e5671cf3ee685f912c1f0229b5470eb8214f0d04e43cdbc"
     },
     "Console-iLINK-ID": {
       "kind": "source",
       "path": "docs/CONSOLE-ILINK-ID.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "15a41c20ab7771dac03168ae500f9bd7d936b346f05e47b8d7f995dc2c1d99a5"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "6b6ec2206011571c6eb89b0a21a63c476307bf50c915d60bded03007de4c4abe"
     },
     "Controls": {
       "kind": "site",
@@ -81,8 +81,8 @@
     "Controls-Reference": {
       "kind": "source",
       "path": "docs/CONTROLS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "8dd55fa167716d53ced8ab7ae6f35be6a79982eb0e02a464f7bed4be9cc38fb2"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "68dda8a4da645612e22f6653de01ba711d7b606fad983e6eeabadfd492a1a3f2"
     },
     "Coverflow": {
       "kind": "site",
@@ -94,25 +94,25 @@
       "kind": "site",
       "path": "credits.html",
       "commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
-      "sha256": "4294a8d37a25882210eba9a07aae6c4fc33ad37cbb1eb813455b94efa2b3c6fb"
+      "sha256": "3e2e6a71c01315af7bf6639c95be4024323d34b3097226b2fc8ee6914579665e"
     },
     "DESR-DVR-Reference": {
       "kind": "source",
       "path": "docs/DESR-DVR.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "65ffd410315e37953434a73c79158a7b275e0a4e58522f52b4b7d50f99c0faf4"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "7fb5036687c70cd8d7b383eef71d8c123f6faaac66be5fee4ae7cd1009bb5549"
     },
     "Documentation-Index": {
       "kind": "source",
       "path": "docs/README.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "d0ccf4cde2247639edbc49c93e1db5717ff4be824fb8a75d74e661380036c147"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "bce587b6d71dfd4bd84fbdcd7da04e49d4840a4045fef2e3c8ad6de0333be4ab"
     },
     "EXFAT-Reference": {
       "kind": "source",
       "path": "docs/EXFAT.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "cb35e842e8ebaaf2dc3cb6d99e29fc65beacb4b1aa7a1b3e8315c9e33554aac1"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "fd53c9a35acc7a51eecb9d374ee13236865ea217314e01dce91ef6b76b478619"
     },
     "Favorites": {
       "kind": "site",
@@ -123,8 +123,8 @@
     "Favorites-Storage": {
       "kind": "source",
       "path": "docs/FAVORITES-STORAGE.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "f570cccb83e947dd45dc3042d583b1c2e8e7c8a8ded2fa1c6f0d6eaae9795fef"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "bf955d6b4f52e84069b3ef72f854d84665758de7c5f21635964982f609f95798"
     },
     "File-Manager": {
       "kind": "site",
@@ -135,26 +135,26 @@
     "Fork-Collaboration": {
       "kind": "source",
       "path": "docs/FORK-COLLABORATION.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "57e5feff51b818ca7dfff1671d71f537333be843bd72c72251708909234ad633"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "0842098b63b48e21f1322393df2b2d099e8286f46f65b186e07eeba9a5847ae4"
     },
     "Fork-Feature-Gaps": {
       "kind": "site",
       "path": "fork-gaps.html",
       "commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
-      "sha256": "b92859a9edc49c9f3ec832d33913a6b8f1f9042d03241538716df3f3740e4c88"
+      "sha256": "deec3f6f6797e0a62a65f7d452ccacdf6326cd761324028496fcbd04f27efacd"
     },
     "Fresh-Start-Defaults": {
       "kind": "source",
       "path": "docs/DEFAULTS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "2044f681fc5a1e0290f885e42574e7826125e0971746db09ddeb2bf968f1d653"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "7608b4be855c20b2bd11942d94f46f49a5de79bc18d692963ca08d033e208a4d"
     },
     "Fresh-Start-Guide": {
       "kind": "site",
       "path": "defaults.html",
       "commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
-      "sha256": "7c322043d99a8d6e5d0bcfe9e161c5f1c94f4c077570b3cf6bb75b190da745a0"
+      "sha256": "3f0c670d5b6e09a5892afb2fb22922243e0786ddb9565908b19dde98e8286d0f"
     },
     "GSM": {
       "kind": "site",
@@ -165,8 +165,8 @@
     "GSM-Reference": {
       "kind": "source",
       "path": "docs/GSM.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "1043918ee7b377a9c3b373b741f311e6e39bf5222f67c86bb8af67730e96e417"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "605e9f0dcc06cd41f7f76820ccb88d945d8a564084ad91d3353fb91ea8bc13ea"
     },
     "Game-Formats": {
       "kind": "site",
@@ -177,20 +177,20 @@
     "Game-Formats-Reference": {
       "kind": "source",
       "path": "docs/GAME-FORMATS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "bb440d4fa016dde8edcc1f228a3ef3612ba4b54d4858383c90fc181be1f50dbc"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "ff2c8e695401d18bf5cb3aed730f51efb227601bb1863e5570a4a3a26bbbebb6"
     },
     "Game-Library": {
       "kind": "site",
       "path": "library.html",
       "commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
-      "sha256": "cb56ed3d655a64547fba49e536cfea8fdd03b33373eefadc282315f22803df23"
+      "sha256": "839635370bf302a8e058de628099665f9e0c69333d04195703c1388366410960"
     },
     "Game-Library-Reference": {
       "kind": "source",
       "path": "docs/GAME-LIBRARY.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "ab369b1dc61115e1831e7efe2954a22591ee1780011c8ca3f10e89621da2af51"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "ccfbcb375c2a427760cef506763ba3bd4ee12370c0a99adfd4f306d096e88388"
     },
     "Getting-Started": {
       "kind": "site",
@@ -207,26 +207,26 @@
     "HTTP-Conformance": {
       "kind": "source",
       "path": "tools/pc/http/README.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "0f64d018e05e25320071c7b0cdadee7fcb9ccaff03376a47042b0c4b8ee2d91e"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "60dcacf3bf5a6aeb085da824a45af869c441e8b1a16c5ea2184002b4698a23a2"
     },
     "HTTP-Reference": {
       "kind": "source",
       "path": "docs/HTTP.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "7a741f9c553bff40a681665624d273a053fe7b20b54e994632e1212d275caffd"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "8ef01d31e4b963dfebb6a369369837d76492efab518ef47226f26525675aa5d7"
     },
     "Home": {
       "kind": "wiki",
       "path": null,
       "commit": null,
-      "sha256": "dae2059135dced5c40fc9aa626cdddbd6aa49ca62cab52701126050fc171b324"
+      "sha256": "b3432c129c7dca9b3ccde44c286705341d949e21e674c6edfb9538f66f8b04ce"
     },
     "IGR-Reference": {
       "kind": "source",
       "path": "docs/IGR.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "2c7ee39a813868f011be15179135e408d9622a4e9921f2c4286ee4d7791be174"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "d787ab9f7f3c15d5ede546fc908d31fe75ca61b840f763e64073d64deb776a00"
     },
     "In-Game-Reset": {
       "kind": "site",
@@ -243,8 +243,8 @@
     "Interface-Behaviors": {
       "kind": "source",
       "path": "docs/INTERFACE.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "cb9538e5e0817470d29e7de061433fe6c5001bfa824845bfb99c92c9ecb3d9b0"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "29d6ad7213f58e86ad1b21ea479cdffb7e7e09dc8b43d0cff7ea2c19ecf21373"
     },
     "Internal-HDD": {
       "kind": "site",
@@ -255,8 +255,8 @@
     "Language-Maintenance": {
       "kind": "source",
       "path": "docs/LANGUAGES.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "19cafa71fcd489e68a35a96e499ba9cb84e36193e9842bf150b8734d56a13eb7"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "605ecb2c65b771625f0161dba17030fe2484a0f3d2330931f60c2fcf1f383ea4"
     },
     "Languages": {
       "kind": "site",
@@ -267,8 +267,8 @@
     "Launch-Diagnostics": {
       "kind": "source",
       "path": "docs/LAUNCH-DIAGNOSTICS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "a4b425b644c763f314435a69372fce46cdd2a2a6169a65f937a144f47a6ac423"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "ed2518e93652546923c7d7178ad495e95d4cf092b39bbec6d68086e3a41b9095"
     },
     "Launch-Diagnostics-Guide": {
       "kind": "site",
@@ -285,14 +285,14 @@
     "MX4SIO-Reference": {
       "kind": "source",
       "path": "docs/MX4SIO.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "6e74f01066eb4edd05c908670d2af6c30690b389669e3fe8a820e9295a817fb8"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "2baa807d84e1265bc7888fd03c86e13c0a9986175645858d1d5588dd8c2ccb9a"
     },
     "Maintaining-Docs": {
       "kind": "source",
       "path": "docs/MAINTAINING-DOCS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "e5349b71acd1b07e6220e088eaabe81ea344c469281502eea90084968a58bfe0"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "bb19cace2c72175d9a03887e9605ddd059259d67c1012569e93ec2432dc12c7a"
     },
     "NBD-Server": {
       "kind": "site",
@@ -315,8 +315,8 @@
     "Neutrino-Reference": {
       "kind": "source",
       "path": "docs/NEUTRINO.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "6525d59b091fa52b08c3654c47ec27ee62c4fc537556d4586413ecd75031f453"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "60bee793256de54a42a1b0d23f848026087ac70154a2ca3cc9d6c31d277408a3"
     },
     "PADEMU": {
       "kind": "site",
@@ -327,14 +327,14 @@
     "PADEMU-Reference": {
       "kind": "source",
       "path": "docs/PADEMU.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "29bff058f948932b7882ef02c9ff14d7afbe7036cda59aa1363892ffff3b6196"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "f4585e5112ff0239f8162b2240abb362c957b5078b4f3acca580a47b19bd677b"
     },
     "PC-CARD-CF-Reference": {
       "kind": "source",
       "path": "docs/PC-CARD-CF.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "8429d9cd01ca117c38cf1faee164f2e1538bfa56dfcc060dada6845e8f345b15"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "40d2b820de06fb438cbbb3aed97dbe58737347445b946c7e8eef2d10d3009e12"
     },
     "PC-CARD-CompactFlash": {
       "kind": "site",
@@ -351,14 +351,14 @@
     "PS1-Reference": {
       "kind": "source",
       "path": "docs/VCD.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "a651bc246843eb1933838a9d35b8a5cdee441bcad1695ca1a9a9cb6a254d5cd2"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "722490f078a2c2b1426cf99e889c5171cd8c54b4b5c6fc7f18153e86397f44e3"
     },
     "PS2SDK-Notes": {
       "kind": "site",
       "path": "ps2sdk-notes.html",
       "commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
-      "sha256": "cdae8db3724af95e1e38ee38160e39b78f994ac2b3edd3d1e9ea6d1f2a5abf7b"
+      "sha256": "4521866ffe30e002c9b9179e520bbb83abb0c5fcfd4e65217ee9c0197165a86d"
     },
     "PS3-Compatibility": {
       "kind": "site",
@@ -375,8 +375,8 @@
     "Parental-Lock": {
       "kind": "source",
       "path": "docs/PARENTAL-LOCK.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "9bb09ccf38b52372a1831f47c94d3c68cc4aad27da9add9dfabae3932b3a38a8"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "efd4110cc086c045ddacb9187a58166993f8eb68278cbf71ac53c6f809ee17fb"
     },
     "Per-Game-Settings": {
       "kind": "site",
@@ -393,44 +393,44 @@
     "RA-Runtime-Budgets": {
       "kind": "source",
       "path": "docs/RA-RUNTIME-BUDGETS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "be42cdd0062607168f8b6d2e854d631bdb23250029833b2ad7fd8380db81fbbb"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "876a48d750a7d4185f33439a045588c2f47cb1eb4f82f18954f549af59bbdb8b"
     },
     "Release-Reference": {
       "kind": "source",
       "path": "ROLLING_RELEASE.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "026fa9c0bd751b9c57353715465224b2b8b1e6fa39ca564c5c2c22d635141078"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "ab2130097dbab49da798833faddf2842fb1e2e644d6d8e25a9746a6ce489a0c9"
     },
     "Releases": {
       "kind": "site",
       "path": "releases.html",
       "commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
-      "sha256": "1f68b44b90b1be4fa1ab145abc564b94c246bdad31e48d12658606d0fbb26a0e"
+      "sha256": "be1afaf6c12fe5bcf78172215e361eee36a919a5d7e22991637ddddcf4e10ef5"
     },
     "Repository-Guide": {
       "kind": "source",
       "path": "README.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "37e2b8d69e52b9aef8a3b0b803253ad1920c1f5721fe3185e92928f0be90881f"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "dc23c6fc417adaea7ce876891fb8785139764592dfc0c5016b4ec854a1da6249"
     },
     "RetroAchievements": {
       "kind": "site",
       "path": "retroachievements.html",
       "commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
-      "sha256": "fc0476b04a86403324c265170763f9cbb71111fdc68d8250994baed0381c54a6"
+      "sha256": "1bc52da08d0113fd34303d9b8f5145c944a40338bde55ee38920011017a69cd2"
     },
     "RetroAchievements-Reference": {
       "kind": "source",
       "path": "docs/RETROACHIEVEMENTS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "26b51cbd438f334311c2badffbf408c70577e2386992baaa5dbad20c6038f7b1"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "b3ec8ca460a768b2c7c25b6ed6f3a9580d3d52c95560bcf06a0d5e6dca72745f"
     },
     "SIO2MAN-Compatibility": {
       "kind": "source",
       "path": "docs/SIO2MAN-COMPATIBILITY.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "a082d34914e1557722adc56232206f479df5469d4c9f4794a2dbca6fb4dcd86a"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "7fb6d5f71862e759a63faa0ec0cc5cb6440657cc20a33323cae72139c3863629"
     },
     "SMB": {
       "kind": "site",
@@ -447,32 +447,32 @@
     "Settings-Map": {
       "kind": "source",
       "path": "docs/SETTINGS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "a4d7f6f285bf2abb23ca585e34427ca8af2290c84e5eb5d506a702495bd58315"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "bc9eede656c7370f50b00c6ba5a544da66eda11d3ae969c7d5e09cc7a0b2e396"
     },
     "Setup-Questions": {
       "kind": "source",
       "path": "docs/SETUP-QUESTIONS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "8743daaef111286de024ac2a9ad56ef156693156576f98088a03f141a801a802"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "b4c31603d0f3d61c338b0f43bb24f975b4b1277cead315232de1f6f654278a66"
     },
     "Test-Builds": {
       "kind": "source",
       "path": "docs/TEST-BUILDS.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "1697366aaca60381398a459261c942016dc2e28a0c665bf98585aca25194d061"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "243266752c571d9094ae90b0ac2f7eeb405ab70803e78ff142303a68054ccb78"
     },
     "Theme-Engine-Reference": {
       "kind": "source",
       "path": "docs/THEME_ENGINE.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "86474092b035a17af14c1d363590cfa15ed18af81ba497949546892e3692c77d"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "c9f9fe699f094f7644347598f543210234fb45750a7a34f8f0774f38b2c27f93"
     },
     "Themes": {
       "kind": "site",
       "path": "themes.html",
       "commit": "58564c6f8640b759dd405bd825cc46c1b7f4c702",
-      "sha256": "7d208662ca3e3705b51bda2b7893478057f33521daefc9a42241b81ec2818d56"
+      "sha256": "bda782bc2ea8348f513834d02e66971898cc8aa280a57dbad308cde86329f280"
     },
     "Troubleshooting": {
       "kind": "site",
@@ -483,8 +483,8 @@
     "UI-Captures": {
       "kind": "source",
       "path": "docs/UI-CAPTURES.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "e91c1a537ca646c5befdc52edba12c19183e49db201547312caa6e68e76b1bb0"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "f09b6f71cf6df0a880c07995f98926b6ff3f5b128c80b6d06bf24466d2bffeae"
     },
     "USB-MX4SIO-and-iLink": {
       "kind": "site",
@@ -501,14 +501,14 @@
     "Unicode-Titles-Reference": {
       "kind": "source",
       "path": "docs/UNICODE-GAME-TITLES.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "78c8bacb746de326a220a6646d6f2ce124f31ad88362f459ce1ceac762c412e6"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "687384708a31fdc8b283f27e55aada8d099ca7fbcd35b96891c8bd6dd4a4ba7d"
     },
     "VMC-Recovery": {
       "kind": "source",
       "path": "docs/VMC.md",
-      "commit": "7451f10ec7243989b8a25e53467f6f90b6d70dd4",
-      "sha256": "355d142b2464b320003af07b09b49d68a20d02282a7c4758a8bc023f6ba1a253"
+      "commit": "6e2e038e6ce874e121016f9b5f6c3da33ffb0291",
+      "sha256": "6003ba5bdf76b3a0b1bb243269de39f610cab26c012453242755191d34534def"
     },
     "Virtual-Memory-Cards": {
       "kind": "site",
@@ -520,7 +520,7 @@
       "kind": "wiki",
       "path": null,
       "commit": null,
-      "sha256": "fd85adc2a8e7163961678511d01f880c7f36c86b160e53e34b1264ab7ef934cd"
+      "sha256": "ab8971a43722b11938c3e8b6279c57e64b2e9d59c4be39030fde2d1567e1e3a7"
     },
     "ZSO": {
       "kind": "site",
