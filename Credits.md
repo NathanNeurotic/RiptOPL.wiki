@@ -159,6 +159,12 @@ He also contributes to RiptOPL directly: his
 the display as the native [PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow) theme, retaining his
 perspective geometry and animation while preserving the normal R3 Favorite action. Thank you for sharing your work with us.
 
+<a name="danielnuld"></a>
+
+**[Daniel (danielnuld)](https://github.com/danielnuld) — [NULD](https://github.com/danielnuld/nuld)**
+
+Creator of **[NULD](https://github.com/danielnuld/nuld)**. The hold-L3 layout switch is modelled on NULD's view switch; the two projects share work in both directions.
+
 **[Okeanos](https://github.com/Okeanos86) — POPS UDPFS / [BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases)**
 
 **[BDM-UDPFS Assault](https://github.com/Okeanos86/BDMAssault/releases)** by **[Okeanos](https://github.com/Okeanos86)** — the UDPFS Assault (TEST 2026-10-28) [POPSTARTER](https://www.psx-place.com/resources/popstarter.683/) BDMA driver, which serves VCDs, BIN/CUE games, POPS files and VMC saves from a UDPFS server, based on [israpps](https://github.com/israpps)' BDM Assault. Credits also belong to [krHACKen](https://www.psx-place.com/members/krhacken.98/) (POPSTARTER), ps2max32 / [rickgaiser](https://github.com/rickgaiser) (UDPFS/UDPRDMA), [pcm720](https://github.com/pcm720) ([udpfsd](https://github.com/pcm720/udpfsd)), [Gageformer](https://github.com/Gageformer), and the PS2SDK contributors. See [POPS UDPFS setup](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#pops-udpfs) and the bundled upstream notices.
@@ -211,7 +217,7 @@ RiptOPL's NFS browse driver, and for the SMB and NFS backends he added to [Neutr
 [PR #240](https://github.com/ps2max32/neutrino/pull/240)), which let RiptOPL launch
 SMB and NFS games on the Neutrino core. usmb2 is used under the **MIT** licence (see [License](#license)),
 and unfs4 under the **BSD 2-Clause** licence, reproduced in
-[`CREDITS`](https://github.com/NathanNeurotic/RiptOPL/blob/fe08c0e625219b196b0aaa30f847628ecf02b9b3/CREDITS).
+[`CREDITS`](https://github.com/NathanNeurotic/RiptOPL/blob/5881885736f00810c4edef7be9d6bf1124641d32/CREDITS).
 
 **[Berion](https://www.psx-place.com/members/berion.1431) — Artwork \& Theme Design**
 
@@ -328,14 +334,14 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/fe08c0e625219b196b0aaa30f847628ecf02b9b3/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/5881885736f00810c4edef7be9d6bf1124641d32/LICENSE)
 file in the repository for the full terms.
 
 The SMB2 browse driver (`smb2man.irx`, which every loader embeds) is built on [usmb2](https://github.com/sahlberg/usmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the
 **MIT** licence. Every install kit and bundle zip carries that licence as `LICENSE-USMB2.txt`, configuration and
 bug-report builds carry it under `licenses/usmb2/`, and each release publishes the same file beside the standalone
 loader. The vendored copy, its upstream commit and RiptOPL's small local changes are in
-[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/fe08c0e625219b196b0aaa30f847628ecf02b9b3/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
+[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/5881885736f00810c4edef7be9d6bf1124641d32/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
 The in-game SMB2 reader is RiptOPL's own code under the Academic Free License 3.0. Builds from before the switch to
 usmb2 embedded [libsmb2](https://github.com/sahlberg/libsmb2) instead, under the GNU LGPL-2.1, and carried
 its licence as `LICENSE-LIBSMB2.txt`.
@@ -353,5 +359,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ 859e1b0c3174](https://github.com/NathanNeurotic/RiptOPL/blob/859e1b0c317418849442edc859d6b82400f5fd2a/credits.html).
+Source: [credits.html @ 518db51a998e](https://github.com/NathanNeurotic/RiptOPL/blob/518db51a998ebc0f36a41cdb3e64d1c980f06e31/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).

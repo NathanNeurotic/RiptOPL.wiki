@@ -76,9 +76,15 @@ of the game source.
 
 ## General & System
 
-**Date and Time** is in the main menu below **Check for Updates**. It sets the console clock using
-the console's time zone and daylight-saving setting. Choose **Set from Internet** to sync using
-RiptOPL's network settings. Internet sync is unavailable while UDPBD or UDPFS owns the adapter.
+**Date and Time** is in the main menu below **Check for Updates**. It sets the console clock and
+shows it in the zone of the **Time Zone** row. **Console**, the default, follows the time zone and
+summer time set in the console's own System Configuration, and the row shows which zone that is, for
+example `Console (UTC-05:00)`. Pick any other zone (`clock_zone`, minutes east of UTC) to use it
+instead; **Summer Time** (`clock_summer`) then adds an hour. Changing the zone moves the time shown,
+not the clock. Choose **Set from Internet** to sync using RiptOPL's network settings; the clock gets
+the same worldwide time whatever the zone, and the zone decides how it is shown. If the time shown
+after a sync is hours off, the zone is wrong, not the sync. Internet sync is unavailable while UDPBD
+or UDPFS owns the adapter.
 
 | Row | What it does | Key |
 | --- | --- | --- |
@@ -132,7 +138,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/fe08c0e625219b196b0aaa30f847628ecf02b9b3/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/5881885736f00810c4edef7be9d6bf1124641d32/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the RetroAchievements lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -274,4 +280,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ fe08c0e62521](https://github.com/NathanNeurotic/RiptOPL/blob/fe08c0e625219b196b0aaa30f847628ecf02b9b3/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 5881885736f0](https://github.com/NathanNeurotic/RiptOPL/blob/5881885736f00810c4edef7be9d6bf1124641d32/docs/SETTINGS.md).
