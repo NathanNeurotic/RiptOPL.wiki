@@ -64,10 +64,10 @@ Menu video settings do not force the same video mode in games. **Triangle \+ Cro
 at boot selects the explicit 480p menu-recovery override; **Triangle \+ Circle**
 selects Auto/interlaced recovery. Use the override suitable for the connected display.
 
-Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/50b835234c5e2b0c6ff1b4ba0ed271c5d0e1c888/src/core/settings.cpp),
-[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/50b835234c5e2b0c6ff1b4ba0ed271c5d0e1c888/src/app/settingsio.cpp),
-[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/50b835234c5e2b0c6ff1b4ba0ed271c5d0e1c888/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/50b835234c5e2b0c6ff1b4ba0ed271c5d0e1c888/include/themecatalog.h),
-and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/50b835234c5e2b0c6ff1b4ba0ed271c5d0e1c888/src/gfx/coverflow.cpp).
+Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/60c32f368b0b453c80d802b46f751c959292e656/src/core/settings.cpp),
+[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/60c32f368b0b453c80d802b46f751c959292e656/src/app/settingsio.cpp),
+[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/60c32f368b0b453c80d802b46f751c959292e656/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/60c32f368b0b453c80d802b46f751c959292e656/include/themecatalog.h),
+and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/60c32f368b0b453c80d802b46f751c959292e656/src/gfx/coverflow.cpp).
 
 These match the original Open-PS2-Loader's fresh-start defaults (4:3, audio and
 menu rumble off, center scale 45). Saved settings are untouched, so an existing
