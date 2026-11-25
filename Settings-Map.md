@@ -101,6 +101,7 @@ or UDPFS owns the adapter.
 | ETH Prefix Path | A folder on the SMB share or NFS export that holds the game folders. | `eth_prefix` |
 | HDD Spindown | Minutes before the internal HDD spins down (0 = never). | `hdd_spindown` |
 | Cache Game List (HDD APA) | Keeps the APA game list between starts. | `hdd_game_list_cache` |
+| Cache Game List *(one row per device: Internal HDD (exFAT), USB, MX4SIO, PC CARD CF, iLink, UDPBD, MMCE, Network (SMB/NFS), UDPFS)* | Off for every device by default. On: the first time a device's page lists its PS2 games after start-up, it shows the list saved in that device's `CD/games.bin` and `DVD/games.bin` without reading the CD and DVD folders. SELECT (Refresh), a replug, a reconnect, or a delete or rename reads the folders again. A game added or removed on a PC shows only after SELECT. It is not used while Browse Folders in Game List is on, except on the Network page, which has no folder browsing. PS1 lists are not affected. The device still reads `ul.cfg`. | `game_list_cache` (one bit per device: exFAT HDD 8, USB 1, iLink 2, MX4SIO 4, UDPBD 16, PC CARD CF 32, MMCE 64, Network 128, UDPFS 256) |
 | BDM Cache | In-game read cache for BDM devices (sectors). | `bdm_cache` |
 | HDD Cache | In-game read cache for the APA HDD. | `hdd_cache` |
 | SMB Cache | In-game read cache for SMB. | `smb_cache` |
@@ -138,7 +139,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/65227c82d2108bb0a856037608bbbfce1efb8fe0/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/7451f10ec7243989b8a25e53467f6f90b6d70dd4/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the RetroAchievements lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -280,4 +281,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 65227c82d210](https://github.com/NathanNeurotic/RiptOPL/blob/65227c82d2108bb0a856037608bbbfce1efb8fe0/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 7451f10ec724](https://github.com/NathanNeurotic/RiptOPL/blob/7451f10ec7243989b8a25e53467f6f90b6d70dd4/docs/SETTINGS.md).
