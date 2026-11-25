@@ -855,7 +855,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/1ba817aed92fde1016e710a831974f8728ef5fbc/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/d3ccab5bcc66c1b59867e2c29e031d577daa6930/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
