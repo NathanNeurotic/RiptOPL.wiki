@@ -6,6 +6,12 @@ reference: every block family, every element type, every property and value toke
 `src/gfx/themes.cpp` actually understands, including this fork's **Coverflow** carousel, **PSBBN Flow** fan and the
 **two-layer overlay** system. Nothing here is invented — if a key isn't listed, the engine ignores it.
 
+**Make one in your browser**
+
+The [**Theme Creator**](https://nathanneurotic.github.io/RiptOPL/theme-creator.html)
+builds a theme with a live preview of all four views. Add your own pictures and fonts, drag elements into place, and download a
+theme folder (or one-file `.tar`) ready to copy into `THM/`. Nothing is uploaded.
+
 **i Mental model**
 
 A theme is a flat, ordered list of
@@ -849,7 +855,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/bda398a0b21e9c1b7a316dd35c08e3eee60efe8d/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/9f8e90290f4a66cac77384f7daf6603d44cf9409/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
@@ -1285,5 +1291,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ 518db51a998e](https://github.com/NathanNeurotic/RiptOPL/blob/518db51a998ebc0f36a41cdb3e64d1c980f06e31/themes.html).
+Source: [themes.html @ 58564c6f8640](https://github.com/NathanNeurotic/RiptOPL/blob/58564c6f8640b759dd405bd825cc46c1b7f4c702/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

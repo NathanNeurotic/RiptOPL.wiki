@@ -107,6 +107,17 @@ Two actions on a game's own menu:
 A game the console has a watch list for shows the badge and the cover mark after the next list
 refresh. Switch telemetry on and launch it.
 
+One per-game setting, on the game's **Modes** page:
+
+- **RetroAchievements Off** (default unticked, which follows the master switch) — launches that one
+  game as if telemetry were off: no watch list, no in-game network stack, no Neutrino or POPStarter
+  RA hand-over, and no support check on Auto Loading. Saved as `$RADisable=1` in the game's CFG.
+  For a game that misbehaves with RA, or one that has no achievements set. **NOT TESTED on hardware.**
+
+At launch the first call to the PC client (the Auto Loading support check, and the Neutrino leg's
+search for the PC) waits 1.5 s for an answer instead of 3 s, so an absent client delays the launch
+less. Once the client answers, every later request keeps its full wait.
+
 ---
 
 
@@ -458,7 +469,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/bda398a0b21e9c1b7a316dd35c08e3eee60efe8d/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/9f8e90290f4a66cac77384f7daf6603d44cf9409/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -579,5 +590,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 518db51a998e](https://github.com/NathanNeurotic/RiptOPL/blob/518db51a998ebc0f36a41cdb3e64d1c980f06e31/retroachievements.html).
+Source: [retroachievements.html @ 58564c6f8640](https://github.com/NathanNeurotic/RiptOPL/blob/58564c6f8640b759dd405bd825cc46c1b7f4c702/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
