@@ -87,4 +87,4 @@ install on a physical PS2, including PSBBN's APA launcher directory, still need 
 
 ---
 
-Source: [docs/CHECK-FOR-UPDATES.md @ cddee95061e1](https://github.com/NathanNeurotic/RiptOPL/blob/cddee95061e1bb9232ef88bcc5bfbc25f5243066/docs/CHECK-FOR-UPDATES.md).
+Source: [docs/CHECK-FOR-UPDATES.md @ d08b769cd937](https://github.com/NathanNeurotic/RiptOPL/blob/d08b769cd93772a0f602f338a3166ba90c972512/docs/CHECK-FOR-UPDATES.md).
