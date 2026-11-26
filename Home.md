@@ -1,3 +1,7 @@
+[![Make your own RiptOPL theme: drag things around on a live PS2 preview, add your own art and fonts, then download a ready-to-play thm_<Name>.tar. Start creating.](https://nathanneurotic.github.io/RiptOPL/assets/theme-creator-ad.jpg)](https://nathanneurotic.github.io/RiptOPL/theme-creator.html)
+
+**[Open the Theme Creator](https://nathanneurotic.github.io/RiptOPL/theme-creator.html)** · [Browse community themes](https://nathanneurotic.github.io/RiptOPL-Themes/)
+
 > [!NOTE]
 > This is the wiki of **RiptOPL**, the C++ edition built with ps2build, where RiptOPL is developed.
 > The C codebase continues as the [legacy Open-PS2-Loader edition](https://github.com/NathanNeurotic/Open-PS2-Loader).
@@ -24,15 +28,15 @@ and translation maintenance are covered under [Languages](https://github.com/Nat
 
 | List | Grid |
 | --- | --- |
-| ![RiptOPL List view](https://github.com/NathanNeurotic/RiptOPL/raw/0a57e17e6259bc7577767e7967581d8a90de83cf/docs/assets/ui/list.png) | ![RiptOPL Grid view](https://github.com/NathanNeurotic/RiptOPL/raw/0a57e17e6259bc7577767e7967581d8a90de83cf/docs/assets/ui/grid.png) |
+| ![RiptOPL List view](https://github.com/NathanNeurotic/RiptOPL/raw/2573f774c6dac29d50ce0ddd769f374df9af6a55/docs/assets/ui/list.png) | ![RiptOPL Grid view](https://github.com/NathanNeurotic/RiptOPL/raw/2573f774c6dac29d50ce0ddd769f374df9af6a55/docs/assets/ui/grid.png) |
 
 | Coverflow (3) | Coverflow (5) |
 | --- | --- |
-| ![RiptOPL three-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/0a57e17e6259bc7577767e7967581d8a90de83cf/docs/assets/ui/coverflow-three.png) | ![RiptOPL five-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/0a57e17e6259bc7577767e7967581d8a90de83cf/docs/assets/ui/coverflow-five.png) |
+| ![RiptOPL three-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/2573f774c6dac29d50ce0ddd769f374df9af6a55/docs/assets/ui/coverflow-three.png) | ![RiptOPL five-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/2573f774c6dac29d50ce0ddd769f374df9af6a55/docs/assets/ui/coverflow-five.png) |
 
 | PSBBN Flow | Grid (7×2) |
 | --- | --- |
-| ![RiptOPL PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/raw/0a57e17e6259bc7577767e7967581d8a90de83cf/docs/assets/ui/psbbn-flow.png) | ![RiptOPL Grid with seven columns](https://github.com/NathanNeurotic/RiptOPL/raw/0a57e17e6259bc7577767e7967581d8a90de83cf/docs/assets/ui/grid-7x2.png) |
+| ![RiptOPL PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/raw/2573f774c6dac29d50ce0ddd769f374df9af6a55/docs/assets/ui/psbbn-flow.png) | ![RiptOPL Grid with seven columns](https://github.com/NathanNeurotic/RiptOPL/raw/2573f774c6dac29d50ce0ddd769f374df9af6a55/docs/assets/ui/grid-7x2.png) |
 
 The built-in PSBBN theme uses the same library across all six views. Captured in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2).
 [More screenshots and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).

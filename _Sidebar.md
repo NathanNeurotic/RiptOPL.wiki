@@ -1,5 +1,7 @@
 **[RiptOPL Wiki](https://github.com/NathanNeurotic/RiptOPL/wiki/Home)**
 
+🎨 **[Theme Creator](https://nathanneurotic.github.io/RiptOPL/theme-creator.html)**: make your own theme
+
 **Start here**
 
 - [Getting started](https://github.com/NathanNeurotic/RiptOPL/wiki/Getting-Started)
