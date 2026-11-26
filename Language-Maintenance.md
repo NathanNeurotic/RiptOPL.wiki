@@ -159,4 +159,4 @@ does not apply to UDPFS IMG or UDPBD disk-image roots.
 
 ---
 
-Source: [docs/LANGUAGES.md @ 12780def07e3](https://github.com/NathanNeurotic/RiptOPL/blob/12780def07e31b4d564e283185898959deef4604/docs/LANGUAGES.md).
+Source: [docs/LANGUAGES.md @ 73bd22b204fb](https://github.com/NathanNeurotic/RiptOPL/blob/73bd22b204fbf20004ddcc0677e7221593d88c1f/docs/LANGUAGES.md).
