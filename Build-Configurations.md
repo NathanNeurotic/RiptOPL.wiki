@@ -19,7 +19,7 @@ applicable manifest, licensing, source and compiler provenance.
 The standard loader and the variants have Check for Updates, each to its own
 build, packed or unpacked; the debug, diagnostic and bug-report builds have none.
 
-Install the SDK described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/c2068e4c8d90ec358f0a774fbee6739eaee4bdd1/docs/PS2BUILD-MIGRATION.md)
+Install the SDK described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/839759d15ff154426ae4970cb8f5c427df23b4da/docs/PS2BUILD-MIGRATION.md)
 and use the standard edition builder:
 
 ```sh
@@ -99,4 +99,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ c2068e4c8d90](https://github.com/NathanNeurotic/RiptOPL/blob/c2068e4c8d90ec358f0a774fbee6739eaee4bdd1/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ 839759d15ff1](https://github.com/NathanNeurotic/RiptOPL/blob/839759d15ff154426ae4970cb8f5c427df23b4da/docs/BUILD-CONFIGURATIONS.md).
