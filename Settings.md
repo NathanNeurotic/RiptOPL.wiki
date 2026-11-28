@@ -398,7 +398,7 @@ These options tune `Coverflow` elements, including custom themes, and can be edi
 | Cover Art | Off / On | Loads cover art. When off, no art images are loaded even if present. On by default. |
 | Logo Artwork | Off / On | Shows LGO images such as `<ID>_LGO.png`, including theme placeholders and LGO list decorators. Independent of ICO disc art and the game-launch PS2 Logo. On by default. |
 | Disc Artwork | Off / On | Shows the theme's disc art: every image keyed on the `ICO` suffix (`<ID>_ICO` in `ART/`), including the theme's own placeholder for it. Turn it off to hide the disc while keeping covers and backgrounds. On by default. |
-| Background Art | Off / On | Shows a game's background image (`<ID>_BG` in `ART/`) when the theme uses one. Off by default. |
+| Background Art | Off / On | Shows a game's background image (`<ID>_BG` in `ART/`) when the theme uses one. On by default. |
 | 3D Save Icons | Off / On | Shows a save icon where the theme has a spot for it (the List and Coverflow views of `<OPL>` do; its PSBBN Flow view does not place one). PS2 titles use the assigned VMC first, then memory cards. PS1 titles read the 2D save icon from POPSTARTER's SLOT0.VMC/SLOT1.VMC or Ember's MC1.vmc/MC2.vmc in the game's save folder; those cards appear after the emulator creates them. Off by default. Themes place it with the [SaveIcon element](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#saveicon). |
 | Cover Art .tar Archive | Off / On | Also reads art from an `ART/art.tar` archive alongside the loose image files. Off by default. |
 | Art Delay | 0 (Instant) / 2 (Fast) / 5 (Medium) / 8 (Standard) | How many frames the cursor must rest on a title before its art starts loading. *0*, the default, loads straight away; a higher value skips art for titles you scroll past. |
@@ -592,5 +592,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ cc2b8791dbea](https://github.com/NathanNeurotic/RiptOPL/blob/cc2b8791dbead7bb29dd51046c6fadb21d1e7aa6/settings.html).
+Source: [settings.html @ a2741baa5aee](https://github.com/NathanNeurotic/RiptOPL/blob/a2741baa5aeeb508e309dc3fd127bb54c9038851/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

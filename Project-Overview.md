@@ -233,7 +233,7 @@ Jump straight in, or use the search box up top to find any device, setting, or t
 [ps2homebrew/Open-PS2-Loader](https://github.com/ps2homebrew/Open-PS2-Loader). **[wOPL](https://github.com/KrahJohlito/wOPL)** — [KrahJohlito](https://github.com/KrahJohlito)'s
 continuation of his earlier **uOPL** (Unofficial Open PS2 Loader) — is the fork where much of the modern
 Coverflow / Favorites / [Neutrino](https://github.com/ps2max32/neutrino) work originated. **RiptOPL**
-is a downstream "agglomeration" fork that brings those features together with opinionated defaults and additional device
+is a downstream "agglomeration" fork that brings those features together with additional device
 support, with a separate master settings filename and shared support files (favorites migration is one-way). This site documents
 its C\+\+ edition, built with ps2build; the original C codebase is kept as the
 [legacy Open-PS2-Loader edition](https://github.com/NathanNeurotic/Open-PS2-Loader). It is a labor of love, **not** a replacement for upstream — please support the
@@ -243,5 +243,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ cc2b8791dbea](https://github.com/NathanNeurotic/RiptOPL/blob/cc2b8791dbead7bb29dd51046c6fadb21d1e7aa6/index.html).
+Source: [index.html @ a2741baa5aee](https://github.com/NathanNeurotic/RiptOPL/blob/a2741baa5aeeb508e309dc3fd127bb54c9038851/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

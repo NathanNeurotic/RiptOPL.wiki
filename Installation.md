@@ -151,8 +151,7 @@ Back on the main list, your games appear under the device tabs. Highlight a titl
 
 ## Fresh-start defaults
 
-These are the values RiptOPL uses when no saved settings are found; they match the original Open-PS2-Loader's fresh
-defaults. Existing saved settings override them, and updating the ELF does not reset them. See
+These are the values RiptOPL uses when no saved settings are found. Existing saved settings override them, and updating the ELF does not reset them. See
 [Defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Guide) for the full list and how to get the widescreen carousel look.
 
 | Setting | Default | Where to change |
@@ -161,7 +160,7 @@ defaults. Existing saved settings override them, and updating the ELF does not r
 | Theme | \<OPL\> (built-in) | Theme Settings |
 | Theme View | Default (List for \<OPL\>); Coverflow, PSBBN Flow and Grid are optional views | Theme Settings, or hold L3 |
 | Cover Art | On | Theme Settings |
-| Per-game background art | Off | Theme Settings |
+| Per-game background art | On | Theme Settings |
 | Notifications (popups) | On | Interface |
 | PS2 Logo | On | Game Launching |
 | Sound effects, boot sound, background music | Off (stored volume 90\) | Audio Settings |
@@ -266,5 +265,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ cc2b8791dbea](https://github.com/NathanNeurotic/RiptOPL/blob/cc2b8791dbead7bb29dd51046c6fadb21d1e7aa6/install.html).
+Source: [install.html @ a2741baa5aee](https://github.com/NathanNeurotic/RiptOPL/blob/a2741baa5aeeb508e309dc3fd127bb54c9038851/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

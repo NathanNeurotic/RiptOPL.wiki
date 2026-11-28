@@ -359,6 +359,10 @@ all, since font loading is skipped for buffer-loaded built-in themes).
 | `use_real_height` | 0 / 1 | Lay out against the real screen height instead of the virtual 480\. |
 | `use_settings_bg` | 0 / 1 | Load the theme's own `settings_bg.png` behind the settings menus instead of the plasma. Theme-supplied only — there is no embedded default, so the built-in themes leave the plasma in place. |
 | `coverflow_cover_offset` | int (clamped −1024…1024, default 0\) | Horizontal nudge for the Coverflow carousel (see §9). |
+| `cover_ps1_spine` | int, 0–40 (default 13\) | Percent of a PS1 cover's width cut off its left logo strip when **Cover Shape** draws it in a PS2 case. |
+| `cover_ps2_band` | int, 0–40 (default 11\) | Percent of a PS2 cover's height cut off its top logo band when **Cover Shape** draws it in a PS1 case, or when **Cover Art** is Crop. |
+| `cover_crop_height` | int, 50–100 (default 89\) | With **Cover Art** set to Crop, the height every cover is drawn at, as a percent of a PS2 case's height. |
+| `badge_set` | `ripps2` | A disk theme draws RiptOPL's built-in badge pictures (`AttributeImage`) for any badge it does not ship. Without it a disk theme draws only its own badge files. |
 
 <a name="hint-glyphs"></a>
 
@@ -855,7 +859,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/18dcfe558189e80f3f94421739da3cbecc83e5b1/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/1b6f2058edf345e716afc1443baf9e654d1ad478/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
@@ -1291,5 +1295,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ cc2b8791dbea](https://github.com/NathanNeurotic/RiptOPL/blob/cc2b8791dbead7bb29dd51046c6fadb21d1e7aa6/themes.html).
+Source: [themes.html @ a2741baa5aee](https://github.com/NathanNeurotic/RiptOPL/blob/a2741baa5aeeb508e309dc3fd127bb54c9038851/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).
