@@ -73,7 +73,7 @@ In the flow views, Left/Right browse covers. Coverflow shows devices in a left v
 Up/Down switches them immediately; PSBBN Flow keeps its existing device navigation. Grid wraps between
 its first and last rows, and its device sidebar separates the highlighted device from the active page:
 Up/Down highlights, Cross activates an inactive device, and Right/Circle returns without activating it.
-L1/R1 jump 15 titles in Coverflow; List and Grid use page jumps. R3 toggles Favorite. See [Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference).
+L1/R1 move 2 titles in Coverflow (3), 4 in Coverflow (5) and 1 in PSBBN Flow; List and Grid use page jumps. R3 toggles Favorite. See [Controls](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls-Reference).
 **Layout Settings** tunes the `Coverflow` renderer; PSBBN Flow uses its fixed layout and
 25-frame glide. All four views share the editable palette, artwork and audio settings.
 Theme authors declare views with `views=` and `<view>.` blocks; see the
@@ -290,4 +290,4 @@ volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/The
 
 ---
 
-Source: [docs/INTERFACE.md @ 67d2f9c4b54c](https://github.com/NathanNeurotic/RiptOPL/blob/67d2f9c4b54c8edf21e58c1e321b6d31a2461fe2/docs/INTERFACE.md).
+Source: [docs/INTERFACE.md @ 17808db72184](https://github.com/NathanNeurotic/RiptOPL/blob/17808db7218421af1e8411b4f075b4bcd10dd073/docs/INTERFACE.md).
