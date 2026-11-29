@@ -181,5 +181,5 @@ In-game screenshots (IGS) require GSM to be enabled — see [In-Game Reset](http
 
 ---
 
-Source: [gsm.html @ a2741baa5aee](https://github.com/NathanNeurotic/RiptOPL/blob/a2741baa5aeeb508e309dc3fd127bb54c9038851/gsm.html).
+Source: [gsm.html @ 5e8a40296e8f](https://github.com/NathanNeurotic/RiptOPL/blob/5e8a40296e8f64c00f69e90c42123d2247148a59/gsm.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/gsm.html).

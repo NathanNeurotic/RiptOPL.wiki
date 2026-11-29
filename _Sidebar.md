@@ -1,3 +1,6 @@
+> [!WARNING]
+> **RetroAchievements and IGR Menu are Experimental, Regular Build Kit Recommended for Best Reliability and Compatibility.**
+
 **[RiptOPL Wiki](https://github.com/NathanNeurotic/RiptOPL/wiki/Home)**
 
 🎨 **[Theme Creator](https://nathanneurotic.github.io/RiptOPL/theme-creator.html)**: make your own theme
