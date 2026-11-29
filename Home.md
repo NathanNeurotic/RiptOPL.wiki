@@ -33,15 +33,15 @@ and translation maintenance are covered under [Languages](https://github.com/Nat
 
 | List | Grid |
 | --- | --- |
-| ![RiptOPL List view](https://github.com/NathanNeurotic/RiptOPL/raw/9214ce29dddcd2b5125433587971a5855e8901f2/docs/assets/ui/list.png) | ![RiptOPL Grid view](https://github.com/NathanNeurotic/RiptOPL/raw/9214ce29dddcd2b5125433587971a5855e8901f2/docs/assets/ui/grid.png) |
+| ![RiptOPL List view](https://github.com/NathanNeurotic/RiptOPL/raw/b999dacba89fd51fae2aca757766a57460e570db/docs/assets/ui/list.png) | ![RiptOPL Grid view](https://github.com/NathanNeurotic/RiptOPL/raw/b999dacba89fd51fae2aca757766a57460e570db/docs/assets/ui/grid.png) |
 
 | Coverflow (3) | Coverflow (5) |
 | --- | --- |
-| ![RiptOPL three-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/9214ce29dddcd2b5125433587971a5855e8901f2/docs/assets/ui/coverflow-three.png) | ![RiptOPL five-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/9214ce29dddcd2b5125433587971a5855e8901f2/docs/assets/ui/coverflow-five.png) |
+| ![RiptOPL three-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/b999dacba89fd51fae2aca757766a57460e570db/docs/assets/ui/coverflow-three.png) | ![RiptOPL five-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/b999dacba89fd51fae2aca757766a57460e570db/docs/assets/ui/coverflow-five.png) |
 
 | PSBBN Flow | Grid (7×2) |
 | --- | --- |
-| ![RiptOPL PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/raw/9214ce29dddcd2b5125433587971a5855e8901f2/docs/assets/ui/psbbn-flow.png) | ![RiptOPL Grid with seven columns](https://github.com/NathanNeurotic/RiptOPL/raw/9214ce29dddcd2b5125433587971a5855e8901f2/docs/assets/ui/grid-7x2.png) |
+| ![RiptOPL PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/raw/b999dacba89fd51fae2aca757766a57460e570db/docs/assets/ui/psbbn-flow.png) | ![RiptOPL Grid with seven columns](https://github.com/NathanNeurotic/RiptOPL/raw/b999dacba89fd51fae2aca757766a57460e570db/docs/assets/ui/grid-7x2.png) |
 
 The built-in PSBBN theme uses the same library across all six views. Captured in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2).
 [More screenshots and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).

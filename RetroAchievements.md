@@ -97,6 +97,7 @@ The settings, on the **RetroAchievements** settings page (RetroAchievements buil
 | RetroAchievements telemetry | **Off** | The master switch. While it is off an RA build launches a game for exactly what the standard build costs — no in-game network stack, no `raudp`, no snapshots. |
 | RetroAchievements badges | On | Shows the RA mark in the game list and over the cover. Cosmetic, and it follows the master switch: badges stay dark while telemetry is off. |
 | RA mark in game list | Prefix | Where the list mark goes: **Prefix** (`RA Name`) or **Suffix** (`Name [RA]`). Both sort by the clean game title and keep the file name for Favorites, rename and artwork. |
+| RA network gamepad (experimental) | **Off** | The xeRAbora PAD tab presses buttons in the menu and, in tracked games, on port 1\. See [Network gamepad](#network-gamepad-experimental). |
 
 Two actions on a game's own menu:
 
@@ -349,6 +350,33 @@ AFL-3.0): it checks the GIF and display state before it draws, which does not pr
 are safe. **Cards may flicker or freeze a game; if one does, turn the setting off. NOT TESTED on
 hardware.** POPStarter PS1 unlocks stay on the companion.
 
+<a name="network-gamepad-experimental"></a>
+
+### Network gamepad (experimental)
+
+**Settings → RetroAchievements → RA network gamepad (experimental)** (Off by default, saved as
+`ra_netpad=1`; any other value reads as Off) lets the PAD tab of the xeRAbora 2.3.0 account page press
+buttons on the console. It follows upstream's design ([hacan359's OPL fork](https://github.com/hacan359/Open-PS2-Loader/tree/5132cf4782acdae681d3c1f08842450556a9d308)):
+
+- **In the menu** a listener on UDP 18195 says `RAM1` to the PC every two seconds, so the PC learns
+  where the console is, and adds the buttons from `RAJ1` to the pad's own (the left stick moves like the
+  d-pad). With the setting on the loader brings the network up at start with a 5 s wait instead of
+  30 s, so a console without a cable is not held up for long. Never while UDPBD or UDPFS owns the NIC.
+- **In a game** a third pad emulator, `net_pademu`, takes its pad from `raudp`. With no pad emulator set
+  up, or one with no port ticked, the network gamepad gets port 1 by itself; the game's **Pad
+  Emulator** page also offers **Network (xeRAbora)** as a mode. While states arrive the game talks to the
+  network gamepad; three seconds after they stop it has the real pad again.
+
+What differs from upstream, because ee\_core has no room to grow:
+
+- It works only in a game RA telemetry follows (telemetry on, a watch list, not from a network share):
+  `raudp` is not loaded otherwise, and the pad emulator then hands the real pad straight back.
+- The game ignores the PC's pad for the first 30 seconds, like the rest of the telemetry.
+- ee\_core loads USBD for it, as for the USB pad emulator.
+- No rumble, as upstream. No multitap: the multitap setting is ignored in Network mode, so the real pads come back when the PC goes quiet. The strings are English only.
+
+**NOT TESTED on hardware or in PCSX2.**
+
 The PC can also send **RAR1**, which leaves the game for the menu exactly as the IGR combo does with
 the [In-Game Menu](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference#the-in-game-menu-beta) off. With it on, RAR1 still leaves at once and does not open it.
 Under Compatibility Mode 6, which has no IGR, the request is ignored.
@@ -469,7 +497,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/9214ce29dddcd2b5125433587971a5855e8901f2/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/b999dacba89fd51fae2aca757766a57460e570db/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -590,5 +618,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 5e8a40296e8f](https://github.com/NathanNeurotic/RiptOPL/blob/5e8a40296e8f64c00f69e90c42123d2247148a59/retroachievements.html).
+Source: [retroachievements.html @ a5a104e1bbf5](https://github.com/NathanNeurotic/RiptOPL/blob/a5a104e1bbf50b6dea4f83ac25fab93dd5a51138/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
