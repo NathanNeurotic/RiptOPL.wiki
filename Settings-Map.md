@@ -139,7 +139,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/7c50374853b2dde4899e505d4f764a4e8ffbdf97/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/9214ce29dddcd2b5125433587971a5855e8901f2/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the RetroAchievements lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -194,6 +194,7 @@ Open **Theme Settings** from the Settings index, or press **R1** from **Interfac
 | Theme View | List, Coverflow (3), Coverflow (5), PSBBN Flow, Grid or Grid (7x2); holding L3 cycles it too. | `theme_view`, `coverflow_count`, `grid_compact` |
 | Layout Settings *(Modify)* | Center scale, animation speed, side-cover dimming, grid layout. | `coverflow_scale`, `coverflow_anim`, `coverflow_dim`, `grid_layout` |
 | Cover Art | Loads cover art for games. | `enable_coverart` |
+| Apps Art Source | Where APPS pictures come from. App Device (default) reads them from the device each app is on. USB, HDD, SMB, UDPFS or MMCE reads every app's pictures from that device's `ART` folder, and starts that device the first time they are needed if its start mode is Manual. A device that is Off is never started. With a chosen device, app pictures are read as files from its `ART` folder, not from an `art.tar` archive (HDD reads its own `ART/art.tar` first, as for games). | `apps_art_source` (0 App Device, 1 USB, 2 HDD, 3 SMB, 4 UDPFS, 5 MMCE) |
 | Disc Artwork | Shows disc art and ICO images. | `enable_discart` |
 | Logo Artwork | Shows LGO images. | `enable_logoart` |
 | Background Art | Uses per-game artwork for the background. | `enable_bgart` |
@@ -281,4 +282,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 7c50374853b2](https://github.com/NathanNeurotic/RiptOPL/blob/7c50374853b2dde4899e505d4f764a4e8ffbdf97/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 9214ce29dddc](https://github.com/NathanNeurotic/RiptOPL/blob/9214ce29dddcd2b5125433587971a5855e8901f2/docs/SETTINGS.md).
