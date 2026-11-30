@@ -139,7 +139,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/a1f75f3f95a2dbecabb5d419ab5abd8e6e3a9141/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/718d2fc5ebe61a02edf4c8a959db1bafa18ed55d/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the RetroAchievements lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -282,4 +282,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ a1f75f3f95a2](https://github.com/NathanNeurotic/RiptOPL/blob/a1f75f3f95a2dbecabb5d419ab5abd8e6e3a9141/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 718d2fc5ebe6](https://github.com/NathanNeurotic/RiptOPL/blob/718d2fc5ebe61a02edf4c8a959db1bafa18ed55d/docs/SETTINGS.md).
