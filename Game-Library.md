@@ -10,7 +10,7 @@ These library features came from [RIPPS2](https://gitlab.com/akilluminati247/RIP
 | Feature | Where | Saved as |
 | --- | --- | --- |
 | All Games list | Settings → Interface → **Library: All Games List**, or Settings → Game Sources → **All Games List** | `all_games` (Off) |
-| Show hidden games | Settings → Game Sources → **Show Hidden Games** | `show_hidden` (Off) |
+| Show hidden games | Settings → Library → Lists → **Show Hidden Games** | `show_hidden` (Off) |
 | Sort order | Settings → Interface → **Sort Games**: Off, A to Z, Last played | `autosort` |
 | Random game | Start menu → **Random Game**, under Launch PS2 Disc | nothing |
 | Recent games | Favourites page, the fifth L3 stop | `recents.bin` |
@@ -33,7 +33,7 @@ page icon, since it is not any one device. The menu opens on this page when the 
 
 Turning the setting off brings back every tab that is otherwise shown. A device that is pulled out,
 or whose start mode is Off, keeps its tab hidden until it comes back or is switched on. If Favourites Page Start Mode is Off, the Favourites
-page goes away with it and the menu moves to the startup page (Settings → Game Sources → Default
+page goes away with it and the menu moves to the startup page (Settings → Devices → Start Modes → Default
 Menu), or to the first tab when that page is not available.
 
 L3 on All Games cycles **All**, **PS2**, **PS1**, **Apps**, **Favourites** and **Recent**. R3 stars
@@ -84,7 +84,7 @@ Each device keeps its own `hidden.txt` in its OPL folder, beside `CFG/` and `ART
 line that starts with `#` is a comment, so the file can be edited on a PC. The HTTP catalogue
 keeps no list. A list that cannot be written changes nothing, and a message says so.
 
-To bring a game back, turn on **Settings → Game Sources → Show Hidden Games**, open the game's
+To bring a game back, turn on **Settings → Library → Lists → Show Hidden Games**, open the game's
 menu and choose **Show Game Again**.
 
 <a name="delete-a-game-and-everything-that-goes-with-it"></a>
@@ -130,11 +130,11 @@ JPG support costs about 261 KB in the ELF (101 KB packed).
 
 - [Favourites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage) for how `favourites.bin` and `recents.bin` are saved.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for every setting's starting value.
-- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/bf43b04b5c30ed67f88faf475f826d6650081a4e/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) port.
+- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/94395aa4fd7aba8e897cc7115427353d6ac30ae8/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) port.
 
 **Detailed reference:** [Game library reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference).
 
 ---
 
-Source: [library.html @ a5a104e1bbf5](https://github.com/NathanNeurotic/RiptOPL/blob/a5a104e1bbf50b6dea4f83ac25fab93dd5a51138/library.html).
+Source: [library.html @ 7bdcfd871bbc](https://github.com/NathanNeurotic/RiptOPL/blob/7bdcfd871bbc69bad27b2bdd13c54ccac2533db3/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).

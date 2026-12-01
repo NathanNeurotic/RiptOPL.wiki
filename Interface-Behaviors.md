@@ -99,7 +99,7 @@ spacing recalculated. Explicit custom-theme point sizes stay unchanged.
 
 ## Button glyphs
 
-**Settings → Theme Settings → Button Glyphs.** Choose **Theme**, **Built-in**, **Standard** or **White**.
+**Settings → Theme Settings → Button Glyphs.** Choose **Theme**, **Built-in**, **Standard** or **White**. A fresh install starts on **White**; a choice already saved is kept.
 
 These are the button pictures in the hint bar. **Theme** uses the theme's own glyphs, or the set its
 `glyph_set` key names. Each of the other choices replaces the glyphs on every theme. **Built-in** is the
@@ -290,4 +290,4 @@ volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/The
 
 ---
 
-Source: [docs/INTERFACE.md @ bf43b04b5c30](https://github.com/NathanNeurotic/RiptOPL/blob/bf43b04b5c30ed67f88faf475f826d6650081a4e/docs/INTERFACE.md).
+Source: [docs/INTERFACE.md @ 94395aa4fd7a](https://github.com/NathanNeurotic/RiptOPL/blob/94395aa4fd7aba8e897cc7115427353d6ac30ae8/docs/INTERFACE.md).
