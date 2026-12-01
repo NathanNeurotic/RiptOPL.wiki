@@ -35,7 +35,7 @@ loader/device, filesystem, selected core, changed settings, VMC state, PADEMU st
 error/stage and reproduction steps. Compare the same setup against a known-good build.
 Compilation and host tests are not a console pass.
 
-The Settings index and About both show the full running build identifier; a nonstandard
+The Settings screen and About both show the full running build identifier; a nonstandard
 configuration names itself there. See [release channels and packaging](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference),
 [the release guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) and
 [troubleshooting](https://github.com/NathanNeurotic/RiptOPL/wiki/Troubleshooting).
@@ -96,4 +96,4 @@ odd-size Neutrino cards retain their existing handling.
 
 ---
 
-Source: [docs/TEST-BUILDS.md @ 718d2fc5ebe6](https://github.com/NathanNeurotic/RiptOPL/blob/718d2fc5ebe61a02edf4c8a959db1bafa18ed55d/docs/TEST-BUILDS.md).
+Source: [docs/TEST-BUILDS.md @ 5a4f09f4361b](https://github.com/NathanNeurotic/RiptOPL/blob/5a4f09f4361bf1a41daa8cebb80d1d48b20a866a/docs/TEST-BUILDS.md).
