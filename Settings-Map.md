@@ -142,7 +142,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 | - SMB Server - (- NFS Server - while Protocol is NFS): Address Type | IP address or NetBIOS name. | `smb_share_use_nbns` *(net)* |
 | Address | The server's IP address or NetBIOS name. | `smb_ip`, `smb_share_nb_addr` *(net)* |
 | Port | SMB port (Advanced Options). | `smb_port` *(net)* |
-| Share, User, Password | The share and its login (SMB only; NFS has no login). | `smb_share`, `smb_user`, `smb_pass` *(net)* |
+| Share, User, Password | The share and its login (SMB only; NFS has no login). Leave Share empty to pick from a list of the server's shares. | `smb_share`, `smb_user`, `smb_pass` *(net)* |
 | NFS Export | NFS only: the exported folder, for example `/srv/ps2`, or `/` (the default) for the whole server. NFS version 4.0 on TCP 2049. | `nfs_export` *(net)* |
 | NFS Writes | NFS only. Off (the default): read only, no Rename or Delete, no VMC on the export, game settings kept next to RiptOPL's own. On: writes where the server allows them. | `nfs_writes` *(net)* |
 | HTTP server, HTTP port, HTTP base path | HTTP only: the catalogue server. | `http_ip`, `http_port`, `http_base_path` *(net)* |
@@ -151,7 +151,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/5a4f09f4361bf1a41daa8cebb80d1d48b20a866a/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/aa456c001043168fb211178247578128f9459072/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the RetroAchievements lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -324,4 +324,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 5a4f09f4361b](https://github.com/NathanNeurotic/RiptOPL/blob/5a4f09f4361bf1a41daa8cebb80d1d48b20a866a/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ aa456c001043](https://github.com/NathanNeurotic/RiptOPL/blob/aa456c001043168fb211178247578128f9459072/docs/SETTINGS.md).
