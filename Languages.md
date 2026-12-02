@@ -171,5 +171,5 @@ download the language pack that goes with your build.
 
 ---
 
-Source: [languages.html @ af0fa28744fa](https://github.com/NathanNeurotic/RiptOPL/blob/af0fa28744fa8473cdfa1860390a85fd42bea88e/languages.html).
+Source: [languages.html @ 7d60608d968f](https://github.com/NathanNeurotic/RiptOPL/blob/7d60608d968f03cb9cc32ed2bb7a012a75770d70/languages.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/languages.html).

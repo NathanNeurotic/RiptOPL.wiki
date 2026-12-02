@@ -350,6 +350,14 @@ AFL-3.0): it checks the GIF and display state before it draws, which does not pr
 are safe. **Cards may flicker or freeze a game; if one does, turn the setting off. NOT TESTED on
 hardware.** POPStarter PS1 unlocks stay on the companion.
 
+If xeRAbora shows an unlock but the TV stays the same, record the game serial, loader core
+(OPL or Neutrino), game device and xeRAbora version. For an OPL-core game, enable TV notices in
+xeRAbora and look for `console acknowledged unlock notice` in its log. An acknowledgement
+with a positive DMA ID shows the console accepted the notice and queued it for the EE. If the
+game still shows no notice, try with Experimental achievement cards Off to isolate the gold pulse.
+xeRAbora's `--test-unlock` option can exercise the OPL-core notification path without earning
+another achievement. See [#623](https://github.com/NathanNeurotic/RiptOPL/issues/623).
+
 <a name="network-gamepad-experimental"></a>
 
 ### Network gamepad (experimental)
@@ -497,7 +505,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/0d4b42451e45d60a56a0d6fc7b945be8c393cb13/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/74efb9100c4fee532000b3e25b4714494490f54e/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -618,5 +626,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ af0fa28744fa](https://github.com/NathanNeurotic/RiptOPL/blob/af0fa28744fa8473cdfa1860390a85fd42bea88e/retroachievements.html).
+Source: [retroachievements.html @ 7d60608d968f](https://github.com/NathanNeurotic/RiptOPL/blob/7d60608d968f03cb9cc32ed2bb7a012a75770d70/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
