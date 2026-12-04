@@ -73,7 +73,7 @@ The settings home follows boot-directory discovery or **Custom Settings Path**; 
 
 - [**RiptOPL**](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling) — standard LLVM/Clang install kit.
 - [**RetroAchievements**](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) — full GCC kit with the achievement runtime and [PC companion setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
-- [**RiptOPLite**](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) — smaller GCC loaders for one game device, with and without RetroAchievements.
+- [**RiptOPLite**](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases#riptoplite) — smaller GCC loaders with only the features you pick, or for one game device, with and without RetroAchievements.
 
 Install the current full kit once when moving from an older edition. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for package contents.
 
@@ -243,5 +243,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 13e6277d49b2](https://github.com/NathanNeurotic/RiptOPL/blob/13e6277d49b280a901676d85174b3ba6b4cb02ce/index.html).
+Source: [index.html @ afd62bf08c72](https://github.com/NathanNeurotic/RiptOPL/blob/afd62bf08c72024bf63bdcbe80a391e19096cda9/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).
