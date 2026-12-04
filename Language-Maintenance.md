@@ -170,4 +170,4 @@ download to write them to their original locations.
 
 ---
 
-Source: [docs/LANGUAGES.md @ bda1fd21935e](https://github.com/NathanNeurotic/RiptOPL/blob/bda1fd21935e55e6addf6f09373157763327505f/docs/LANGUAGES.md).
+Source: [docs/LANGUAGES.md @ 25a46d02f78e](https://github.com/NathanNeurotic/RiptOPL/blob/25a46d02f78e07da7fcbf25d4fac1e0ff5d904c0/docs/LANGUAGES.md).
