@@ -210,7 +210,7 @@ still start any game on the list. Behind the password:
 
 * **Settings**, and the per-game / per-app settings screens (Triangle on a title)
 * **Rename** and **Delete** on a game entry
-* **Network compatibility update** and **Start NBD Server**
+* **Check for Updates**, **Date and Time**, **File Manager**, and **Start NBD Server**
 
 > It is not a content filter. If your aim is to stop a particular game being played, the parental
 > lock will not do it — it stops the library being *changed*, not played.
@@ -290,4 +290,4 @@ volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/The
 
 ---
 
-Source: [docs/INTERFACE.md @ a7243ec1108d](https://github.com/NathanNeurotic/RiptOPL/blob/a7243ec1108d7f660c2875808b03a7bfac1759b0/docs/INTERFACE.md).
+Source: [docs/INTERFACE.md @ 400609c22f24](https://github.com/NathanNeurotic/RiptOPL/blob/400609c22f24e44d4772ba4eb017da7d6b5f3076/docs/INTERFACE.md).

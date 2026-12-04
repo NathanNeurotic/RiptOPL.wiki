@@ -155,8 +155,19 @@ once the server answers, including while a remembered PS1 page is shown. Copy th
 release pack's language subfolder rather than placing the whole pack directory under `LNG/`. This
 does not apply to UDPFS IMG or UDPBD disk-image roots.
 
+To keep the menu language available while changing game sources, put the
+language file and its matching font beside the RiptOPL ELF or in its `LNG/`
+folder. If the saved translation is only on an unavailable device, the menu
+can show English until that device answers. Saving other settings preserves
+the selected translation.
+
+**Check for Updates** can refresh the language files it has found from the
+matching release pack. For files on UDPFS Files, keep the server running
+and the files writable through the update. RiptOPL reconnects after the
+download to write them to their original locations.
+
 **Related guide:** [Languages](https://github.com/NathanNeurotic/RiptOPL/wiki/Languages).
 
 ---
 
-Source: [docs/LANGUAGES.md @ a7243ec1108d](https://github.com/NathanNeurotic/RiptOPL/blob/a7243ec1108d7f660c2875808b03a7bfac1759b0/docs/LANGUAGES.md).
+Source: [docs/LANGUAGES.md @ 400609c22f24](https://github.com/NathanNeurotic/RiptOPL/blob/400609c22f24e44d4772ba4eb017da7d6b5f3076/docs/LANGUAGES.md).
