@@ -18,17 +18,9 @@ Using the RetroAchievements kit? Follow the [PC companion setup](https://github.
 
 ## Choose a RiptOPLite download
 
-USB and standard PS2 memory cards are always included. Select the optional capabilities you need; the loader hides settings for features it does not include.
+Downloads use the current rolling RiptOPLite release. USB and standard PS2 memory cards are always included. Select the optional capabilities you need; the loader hides settings for features it does not include.
 
 <a name="lite-selector"></a>
-
-Release channel
-
-
-<a name="lite-channel"></a>
-
-Stable
-Rolling preview
 
 <a name="lite-modular"></a>
 
@@ -79,10 +71,6 @@ Download ELF
 
 Download PSU
 
-<a name="lite-stable-release"></a>
-
-[Stable release assets](https://github.com/NathanNeurotic/RiptOPL/releases/latest) · 
-
 <a name="lite-rolling-release"></a>
 
 [Rolling Lite assets](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite)
@@ -94,7 +82,7 @@ ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying 
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. A Lite build with Networking has Check for Updates and updates to the same build;
 a build without Networking has no updater, so get a newer one here. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt`
-(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/a583e6b11a04451e13322c7ccfc128b13a2bfa32/docs/RIPTOPLITE.md).
+(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/5363c5639243b72ef4315cceab26b76115663c95/docs/RIPTOPLITE.md).
 
 <a name="rolling-assets"></a>
 
@@ -212,5 +200,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ e90315730ca0](https://github.com/NathanNeurotic/RiptOPL/blob/e90315730ca061a8d432f552ce830fcfbcba8b62/releases.html).
+Source: [releases.html @ 51629fd3d1c2](https://github.com/NathanNeurotic/RiptOPL/blob/51629fd3d1c2c27d1ab2e1098ed796dbffccee92/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).
