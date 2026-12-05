@@ -1095,5 +1095,5 @@ Defects we found in modules we embed unchanged. We worked around them, or left t
 
 ---
 
-Source: [ps2sdk-notes.html @ 4cb6ccdaa47a](https://github.com/NathanNeurotic/RiptOPL/blob/4cb6ccdaa47ae4618291390472165be002b9b88f/ps2sdk-notes.html).
+Source: [ps2sdk-notes.html @ 3d210ddf66f6](https://github.com/NathanNeurotic/RiptOPL/blob/3d210ddf66f6d4b492a60edc0f7c1e48a3935309/ps2sdk-notes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps2sdk-notes.html).
