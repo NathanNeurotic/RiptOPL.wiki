@@ -68,9 +68,7 @@ Game device
 **MMCE**SD2PSX, MemCard PRO2 or compatible adapters.
 **MX4SIO**SD card in an MX4SIO adapter.
 **i.LINK / FireWire**IEEE 1394 drive on a compatible PS2.
-**SMB**Network file share.
-**UDPFS**UDPFS file or disk-image share.
-**UDPBD**UDP block device.
+**Networking**SMB, NFS, UDPFS, UDPBD, HTTP, network tools and in-app updates (includes USB).
 
 RetroAchievements
  Unpacked ELF (UNPAKT)
@@ -116,7 +114,7 @@ ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying 
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. A modular build with Networking has Check for Updates and updates to the same build;
 a build without Networking has no updater, so get a newer one here. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt`
-(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/ea30ecdfb0382cf5627b246f02344b06282952fe/docs/RIPTOPLITE.md).
+(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/f1f27fa759b1abe39c6c211c21ab78c6de2eaedf/docs/RIPTOPLITE.md).
 
 <a name="riptopllvm"></a>
 
@@ -229,5 +227,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 203037abee06](https://github.com/NathanNeurotic/RiptOPL/blob/203037abee06767a2146be6bc1bfea2dabc102c5/releases.html).
+Source: [releases.html @ 1d5932ba7499](https://github.com/NathanNeurotic/RiptOPL/blob/1d5932ba74991bca7ddc179b7468436752d2061a/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

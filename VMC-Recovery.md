@@ -20,7 +20,7 @@ Neutrino's BDM mapper supports multiple extents and shares a 64-fragment budget 
 
 Report card size/path, PS2 model, exact build, device, filesystem, VMC/PADEMU state, error text, and whether the same unchanged file works after restart. An already expanded Custom ELF path from older config save behavior must be re-entered after updating; repeated save/reload should preserve it after #885.
 
-For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/ea30ecdfb0382cf5627b246f02344b06282952fe/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
+For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/f1f27fa759b1abe39c6c211c21ab78c6de2eaedf/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
 
 ## New native BDM cards: contiguous reservation
 
@@ -112,4 +112,4 @@ console validation remains pending.
 
 ---
 
-Source: [docs/VMC.md @ ea30ecdfb038](https://github.com/NathanNeurotic/RiptOPL/blob/ea30ecdfb0382cf5627b246f02344b06282952fe/docs/VMC.md).
+Source: [docs/VMC.md @ f1f27fa759b1](https://github.com/NathanNeurotic/RiptOPL/blob/f1f27fa759b1abe39c6c211c21ab78c6de2eaedf/docs/VMC.md).
