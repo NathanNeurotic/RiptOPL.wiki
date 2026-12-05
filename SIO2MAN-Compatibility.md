@@ -45,4 +45,4 @@ Before this fix:
 
 ---
 
-Source: [docs/SIO2MAN-COMPATIBILITY.md @ 6af9dd114d31](https://github.com/NathanNeurotic/RiptOPL/blob/6af9dd114d31ed5f63441ed408bfa67c3ac8a8e5/docs/SIO2MAN-COMPATIBILITY.md).
+Source: [docs/SIO2MAN-COMPATIBILITY.md @ 7f5e52fde3ce](https://github.com/NathanNeurotic/RiptOPL/blob/7f5e52fde3cecfe476b2a88581ba8b796f1db3e1/docs/SIO2MAN-COMPATIBILITY.md).
