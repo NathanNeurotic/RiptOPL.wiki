@@ -173,7 +173,7 @@ Telemetry lives inside OPL's own loader core, which only exists for launches OPL
 | Physical PS2 disc, **RA: launch disc** | implemented; **not hardware-tested** |
 | HTTP | local watch-list loading is wired into OPL-core launch; combined HTTP/RA operation is not hardware-validated, and it shares the ETH/SMB risk below |
 | Neutrino core (`$CoreLoader`) | RA kit's NULD (formerly ORBIT) runtime only (below); **not hardware-tested** |
-| UDPFS | RA kit's NULD (formerly ORBIT) runtime (below), with the support check run from the menu over the UDPFS link; **not hardware-tested** |
+| UDPFS | Files and Image default to the RA kit's NULD (formerly ORBIT) runtime. Run the support check from the menu over UDPFS. Choosing `<OPL>` per game launches without achievements |
 | UDPBD / UDPFS (Files or IMG) on `<OPL>` | **no** telemetry: OPL's RA module needs the SMB network stack, which cannot share the adapter with the UDP driver |
 | PS1 / USB VCD (POPStarter) | yes, through its own module (below); **NOT TESTED on hardware** |
 | PS1 / Ember, MMCE, APA HDD, SMB and non-USB BDM | **no** |
@@ -535,7 +535,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/2252d2e32ccb88d8925df5bb051a5e16b60f4e34/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/9f638e03b301935cf7e2795758abedc54923d0a3/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -656,5 +656,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 51629fd3d1c2](https://github.com/NathanNeurotic/RiptOPL/blob/51629fd3d1c2c27d1ab2e1098ed796dbffccee92/retroachievements.html).
+Source: [retroachievements.html @ c3275eaea702](https://github.com/NathanNeurotic/RiptOPL/blob/c3275eaea70200a46071a52b0db078a6650e3be5/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
