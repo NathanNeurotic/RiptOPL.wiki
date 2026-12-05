@@ -333,5 +333,5 @@ If manual selection works but automatic lookup fails, report the exact loader re
 
 ---
 
-Source: [neutrino.html @ 1d5932ba7499](https://github.com/NathanNeurotic/RiptOPL/blob/1d5932ba74991bca7ddc179b7468436752d2061a/neutrino.html).
+Source: [neutrino.html @ 4cb6ccdaa47a](https://github.com/NathanNeurotic/RiptOPL/blob/4cb6ccdaa47ae4618291390472165be002b9b88f/neutrino.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/neutrino.html).

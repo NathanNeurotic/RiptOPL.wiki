@@ -10,9 +10,10 @@ until you choose the entry: RiptOPL never checks or downloads on its own.
 | --- | --- | --- |
 | RiptOPL (LLVM) | `rolling` | Standard, PadEmu Off, DS5, Extras or Extras+DS5, packed or unpacked |
 | RetroAchievements (GCC) | `rolling-ra` | Standard or PadEmu Off, packed or unpacked |
-| RiptOPLite (GCC) | `rolling-lite` | Selected device and RetroAchievements support (packed only) |
+| RiptOPLite (GCC) | `rolling-lite` | Selected modular features including N, RA or standard, packed or unpacked |
 
-Debug, diagnostic and bug-report builds have no Check for Updates: install them by hand.
+Debug, diagnostic, bug-report and modular Lite builds without Networking have no Check for Updates: install them by hand.
+An installed single-device Lite build (or a 1.0.0 `1-*.ELF`) still updates: it receives the modular build with the same features ([migration](https://github.com/NathanNeurotic/RiptOPL/blob/866d27860ec05a38098bad9670b844e01a3deac4/docs/RIPTOPLITE.md#migrating-legacy-single-device-installations)).
 
 On **stable 1.0.3** and **standard rolling builds 4412 through 4418**, a compiler bug
 can freeze the updater during HTTPS setup. Copy a corrected ELF over by hand once.
@@ -95,4 +96,4 @@ install on a physical PS2, including PSBBN's APA launcher directory, still need 
 
 ---
 
-Source: [docs/CHECK-FOR-UPDATES.md @ f1f27fa759b1](https://github.com/NathanNeurotic/RiptOPL/blob/f1f27fa759b1abe39c6c211c21ab78c6de2eaedf/docs/CHECK-FOR-UPDATES.md).
+Source: [docs/CHECK-FOR-UPDATES.md @ 866d27860ec0](https://github.com/NathanNeurotic/RiptOPL/blob/866d27860ec05a38098bad9670b844e01a3deac4/docs/CHECK-FOR-UPDATES.md).

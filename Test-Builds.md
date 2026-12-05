@@ -9,7 +9,7 @@ sign into GitHub, then download the requested ZIP from Artifacts. Expired artifa
 | Rolling Release | `release-riptopl-attempt<run>`, `release-ra-attempt<run>` | The complete install kit for the standard or RetroAchievements edition |
 | Rolling Release | `variant-<edition>-<configuration>-attempt<run>` | One configuration build (ELF, manifest and licences); the VARIANTS, DEBUG, BUGREPORT and RA-VARIANTS release zips are made from these |
 | ps2build-configurations | `configuration-<edition>-<configuration>-<gcc or llvm>` | Configuration build with its manifest, resolved definition and licenses, for the targets in the workflow matrix |
-| Rolling Release | `lite-<device>-attempt<run>`, `lite_ra-<device>-attempt<run>` | One standard or RA RiptOPLite build for its selected game device |
+| Rolling Release | `lite-batch-<edition>-<batch>-attempt<run>` | Modular RiptOPLite build batches; choose the feature code inside |
 | ps2build | `riptopl-ps2build-gcc`, `riptopl-ps2build-llvm` | The bare packed loader from the compiler gate, with `LICENSE-USMB2.txt` and `CREDITS` |
 
 Every loader embeds [usmb2](https://github.com/sahlberg/usmb2), by
@@ -96,4 +96,4 @@ odd-size Neutrino cards retain their existing handling.
 
 ---
 
-Source: [docs/TEST-BUILDS.md @ f1f27fa759b1](https://github.com/NathanNeurotic/RiptOPL/blob/f1f27fa759b1abe39c6c211c21ab78c6de2eaedf/docs/TEST-BUILDS.md).
+Source: [docs/TEST-BUILDS.md @ 866d27860ec0](https://github.com/NathanNeurotic/RiptOPL/blob/866d27860ec05a38098bad9670b844e01a3deac4/docs/TEST-BUILDS.md).

@@ -1,41 +1,27 @@
-# Releases and packages
+# Download RiptOPL
 
-For a first installation, choose the full [RiptOPL kit](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling). Choose the [RetroAchievements kit](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) if you use xeRAbora. [Choose a RiptOPLite download](#riptoplite) for an existing installation. All three channels use the built-in PSBBN theme, with List, Grid, Coverflow and PSBBN Flow views.
+Choose Latest Stable for a first install. For a smaller build with the features you choose, open the [RiptOPLite picker](#riptoplite).
 
 <a name="channels"></a>
 
-## Editions and channels
+## Full kits and standalone loaders
 
-| Edition | Channel | Download |
-| --- | --- | --- |
-| RiptOPL | [`rolling`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling) | Standard full kit, built with LLVM/Clang. Choose `RIPTOPL-<version>.zip`. |
-| RetroAchievements | [`rolling-ra`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) | Full GCC kit with the pinned NULD runtime and a xeRAbora shortcut. Choose `RIPTOPL-RetroAchievements-<version>.zip`. |
-| RiptOPLite and RiptOPLite RA | [`rolling-lite`](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) | Smaller GCC loaders: modular builds with the features you pick, or one game device. The standard loaders are ELFs, and RA loaders come in ZIPs with the matching runtime. [Choose one](#riptoplite). |
+Install the full ZIP to get the matching companion files. Use the standalone ELF to replace the loader in an existing installation of the same edition.
 
-<a name="rolling-assets"></a>
+<a name="how-to-pull"></a>
 
-## What each channel carries
+<table class="full-downloads">&#10;<thead>&#10;<tr><th scope="col">Build</th><th scope="col">Full kit (ZIP)</th><th scope="col">Standalone ELF</th></tr>&#10;</thead>&#10;<tbody>&#10;<tr><th scope="row">Standard Stable</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/latest">Latest stable release</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/latest/download/RIPTOPL.ELF">Standard Stable ELF</a></td></tr>&#10;<tr><th scope="row">Standard Rolling</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling">Latest rolling release</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling/RIPTOPL.ELF">Standard Rolling ELF</a></td></tr>&#10;<tr><th scope="row">RetroAchievements Rolling</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra">RetroAchievements releases</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF">RetroAchievements ELF</a></td></tr>&#10;</tbody>&#10;</table>
 
-Both full kits include the matching app under `APPS/`, artwork, a PSU app save, `POPS/` drivers, `EMBER/`, the bundled Neutrino runtime, licenses and credits. Both channels publish the packed ELF, source snapshot, language pack, build manifest and SHA-256 checksums. Sony BIOS and emulator files must be supplied separately where required.
-
-- **RiptOPL:** `RIPTOPL-VARIANTS-<version>.zip` contains `pademu0`, `ds5`, `extras` and `extras_ds5`. `RIPTOPL-DEBUG-<version>.zip` contains diagnostic configurations. `RIPTOPL-BUGREPORT-<version>.zip` contains the unpacked diagnostic loader and reporting instructions.
-- **RetroAchievements:** `RIPTOPL-RA-VARIANTS-<version>.zip` contains `pademu0` and unpacked loader builds. Use the runtime packaged with the RA release.
-
-For the supported options and exact toolchains, see [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations) and the [release contract](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference).
+Using the RetroAchievements kit? Follow the [PC companion setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
 
 <a name="riptoplite"></a>
 
 ## Choose a RiptOPLite download
 
+USB and standard PS2 memory cards are always included. Select the optional capabilities you need; the loader hides settings for features it does not include.
+
 <a name="lite-selector"></a>
 
-Build family
-
-
-<a name="lite-family"></a>
-
-Modular
-Single-device
 Release channel
 
 
@@ -50,32 +36,24 @@ Optional features
 
 USB games and standard PS2 memory cards are included. Leave every box clear for Core, or select the features you want.
 
-**Networking**SMB, NFS, UDPFS, UDPBD, HTTP, network tools, and in-app updates.
-**Internal HDD**ATA/exFAT and APA/PFS storage.
-**MX4SIO**SD card in an MX4SIO adapter.
-**i.LINK / FireWire**IEEE 1394 drive on a compatible PS2.
-**PSX / PC Card CF**PC Card CompactFlash and PSX DESR support. DVR game loading also needs Internal HDD and a DVR-capable Neutrino.
-**MMCE**Game loading from compatible memory-card adapters.
+**Networking** Network game loading (SMB, NFS, UDPFS, UDPBD, HTTP), tools and in-app updates.
 
+**Internal HDD** ATA/exFAT and APA/PFS storage.
 
+**MX4SIO** SD card in an MX4SIO adapter.
 
-<a name="lite-single"></a>
+**i.LINK / FireWire** IEEE 1394 drive on a compatible PS2.
 
-Game device
+**PSX / PC Card CF** PC Card CompactFlash and PSX DESR support. DVR game loading also needs Internal HDD and a DVR-capable Neutrino.
 
-**USB**USB flash drive or external disk.
-**Internal HDD**APA/PFS, exFAT or DESR DVR HDD.
-**MMCE**SD2PSX, MemCard PRO2 or compatible adapters.
-**MX4SIO**SD card in an MX4SIO adapter.
-**i.LINK / FireWire**IEEE 1394 drive on a compatible PS2.
-**Networking**SMB, NFS, UDPFS, UDPBD, HTTP, network tools and in-app updates (includes USB).
+**MMCE** Game loading from compatible memory-card adapters.
 
 RetroAchievements
  Unpacked ELF (UNPAKT)
 
 <a name="lite-network-required"></a>
 
-Choose Networking to make RetroAchievements available.
+Networking is automatically included and required for RetroAchievements.
 
 <a name="lite-filename"></a>
 
@@ -109,12 +87,25 @@ Download PSU
 
 [Rolling Lite assets](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite)
 
+**Upgrading from a legacy single-device Lite build?** Single-device builds are retired. An installed one still updates in place with Check for Updates: it receives the modular build with the same features (its device, Networking and MMCE). USB, SMB, UDPFS, UDPBD and MMCE builds become NM, MX4SIO becomes NXM, i.LINK becomes NIM and Internal HDD becomes NHSM (with DESR DVR). After the update, enable your game source once in Game Sources. To change features, pick them above and replace your ELF using its original filename; your app folder and settings stay. RetroAchievements users should also install the matching runtime from the RA ZIP.
+
 A standard Lite ELF can replace `RIPTOPL.ELF` in an existing RiptOPL installation. Keep the companion folders for any cores you use. RetroAchievements needs files outside the loader (NULD's Neutrino RA runtime, formerly ORBIT), so each RA lite download is a ZIP with the
 ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying where each goes. A lite loader shares the full
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
-on its own device, a memory card or a USB stick. A modular build with Networking has Check for Updates and updates to the same build;
+on its own device, a memory card or a USB stick. A Lite build with Networking has Check for Updates and updates to the same build;
 a build without Networking has no updater, so get a newer one here. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt`
-(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/f1f27fa759b1abe39c6c211c21ab78c6de2eaedf/docs/RIPTOPLITE.md).
+(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/866d27860ec05a38098bad9670b844e01a3deac4/docs/RIPTOPLITE.md).
+
+<a name="rolling-assets"></a>
+
+## What each channel carries
+
+Both full kits include the matching app under `APPS/`, artwork, a PSU app save, `POPS/` drivers, `EMBER/`, the bundled Neutrino runtime, licenses and credits. Both channels publish the packed ELF, source snapshot, language pack, build manifest and SHA-256 checksums. Sony BIOS and emulator files must be supplied separately where required.
+
+- **RiptOPL:** `RIPTOPL-VARIANTS-<version>.zip` contains `pademu0`, `ds5`, `extras` and `extras_ds5`. `RIPTOPL-DEBUG-<version>.zip` contains diagnostic configurations. `RIPTOPL-BUGREPORT-<version>.zip` contains the unpacked diagnostic loader and reporting instructions.
+- **RetroAchievements:** `RIPTOPL-RA-VARIANTS-<version>.zip` contains `pademu0` and unpacked loader builds. Use the runtime packaged with the RA release.
+
+For the supported options and exact toolchains, see [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations) and the [release contract](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference).
 
 <a name="riptopllvm"></a>
 
@@ -133,12 +124,6 @@ Use [Install \& First Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Insta
 ## Identify a tested build
 
 Report the source commit, edition, configuration and compiler from `BUILD-MANIFEST.json`, plus your PS2 model, storage device, launch core and exact result. Verify the download with its channel's `SHA256SUMS.txt`.
-
-<a name="how-to-pull"></a>
-
-## Stable download links
-
-Install ZIP names include the version. For a loader-only replacement, use [`RIPTOPL.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling/RIPTOPL.ELF) or [`RIPTOPL-RA.ELF`](https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF). Match the loader to the kit already installed.
 
 <a name="bundled-neutrino"></a>
 
@@ -227,5 +212,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 1d5932ba7499](https://github.com/NathanNeurotic/RiptOPL/blob/1d5932ba74991bca7ddc179b7468436752d2061a/releases.html).
+Source: [releases.html @ 4cb6ccdaa47a](https://github.com/NathanNeurotic/RiptOPL/blob/4cb6ccdaa47ae4618291390472165be002b9b88f/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

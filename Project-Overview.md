@@ -67,16 +67,6 @@ RiptOPL reads and writes `settings_riptopl.cfg`. Older RiptOPL `conf_riptopl.cfg
 
 The settings home follows boot-directory discovery or **Custom Settings Path**; it is not always `mc0:/OPL/`. Network settings in `conf_network.cfg`, app lists, per-game configuration and support files can still be shared. Favorites import from uOPL/wOPL is **one-way**: the next write saves RiptOPL's `OFAV` format to `favourites.bin`, which those loaders cannot read back. Keep an original copy if you use them too.
 
-<a name="editions"></a>
-
-**Choose your download**
-
-- [**RiptOPL**](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling) — standard LLVM/Clang install kit.
-- [**RetroAchievements**](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) — full GCC kit with the achievement runtime and [PC companion setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
-- [**RiptOPLite**](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases#riptoplite) — smaller GCC loaders with only the features you pick, or for one game device, with and without RetroAchievements.
-
-Install the current full kit once when moving from an older edition. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for package contents.
-
 <a name="ripps2"></a>
 
 **Affiliated project: [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)**
@@ -243,5 +233,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 1d5932ba7499](https://github.com/NathanNeurotic/RiptOPL/blob/1d5932ba74991bca7ddc179b7468436752d2061a/index.html).
+Source: [index.html @ 4cb6ccdaa47a](https://github.com/NathanNeurotic/RiptOPL/blob/4cb6ccdaa47ae4618291390472165be002b9b88f/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

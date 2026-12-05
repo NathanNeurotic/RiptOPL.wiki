@@ -32,7 +32,7 @@ do not assume it is always `mc0:/OPL/`.
 
 - **Most installations:** download `RIPTOPL-<version>.zip` from [RiptOPL](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling).
 - **RetroAchievements:** download `RIPTOPL-RetroAchievements-<version>.zip` from [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) and follow the [RA setup guide](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
-- **One game device:** once the full kit is installed, [RiptOPLite](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite) offers a smaller device-specific loader.
+- **Smaller custom loader:** once the full kit is installed, use the [RiptOPLite picker](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases#riptoplite) to include only the optional features you need. USB and standard memory cards are always included.
 
 Extract the kit to the root of your chosen device. The app is in `APPS/APP_RIPTOPL/` or `APPS/APP_RIPTOPL-RA/`. To install the app on a memory card, import the kit's matching `.psu` with a PS2 save manager. The PSU holds the app files. Put any companion folders required by your selected cores on supported storage.
 
@@ -265,5 +265,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ 1d5932ba7499](https://github.com/NathanNeurotic/RiptOPL/blob/1d5932ba74991bca7ddc179b7468436752d2061a/install.html).
+Source: [install.html @ 4cb6ccdaa47a](https://github.com/NathanNeurotic/RiptOPL/blob/4cb6ccdaa47ae4618291390472165be002b9b88f/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).
