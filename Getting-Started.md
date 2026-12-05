@@ -24,7 +24,7 @@ If `RIPTOPL.ELF` is already on your PS2 and booting, skip ahead to
 
 **Which release should I download?**
 
-Use the [standard RiptOPL kit](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling) for the walkthrough below. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for the RetroAchievements kit and device-specific RiptOPLite loaders.
+Use the recommended [stable RiptOPL kit](https://github.com/NathanNeurotic/RiptOPL/releases/latest) for the walkthrough below. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for rolling builds, the RetroAchievements kit and modular RiptOPLite loaders.
 
 
 
@@ -197,5 +197,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ c3275eaea702](https://github.com/NathanNeurotic/RiptOPL/blob/c3275eaea70200a46071a52b0db078a6650e3be5/getting-started.html).
+Source: [getting-started.html @ e9f98d187a27](https://github.com/NathanNeurotic/RiptOPL/blob/e9f98d187a27cac94572e087e232151bc256a9f7/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).

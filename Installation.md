@@ -30,8 +30,8 @@ do not assume it is always `mc0:/OPL/`.
 
 ## Which package to install
 
-- **Most installations:** download `RIPTOPL-<version>.zip` from [RiptOPL](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling).
-- **RetroAchievements:** download `RIPTOPL-RetroAchievements-<version>.zip` from [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) and follow the [RA setup guide](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
+- **Most installations:** download the recommended full `RIPTOPL-<version>.zip` kit from the [latest stable release](https://github.com/NathanNeurotic/RiptOPL/releases/latest). The [rolling build](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling) is for development testing.
+- **RetroAchievements (experimental):** download the matching `RIPTOPL-RetroAchievements-<version>.zip` kit from the [latest stable release](https://github.com/NathanNeurotic/RiptOPL/releases/latest), or the [RetroAchievements rolling release](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra) for development testing. Follow the [RA setup guide](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
 - **Smaller custom loader:** once the full kit is installed, use the [RiptOPLite picker](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases#riptoplite) to include only the optional features you need. USB and standard memory cards are always included.
 
 Extract the kit to the root of your chosen device. The app is in `APPS/APP_RIPTOPL/` or `APPS/APP_RIPTOPL-RA/`. To install the app on a memory card, import the kit's matching `.psu` with a PS2 save manager. The PSU holds the app files. Put any companion folders required by your selected cores on supported storage.
@@ -265,5 +265,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ c3275eaea702](https://github.com/NathanNeurotic/RiptOPL/blob/c3275eaea70200a46071a52b0db078a6650e3be5/install.html).
+Source: [install.html @ e9f98d187a27](https://github.com/NathanNeurotic/RiptOPL/blob/e9f98d187a27cac94572e087e232151bc256a9f7/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).
