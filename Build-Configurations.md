@@ -19,7 +19,7 @@ applicable manifest, licensing, source and compiler provenance.
 The standard loader and the variants have Check for Updates, each to its own
 build, packed or unpacked; the debug, diagnostic and bug-report builds have none.
 
-Install the SDK described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/1519cf56105a270e1c76be30601b9b405a40cb0f/docs/PS2BUILD-MIGRATION.md)
+Install the SDK described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/515ca22453ccd51529b28be6e6eb2b645845cccf/docs/PS2BUILD-MIGRATION.md)
 and use the standard edition builder:
 
 ```sh
@@ -50,7 +50,7 @@ have their own object tree and output stage, separate from release kits.
 | `eesio_debug` | EE serial logging via the installed SIOCookie package, plus the menu debug resources. |
 | `ingame_debug_uart` | PPC UART menu/in-game debug modules and CDVDMAN diagnostics. |
 | `iopcore_debug_uart` | Also enable memory-card module diagnostics. |
-| `ingamediag` | In-game freeze report: after a freeze (the IGR combo, a power-button tap, or 15 s with no controller data) the report shows on the TV, then a power-button tap writes `mc0:/RIPTFRZ.TXT`, including the game's IOP allocations and 0xFF overrun runs. Refused with RetroAchievements. |
+| `ingamediag` | In-game freeze report: after a freeze (the IGR combo, a power-button tap, or 15 s with no controller data) the report shows on the TV, then a power-button tap writes `mc0:/RIPTFRZ.TXT`, including the game's IOP allocations and 0xFF overrun runs. An IOP crash (exception code, module and offset, caller) shows on the page itself. Refused with RetroAchievements. |
 
 Menu/core transport flags agree (`TTY_PPC_UART` versus `TTY_PPC` is the existing
 interface between those components). In-game debug removes SMSTCPIP's reduced
@@ -99,4 +99,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ 1519cf56105a](https://github.com/NathanNeurotic/RiptOPL/blob/1519cf56105a270e1c76be30601b9b405a40cb0f/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ 515ca22453cc](https://github.com/NathanNeurotic/RiptOPL/blob/515ca22453ccd51529b28be6e6eb2b645845cccf/docs/BUILD-CONFIGURATIONS.md).
