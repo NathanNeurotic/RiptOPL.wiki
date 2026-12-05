@@ -192,8 +192,8 @@ RA-Neutrino by **Daniel / [danielnuld](https://github.com/danielnuld)**, based o
 archive SHA-256 ship beside it (`neutrino/ORBIT-RA.json`). Standard kits keep ordinary upstream Neutrino,
 and an ELF-only update does not install this runtime: copy the RA kit's whole `neutrino/` folder.
 `neutrino/RA-EDITION-NEUTRINO.txt` labels it. ORBIT is built on **Neutrino v1.8.0**, so every Neutrino
-launch in the RA edition lacks later upstream changes, Neutrino cheats included. RiptOPL replaces only its
-i.LINK pair, `IEEE1394_bd_mini.irx` and `iLinkman.irx`, with the same files as the standard kit (`ship/neutrino-ilink/`).
+launch in the RA edition lacks later upstream changes, Neutrino cheats included. RiptOPL changes none of its
+files, its own i.LINK pair (`IEEE1394_bd_mini.irx` and `iLinkman.irx`) included.
 
 For a game with a saved watch list, RiptOPL writes `ript-ra.wl` and `ript-ra.toml` next to the cheats file
 (`config/` under the effective `-cwd`, or beside `neutrino.elf` without one) and adds `-cfg=ript-ra -ra=...`;
@@ -535,7 +535,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/e8f05b00d6db9e43d9759bea1e713e18398a16ff/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/1519cf56105a270e1c76be30601b9b405a40cb0f/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -656,5 +656,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ e9f98d187a27](https://github.com/NathanNeurotic/RiptOPL/blob/e9f98d187a27cac94572e087e232151bc256a9f7/retroachievements.html).
+Source: [retroachievements.html @ 5ecdc8fafc7e](https://github.com/NathanNeurotic/RiptOPL/blob/5ecdc8fafc7e23515dc074b1956c9d895dd22963/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
