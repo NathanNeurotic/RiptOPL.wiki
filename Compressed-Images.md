@@ -39,4 +39,4 @@ direct compressed-file decoding to RiptOPL or Neutrino.
 
 ---
 
-Source: [docs/COMPRESSED-IMAGES.md @ d8b5e8e8fdd1](https://github.com/NathanNeurotic/RiptOPL/blob/d8b5e8e8fdd11ade8cbaed23a8000e8007d6414a/docs/COMPRESSED-IMAGES.md).
+Source: [docs/COMPRESSED-IMAGES.md @ cb9aaf57667d](https://github.com/NathanNeurotic/RiptOPL/blob/cb9aaf57667d19c2a241bcb53bd05744a945813c/docs/COMPRESSED-IMAGES.md).
