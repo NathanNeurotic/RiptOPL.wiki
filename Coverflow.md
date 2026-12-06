@@ -177,5 +177,5 @@ not appear in the Layout Settings menu.
 
 ---
 
-Source: [coverflow.html @ edc84ffd9dbb](https://github.com/NathanNeurotic/RiptOPL/blob/edc84ffd9dbbb346d0f31cfdbff2226293c6f20d/coverflow.html).
+Source: [coverflow.html @ 3a0f252b6a0b](https://github.com/NathanNeurotic/RiptOPL/blob/3a0f252b6a0b7153aee11ea039ec7c8977668a54/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).
