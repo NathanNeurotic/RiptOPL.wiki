@@ -82,7 +82,7 @@ ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying 
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. A Lite build with Networking has Check for Updates and updates to the same build;
 a build without Networking has no updater, so get a newer one here. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt`
-(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/8467473a695b201c2699dad8d0dd4a641e781fe0/docs/RIPTOPLITE.md).
+(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/014b69938f59587590e3594433f7713d37edac9f/docs/RIPTOPLITE.md).
 
 <a name="rolling-assets"></a>
 
@@ -117,7 +117,7 @@ Report the source commit, edition, configuration and compiler from `BUILD-MANIFE
 
 ## Bundled Neutrino core
 
-The standard kit uses the [Neutrino development release](https://github.com/ps2max32/neutrino/releases/tag/latest) selected at packaging time, with RiptOPL's UDPFS configuration and i.LINK drivers. The RetroAchievements kit uses [NULD v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14) (formerly ORBIT). Use each kit's own `neutrino/` folder. See [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) and [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
+The standard kit uses the [Neutrino development release](https://github.com/ps2max32/neutrino/releases/tag/latest) selected at packaging time, with RiptOPL's UDPFS configuration; its i.LINK pair is Neutrino's own, unchanged (older kits before 2026-12-05 carried RiptOPL's modified pair). The RetroAchievements kit uses [NULD v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14) (formerly ORBIT). Use each kit's own `neutrino/` folder. See [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) and [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
 
 <a name="test-artifacts"></a>
 
@@ -200,5 +200,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 5ecdc8fafc7e](https://github.com/NathanNeurotic/RiptOPL/blob/5ecdc8fafc7e23515dc074b1956c9d895dd22963/releases.html).
+Source: [releases.html @ edc84ffd9dbb](https://github.com/NathanNeurotic/RiptOPL/blob/edc84ffd9dbbb346d0f31cfdbff2226293c6f20d/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

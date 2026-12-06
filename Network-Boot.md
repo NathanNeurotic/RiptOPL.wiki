@@ -279,6 +279,14 @@ and SMAP modules. There is no RetroAchievements telemetry and no in-game UDPTTY 
 reads at most 16 KiB per request. If the block driver does not start, the screen blinks red and the
 console stops instead of hanging on black. **Not tested on hardware yet.**
 
+**Read-only servers (`udpbd-vexfat`, read-only `udpbd-server`, `PS2-Servers --read-only`):**
+because neither UDPBD nor UDPFS exposes a protocol-level read-only flag and some servers acknowledge writes
+they drop, RiptOPL writes a unique test sector (`opl_write_test.tmp`) and reads it back when a
+UDPBD slot mounts or reappears. When marked read-only (`MODE_FLAG_READ_ONLY`), per-game
+`.cfg` files are kept in a `CFG/` folder beside OPL's own settings (when that
+settings home is writable) instead of writing back to the share, and VMCs are skipped on both the OPL
+core and Neutrino so saves stay on the physical memory card rather than being dropped.
+
 **UDPFS Files on the OPL core** ([RiptOPL #161](https://github.com/NathanNeurotic/RiptOPL/pull/161), [Open-PS2-Loader #1134](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/1134)) follows Neutrino's own design. The menu
 opens the game's ISO on the server and keeps it open across the IOP reset; in game OPL loads
 `udpfs_smap`, `udpfs_ministack` and `udpfs_fhi`, which finds the server
@@ -501,6 +509,7 @@ In RiptOPL, go to **Settings → Network**. The page has two sections: the PS2's
 | **Address** | Either the server's IPv4 address (e.g. `192.168.0.5`) or its NetBIOS name (up to 15 characters, e.g. `MYPC`), depending on Address Type. |
 | **Port** | A new install defaults to **445**, the standard SMB port that Windows, Samba and NAS shares use; a saved port is kept. The client and server must match. [PS2 Servers](https://github.com/NathanNeurotic/PS2-Servers) defaults to **1445** on its SMBv2 and SMBv3 cards, **1025** on its Desktop SMBv1 card and **1111** on its Core/standalone SMBv1 server ([its SMB setup](https://github.com/NathanNeurotic/PS2-Servers/blob/main/docs/SMB.md)); enter the port the running card displays. The Network page opens with Advanced Options on, so the Port field is editable straight away. |
 | **Share** | The share name, e.g. `PS2SMB`. This is the name you gave the share on the server — not a path. A fresh RiptOPL install defaults to `games`. |
+| **Ember Share** | Optional second SMB share on the same server (using the same User and Password) holding an `EMBER/` folder and its `ART/` folder, mounted as `smb1:`. Leave blank to keep Ember games on **Share**. POPSTARTER games always come from **Share**. |
 | **User** | The username to log on with. A fresh install defaults to `guest`. For a guest/public share leave this as-is. For a password-protected share enter the correct account name. |
 | **Password** | Leave empty for no-password shares. For password-protected shares OPL first asks the loaded SMB driver to pre-hash the password. The SMBv1 driver does that and sends the hash; the SMB2/3 driver declines, because its NTLMv2 exchange needs the password as typed, so OPL hands it over and the driver still sends only an NTLMv2 response, never the password itself. For the Neutrino SMB path the password is written in plain text into `config/bsd-smb.toml` in the Neutrino folder, so keep that device private. |
 
@@ -722,6 +731,7 @@ Set **Network Connectivity** to **Manual** or **Auto** and **Protocol** to **NFS
 | --- | --- |
 | **\- NFS Server \-**: Address Type, Address | The same server address rows as SMB: an IP address or a NetBIOS name. NFS has no port, user or password rows. |
 | **NFS Export** | The exported folder, for example `/srv/ps2`, or `/` (the default) for the whole server. `/` is what the PS2 Servers NFS card exports. |
+| **Ember Export** | Optional second NFS export holding `EMBER/` (and an `ART/` folder for Ember titles), entered as `/export` on the same server or `server:/export` on another. Leave blank to keep Ember games on **NFS Export**. |
 | **NFS Writes** | **Off** (the default): RiptOPL only reads the export, whatever the server allows. The page has no Rename or Delete, a game's settings are kept next to RiptOPL's own, and no VMC is used on either core, so games save to the real memory card. **On**: renaming, deleting, saving and VMCs on the export, where the server allows them. |
 
 The export holds the same `CD/` and `DVD/` folders as an SMB share, under **ETH Prefix
@@ -781,5 +791,5 @@ Both live in `conf_network.cfg`, beside the SMB server keys, which NFS shares fo
 
 ---
 
-Source: [network-boot.html @ 5ecdc8fafc7e](https://github.com/NathanNeurotic/RiptOPL/blob/5ecdc8fafc7e23515dc074b1956c9d895dd22963/network-boot.html).
+Source: [network-boot.html @ edc84ffd9dbb](https://github.com/NathanNeurotic/RiptOPL/blob/edc84ffd9dbbb346d0f31cfdbff2226293c6f20d/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

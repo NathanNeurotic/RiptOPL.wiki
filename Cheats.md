@@ -6,7 +6,7 @@ shows you a selection menu before the game boots.
 
 **Cheats depend on the runtime**
 
-Native OPL runs PS2RD itself. Standard kits bundle a post-v1.8.0 Neutrino development runtime with text-cheat support; standalone Neutrino v1.8.0 and the RA kit's pinned ORBIT v1.0.2 do not provide that support. A valid `90xxxxxx` mastercode is required. See [Neutrino cheat setup](#neutrino).
+Native OPL runs PS2RD itself. Standard kits bundle a post-v1.8.0 Neutrino development runtime with text-cheat support; standalone Neutrino v1.8.0 and the RA kit's pinned NULD v1.2.14 (formerly ORBIT, based on Neutrino v1.8.0) do not provide that support. A valid `90xxxxxx` mastercode is required. See [Neutrino cheat setup](#neutrino).
 
 <a name="cht-files"></a>
 
@@ -29,14 +29,13 @@ uppercase spelling:
 CHT/SLUS_123.45.cht
 ```
 
-OPL also reads cheats out of `CHT/cht.tar` — a flat ustar archive of
-`<startup>.cht` members at a device root — and looks there **first**, searched
-across devices in the tar engine's own device order (the member name is retried with an uppercase
-`.CHT` extension as well). The loose file above is the fallback: a tar miss, an empty
-member, a member over 1 MB, or a member that fails to parse all fall through to
-`CHT/<startup>.cht` rather than failing the launch. If that loose file is missing too, a
-member that was there but empty, too large or unparseable is reported as a cheat file that failed to load
-— never as "no cheats".
+RiptOPL checks a loose `CHT/<startup>.cht` (then `.CHT`) on the game's device
+**first** so your own cheat file always wins over the shipped cheat pack. Only if neither loose file
+loads does it fall back to `CHT/cht.tar` — a flat ustar archive of `<startup>.cht`
+(retried with uppercase `.CHT`) members searched across devices in the tar engine's own device order.
+Release kits ship a populated `CHT/cht.tar` containing OPL-Widescreen-Cheats plus opt-in
+`PCSX2: …` game patches. A tar miss, empty member, member over 1 MB, or unparseable member is
+reported as a cheat load failure when no loose file loaded either — never as "no cheats".
 
 The format is plain text in **PS2RD format**: a cheat is a description line (the cheat name)
 followed by one or more hex code lines. A code line is exactly 16 hex digits — two groups of 8 —
@@ -58,9 +57,9 @@ Infinite Ammo
   code). Keep whole-line comments at the **start of the line** — an indented comment can
   leave stray whitespace that hijacks the next cheat's name. `;` is *not* a
   comment marker.
-- A name can be up to 128 characters; one cheat can carry many code lines. OPL stores up to
-  250 named cheats per file. Blank lines are ignored, and both LF and CRLF (Windows) line
-  endings work.
+- Lines can be up to 255 characters (`CHEAT_LINE_MAX`) and cheat names up to 128 characters. OPL stores up
+  to 250 named cheats per file (`MAX_CODES`), with up to 5 hook pairs (`MAX_HOOKS`) and 250 code pairs
+  (`MAX_CHEATLIST` \= 510 32-bit words). Blank lines are ignored, and both LF and CRLF line endings work.
 
 **A Master Code is required.** Almost every PS2RD file begins with a **Master Code** — a
 special line whose address starts with `9` (e.g. `90123ED8 …`). It is
@@ -198,8 +197,13 @@ The **PS2RD Cheat Engine Mode** setting has two options:
 
 | Mode | Behaviour |
 | --- | --- |
-| **Auto Select Cheats** | All cheat entries in the `.cht` file are enabled and applied automatically when the game launches. No selection screen is shown. |
+| **Auto Select Cheats** | Standard cheat entries in the `.cht` file are enabled and applied automatically when the game launches, with no selection screen shown. Master Codes always stay on, while opt-in `PCSX2: …` patches (bundled in the shipped `CHT/cht.tar` pack) stay off unless you switch to **Select Game Cheats** or tick them inside the [In-Game Menu (Beta) → Cheats](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#live-cheats) screen. |
 | **Select Game Cheats** | A cheat selection menu appears at launch time: tick the cheats you want and press Start. **Your picks are remembered for that game** and are already ticked next time, on either core. They are matched by cheat name, so a `.cht` that gains or reorders cheats keeps them. The first time, only the Master Codes are on. **Master Codes cannot be disabled** — they are required for any other codes to function and are always applied. A game started by Auto Loading runs its remembered picks without showing the menu. |
+
+On the OPL core with [**In-Game Menu (Beta)**](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu) enabled, you can
+also toggle cheats mid-game from **IGR → Cheats** (up to 64 cheat rows and 512 code pairs carried
+into the game, with up to 250 code pairs active at once). See
+[In-Game Menu: Cheats, live](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#live-cheats).
 
 **Master Codes**
 
@@ -305,5 +309,5 @@ if the source is set to Global). The relevant config keys are:
 
 ---
 
-Source: [cheats.html @ 5ecdc8fafc7e](https://github.com/NathanNeurotic/RiptOPL/blob/5ecdc8fafc7e23515dc074b1956c9d895dd22963/cheats.html).
+Source: [cheats.html @ edc84ffd9dbb](https://github.com/NathanNeurotic/RiptOPL/blob/edc84ffd9dbbb346d0f31cfdbff2226293c6f20d/cheats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/cheats.html).

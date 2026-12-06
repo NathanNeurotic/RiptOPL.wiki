@@ -272,7 +272,9 @@ Address, then **NFS Export** and **NFS Writes**: NFS has no port, user or passwo
 | Share | text (default `games`) | Share name on the server. With SMB Version on SMBv1, leave blank to list available shares; SMB2/3 cannot list shares, so type the name. |
 | User | text (default `guest`) | SMB username. |
 | Password | text | SMB password. Leave blank for guest authentication. |
+| Ember Share | text | SMB only, optional: a second share on the same server (with the same User and Password) holding `EMBER/` and its `ART/`, mounted as `smb1:`. Blank keeps Ember games on Share; POPSTARTER always uses Share. |
 | NFS Export | text (default `/`) | NFS only: the exported folder, for example `/srv/ps2`, or `/` for the whole server. NFS version 4.0 on TCP 2049\. See [NFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#nfs). |
+| Ember Export | text | NFS only, optional: a second export holding `EMBER/` and its `ART/`, as `/export` on the same server or `server:/export` on another. Blank keeps Ember games on NFS Export. |
 | NFS Writes | Off / On | NFS only. *Off* (the default): read only, no Rename or Delete, no VMC on the export, game settings kept next to RiptOPL's own. *On*: writes where the server allows them. |
 
 <a name="http-settings"></a>
@@ -426,6 +428,7 @@ What happens as a game starts, and the global defaults per-game settings fall ba
 | Option | Values | Description |
 | --- | --- | --- |
 | PS2 Logo | Off / On | Shows the PS2 logo before a game, when the disc logo is valid and matches the console's region. On by default. |
+| App Handoff Path | Legacy (`massN:`) / Typed (`usb0:`, `ata0:`) | Device prefix spelling in `argv[0]` passed to launched ELF apps on BDM devices (`app_handoff_path`; non-BDM apps unaffected). Default *Legacy*. |
 | Create VMC on First Launch | Off / On | Launching a PS2 game with nothing in VMC slot 1 creates an 8 MB card on the game's own device, named as the VMC screen suggests (every disc of a multi-disc game shares one), assigns it and saves it before the game starts. An existing card of that name is reused; Back during creation cancels the launch. Skips PS1 and app rows, HTTP, and the internal APA HDD under Neutrino. Off by default, because it moves those games' saves off the physical card. See [Virtual Memory Cards](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#assigning). |
 | Default Loader Core | \<OPL\> / Neutrino | Global default only for sources that support both cores. *\<OPL\>* (the default) is the native core; *Neutrino* chains the external `neutrino.elf`. UDPBD and UDPFS (Files and IMG) use Neutrino unless the game says \<OPL\>; SMB / HTTP always use \<OPL\>. A per-game choice overrides the global default only where that source supports both. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). |
 | Neutrino Defaults | \[sub-screen\] | The global Neutrino settings. See [Neutrino Defaults](#neutrino-defaults). |
@@ -592,5 +595,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ 5ecdc8fafc7e](https://github.com/NathanNeurotic/RiptOPL/blob/5ecdc8fafc7e23515dc074b1956c9d895dd22963/settings.html).
+Source: [settings.html @ edc84ffd9dbb](https://github.com/NathanNeurotic/RiptOPL/blob/edc84ffd9dbbb346d0f31cfdbff2226293c6f20d/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).
