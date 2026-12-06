@@ -6,15 +6,15 @@ RiptOPL includes one PSBBN theme with six layouts. Open **Settings → Theme Set
 
 | List | Coverflow (3) |
 | --- | --- |
-| ![List with game titles and cover art](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/list.png) | ![Three-cover carousel](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/coverflow-three.png) |
+| ![List with game titles and cover art](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/list.png) | ![Three-cover carousel](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/coverflow-three.png) |
 
 | Coverflow (5) | PSBBN Flow |
 | --- | --- |
-| ![Five-cover carousel](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/coverflow-five.png) | ![PSBBN Flow with a perspective fan of game covers](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/psbbn-flow.png) |
+| ![Five-cover carousel](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/coverflow-five.png) | ![PSBBN Flow with a perspective fan of game covers](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/psbbn-flow.png) |
 
 | Grid | Grid (7×2) |
 | --- | --- |
-| ![Grid library view](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/grid.png) | ![Grid preset with seven columns and two rows](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/grid-7x2.png) |
+| ![Grid library view](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/grid.png) | ![Grid preset with seven columns and two rows](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/grid-7x2.png) |
 
 L1 and R1 turn pages in List and Grid or move a small step in Coverflow (2 titles, 4 in Coverflow (5)) and PSBBN Flow (1 title). Each wraps at the ends of the library.
 
@@ -22,38 +22,38 @@ L1 and R1 turn pages in List and Grid or move a small step in Coverflow (2 title
 
 Press **Square** on a game. The information screen can show CFG metadata and matching cover and screenshot art.
 
-![Game information with cover, description, and screenshot art](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/info-okami.png)
+![Game information with cover, description, and screenshot art](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/info-okami.png)
 
 ## Settings and game options
 
 | Settings categories | Game Sources |
 | --- | --- |
-| ![Settings categories](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/settings-overview.png) | ![Game Sources showing device and start-mode controls](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/game-sources.png) |
+| ![Settings categories](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/settings-overview.png) | ![Game Sources showing device and start-mode controls](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/game-sources.png) |
 
 | Interface | Theme Settings |
 | --- | --- |
-| ![Interface with library, readability and video settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/interface-settings.png) | ![Theme Settings with the artwork controls on the page](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/theme-settings.png) |
+| ![Interface with library, readability and video settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/interface-settings.png) | ![Theme Settings with the artwork controls on the page](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/theme-settings.png) |
 
 Press **Triangle** on a PS2 game for per-game options.
 
 | Game Options | Game Settings |
 | --- | --- |
-| ![Per-game options dialog](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/game-options.png) | ![Loader and compatibility settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/game-settings.png) |
+| ![Per-game options dialog](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/game-options.png) | ![Loader and compatibility settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/game-settings.png) |
 
 | Virtual Memory Cards | GSM | Cheat Settings |
 | --- | --- | --- |
-| ![Virtual Memory Card settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/vmc-settings.png) | ![Per-game GSM display controls](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/gsm-settings.png) | ![Per-game cheat controls](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/cheat-settings.png) |
+| ![Virtual Memory Card settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/vmc-settings.png) | ![Per-game GSM display controls](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/gsm-settings.png) | ![Per-game cheat controls](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/cheat-settings.png) |
 
 | Controller Emulation | Controller Macros |
 | --- | --- |
-| ![Controller emulation settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/controller-emulation.png) | ![Controller macro settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/controller-macros.png) |
+| ![Controller emulation settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/controller-emulation.png) | ![Controller macro settings](https://raw.githubusercontent.com/NathanNeurotic/RiptOPL/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/controller-macros.png) |
 
 ## Build and sample library
 
 - **Loader:** standard RiptOPL, LLVM/Clang. The library, information and per-game images use [`e74731d8`](https://github.com/NathanNeurotic/RiptOPL/commit/e74731d8030065ee2949445c329dc26b6f155e68). The Settings images use [`6745b338`](https://github.com/NathanNeurotic/RiptOPL/commit/6745b3382d5c18aacd8f859d70332947a0a61b3f).
 - **Emulator:** [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2). The library and per-game captures are widescreen. The general Settings screens use 4:3.
 - **Library:** twelve non-bootable placeholder disc files on an isolated USB disk image. The titles and serials are used to demonstrate artwork and metadata matching. These captures verify menu rendering and navigation in the emulator. Launch compatibility is checked separately on real hardware.
-- **Artwork:** covers from [xlenore/ps2-covers](https://github.com/xlenore/ps2-covers), matched against the PCSX2 GameIndex. Info artwork from [Luden's OPL artwork archive](https://github.com/Luden02/psx-ps2-opl-art-database). Artwork belongs to its respective owners. See the [capture manifest](https://github.com/NathanNeurotic/RiptOPL/blob/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/assets/ui/capture-manifest.json) for build and image hashes, and [the earlier artwork manifest](https://github.com/NathanNeurotic/RiptOPL/blob/1d4b642eab3a9e54f86197120b7fc637e05fc11f/docs/assets/ui/capture-manifest.json) for the sample artwork sources.
+- **Artwork:** covers from [xlenore/ps2-covers](https://github.com/xlenore/ps2-covers), matched against the PCSX2 GameIndex. Info artwork from [Luden's OPL artwork archive](https://github.com/Luden02/psx-ps2-opl-art-database). Artwork belongs to its respective owners. See the [capture manifest](https://github.com/NathanNeurotic/RiptOPL/blob/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/assets/ui/capture-manifest.json) for build and image hashes, and [the earlier artwork manifest](https://github.com/NathanNeurotic/RiptOPL/blob/1d4b642eab3a9e54f86197120b7fc637e05fc11f/docs/assets/ui/capture-manifest.json) for the sample artwork sources.
 
 ## Refreshing the captures
 
@@ -65,4 +65,4 @@ Earlier views and recordings are available in the [archived captures guide](http
 
 ---
 
-Source: [docs/UI-CAPTURES.md @ cfb35a8c51bc](https://github.com/NathanNeurotic/RiptOPL/blob/cfb35a8c51bc7c6f214fae788feb84dd14978399/docs/UI-CAPTURES.md).
+Source: [docs/UI-CAPTURES.md @ e890dbdaf967](https://github.com/NathanNeurotic/RiptOPL/blob/e890dbdaf9676e498b0d053da2b49d18043db56d/docs/UI-CAPTURES.md).
