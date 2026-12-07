@@ -82,7 +82,7 @@ ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying 
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. A Lite build with Networking has Check for Updates and updates to the same build;
 a build without Networking has no updater, so get a newer one here. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt`
-(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/d39f2171c7025f34830c2f7629d35dd2ec46e1d9/docs/RIPTOPLITE.md).
+(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/9b98621684dcc4d2a90d9d2328c3f9463c9f4d7f/docs/RIPTOPLITE.md).
 
 <a name="rolling-assets"></a>
 
@@ -200,5 +200,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 3a0f252b6a0b](https://github.com/NathanNeurotic/RiptOPL/blob/3a0f252b6a0b7153aee11ea039ec7c8977668a54/releases.html).
+Source: [releases.html @ 64ad217cbc32](https://github.com/NathanNeurotic/RiptOPL/blob/64ad217cbc3288fe36eae38c6b32f733466fad44/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

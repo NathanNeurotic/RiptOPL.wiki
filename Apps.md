@@ -172,5 +172,5 @@ positions the other entries rely on. Remove the extra line yourself if you do no
 
 ---
 
-Source: [apps.html @ 3a0f252b6a0b](https://github.com/NathanNeurotic/RiptOPL/blob/3a0f252b6a0b7153aee11ea039ec7c8977668a54/apps.html).
+Source: [apps.html @ 64ad217cbc32](https://github.com/NathanNeurotic/RiptOPL/blob/64ad217cbc3288fe36eae38c6b32f733466fad44/apps.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/apps.html).
