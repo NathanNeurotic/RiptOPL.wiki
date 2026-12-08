@@ -1,80 +1,80 @@
 # PS1/VCD reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="1-ps2-and-ps1-libraries-on-each-device"></a>
 
-- [1 ps2 and ps1 libraries on each device](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#1-ps2-and-ps1-libraries-on-each-device)
+- [1 ps2 and ps1 libraries on each device](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#1-ps2-and-ps1-libraries-on-each-device)
 
 <a name="2-choose-both-mixed-ps2-or-ps1"></a>
 
-- [2 choose both mixed ps2 or ps1](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#2-choose-both-mixed-ps2-or-ps1)
+- [2 choose both mixed ps2 or ps1](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#2-choose-both-mixed-ps2-or-ps1)
 
 <a name="3-how-ps1-games-launch-popstarter-only"></a>
 
-- [3 how ps1 games launch popstarter only](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#3-how-ps1-games-launch-popstarter-only)
+- [3 how ps1 games launch popstarter only](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#3-how-ps1-games-launch-popstarter-only)
 
 <a name="4-where-to-put-your-vcd-files"></a>
 
-- [4 where to put your vcd files](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#4-where-to-put-your-vcd-files)
+- [4 where to put your vcd files](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#4-where-to-put-your-vcd-files)
 
 <a name="5-block-device-ps1-support--the-bdma-equip"></a>
 
-- [5 block device ps1 support  the bdma equip](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#5-block-device-ps1-support--the-bdma-equip)
+- [5 block device ps1 support  the bdma equip](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#5-block-device-ps1-support--the-bdma-equip)
 
 <a name="6-ps1-over-smb--popstarter-network-settings"></a>
 
-- [6 ps1 over smb  popstarter network settings](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#6-ps1-over-smb--popstarter-network-settings)
+- [6 ps1 over smb  popstarter network settings](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#6-ps1-over-smb--popstarter-network-settings)
 
 <a name="7-troubleshooting--my-vcds-dont-show-up"></a>
 
-- [7 troubleshooting  my vcds dont show up](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#7-troubleshooting--my-vcds-dont-show-up)
+- [7 troubleshooting  my vcds dont show up](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#7-troubleshooting--my-vcds-dont-show-up)
 
 <a name="8-notes--limitations"></a>
 
-- [8 notes  limitations](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#8-notes--limitations)
+- [8 notes  limitations](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#8-notes--limitations)
 
 <a name="apps-and-ps1-elf-titles"></a>
 
-- [apps and ps1 elf titles](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#apps-and-ps1-elf-titles)
+- [apps and ps1 elf titles](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#apps-and-ps1-elf-titles)
 
 <a name="favorite-your-ps1-games"></a>
 
-- [favorite your ps1 games](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#favorite-your-ps1-games)
+- [favorite your ps1 games](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#favorite-your-ps1-games)
 
 <a name="pops-udpfs-with-bdm-udpfs-assault"></a>
 
-- [pops udpfs with bdm udpfs assault](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#pops-udpfs-with-bdm-udpfs-assault)
+- [pops udpfs with bdm udpfs assault](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#pops-udpfs-with-bdm-udpfs-assault)
 
 <a name="ps1-games-via-popstarter-and-ember"></a>
 
-- [ps1 games via popstarter and ember](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#ps1-games-via-popstarter-and-ember)
+- [ps1 games via popstarter and ember](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#ps1-games-via-popstarter-and-ember)
 
 <a name="retrogem--psbbn-disc-ids-for-artwork-and-titles"></a>
 
-- [retrogem  psbbn disc ids for artwork and titles](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#retrogem--psbbn-disc-ids-for-artwork-and-titles)
+- [retrogem  psbbn disc ids for artwork and titles](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#retrogem--psbbn-disc-ids-for-artwork-and-titles)
 
 <a name="selecting-an-ember-starting-disc"></a>
 
-- [selecting an ember starting disc](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#selecting-an-ember-starting-disc)
+- [selecting an ember starting disc](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#selecting-an-ember-starting-disc)
 
 <a name="sonys-pops-files"></a>
 
-- [sonys pops files](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#sonys-pops-files)
+- [sonys pops files](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#sonys-pops-files)
 
 <a name="where-to-put-your-ember-games"></a>
 
-- [where to put your ember games](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#where-to-put-your-ember-games)
+- [where to put your ember games](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#where-to-put-your-ember-games)
 
 <a name="which-build-of-popstarter"></a>
 
-- [which build of popstarter](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md#which-build-of-popstarter)
+- [which build of popstarter](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md#which-build-of-popstarter)
 
 
 **Related guide:** [PS1 Games](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games).
 
 ---
 
-Source: [docs/VCD.md @ 32c39a82cf90](https://github.com/NathanNeurotic/RiptOPL/blob/32c39a82cf90628eac76f9939de938cd11918d47/docs/VCD.md).
+Source: [docs/VCD.md @ a9f801310721](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/VCD.md).
