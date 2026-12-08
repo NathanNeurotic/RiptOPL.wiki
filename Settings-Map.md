@@ -153,7 +153,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/7f04c0a2530e8b790671999fb5744022bd329c6c/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the RetroAchievements lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -220,7 +220,7 @@ Open **Theme & Artwork** from the Settings category list. The artwork controls a
 | User Wallpaper | Draws `wallpaper.png` from the settings folder behind the menu pages, in any theme (512x512 at most, 8-bit palette). See [INTERFACE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors). | `wallpaper` |
 | Ambient Effects | Shows a seamless 24-second crystal light scene and a 0.7-second animation before the launch fade. Off keeps static backgrounds and the original launch fade. | `ambient_effects` |
 | Selection: Colored / Cursor / Highlight | How a List shows its selected row: the Selected Color, the small bar at its left edge, and the bar behind it (or the theme's line under it). All three on is the original look; one always stays on. | `sel_style` (bits: 1 Colored, 2 Cursor, 4 Highlight; absent = 7) |
-| Colors *(Modify)* | Color Scheme (Custom, RiptOPL, Red, Green, Purple, Orange, Teal, Pink, Gray) sets all six colours at once; Custom keeps your own. Then text, selected, UI, title, background and plasma colours, and Reset Colors. | `text_color`, `sel_text_color`, `ui_text_color`, `title_color`, `bg_color`, `plasma_blend_color` |
+| Colors *(Modify)* | Color Scheme (Custom, RiptOPL, Red, Green, Purple, Orange, Teal, Pink, Gray) sets all six colours at once; Custom keeps your own. Then text, selected, UI, title, background and plasma colours; Menu Box (the boxes behind menus and lists: they follow the background colour until you pick one) and Menu Box Opacity (100%, 75%, 50%, 25%); and Reset Colors, which also puts the Menu Box back to following the background. Disk themes inherit the user's Menu Box color when they omit `panel_color`; an explicit theme value takes precedence. | `text_color`, `sel_text_color`, `ui_text_color`, `title_color`, `bg_color`, `plasma_blend_color`, `panel_color`, `panel_color_set`, `panel_opacity` |
 | Button Glyphs | The theme's glyphs or a built-in set. Fresh installs start on White; a saved choice is kept. | `glyph_set` |
 | List Title and Description | Theme, On or Off. On displays the game's CFG Title and Description in supported list layouts. | `list_cfg_text` |
 | Clock | Off by default. On shows the time in the Start menu (top right) and the local date and time where the theme has a `DateTimeText` element (the built-in theme: top right). On, with Seconds adds seconds. Uses the Date and Time page's time zone. | `show_clock` (0, 1, 2 = with seconds) |
@@ -367,4 +367,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 86c6970cb8ab](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 7f04c0a2530e](https://github.com/NathanNeurotic/RiptOPL/blob/7f04c0a2530e8b790671999fb5744022bd329c6c/docs/SETTINGS.md).
