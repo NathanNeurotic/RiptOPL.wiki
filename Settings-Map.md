@@ -153,7 +153,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/9e6790bf5f6fec857d67f08f9d2c87d0554177e6/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/0f5f59d87cc11ab9132d259ff87ff83e48c9dbe4/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the RetroAchievements lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -223,7 +223,8 @@ Open **Theme & Artwork** from the Settings category list. The artwork controls a
 | Colors *(Modify)* | Color Scheme (Custom, RiptOPL, Red, Green, Purple, Orange, Teal, Pink, Gray) sets all six colours at once; Custom keeps your own. Then text, selected, UI, title, background and plasma colours, and Reset Colors. | `text_color`, `sel_text_color`, `ui_text_color`, `title_color`, `bg_color`, `plasma_blend_color` |
 | Button Glyphs | The theme's glyphs or a built-in set. Fresh installs start on White; a saved choice is kept. | `glyph_set` |
 | List Title and Description | Theme, On or Off. On displays the game's CFG Title and Description in supported list layouts. | `list_cfg_text` |
-| Clock on Main Menu | Off by default. On shows the local date and time where the theme has a `DateTimeText` element (the built-in theme: top right). Uses the Date and Time page's time zone. | `show_clock` |
+| Clock | Off by default. On shows the time in the Start menu (top right) and the local date and time where the theme has a `DateTimeText` element (the built-in theme: top right). On, with Seconds adds seconds. Uses the Date and Time page's time zone. | `show_clock` (0, 1, 2 = with seconds) |
+| Console Temperature | Off by default. On shows the console's temperature in the Start menu (top right) and where the theme has a `TemperatureText` element (the built-in theme: under the clock). It is the CD/DVD controller's sensor on the board, not the EE or GS chip; some consoles do not report it. | `show_temperature` |
 | Boot Theme Wait | Seconds the start-up screen waits for a saved theme's drive. | `boot_theme_wait` |
 
 ## Game Launching
@@ -366,4 +367,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 9e6790bf5f6f](https://github.com/NathanNeurotic/RiptOPL/blob/9e6790bf5f6fec857d67f08f9d2c87d0554177e6/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 0f5f59d87cc1](https://github.com/NathanNeurotic/RiptOPL/blob/0f5f59d87cc11ab9132d259ff87ff83e48c9dbe4/docs/SETTINGS.md).

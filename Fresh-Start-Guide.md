@@ -38,7 +38,8 @@ Settings row, the page it is on and the key it is saved under, see
 | Sort Games | A to Z (an out-of-range saved value also reads as A to Z) | Settings → Interface |
 | Button Glyphs | White on a fresh install, so every screen's button pictures match. A saved choice, Theme included (the theme's own glyphs, or its `glyph_set` key), is kept | Settings → Theme Settings → Button Glyphs |
 | List Title and Description | Theme (as the theme shows them, or its `list_cfg_text` key) | Settings → Theme Settings → List Title and Description |
-| Clock on Main Menu | Off | Settings → Theme Settings → Clock on Main Menu |
+| Clock | Off | Settings → Theme Settings → Clock |
+| Console Temperature | Off | Settings → Theme Settings → Console Temperature |
 | GameID barcode | PS1 half On, PS2 half Off (shown as *On (POPSTARTER only)*) | Settings → Interface |
 
 Background music still needs a playable configured/default track. An enabled
@@ -67,10 +68,10 @@ Menu video settings do not force the same video mode in games. **Triangle \+ Cro
 at boot selects the explicit 480p menu-recovery override; **Triangle \+ Circle**
 selects Auto/interlaced recovery. Use the override suitable for the connected display.
 
-Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/9e6790bf5f6fec857d67f08f9d2c87d0554177e6/src/core/settings.cpp),
-[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/9e6790bf5f6fec857d67f08f9d2c87d0554177e6/src/app/settingsio.cpp),
-[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/9e6790bf5f6fec857d67f08f9d2c87d0554177e6/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/9e6790bf5f6fec857d67f08f9d2c87d0554177e6/include/themecatalog.h),
-and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/9e6790bf5f6fec857d67f08f9d2c87d0554177e6/src/gfx/coverflow.cpp).
+Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/0f5f59d87cc11ab9132d259ff87ff83e48c9dbe4/src/core/settings.cpp),
+[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/0f5f59d87cc11ab9132d259ff87ff83e48c9dbe4/src/app/settingsio.cpp),
+[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/0f5f59d87cc11ab9132d259ff87ff83e48c9dbe4/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/0f5f59d87cc11ab9132d259ff87ff83e48c9dbe4/include/themecatalog.h),
+and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/0f5f59d87cc11ab9132d259ff87ff83e48c9dbe4/src/gfx/coverflow.cpp).
 
 These match the original Open-PS2-Loader's fresh-start defaults (4:3, audio and
 menu rumble off, center scale 45). Saved settings are untouched, so an existing
@@ -80,5 +81,5 @@ installation keeps its own choices.
 
 ---
 
-Source: [defaults.html @ 64ad217cbc32](https://github.com/NathanNeurotic/RiptOPL/blob/64ad217cbc3288fe36eae38c6b32f733466fad44/defaults.html).
+Source: [defaults.html @ e98f691882e3](https://github.com/NathanNeurotic/RiptOPL/blob/e98f691882e313218f5863bbca4729d6496cc31c/defaults.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/defaults.html).
