@@ -1,44 +1,44 @@
 # Game library reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="all-games-list"></a>
 
-- [all games list](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md#all-games-list)
+- [all games list](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md#all-games-list)
 
 <a name="delete-a-game-and-everything-that-goes-with-it"></a>
 
-- [delete a game and everything that goes with it](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md#delete-a-game-and-everything-that-goes-with-it)
+- [delete a game and everything that goes with it](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md#delete-a-game-and-everything-that-goes-with-it)
 
 <a name="game-art-jpg-any-letter-case-and-opl-manager-names"></a>
 
-- [game art jpg any letter case and opl manager names](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md#game-art-jpg-any-letter-case-and-opl-manager-names)
+- [game art jpg any letter case and opl manager names](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md#game-art-jpg-any-letter-case-and-opl-manager-names)
 
 <a name="game-library-all-games-recents-hiding-deleting-and-art"></a>
 
-- [game library all games recents hiding deleting and art](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md#game-library-all-games-recents-hiding-deleting-and-art)
+- [game library all games recents hiding deleting and art](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md#game-library-all-games-recents-hiding-deleting-and-art)
 
 <a name="hide-game"></a>
 
-- [hide game](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md#hide-game)
+- [hide game](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md#hide-game)
 
 <a name="random-game"></a>
 
-- [random game](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md#random-game)
+- [random game](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md#random-game)
 
 <a name="recent-games-and-sort-games"></a>
 
-- [recent games and sort games](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md#recent-games-and-sort-games)
+- [recent games and sort games](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md#recent-games-and-sort-games)
 
 <a name="see-also"></a>
 
-- [see also](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md#see-also)
+- [see also](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md#see-also)
 
 
 **Related guide:** [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library).
 
 ---
 
-Source: [docs/GAME-LIBRARY.md @ a9f801310721](https://github.com/NathanNeurotic/RiptOPL/blob/a9f801310721298ae3772b1c91ed6a755e546c6b/docs/GAME-LIBRARY.md).
+Source: [docs/GAME-LIBRARY.md @ 55e94c1c3313](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/GAME-LIBRARY.md).
