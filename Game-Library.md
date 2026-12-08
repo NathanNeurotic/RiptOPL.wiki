@@ -17,6 +17,71 @@ These library features came from [RIPPS2](https://gitlab.com/akilluminati247/RIP
 | Hide a game | Game menu → **Hide Game** / **Show Game Again** | `hidden.txt` on the game's device |
 | Delete a game and its files | Game menu → **Delete** | nothing |
 
+<a name="game-listing-limits-by-source"></a>
+
+## Game listing limits by source
+
+The limits below are **listing limits**, not disk-size limits, filesystem file-count limits,
+or promises that every listed game will launch. There is no single 2,048-game limit for RiptOPL.
+Each source builds its own library; the limits of the PS1 cores are independent.
+
+| Source / library | Listing ceiling | How it applies |
+| --- | --- | --- |
+| USB, MX4SIO, iLink, exFAT internal HDD and other supported BDM volumes: PS2 | No fixed title-count cap in the normal scanner | CD/DVD ISO/ZSO and supported USBExtreme entries share available memory; each mounted volume has its own source list. |
+| MMCE: PS2 | No fixed title-count cap in the normal scanner | Each card slot has its own list. |
+| SMB, supported NFS and UDPFS Files: PS2 | No fixed title-count cap in the normal scanner | Applies to the selected game directory/export and supported image formats. |
+| UDPBD and UDPFS IMG: PS2 | No fixed title-count cap in the normal scanner | Uses the mounted BDM volume's list, not the HTTP catalog. |
+| Filesystem POPSTARTER (supported BDM, MMCE, SMB, UDPFS Files) | No fixed title-count cap | One dynamically allocated list per source from `POPS` and `POPS0`–`POPS9`; UDPFS POPSTARTER CUE rows share the list. |
+| Filesystem Ember | No fixed title-count cap | The configured Ember installation's `games/` directory; independent of POPSTARTER. Applies to supported BDM, MMCE, SMB/NFS, UDPFS Files, UDPBD and UDPFS IMG sources. |
+| Filesystem PS1, both cores supported | No separate fixed title-count cap | Both independently scanned libraries are merged, subject to available memory. |
+| APA/PFS internal HDD: PS2 (HDLoader) | No fixed title-count cap in the normal scanner | Enumerates installed HDL game partitions; available RAM, disk space and APA partition constraints still apply. |
+| APA/PFS internal HDD: POPSTARTER | No fixed title-count cap | Eleven exact containers: `__.POPS` and `__.POPS0`–`__.POPS9`. Supported one-game PP-POPS partitions, when enabled, contribute their own rows separately. |
+| APA/PFS internal HDD: Ember | No fixed title-count cap | Eleven exact containers: `__.EMBER` and `__.EMBER0`–`__.EMBER9`; each holds its own Ember library. |
+| HTTP: PS2 | 2,048 catalog rows **and 256 KiB (262,144 bytes)** | Both bounds apply to a single `games.csv`; an over-limit catalog is rejected, not clipped. |
+| DESR DVR ISO view (experimental) | 128 ISO files total | Across the scanned DVR partitions and directories; exceeding the cap rejects the incomplete scan. |
+| Applications / PS1 ELF applications | No fixed title-count cap identified in the normal app list builder | Allocated dynamically, subject to memory and application discovery rules. |
+| Favourites | 512 saved records | Shared across sources, not 512 per device. |
+| Recent games | 10 saved records | Shared across sources; newest first. |
+| All Games / mixed views | No separate fixed title-count cap identified in the aggregation | Shows eligible rows from the started sources; their original limits still apply. It does not expand a capped source or inherit the 512-record favourites cap. |
+
+<a name="how-to-interpret-these-limits"></a>
+
+### How to interpret these limits
+
+- Earlier builds limited each filesystem POPSTARTER/Ember scan to 2,048 entries, and
+  each APA pooled partition scan to 2,048. Builds with numbered POPS discovery and
+  dynamic PS1 enumeration remove those fixed ceilings for both cores. Filesystem
+  POPSTARTER now also reads `POPS0`–`POPS9` (earlier builds read `POPS` only); the APA
+  partition names are unchanged.
+- PS1 lists grow as entries are discovered, just as ordinary PS2 lists do. POPSTARTER
+  and Ember are independent; neither library consumes a fixed allowance of the other.
+  The merged list and all active sources still share available EE RAM.
+- APA PS1's optional saved `vcdgames.bin` reader has a separate 65,536-record sanity
+  check; it falls back to a live scan if the cache exceeds that bound. This is not
+  a live listing ceiling.
+- The ordinary PS2 scanners allocate as entries are found, and the final list allocation
+  also checks integer overflow. "No fixed title-count cap" does **not** mean unlimited:
+  available EE RAM, other active source lists, artwork/cache usage, filesystem/driver
+  restrictions and valid filenames can reduce what actually loads.
+- Duplicate names, First Disc Only, PS1 Duplicates and hidden-game settings can reduce
+  the visible PS1 row count. With numbered filesystem POPS discovery, duplicate basenames use the first
+  matching folder in the order `POPS`, then `POPS0` to `POPS9`. Later copies are not
+  separately selectable. A failed directory read or allocation can prevent a complete refresh.
+- The SMB share picker requests up to 128 **shares**, not 128 games. After selecting a
+  share, its game scanners have the corresponding limits above.
+- If a library looks incomplete, check its layout, supported format and core, filters,
+  source-specific cap, and whether the refresh actually completed. Splitting a PS2
+  library into supported browse folders or using separate mounted sources can reduce
+  active list size. Do not format a disk or delete game files to diagnose a listing cap.
+
+Source references: [VCD scanner and cap](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/src/sources/vcdsupport.cpp),
+[VCD constants](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/include/vcdsupport.h), [Ember scanner](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/src/sources/cuesupport.cpp),
+[Ember constants](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/include/cuesupport.h), [PS2 filesystem scanner](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/src/sources/supportbase.cpp),
+[APA/HDL enumeration](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/src/platform/hdd.cpp), [APA PS1 and DVR scanners](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/src/sources/hddsupport.cpp),
+[HTTP limits](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/include/httpsupport.h), [application list](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/src/sources/appsupport.cpp),
+[SMB share picker](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/src/sources/ethsupport.cpp), [favourites/recents constants](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/include/favsupport.h).
+These are source-code bounds, not hardware stress-test results.
+
 <a name="all-games-list"></a>
 
 ## All Games list
@@ -130,11 +195,11 @@ JPG support costs about 261 KB in the ELF (101 KB packed).
 
 - [Favourites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage) for how `favourites.bin` and `recents.bin` are saved.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for every setting's starting value.
-- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/55e94c1c3313424b03d705bd76a7c3b04528e8b6/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) port.
+- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/86c6970cb8ab1956fe09b9d584156c99617f1ad0/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) port.
 
 **Detailed reference:** [Game library reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference).
 
 ---
 
-Source: [library.html @ e98f691882e3](https://github.com/NathanNeurotic/RiptOPL/blob/e98f691882e313218f5863bbca4729d6496cc31c/library.html).
+Source: [library.html @ afb6af23c7f9](https://github.com/NathanNeurotic/RiptOPL/blob/afb6af23c7f9466bc5acbc0596885a37fd1a11cd/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).
