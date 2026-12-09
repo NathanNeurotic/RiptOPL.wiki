@@ -186,6 +186,10 @@ filename. Converting the config to LF restored VMC loading.
 
 For extensive real-PS2 testing, detailed regression reports and follow-up verification of network loaders, language updates, settings and device discovery ([Launchstation #467](https://github.com/NathanNeurotic/Launchstation/issues/467)).
 
+**[Rmarinho01](https://github.com/Rmarinho01) — Real-hardware testing \& feedback**
+
+For detailed startup and USB exFAT/BGM regression reports ([#592](https://github.com/NathanNeurotic/RiptOPL/issues/592), [#591](https://github.com/NathanNeurotic/RiptOPL/issues/591)) and launch-handoff testing feedback.
+
 **Testers — Testing \& Feedback**
 
 For dedicated **testing, bug reports, and real-hardware feedback** that has repeatedly
@@ -221,7 +225,7 @@ RiptOPL's NFS browse driver, and for the SMB and NFS backends he added to [Neutr
 [PR #240](https://github.com/ps2max32/neutrino/pull/240)), which let RiptOPL launch
 SMB and NFS games on the Neutrino core. usmb2 is used under the **MIT** licence (see [License](#license)),
 and unfs4 under the **BSD 2-Clause** licence, reproduced in
-[`CREDITS`](https://github.com/NathanNeurotic/RiptOPL/blob/7f04c0a2530e8b790671999fb5744022bd329c6c/CREDITS).
+[`CREDITS`](https://github.com/NathanNeurotic/RiptOPL/blob/428c9d85e05d371cf400b3379d047a991ca90423/CREDITS).
 
 **[classiphil](https://github.com/classiphil) — MMCE Game ID with Neutrino on the card**
 
@@ -359,14 +363,14 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/7f04c0a2530e8b790671999fb5744022bd329c6c/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/428c9d85e05d371cf400b3379d047a991ca90423/LICENSE)
 file in the repository for the full terms.
 
 The SMB2 browse driver (`smb2man.irx`, which every loader embeds) is built on [usmb2](https://github.com/sahlberg/usmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the
 **MIT** licence. Every install kit and bundle zip carries that licence as `LICENSE-USMB2.txt`, configuration and
 bug-report builds carry it under `licenses/usmb2/`, and each release publishes the same file beside the standalone
 loader. The vendored copy, its upstream commit and RiptOPL's small local changes are in
-[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/7f04c0a2530e8b790671999fb5744022bd329c6c/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
+[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/428c9d85e05d371cf400b3379d047a991ca90423/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
 The in-game SMB2 reader is RiptOPL's own code under the Academic Free License 3.0. Builds from before the switch to
 usmb2 embedded [libsmb2](https://github.com/sahlberg/libsmb2) instead, under the GNU LGPL-2.1, and carried
 its licence as `LICENSE-LIBSMB2.txt`.
@@ -383,5 +387,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ afb6af23c7f9](https://github.com/NathanNeurotic/RiptOPL/blob/afb6af23c7f9466bc5acbc0596885a37fd1a11cd/credits.html).
+Source: [credits.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).
