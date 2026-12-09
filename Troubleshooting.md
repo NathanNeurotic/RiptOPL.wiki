@@ -351,7 +351,7 @@ Report a RiptOPL UI, configuration or handoff regression in [RiptOPL's tracker](
 
 ## Which build should I download?
 
-Start with the full RiptOPL kit on [`rolling`](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases#channels). Use the RetroAchievements kit if you need achievements, or RiptOPLite for an existing single-device setup. When reporting a problem, include the compiler and source commit from `BUILD-MANIFEST.json`.
+Start with the full RiptOPL kit on [`rolling`](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases#channels). Use the [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) kit if you need achievements, or RiptOPLite for an existing single-device setup. When reporting a problem, include the compiler and source commit from `BUILD-MANIFEST.json`.
 
 Use builds from the same release when comparing behavior. Record the complete version string, which names a nonstandard configuration; a successful build does not prove that it boots on your console. Keep the disk, configuration and selected core unchanged during a comparison. A failure in one configuration is evidence to investigate, not proof by itself of a defect in that configuration.
 
@@ -397,5 +397,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [troubleshooting.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/troubleshooting.html).
+Source: [troubleshooting.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

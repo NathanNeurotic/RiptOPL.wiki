@@ -104,7 +104,7 @@ samples pad and power inputs directly from a short EE timer alarm about once a f
 VBLANK (official OPL #1762, adapted here). A separate worker handles shutdown; high-priority game threads cannot
 starve the input sample. Standard builds retain a detected request in a semaphore until the worker consumes it.
 
-The **RetroAchievements** loader needs a VBLANK interrupt for its memory snapshots and unlock notice.
+The **[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/))** loader needs a VBLANK interrupt for its memory snapshots and unlock notice.
 With IGR enabled it uses the combined RA/IGR handler. Mode 6 instead permits a snapshot-only handler when
 telemetry is active, without an IGR worker or pad hooks; client-triggered reset is unavailable. Games that
 reject any VBLANK handler may still be affected.
@@ -151,7 +151,7 @@ and build manifest. Building from source:
 `python tools/build_edition.py riptopl --configuration extras`. See
 [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases).
 
-**RetroAchievements and IGS are mutually exclusive**
+**[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) and IGS are mutually exclusive**
 
 The RA loader (`RIPTOPL-RetroAchievements-<version>.zip`) is deliberately not built with the `extras` configuration:
 GSM 1080p plus IGS and RA will not both fit in the console's `ram84` region. You can have
@@ -169,7 +169,7 @@ NOT TESTED on hardware yet: please report games where pausing misbehaves.
 | --- | --- |
 | **Resume** | Back to the game, exactly where it stopped. Start or the back button also resume. |
 | **Cheats** | Only when the game was started with cheats on. Every cheat of the game's `.cht` file, **ON** or **OFF**; the confirm button switches one, the back button returns. Changes apply when you resume. |
-| **Achievements** | RetroAchievements editions only. How many of the game's achievements you have unlocked and how many are left. The confirm button opens **Left To Hunt**: the locked ones one at a time, with points and how to earn each; Up and Down page through them. |
+| **Achievements** | [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions only. How many of the game's achievements you have unlocked and how many are left. The confirm button opens **Left To Hunt**: the locked ones one at a time, with points and how to earn each; Up and Down page through them. |
 | **Exit Game** | What the combination always did: leave for the **IGR Path** (or the PS2 browser). Press confirm twice. |
 | **Power Off** | Turns the console off. Press confirm twice. |
 
@@ -193,7 +193,7 @@ every cheat comes along, ticked or not, and the menu turns them on and off while
 
 ### Achievements, Left To Hunt
 
-RetroAchievements editions, *xeRAbora* mode. The menu cannot ask the PC while the game is paused, so it shows the
+[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions, *xeRAbora* mode. The menu cannot ask the PC while the game is paused, so it shows the
 list as the loader last saw it: open the game's achievements in the loader (*View achievements* in the game's menu)
 and the set is also saved as `RA/<game ID>.ach` beside the game's watch list (not on a read-only device).
 The next launch of that game takes it into the menu. Unlocks earned since are not in it. Caduceus mode, HDLoader (APA)
@@ -209,7 +209,7 @@ Left To Hunt. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/
 - **The game goes quiet while the menu is open** and its sound goes on where it stopped when you resume: a small IOP module, `igrmbox.irx`, turns the SPU2's volume down and holds every voice. A game that streams PCM straight to the sound cores keeps that stream running, silently.
 - **Resume gives back the exact picture**: the pixels under the panel are kept in IOP memory and drawn back. A game that leaves the IOP too little free memory (up to 315 KB for a 640-wide picture) keeps the panel until it draws over it.
 - With *In-Game Menu* off, `igrmbox.irx` is not packed or loaded, so a game sees exactly the modules and memory it always did.
-- In the **RetroAchievements** editions the menu is a small program of its own, `igrovl.elf`, copied into the top 16 KB of the module area (0xCC000 to 0xD0000) only for a launch with the menu on. A game whose modules are moved elsewhere, or run past 0xCC000, gets the plain combination there.
+- In the **[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/))** editions the menu is a small program of its own, `igrovl.elf`, copied into the top 16 KB of the module area (0xCC000 to 0xD0000) only for a launch with the menu on. A game whose modules are moved elsewhere, or run past 0xCC000, gets the plain combination there.
 - Not in the IGS (`extras`), freeze-report and EE SIO debug builds: those keep the plain combination and have no *In-Game Menu* row.
 
 The menu is [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s, by [akilluminati47](https://gitlab.com/akilluminati247), itself built on the [Neutrino](https://github.com/ps2max32/neutrino) in-game menu of
@@ -258,5 +258,5 @@ normal play can trigger IGR by accident. Set **Mode 6 — Disable IGR** for that
 
 ---
 
-Source: [igr.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/igr.html).
+Source: [igr.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/igr.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/igr.html).

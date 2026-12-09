@@ -275,7 +275,7 @@ unwritable bsd toml still returns to the menu with its message.
 
 On the OPL core the game keeps the network: after the IOP reset OPL reloads the same block driver
 the menu used, gives it the static PS2 IP from **Settings → Network**, and fakes the game's own DEV9
-and SMAP modules. There is no RetroAchievements telemetry and no in-game UDPTTY on that path. UDPBD
+and SMAP modules. There is no [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) telemetry and no in-game UDPTTY on that path. UDPBD
 reads at most 16 KiB per request. If the block driver does not start, the screen blinks red and the
 console stops instead of hanging on black. **Not tested on hardware yet.**
 
@@ -578,7 +578,7 @@ A game whose **Loader Core** is **Neutrino**, or **Default** while the global Lo
 - The server must offer **SMB 3.0** on TCP **445** with NTLM login and no signing or encryption, such as the PS2 Servers **SMBv3** card on port 445\. The **SMB Version** row does not apply.
 - Use plain ASCII user names and passwords of at most 31 characters.
 - A game with a VMC, a ZSO or UL image, a port other than 445, or a Neutrino folder without the SMB files launches on OPL's core with a warning instead.
-- The RetroAchievements kit's NULD (formerly ORBIT) runtime does not have this backend yet.
+- The [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) kit's NULD (formerly ORBIT) runtime does not have this backend yet.
 
 Full setup and limits: [SMB through Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino-Reference#smb-through-neutrino-experimental). **Not tested on hardware.**
 
@@ -791,5 +791,5 @@ Both live in `conf_network.cfg`, beside the SMB server keys, which NFS shares fo
 
 ---
 
-Source: [network-boot.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/network-boot.html).
+Source: [network-boot.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

@@ -64,5 +64,5 @@ Report DESR model, firmware, RiptOPL SHA, Neutrino `bsd-dvr` revision, driver-st
 
 ---
 
-Source: [psx-dvr.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/psx-dvr.html).
+Source: [psx-dvr.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/psx-dvr.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/psx-dvr.html).

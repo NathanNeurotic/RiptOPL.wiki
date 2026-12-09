@@ -13,7 +13,7 @@ Neutrino, POPStarter, Ember or an achievements runtime on that transport.
 | Installation | What to preserve and check |
 | --- | --- |
 | Standard complete kit | Keep its supplied `neutrino/`, `EMBER/`, POPS support files and notices together. The loose loader ELF alone does not refresh them |
-| RetroAchievements complete kit | Use its paired companion and pinned NULD (formerly ORBIT) Neutrino runtime; see [RA setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements-Reference). A newer companion release is not automatically the tested pairing |
+| [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) complete kit | Use its paired companion and pinned NULD (formerly ORBIT) Neutrino runtime; see [RA setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements-Reference). A newer companion release is not automatically the tested pairing |
 | PR/Actions artifact | Record PR, commit, workflow, edition, configuration and artifact name. Read the artifact's contents rather than assuming it is a full install kit; see [test builds](https://github.com/NathanNeurotic/RiptOPL/wiki/Test-Builds) |
 | External or older runtime | Record the runtime version and actual path. RiptOPL's argument-length checks do not establish that an arbitrary runtime recognizes every option |
 
@@ -87,7 +87,7 @@ The ELF is not compressed and its program starts 0x80 bytes into the file, like 
 link. Volventura's console starts that layout from uLaunchELF on `mmce0:` where the compressed
 builds showed a black screen; the bug-report build has the same layout but has not been tried
 there yet, so its README asks the tester to say if it does not start. Copy it next to the normal
-`RIPTOPL.ELF`; both share settings. The RetroAchievements channel has none: RA builds have no
+`RIPTOPL.ELF`; both share settings. The [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) channel has none: RA builds have no
 `diag` configuration. Requested by Volventura on 2026-11-01. NOT TESTED on hardware.
 
 <a name="drive-status-and-diagtxt"></a>
@@ -141,5 +141,5 @@ for how candidates become small, credited changes with appropriate checks.
 
 ---
 
-Source: [launch-diagnostics.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/launch-diagnostics.html).
+Source: [launch-diagnostics.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/launch-diagnostics.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/launch-diagnostics.html).

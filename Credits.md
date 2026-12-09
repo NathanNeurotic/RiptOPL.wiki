@@ -120,12 +120,12 @@ launching is ours.
 Ember's own licence credits **[DuckStation](https://github.com/stenzek/duckstation)**
 as a correctness reference for a small number of routines. Ember is not a fork or port of it.
 
-**[hacan359 (yoba)](https://github.com/hacan359) — RetroAchievements**
+**[hacan359 (yoba)](https://github.com/hacan359) — [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/))**
 
-Author of **RetroAchievements support for real PlayStation 2 hardware**, and of the PC client
+Author of **[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) support for real PlayStation 2 hardware**, and of the PC client
 it talks to, **[xeRAbora](https://github.com/hacan359/xerabora)** (MIT). The console works out *which* game an image is and streams the
 handful of memory addresses that game's achievements watch, while everything above the wire —
-rcheevos, the RetroAchievements servers, your login — happens on the PC. That split is why the
+rcheevos, the [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) servers, your login — happens on the PC. That split is why the
 console side stays small enough to live inside a loader.
 
 RiptOPL implements the **published wire protocol** and ships
@@ -133,10 +133,10 @@ as its own `RIPTOPL-RetroAchievements-<version>.zip` build with a shortcut to xe
 *RiptOPL* problems to [us](https://github.com/NathanNeurotic/RiptOPL/issues)
 first, not to him — the loader side is ours.
 
-**[oMrRexD](https://github.com/oMrRexD) — RetroAchievements stabilization**
+**[oMrRexD](https://github.com/oMrRexD) — [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) stabilization**
 
 Contributor of the **real-hardware investigation and stabilization pass** that made RiptOPL's
-RetroAchievements build reliably boot and communicate on the tested USB/MMCE paths. His PRs
+[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) build reliably boot and communicate on the tested USB/MMCE paths. His PRs
 **#702–#705** traced and fixed the ee\_core stack squeeze, restored the MMCE DEV9 dependency,
 made cold telemetry launches bring networking up safely with an unusable-IP fallback, and moved
 the RA controls back to the Network page where they are actually read and saved.
@@ -225,7 +225,7 @@ RiptOPL's NFS browse driver, and for the SMB and NFS backends he added to [Neutr
 [PR #240](https://github.com/ps2max32/neutrino/pull/240)), which let RiptOPL launch
 SMB and NFS games on the Neutrino core. usmb2 is used under the **MIT** licence (see [License](#license)),
 and unfs4 under the **BSD 2-Clause** licence, reproduced in
-[`CREDITS`](https://github.com/NathanNeurotic/RiptOPL/blob/c550b6ca10d61b7896af218be4d2d4ec840d2b83/CREDITS).
+[`CREDITS`](https://github.com/NathanNeurotic/RiptOPL/blob/23830a7accd2c089ee9995ebfd566e4d7be3cda0/CREDITS).
 
 **[classiphil](https://github.com/classiphil) — MMCE Game ID with Neutrino on the card**
 
@@ -363,14 +363,14 @@ Credit also belongs to the PS2 community members who support Sony's **DTL-T10000
 
 Open PS2 Loader, and this fork, are licensed under the
 **Academic Free License version 3.0**. Review the
-[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/c550b6ca10d61b7896af218be4d2d4ec840d2b83/LICENSE)
+[LICENSE](https://github.com/NathanNeurotic/RiptOPL/blob/23830a7accd2c089ee9995ebfd566e4d7be3cda0/LICENSE)
 file in the repository for the full terms.
 
 The SMB2 browse driver (`smb2man.irx`, which every loader embeds) is built on [usmb2](https://github.com/sahlberg/usmb2) by [Ronnie Sahlberg](https://github.com/sahlberg), used under the
 **MIT** licence. Every install kit and bundle zip carries that licence as `LICENSE-USMB2.txt`, configuration and
 bug-report builds carry it under `licenses/usmb2/`, and each release publishes the same file beside the standalone
 loader. The vendored copy, its upstream commit and RiptOPL's small local changes are in
-[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/c550b6ca10d61b7896af218be4d2d4ec840d2b83/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
+[`modules/network/smb2man/usmb2/VENDORED.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/23830a7accd2c089ee9995ebfd566e4d7be3cda0/modules/network/smb2man/usmb2/VENDORED.txt). Its MD4 and MD5 code is derived from the RSA Data Security, Inc. MD4 and MD5 Message-Digest Algorithms.
 The in-game SMB2 reader is RiptOPL's own code under the Academic Free License 3.0. Builds from before the switch to
 usmb2 embedded [libsmb2](https://github.com/sahlberg/libsmb2) instead, under the GNU LGPL-2.1, and carried
 its licence as `LICENSE-LIBSMB2.txt`.
@@ -387,5 +387,5 @@ is where the community's energy should go for long-term development.
 
 ---
 
-Source: [credits.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/credits.html).
+Source: [credits.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/credits.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/credits.html).

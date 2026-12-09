@@ -287,10 +287,10 @@ fields, so pointing HTTP elsewhere never changes SMB. See [HTTP](https://github.
 
 <a name="network-retroachievements"></a>
 
-### RetroAchievements
+### [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/))
 
 In the [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements) build only, this page ends with
-**RetroAchievements telemetry** and **RetroAchievements badges**. They are shown whatever the
+**[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) telemetry** and **[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) badges**. They are shown whatever the
 Protocol is: telemetry uses the network driver the game launch loads, not the menu's.
 
 <a name="pops-network-settings"></a>
@@ -432,7 +432,7 @@ What happens as a game starts, and the global defaults per-game settings fall ba
 | Create VMC on First Launch | Off / On | Launching a PS2 game with nothing in VMC slot 1 creates an 8 MB card on the game's own device, named as the VMC screen suggests (every disc of a multi-disc game shares one), assigns it and saves it before the game starts. An existing card of that name is reused; Back during creation cancels the launch. Skips PS1 and app rows, HTTP, and the internal APA HDD under Neutrino. Off by default, because it moves those games' saves off the physical card. See [Virtual Memory Cards](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#assigning). |
 | Default Loader Core | \<OPL\> / Neutrino | Global default only for sources that support both cores. *\<OPL\>* (the default) is the native core; *Neutrino* chains the external `neutrino.elf`. UDPBD and UDPFS (Files and IMG) use Neutrino unless the game says \<OPL\>; SMB / HTTP always use \<OPL\>. A per-game choice overrides the global default only where that source supports both. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). |
 | Neutrino Defaults | \[sub-screen\] | The global Neutrino settings. See [Neutrino Defaults](#neutrino-defaults). |
-| <a name="in-game-menu"></a>In-Game Menu (Beta) | Off / On | Off by default. With it on, the reset combination pauses an OPL-core game under a panel with Resume, Cheats, Achievements (RetroAchievements editions), Exit Game and Power Off instead of leaving at once. From [akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2). See [In-Game Menu](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu). NOT TESTED on hardware. |
+| <a name="in-game-menu"></a>In-Game Menu (Beta) | Off / On | Off by default. With it on, the reset combination pauses an OPL-core game under a panel with Resume, Cheats, Achievements ([RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions), Exit Game and Power Off instead of leaving at once. From [akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2). See [In-Game Menu](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu). NOT TESTED on hardware. |
 | GSM Defaults (All Games) | \[sub-screen\] | The global GSM settings. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 
 <a name="neutrino-defaults"></a>
@@ -595,5 +595,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/settings.html).
+Source: [settings.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

@@ -19,12 +19,12 @@ If `RIPTOPL.ELF` is already on your PS2 and booting, skip ahead to
 - A PlayStation 2 (any model) or a backward-compatible PlayStation 3\.
 - A way to launch homebrew ELFs — Free McBoot (FMCB), Free HD Boot (FHDB), a modchip, or equivalent.
 - At least one storage option: USB drive, MMCE / MX4SIO SD card, iLink storage, SMB network share, or an internal HDD.
-- A complete RiptOPL install kit — download `RIPTOPL-<version>.zip` for the standard loader, or the RetroAchievements kit from the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
+- A complete RiptOPL install kit — download `RIPTOPL-<version>.zip` for the standard loader, or the [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) kit from the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
 - At least one PS2 game image in ISO or ZSO format.
 
 **Which release should I download?**
 
-Use the recommended [stable RiptOPL kit](https://github.com/NathanNeurotic/RiptOPL/releases/latest) for the walkthrough below. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for rolling builds, the RetroAchievements kit and modular RiptOPLite loaders.
+Use the recommended [stable RiptOPL kit](https://github.com/NathanNeurotic/RiptOPL/releases/latest) for the walkthrough below. See [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) for rolling builds, the [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) kit and modular RiptOPLite loaders.
 
 
 
@@ -197,5 +197,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/getting-started.html).
+Source: [getting-started.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).

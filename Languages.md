@@ -153,7 +153,7 @@ pack zip contains the fonts alongside the language files.
 not proof that your installation is broken. The current build includes
 **33 external language names**, but only **33 fork translation overlays**
 are present, including newly added Galician and Serbian support. Several recently
-added PS1, RetroAchievements, VMC, parental-lock and DVR messages remain
+added PS1, [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)), VMC, parental-lock and DVR messages remain
 English in many language packs. The number of selectable languages does
 not mean all menu strings have been translated. Recent translations were backfilled from
 [RIPPS2 by Akilluminati47](https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/elf/lang);
@@ -171,5 +171,5 @@ download the language pack that goes with your build.
 
 ---
 
-Source: [languages.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/languages.html).
+Source: [languages.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/languages.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/languages.html).

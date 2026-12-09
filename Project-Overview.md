@@ -79,7 +79,7 @@ The settings home follows boot-directory discovery or **Custom Settings Path**; 
 
 - **Coverflow view (optional)** — a centered cover-art carousel with reflection, animated scrolling, three- or five-cover views, and aspect-correct covers in 4:3 and widescreen. Tunable live under **Layout Settings**.
 - **[Optional PSBBN Flow view](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow)** — [darkladark](https://github.com/dnunezx)'s Collection-style perspective fan, with a large focal cover on the right and a diminishing tail on the left. Pick it under Theme View or hold L3; sources, artwork and launch actions are shared, and R3 remains Favorite.
-- **[In-Game Menu (beta)](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu)** — from [akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2): the reset combination pauses an OPL-core game under a panel with Resume, live Cheats, Achievements (RetroAchievements editions), Exit Game and Power Off, with a silent pause and the exact picture back on Resume. Off by default under Settings → Game Launching. NOT TESTED on hardware.
+- **[In-Game Menu (beta)](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu)** — from [akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2): the reset combination pauses an OPL-core game under a panel with Resume, live Cheats, Achievements ([RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions), Exit Game and Power Off, with a silent pause and the exact picture back on Resume. Off by default under Settings → Game Launching. NOT TESTED on hardware.
 - **[Multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views)** — one theme can offer List, Coverflow, PSBBN Flow and Grid views (Grid arranges covers in rows and columns). Pick one under **Settings → Theme Settings → Theme View**, or hold L3 for half a second on the main page. Idea and design: [KrahJohlito](https://github.com/KrahJohlito).
 - **Favorites tab** — press **R3** to star any game; a virtual Favorites page gathers starred games from
   every device, with its own PS2, PS1, ELF, All in One and Recent views. See the one-way migration note above.
@@ -233,5 +233,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/index.html).
+Source: [index.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

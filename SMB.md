@@ -2,5 +2,5 @@ The SMB page is now part of the [Network](https://github.com/NathanNeurotic/Ript
 
 ---
 
-Source: [smb.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/smb.html).
+Source: [smb.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/smb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/smb.html).

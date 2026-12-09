@@ -328,7 +328,7 @@ backups: upstream documents that a long network interruption while saving can le
 The UDPFS Files PS1/Mixed view and Favorites share this launch path. If the required driver pair is
 missing or stale, RiptOPL stops before shutting anything down and says so. Ember keeps its own
 `udpfs:` backend; UDPBD and UDPFS IMG are outside this POPSTARTER feature. POPS UDPFS has no
-RetroAchievements support, so RiptOPL offers to delete a RetroAchievements module left in the server's
+[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) support, so RiptOPL offers to delete a [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) module left in the server's
 `POPS/` by an earlier tracked launch. **NOT TESTED** on a real console: gameplay and
 saves have only passed host checks and target builds.
 
@@ -532,5 +532,5 @@ re-documented here:
 
 ---
 
-Source: [ps1-vcd.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/ps1-vcd.html).
+Source: [ps1-vcd.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/ps1-vcd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).

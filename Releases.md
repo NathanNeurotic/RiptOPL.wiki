@@ -10,9 +10,9 @@ Install the full ZIP to get the matching companion files. Use the standalone ELF
 
 <a name="how-to-pull"></a>
 
-<table class="full-downloads">&#10;<thead>&#10;<tr><th scope="col">Build</th><th scope="col">Full kit (ZIP)</th><th scope="col">Standalone ELF</th></tr>&#10;</thead>&#10;<tbody>&#10;<tr><th scope="row">Standard Stable</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/latest">Latest stable release</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/latest/download/RIPTOPL.ELF">Standard Stable ELF</a></td></tr>&#10;<tr><th scope="row">Standard Rolling</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling">Latest rolling release</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling/RIPTOPL.ELF">Standard Rolling ELF</a></td></tr>&#10;<tr><th scope="row">RetroAchievements Rolling</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra">RetroAchievements releases</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF">RetroAchievements ELF</a></td></tr>&#10;</tbody>&#10;</table>
+<table class="full-downloads">&#10;<thead>&#10;<tr><th scope="col">Build</th><th scope="col">Full kit (ZIP)</th><th scope="col">Standalone ELF</th></tr>&#10;</thead>&#10;<tbody>&#10;<tr><th scope="row">Standard Stable</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/latest">Latest stable release</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/latest/download/RIPTOPL.ELF">Standard Stable ELF</a></td></tr>&#10;<tr><th scope="row">Standard Rolling</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling">Latest rolling release</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling/RIPTOPL.ELF">Standard Rolling ELF</a></td></tr>&#10;<tr><th scope="row"><a href="https://retroachievements.org/">RetroAchievements</a> (<a href="https://hacan359.github.io/xerabora/">XeRAbora</a>) Rolling</th><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-ra">RetroAchievements releases</a></td><td><a href="https://github.com/NathanNeurotic/RiptOPL/releases/download/rolling-ra/RIPTOPL-RA.ELF">RetroAchievements ELF</a></td></tr>&#10;</tbody>&#10;</table>
 
-Using the RetroAchievements kit? Follow the [PC companion setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
+Using the [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) kit? Follow the [PC companion setup](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
 
 <a name="riptoplite"></a>
 
@@ -40,12 +40,12 @@ USB games and standard PS2 memory cards are included. Leave every box clear for 
 
 **MMCE** Game loading from compatible memory-card adapters.
 
-RetroAchievements
+[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/))
  Unpacked ELF (UNPAKT)
 
 <a name="lite-network-required"></a>
 
-Networking is automatically included and required for RetroAchievements.
+Networking is automatically included and required for [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)).
 
 <a name="lite-filename"></a>
 
@@ -75,14 +75,14 @@ Download PSU
 
 [Rolling Lite assets](https://github.com/NathanNeurotic/RiptOPL/releases/tag/rolling-lite)
 
-**Upgrading from a legacy single-device Lite build?** Single-device builds are retired. An installed one still updates in place with Check for Updates: it receives the modular build with the same features (its device, Networking and MMCE). USB, SMB, UDPFS, UDPBD and MMCE builds become NM, MX4SIO becomes NXM, i.LINK becomes NIM and Internal HDD becomes NHSM (with DESR DVR). After the update, enable your game source once in Game Sources. To change features, pick them above and replace your ELF using its original filename; your app folder and settings stay. RetroAchievements users should also install the matching runtime from the RA ZIP.
+**Upgrading from a legacy single-device Lite build?** Single-device builds are retired. An installed one still updates in place with Check for Updates: it receives the modular build with the same features (its device, Networking and MMCE). USB, SMB, UDPFS, UDPBD and MMCE builds become NM, MX4SIO becomes NXM, i.LINK becomes NIM and Internal HDD becomes NHSM (with DESR DVR). After the update, enable your game source once in Game Sources. To change features, pick them above and replace your ELF using its original filename; your app folder and settings stay. [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) users should also install the matching runtime from the RA ZIP.
 
-A standard Lite ELF can replace `RIPTOPL.ELF` in an existing RiptOPL installation. Keep the companion folders for any cores you use. RetroAchievements needs files outside the loader (NULD's Neutrino RA runtime, formerly ORBIT), so each RA lite download is a ZIP with the
+A standard Lite ELF can replace `RIPTOPL.ELF` in an existing RiptOPL installation. Keep the companion folders for any cores you use. [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) needs files outside the loader (NULD's Neutrino RA runtime, formerly ORBIT), so each RA lite download is a ZIP with the
 ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying where each goes. A lite loader shares the full
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. A Lite build with Networking has Check for Updates and updates to the same build;
 a build without Networking has no updater, so get a newer one here. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt`
-(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/c550b6ca10d61b7896af218be4d2d4ec840d2b83/docs/RIPTOPLITE.md).
+(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/23830a7accd2c089ee9995ebfd566e4d7be3cda0/docs/RIPTOPLITE.md).
 
 <a name="rolling-assets"></a>
 
@@ -91,7 +91,7 @@ a build without Networking has no updater, so get a newer one here. The channel 
 Both full kits include the matching app under `APPS/`, artwork, a PSU app save, `POPS/` drivers, `EMBER/`, the bundled Neutrino runtime, licenses and credits. Both channels publish the packed ELF, source snapshot, language pack, build manifest and SHA-256 checksums. Sony BIOS and emulator files must be supplied separately where required.
 
 - **RiptOPL:** `RIPTOPL-VARIANTS-<version>.zip` contains `pademu0`, `ds5`, `extras` and `extras_ds5`. `RIPTOPL-DEBUG-<version>.zip` contains diagnostic configurations. `RIPTOPL-BUGREPORT-<version>.zip` contains the unpacked diagnostic loader and reporting instructions.
-- **RetroAchievements:** `RIPTOPL-RA-VARIANTS-<version>.zip` contains `pademu0` and unpacked loader builds. Use the runtime packaged with the RA release.
+- **[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)):** `RIPTOPL-RA-VARIANTS-<version>.zip` contains `pademu0` and unpacked loader builds. Use the runtime packaged with the RA release.
 
 For the supported options and exact toolchains, see [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations) and the [release contract](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference).
 
@@ -105,7 +105,7 @@ Older Korium, IncebtIon and RiptOPLLVM installations use earlier channel names. 
 
 ## Installing and updating
 
-Use [Install \& First Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation) to copy the app and companion files. Standard RiptOPL and RetroAchievements can check their own channels from the main menu after that first manual migration. The updater replaces the ELF. Read the release notes to see when to update the companion folders separately.
+Use [Install \& First Boot](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation) to copy the app and companion files. Standard RiptOPL and [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) can check their own channels from the main menu after that first manual migration. The updater replaces the ELF. Read the release notes to see when to update the companion folders separately.
 
 <a name="identity"></a>
 
@@ -117,7 +117,7 @@ Report the source commit, edition, configuration and compiler from `BUILD-MANIFE
 
 ## Bundled Neutrino core
 
-The standard kit uses the [Neutrino development release](https://github.com/ps2max32/neutrino/releases/tag/latest) selected at packaging time, with RiptOPL's UDPFS configuration; its i.LINK pair is Neutrino's own, unchanged (older kits before 2026-12-05 carried RiptOPL's modified pair). The RetroAchievements kit uses [NULD v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14) (formerly ORBIT). Use each kit's own `neutrino/` folder. See [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) and [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
+The standard kit uses the [Neutrino development release](https://github.com/ps2max32/neutrino/releases/tag/latest) selected at packaging time, with RiptOPL's UDPFS configuration; its i.LINK pair is Neutrino's own, unchanged (older kits before 2026-12-05 carried RiptOPL's modified pair). The [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) kit uses [NULD v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14) (formerly ORBIT). Use each kit's own `neutrino/` folder. See [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) and [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements).
 
 <a name="test-artifacts"></a>
 
@@ -154,7 +154,7 @@ python tools/build_edition.py riptopl
 python tools/build_edition.py riptopl --configuration extras
 ```
 
-Build `riptopl` for the standard LLVM loader, `ra` for GCC RetroAchievements, or
+Build `riptopl` for the standard LLVM loader, `ra` for GCC [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)), or
 `lite` and `lite_ra` with `--device <device>` for RiptOPLite. See
 [ROLLING\_RELEASE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference) and
 [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations).
@@ -200,5 +200,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ 5b50a0d8c9ab](https://github.com/NathanNeurotic/RiptOPL/blob/5b50a0d8c9ab5b64d5e95fed17e226469881c34a/releases.html).
+Source: [releases.html @ 1709c516a452](https://github.com/NathanNeurotic/RiptOPL/blob/1709c516a452ee90fc9669bbab1993a546408465/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

@@ -29,7 +29,7 @@ ownership from another launcher is intentionally not assumed safe.
 CF uses the native PS2 core and a separate read-only game driver. Neutrino and
 PS1/Ember/POPStarter over CF are not supported. CF-hosted VMC assignments are
 refused, and automatic CF VMC creation is skipped. Use a physical memory card.
-Live RetroAchievements telemetry and network game-debug builds over CF are
+Live [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) telemetry and network game-debug builds over CF are
 unsupported; existing devices retain their current RA paths.
 
 During game launch/repeated game IOP resets, an explicit loader-owned handoff
@@ -62,4 +62,4 @@ PC CARD network adapter. An IOP reset alone does not release CF bus ownership.
 
 ---
 
-Source: [docs/PC-CARD-CF.md @ c550b6ca10d6](https://github.com/NathanNeurotic/RiptOPL/blob/c550b6ca10d61b7896af218be4d2d4ec840d2b83/docs/PC-CARD-CF.md).
+Source: [docs/PC-CARD-CF.md @ 23830a7accd2](https://github.com/NathanNeurotic/RiptOPL/blob/23830a7accd2c089ee9995ebfd566e4d7be3cda0/docs/PC-CARD-CF.md).
