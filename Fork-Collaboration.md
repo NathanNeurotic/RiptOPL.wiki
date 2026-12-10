@@ -1,6 +1,6 @@
 # Learning across PS2 loader projects
 
-Current comparison: [Full ecosystem fork-gap refresh - October 29, 2026](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/FORK-GAP-FULL-REFRESH-2026-10-29.md) (301 provenance records; 152 stable families). Source/branch/release evidence and console acceptance are recorded separately.
+Current comparison: [Full ecosystem fork-gap refresh - October 29, 2026](https://github.com/NathanNeurotic/RiptOPL/blob/ed5a791c21e637c4b0bbdb610510c27856f187f8/docs/FORK-GAP-FULL-REFRESH-2026-10-29.md) (301 provenance records; 152 stable families). Source/branch/release evidence and console acceptance are recorded separately.
 
 RiptOPL and [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) exchange useful UI and backend work. Preserve attribution and compare the
 actual source and runtime contract before calling a difference a gap. Other projects, including
@@ -8,7 +8,7 @@ LUNA, YAOPL and upstream OPL, can provide equally useful correctness and design 
 
 The [current fork report](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Feature-Gaps)
 provides pinned revisions, stable record IDs and a deduplicated capability list. The
-[October 29 ecosystem reconciliation](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) checks 141 repository identities
+[October 29 ecosystem reconciliation](https://github.com/NathanNeurotic/RiptOPL/blob/ed5a791c21e637c4b0bbdb610510c27856f187f8/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) checks 141 repository identities
 (138 canonical repositories), current release metadata and wrapper dependency pins. Its
 292 provenance records include overlap, experiments, tools and intentional alternatives;
 they are not counts of defects or promised ports. Unchanged source findings retain their
@@ -31,8 +31,8 @@ exists. A count of commits includes merges, tests and shared fixes; it is not a 
 
 ## Current reconciliation — October 29
 
-The [current audit](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) supersedes availability wording in the
-[October 28 historical status](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/FORK-GAP-STATUS-2026-10-28.md). [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) integration
+The [current audit](https://github.com/NathanNeurotic/RiptOPL/blob/ed5a791c21e637c4b0bbdb610510c27856f187f8/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) supersedes availability wording in the
+[October 28 historical status](https://github.com/NathanNeurotic/RiptOPL/blob/ed5a791c21e637c4b0bbdb610510c27856f187f8/docs/FORK-GAP-STATUS-2026-10-28.md). [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) integration
 A–H is merged in both editions (RiptOPL #99 / legacy #1084), as are Grid/multi-view
 themes, the YAOPL hardening batch (#142 / #1114), and native OPL UDPBD/UDPFS IMG
 launch support (#153 / #1123). The exact current source baselines and pending PR heads
@@ -81,4 +81,4 @@ updates; its candidate list does not itself implement or validate any port.
 
 ---
 
-Source: [docs/FORK-COLLABORATION.md @ 9c12a42448ea](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/FORK-COLLABORATION.md).
+Source: [docs/FORK-COLLABORATION.md @ ed5a791c21e6](https://github.com/NathanNeurotic/RiptOPL/blob/ed5a791c21e637c4b0bbdb610510c27856f187f8/docs/FORK-COLLABORATION.md).
