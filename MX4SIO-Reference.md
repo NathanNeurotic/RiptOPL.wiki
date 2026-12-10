@@ -1,28 +1,28 @@
 # MX4SIO launch reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/c59c5db1e4012988bb734d6aefccb8e3146fc41e/docs/MX4SIO.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/MX4SIO.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="mx4sio-game-launch-module-contract"></a>
 
-- [mx4sio game launch module contract](https://github.com/NathanNeurotic/RiptOPL/blob/c59c5db1e4012988bb734d6aefccb8e3146fc41e/docs/MX4SIO.md#mx4sio-game-launch-module-contract)
+- [mx4sio game launch module contract](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/MX4SIO.md#mx4sio-game-launch-module-contract)
 
 <a name="required-implementation"></a>
 
-- [required implementation](https://github.com/NathanNeurotic/RiptOPL/blob/c59c5db1e4012988bb734d6aefccb8e3146fc41e/docs/MX4SIO.md#required-implementation)
+- [required implementation](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/MX4SIO.md#required-implementation)
 
 <a name="verification-boundary"></a>
 
-- [verification boundary](https://github.com/NathanNeurotic/RiptOPL/blob/c59c5db1e4012988bb734d6aefccb8e3146fc41e/docs/MX4SIO.md#verification-boundary)
+- [verification boundary](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/MX4SIO.md#verification-boundary)
 
 <a name="why-launches-regressed"></a>
 
-- [why launches regressed](https://github.com/NathanNeurotic/RiptOPL/blob/c59c5db1e4012988bb734d6aefccb8e3146fc41e/docs/MX4SIO.md#why-launches-regressed)
+- [why launches regressed](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/MX4SIO.md#why-launches-regressed)
 
 
 **Related guide:** [USB MX4SIO and iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink).
 
 ---
 
-Source: [docs/MX4SIO.md @ c59c5db1e401](https://github.com/NathanNeurotic/RiptOPL/blob/c59c5db1e4012988bb734d6aefccb8e3146fc41e/docs/MX4SIO.md).
+Source: [docs/MX4SIO.md @ 9c12a42448ea](https://github.com/NathanNeurotic/RiptOPL/blob/9c12a42448eaab594e572fcbc2b7e5a8db16c1b7/docs/MX4SIO.md).
