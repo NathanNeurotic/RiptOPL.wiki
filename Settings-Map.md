@@ -153,7 +153,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/1d1e509ef2a7153187400366c77d845ce78df55d/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/c59c5db1e4012988bb734d6aefccb8e3146fc41e/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -209,6 +209,7 @@ Open **Theme & Artwork** from the Settings category list. The artwork controls a
 | Theme View | List, Coverflow (3), Coverflow (5), PSBBN Flow, Grid or Grid (7x2); holding L3 cycles it too. | `theme_view`, `coverflow_count`, `grid_compact` |
 | Layout Settings *(Modify)* | Center scale, animation speed, side-cover dimming, grid layout. | `coverflow_scale`, `coverflow_anim`, `coverflow_dim`, `grid_layout` |
 | Cover Art | Loads cover art for games. | `enable_coverart` |
+| PS1 Art Naming | GameID (default), File/Folder Name, or Both (may load artwork more slowly; confirmation required when enabling Both). | `ps1_art_naming` |
 | Apps Art Source | Where APPS pictures come from. App Device (default) reads them from the device each app is on. USB, HDD, SMB, UDPFS or MMCE reads every app's pictures from that device's `ART` folder, and starts that device the first time they are needed if its start mode is Manual. A device that is Off is never started. With a chosen device, app pictures are read as files from its `ART` folder, not from an `art.tar` archive (HDD reads its own `ART/art.tar` first, as for games). | `apps_art_source` (0 App Device, 1 USB, 2 HDD, 3 SMB, 4 UDPFS, 5 MMCE) |
 | Disc Artwork | Shows disc art and ICO images. | `enable_discart` |
 | Logo Artwork | Shows LGO images. | `enable_logoart` |
@@ -367,4 +368,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 1d1e509ef2a7](https://github.com/NathanNeurotic/RiptOPL/blob/1d1e509ef2a7153187400366c77d845ce78df55d/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ c59c5db1e401](https://github.com/NathanNeurotic/RiptOPL/blob/c59c5db1e4012988bb734d6aefccb8e3146fc41e/docs/SETTINGS.md).
