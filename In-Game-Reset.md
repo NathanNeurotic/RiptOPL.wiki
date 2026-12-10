@@ -258,5 +258,5 @@ normal play can trigger IGR by accident. Set **Mode 6 — Disable IGR** for that
 
 ---
 
-Source: [igr.html @ 2b83cc96127e](https://github.com/NathanNeurotic/RiptOPL/blob/2b83cc96127e3719d5edf9bb9a0a4f06fdabf154/igr.html).
+Source: [igr.html @ 61fd0d346c88](https://github.com/NathanNeurotic/RiptOPL/blob/61fd0d346c88a9874112757d6510d173880bbc1c/igr.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/igr.html).

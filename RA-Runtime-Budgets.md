@@ -1,6 +1,6 @@
 # RA watch-list and snapshot budgets
 
-The [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) edition accepts up to 4,096 direct entries and 512 PS2
+The RetroAchievements edition accepts up to 4,096 direct entries and 512 PS2
 pointer-chain nodes. POPStarter supports up to 256 nodes. The menu transfer
 ceiling is 24 KiB and can hold a full RAN2 list with its RAH1 hash record.
 RAWL remains version 1 and the loader accepts RANL and RAN2 node records.
@@ -51,4 +51,4 @@ physical-console latency, network throughput, frame cost or achievement accuracy
 
 ---
 
-Source: [docs/RA-RUNTIME-BUDGETS.md @ 622f95811e6d](https://github.com/NathanNeurotic/RiptOPL/blob/622f95811e6dd5d958928c9d5e7cefd2c889d81b/docs/RA-RUNTIME-BUDGETS.md).
+Source: [docs/RA-RUNTIME-BUDGETS.md @ 685f483d5171](https://github.com/NathanNeurotic/RiptOPL/blob/685f483d5171c6e73729b59f20553ea75bccb386/docs/RA-RUNTIME-BUDGETS.md).

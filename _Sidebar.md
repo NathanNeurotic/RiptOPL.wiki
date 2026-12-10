@@ -1,5 +1,5 @@
 > [!WARNING]
-> **[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) and IGR Menu are Experimental, Regular Build Kit Recommended for Best Reliability and Compatibility.**
+> **RetroAchievements and IGR Menu are Experimental, Regular Build Kit Recommended for Best Reliability and Compatibility.**
 
 **[RiptOPL Wiki](https://github.com/NathanNeurotic/RiptOPL/wiki/Home)**
 
