@@ -20,7 +20,7 @@ that every hit is history.
 | Detailed source references | `docs/`; start at [the index](https://github.com/NathanNeurotic/RiptOPL/wiki/Documentation-Index) |
 | Website task guides and navigation | HTML on `gh-pages` |
 | External-tools catalogue in README, website Home and Releases | Templates in `.github/workflows/docs-sync.yml`; hand edits to generated catalogues are overwritten |
-| Website RetroAchievements body | `docs/RETROACHIEVEMENTS.md`, rendered by `site_sync.py --ra-md` |
+| Website [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) body | `docs/RETROACHIEVEMENTS.md`, rendered by `site_sync.py --ra-md` |
 | Website ps2sdk notes, game formats, launch diagnostics, defaults and game library bodies | `docs/PS2SDK-NOTES.md`, `docs/GAME-FORMATS.md`, `docs/LAUNCH-DIAGNOSTICS.md`, `docs/DEFAULTS.md`, `docs/GAME-LIBRARY.md`, rendered by `site_sync.py --md-page` |
 | Website search | Page content, then regenerate `data/search-index.json`; curated entry titles/categories are preserved |
 | Wiki maps, homepage, aliases and conversion | `.github/scripts/wiki_sync.py`; `.github/workflows/wiki-publish.yml` publishes the generated pages to the separate wiki repository |
@@ -107,4 +107,4 @@ after new UI labels are appended and before claiming any language is fully trans
 
 ---
 
-Source: [docs/MAINTAINING-DOCS.md @ 685f483d5171](https://github.com/NathanNeurotic/RiptOPL/blob/685f483d5171c6e73729b59f20553ea75bccb386/docs/MAINTAINING-DOCS.md).
+Source: [docs/MAINTAINING-DOCS.md @ 3b3032a38110](https://github.com/NathanNeurotic/RiptOPL/blob/3b3032a3811056986288280652778903879bdca5/docs/MAINTAINING-DOCS.md).

@@ -8,7 +8,7 @@ The setting changes list text, alphabetical sorting and the selected game's
 title. It preserves the source filename, game ID, startup caption and launch
 arguments. Missing, empty or invalid titles fall back to the existing name.
 Apps, app Favorites and folder rows retain their names. Game Favorites resolve
-the owning source's configuration; RetroAchievements badge prefixes remain.
+the owning source's configuration; [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) badge prefixes remain.
 
 Titles must be valid UTF-8 without control characters. Leading/trailing spaces
 and tabs are trimmed. Long titles are shortened at a character boundary to fit
@@ -32,4 +32,4 @@ packages and physical-console acceptance are separate validation boundaries.
 
 ---
 
-Source: [docs/CFG-TITLES.md @ 685f483d5171](https://github.com/NathanNeurotic/RiptOPL/blob/685f483d5171c6e73729b59f20553ea75bccb386/docs/CFG-TITLES.md).
+Source: [docs/CFG-TITLES.md @ 3b3032a38110](https://github.com/NathanNeurotic/RiptOPL/blob/3b3032a3811056986288280652778903879bdca5/docs/CFG-TITLES.md).

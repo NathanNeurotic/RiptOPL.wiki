@@ -2,7 +2,7 @@
 
 ## Which build should I download?
 
-Start with the full **RiptOPL** kit (`rolling`, LLVM/Clang). Choose **RetroAchievements** (`rolling-ra`, GCC) for the bundled RA runtime, or **RiptOPLite** (`rolling-lite`, GCC) when you already have the full kit and want a smaller loader for one device. All share the built-in PSBBN theme. See [release channels and packaging](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference) and [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations).
+Start with the full **RiptOPL** kit (`rolling`, LLVM/Clang). Choose **[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/))** (`rolling-ra`, GCC) for the bundled RA runtime, or **RiptOPLite** (`rolling-lite`, GCC) when you already have the full kit and want a smaller loader for one device. All share the built-in PSBBN theme. See [release channels and packaging](https://github.com/NathanNeurotic/RiptOPL/wiki/Release-Reference) and [Build configurations](https://github.com/NathanNeurotic/RiptOPL/wiki/Build-Configurations).
 
 Use builds from the same release when comparing behavior. Record the complete version string, which names a nonstandard configuration; a successful build does not prove that it boots on your console. Keep the disk, configuration and selected core unchanged during a comparison. A failure in one configuration is evidence to investigate, not proof by itself of a defect in that configuration.
 
@@ -36,4 +36,4 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [docs/SETUP-QUESTIONS.md @ 685f483d5171](https://github.com/NathanNeurotic/RiptOPL/blob/685f483d5171c6e73729b59f20553ea75bccb386/docs/SETUP-QUESTIONS.md).
+Source: [docs/SETUP-QUESTIONS.md @ 3b3032a38110](https://github.com/NathanNeurotic/RiptOPL/blob/3b3032a3811056986288280652778903879bdca5/docs/SETUP-QUESTIONS.md).
