@@ -103,4 +103,4 @@ Use a disposable APA disk with PS2 games, POPS containers, an Ember partition an
 
 ---
 
-Source: [docs/APA-SAFETY.md @ aa3448fd0647](https://github.com/NathanNeurotic/RiptOPL/blob/aa3448fd0647aae72bf83a3c58835626f9134dcd/docs/APA-SAFETY.md).
+Source: [docs/APA-SAFETY.md @ 14661def962b](https://github.com/NathanNeurotic/RiptOPL/blob/14661def962b5a6aac44c53e12104d83535730ed/docs/APA-SAFETY.md).
