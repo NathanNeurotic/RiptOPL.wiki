@@ -66,7 +66,7 @@ and a message says why. The info pages keep the theme's own background, and per-
 scene over the built-in PSBBN backdrop and per-game background art, and over the Start menu, settings
 and dialog plasma. Foreground elements stay above the effect. Launching a game or app adds a 0.7-second
 convergence before the fade. **Off** keeps the static backdrops and original fade. On by default and
-saved as `ambient_effects=1`. Scene geometry adapted from Launchstation's Crystal theme.
+saved as `ambient_effects=1`.
 *Not yet tested on hardware.*
 
 In the flow views, Left/Right browse covers. Coverflow shows devices in a left vertical list and
@@ -290,4 +290,4 @@ volume. See [THEME_ENGINE.md](https://github.com/NathanNeurotic/RiptOPL/wiki/The
 
 ---
 
-Source: [docs/INTERFACE.md @ e098e0b1c201](https://github.com/NathanNeurotic/RiptOPL/blob/e098e0b1c201f7c6c84b11a374e4daa3ca1531ce/docs/INTERFACE.md).
+Source: [docs/INTERFACE.md @ 30fb73396790](https://github.com/NathanNeurotic/RiptOPL/blob/30fb73396790d041596233ce6e52b755e61ea801/docs/INTERFACE.md).

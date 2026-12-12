@@ -153,7 +153,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/e098e0b1c201f7c6c84b11a374e4daa3ca1531ce/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/30fb73396790d041596233ce6e52b755e61ea801/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -337,12 +337,11 @@ above: a memory card or a USB drive. Back that folder up with the rest.
 `ART/art.tar`, `CFG/cfg.tar`, `CHT/cht.tar` and `PATCHES/patches.tar`
 get a `*_cache.bin` index beside them.
 
-What is and is not shared with Launchstation:
+`IPCONFIG.DAT` and `SYS-CONF`:
 
-* Only `IPCONFIG.DAT` is a shared format, and only for a first start: RiptOPL looks for it in its
-  own settings home, not in `SYS-CONF`. Launchstation reads it beside its own ELF, then
-  `mc0:/SYS-CONF` and `mc1:/SYS-CONF`. Once RiptOPL saves `conf_network.cfg` the two are
-  independent: a later edit to one app's network settings does not reach the other.
+* `IPCONFIG.DAT` is read only while there is no `conf_network.cfg` to load: RiptOPL looks for it
+  in its own settings home, not in `SYS-CONF`. Once RiptOPL saves `conf_network.cfg` and can read
+  it, a later edit to `IPCONFIG.DAT` no longer reaches RiptOPL's network settings.
 * Deleting `conf_network.cfg` makes RiptOPL read `IPCONFIG.DAT` again on the next start. Keep a
   copy first: every other key in it (server, share, user, protocol, port) goes back to its default.
 * The POPSTARTER rows on PS Emulation Settings write POPSTARTER's own `SYS-CONF` files (see the
@@ -367,4 +366,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ e098e0b1c201](https://github.com/NathanNeurotic/RiptOPL/blob/e098e0b1c201f7c6c84b11a374e4daa3ca1531ce/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 30fb73396790](https://github.com/NathanNeurotic/RiptOPL/blob/30fb73396790d041596233ce6e52b755e61ea801/docs/SETTINGS.md).
