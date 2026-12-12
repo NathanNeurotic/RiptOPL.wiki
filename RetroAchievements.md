@@ -536,7 +536,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/9446c6582e7d25bd83f3efa774a113305dba4ddc/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/17957e31fa126fc1b6bb7c9c8468ca30d24499cf/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
