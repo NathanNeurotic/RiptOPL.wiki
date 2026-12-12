@@ -74,12 +74,12 @@ Each source builds its own library; the limits of the PS1 cores are independent.
   library into supported browse folders or using separate mounted sources can reduce
   active list size. Do not format a disk or delete game files to diagnose a listing cap.
 
-Source references: [VCD scanner and cap](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/src/sources/vcdsupport.cpp),
-[VCD constants](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/include/vcdsupport.h), [Ember scanner](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/src/sources/cuesupport.cpp),
-[Ember constants](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/include/cuesupport.h), [PS2 filesystem scanner](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/src/sources/supportbase.cpp),
-[APA/HDL enumeration](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/src/platform/hdd.cpp), [APA PS1 and DVR scanners](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/src/sources/hddsupport.cpp),
-[HTTP limits](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/include/httpsupport.h), [application list](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/src/sources/appsupport.cpp),
-[SMB share picker](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/src/sources/ethsupport.cpp), [favourites/recents constants](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/include/favsupport.h).
+Source references: [VCD scanner and cap](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/src/sources/vcdsupport.cpp),
+[VCD constants](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/include/vcdsupport.h), [Ember scanner](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/src/sources/cuesupport.cpp),
+[Ember constants](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/include/cuesupport.h), [PS2 filesystem scanner](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/src/sources/supportbase.cpp),
+[APA/HDL enumeration](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/src/platform/hdd.cpp), [APA PS1 and DVR scanners](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/src/sources/hddsupport.cpp),
+[HTTP limits](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/include/httpsupport.h), [application list](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/src/sources/appsupport.cpp),
+[SMB share picker](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/src/sources/ethsupport.cpp), [favourites/recents constants](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/include/favsupport.h).
 These are source-code bounds, not hardware stress-test results.
 
 <a name="all-games-list"></a>
@@ -180,13 +180,15 @@ HDD page offers no delete, because that would change the partition table.
   JPG/JPEG files to real PNG files; renaming their extension does not convert them.
   JPEG files are not removed automatically.
 
-In Theme Settings, **PS1 Art Naming** defaults to **GameID**. It uses a known
-serial or requests identification when the selected game's ID is unknown.
-**File/Folder Name** looks for the POPSTARTER VCD basename or Ember folder.
-**Both** prefers GameID artwork and can fall back to filename artwork. That
-mode can take longer because it can look for both names. Existing saved choices
-keep their configured value. This option controls artwork lookup on the PS1
-device lists. CFG, launch, and Favourites keep their existing lookup rules.
+In Theme Settings, **PS1 Art Naming** defaults to **Both**. Both draws artwork
+named after the POPSTARTER VCD basename or Ember folder at once, and reads a
+disc's GameID only for the selected game, so a large network library does not
+open every visible disc image. When the GameID is known, GameID artwork wins and
+filename artwork stays as the fallback. **GameID** uses disc IDs only and reads
+them for visible games. **File/Folder Name** never reads a disc for artwork.
+Existing saved choices keep their configured value. This option controls artwork
+lookup on the PS1 device lists. CFG, launch, and Favourites keep their existing
+lookup rules.
 
 - In indexed ART folders, file names match in any letter case:
   `Slus_123.45_cov.PNG` is found for `SLUS_123.45_COV`. SMB, UDPFS and unlisted
@@ -203,11 +205,11 @@ device lists. CFG, launch, and Favourites keep their existing lookup rules.
 
 - [Favourites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage) for how `favourites.bin` and `recents.bin` are saved.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for every setting's starting value.
-- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/271e87a019c43191e6b922492bb829c77b1f2daf/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) port.
+- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/af23519e673d201847a0c6cf5ef014be6c350666/docs/FORK-GAP-STATUS-2026-10-28.md) for the rest of the [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) port.
 
 **Detailed reference:** [Game library reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference).
 
 ---
 
-Source: [library.html @ e7855a866aa3](https://github.com/NathanNeurotic/RiptOPL/blob/e7855a866aa3ca355f58740ba784eb78d66e0f01/library.html).
+Source: [library.html @ 0e5d3a00ef3c](https://github.com/NathanNeurotic/RiptOPL/blob/0e5d3a00ef3c24cf376a10e00f925bc72a5ba398/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).
