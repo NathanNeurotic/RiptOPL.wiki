@@ -25,9 +25,9 @@ site checkouts must be clean. Existing working copies are also accepted by the b
 git clone --depth 1 --single-branch --branch rebuild/main https://github.com/NathanNeurotic/RiptOPL.git source
 git clone --depth 1 --single-branch --branch gh-pages https://github.com/NathanNeurotic/RiptOPL.git site
 git clone https://github.com/NathanNeurotic/RiptOPL.wiki.git wiki
-git -C source fetch origin 17957e31fa126fc1b6bb7c9c8468ca30d24499cf
+git -C source fetch origin 9d8faaf240ea1cdcd945d2478206b576a35d8bbe
 git -C source checkout --detach FETCH_HEAD
-git -C site fetch origin 0e5d3a00ef3c24cf376a10e00f925bc72a5ba398
+git -C site fetch origin 6d17763cf6c79b44050dbc0e1630f559b2b74bb5
 git -C site checkout --detach FETCH_HEAD
 cd wiki
 python -m venv .venv
@@ -56,8 +56,8 @@ publication job or additional credential configured by this setup.
 
 ## Coverage and source revisions
 
-- Source: [17957e31fa12](https://github.com/NathanNeurotic/RiptOPL/commit/17957e31fa126fc1b6bb7c9c8468ca30d24499cf)
-- Website: [0e5d3a00ef3c](https://github.com/NathanNeurotic/RiptOPL/commit/0e5d3a00ef3c24cf376a10e00f925bc72a5ba398)
+- Source: [9d8faaf240ea](https://github.com/NathanNeurotic/RiptOPL/commit/9d8faaf240ea1cdcd945d2478206b576a35d8bbe)
+- Website: [6d17763cf6c7](https://github.com/NathanNeurotic/RiptOPL/commit/6d17763cf6c79b44050dbc0e1630f559b2b74bb5)
 - Every website HTML page is included, with explicit source-to-wiki mappings, except browser-only tools (theme-creator.html), which stay on the website.
 - Current user/developer references are included. Overlapping references keep their old URLs and anchors as short indexes pointing to the current guide and pinned source sections.
 - `_tools/manifest.json` records source revisions, per-page origins, output hashes and validation counts.
