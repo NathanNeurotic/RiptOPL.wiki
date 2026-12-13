@@ -62,4 +62,4 @@ PC CARD network adapter. An IOP reset alone does not release CF bus ownership.
 
 ---
 
-Source: [docs/PC-CARD-CF.md @ 9afb04da31b5](https://github.com/NathanNeurotic/RiptOPL/blob/9afb04da31b55d5a1c112b56d854ea66ecced943/docs/PC-CARD-CF.md).
+Source: [docs/PC-CARD-CF.md @ 137d67e99ce6](https://github.com/NathanNeurotic/RiptOPL/blob/137d67e99ce66de8598ff0931ea6fea0bae1cbde/docs/PC-CARD-CF.md).
