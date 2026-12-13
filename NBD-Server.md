@@ -202,5 +202,5 @@ The lwNBD source is vendored from [github.com/bignaux/lwNBD](https://github.com/
 
 ---
 
-Source: [nbd.html @ 9fea9176917a](https://github.com/NathanNeurotic/RiptOPL/blob/9fea9176917afe80f751ef3c5e8fdd7a1a07e698/nbd.html).
+Source: [nbd.html @ db3ab95b2663](https://github.com/NathanNeurotic/RiptOPL/blob/db3ab95b2663dc139d3e870bfaae728e0b91cdf4/nbd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/nbd.html).
