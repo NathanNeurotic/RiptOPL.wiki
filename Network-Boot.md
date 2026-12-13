@@ -791,5 +791,5 @@ Both live in `conf_network.cfg`, beside the SMB server keys, which NFS shares fo
 
 ---
 
-Source: [network-boot.html @ 71ce36f9f10d](https://github.com/NathanNeurotic/RiptOPL/blob/71ce36f9f10d8c463e58752bb5b487b8923dd48c/network-boot.html).
+Source: [network-boot.html @ 9fea9176917a](https://github.com/NathanNeurotic/RiptOPL/blob/9fea9176917afe80f751ef3c5e8fdd7a1a07e698/network-boot.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/network-boot.html).

@@ -193,8 +193,15 @@ RA-Neutrino by **Daniel / [danielnuld](https://github.com/danielnuld)**, based o
 archive SHA-256 ship beside it (`neutrino/ORBIT-RA.json`). Standard kits keep ordinary upstream Neutrino,
 and an ELF-only update does not install this runtime: copy the RA kit's whole `neutrino/` folder.
 `neutrino/RA-EDITION-NEUTRINO.txt` labels it. ORBIT is built on **Neutrino v1.8.0**, so every Neutrino
-launch in the RA edition lacks later upstream changes, Neutrino cheats included. RiptOPL changes none of its
-files, its own i.LINK pair (`IEEE1394_bd_mini.irx` and `iLinkman.irx`) included.
+launch in the RA edition lacks later upstream changes, Neutrino cheats included. RiptOPL keeps NULD's
+i.LINK pair and builds a modified `raagent.irx` from the sources linked in `ORBIT-RA.txt`.
+
+For xeRAbora, RiptOPL passes the saved watch list's validated image hash to the agent as
+`hash=<32 hex digits>`. The agent sends `RAI1 <serial> <hash>` with the first coherent snapshot and
+about once a second thereafter, including while paused. A fresh companion at the same address can
+identify the disc without a new support check, including over UDPFS. **Copy the updated RA kit's
+whole `neutrino/` folder** to get this behavior. Older agents ignore the argument and continue sending
+telemetry. Legacy watch lists without a hash and Caduceus launches omit the argument.
 
 For a game with a saved watch list, RiptOPL writes `ript-ra.wl` and `ript-ra.toml` next to the cheats file
 (`config/` under the effective `-cwd`, or beside `neutrino.elf` without one) and adds `-cfg=ript-ra -ra=...`;
@@ -688,5 +695,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 71ce36f9f10d](https://github.com/NathanNeurotic/RiptOPL/blob/71ce36f9f10d8c463e58752bb5b487b8923dd48c/retroachievements.html).
+Source: [retroachievements.html @ 9fea9176917a](https://github.com/NathanNeurotic/RiptOPL/blob/9fea9176917afe80f751ef3c5e8fdd7a1a07e698/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
