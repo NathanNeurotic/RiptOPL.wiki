@@ -33,17 +33,17 @@ and translation maintenance are covered under [Languages](https://github.com/Nat
 
 | List | Grid |
 | --- | --- |
-| ![RiptOPL List view](https://github.com/NathanNeurotic/RiptOPL/raw/44425e41ec9598efc08c29563042485304e0c76a/docs/assets/ui/list.png) | ![RiptOPL Grid view](https://github.com/NathanNeurotic/RiptOPL/raw/44425e41ec9598efc08c29563042485304e0c76a/docs/assets/ui/grid.png) |
+| ![RiptOPL List view](https://github.com/NathanNeurotic/RiptOPL/raw/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/assets/ui/list.png) | ![RiptOPL Grid view](https://github.com/NathanNeurotic/RiptOPL/raw/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/assets/ui/grid.png) |
 
 | Coverflow (3) | Coverflow (5) |
 | --- | --- |
-| ![RiptOPL three-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/44425e41ec9598efc08c29563042485304e0c76a/docs/assets/ui/coverflow-three.png) | ![RiptOPL five-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/44425e41ec9598efc08c29563042485304e0c76a/docs/assets/ui/coverflow-five.png) |
+| ![RiptOPL three-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/assets/ui/coverflow-three.png) | ![RiptOPL five-cover carousel](https://github.com/NathanNeurotic/RiptOPL/raw/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/assets/ui/coverflow-five.png) |
 
 | PSBBN Flow | Grid (7×2) |
 | --- | --- |
-| ![RiptOPL PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/raw/44425e41ec9598efc08c29563042485304e0c76a/docs/assets/ui/psbbn-flow.png) | ![RiptOPL Grid with seven columns](https://github.com/NathanNeurotic/RiptOPL/raw/44425e41ec9598efc08c29563042485304e0c76a/docs/assets/ui/grid-7x2.png) |
+| ![RiptOPL PSBBN Flow](https://github.com/NathanNeurotic/RiptOPL/raw/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/assets/ui/psbbn-flow.png) | ![RiptOPL Grid with seven columns](https://github.com/NathanNeurotic/RiptOPL/raw/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/assets/ui/grid-7x2.png) |
 
-The built-in PSBBN theme uses the same library across all six views. Captured in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2).
+The built-in PSBBN theme uses the same library across all six views. Captured in PCSX2.
 [More screenshots and capture notes](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
 ## Choose a starting point

@@ -1,14 +1,14 @@
 # Learning across PS2 loader projects
 
-Current comparison: [Full ecosystem fork-gap refresh - October 29, 2026](https://github.com/NathanNeurotic/RiptOPL/blob/44425e41ec9598efc08c29563042485304e0c76a/docs/FORK-GAP-FULL-REFRESH-2026-10-29.md) (301 provenance records; 152 stable families). Source/branch/release evidence and console acceptance are recorded separately.
+Current comparison: [Full ecosystem fork-gap refresh - October 29, 2026](https://github.com/NathanNeurotic/RiptOPL/blob/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/FORK-GAP-FULL-REFRESH-2026-10-29.md) (301 provenance records; 152 stable families). Source/branch/release evidence and console acceptance are recorded separately.
 
-RiptOPL and [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) exchange useful UI and backend work. Preserve attribution and compare the
+PS2 loader projects exchange useful UI and backend work. Preserve attribution and compare the
 actual source and runtime contract before calling a difference a gap. Other projects, including
 LUNA, YAOPL and upstream OPL, can provide equally useful correctness and design references.
 
 The [current fork report](https://github.com/NathanNeurotic/RiptOPL/wiki/Fork-Feature-Gaps)
 provides pinned revisions, stable record IDs and a deduplicated capability list. The
-[October 29 ecosystem reconciliation](https://github.com/NathanNeurotic/RiptOPL/blob/44425e41ec9598efc08c29563042485304e0c76a/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) checks 141 repository identities
+[October 29 ecosystem reconciliation](https://github.com/NathanNeurotic/RiptOPL/blob/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) checks 141 repository identities
 (138 canonical repositories), current release metadata and wrapper dependency pins. Its
 292 provenance records include overlap, experiments, tools and intentional alternatives;
 they are not counts of defects or promised ports. Unchanged source findings retain their
@@ -31,15 +31,13 @@ exists. A count of commits includes merges, tests and shared fixes; it is not a 
 
 ## Current reconciliation — October 29
 
-The [current audit](https://github.com/NathanNeurotic/RiptOPL/blob/44425e41ec9598efc08c29563042485304e0c76a/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) supersedes availability wording in the
-[October 28 historical status](https://github.com/NathanNeurotic/RiptOPL/blob/44425e41ec9598efc08c29563042485304e0c76a/docs/FORK-GAP-STATUS-2026-10-28.md). [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) integration
-A–H is merged in both editions (RiptOPL #99 / legacy #1084), as are Grid/multi-view
+The [current audit](https://github.com/NathanNeurotic/RiptOPL/blob/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/FORK-GAP-ECOSYSTEM-AUDIT-2026-10-29.md) supersedes availability wording in the
+[October 28 historical status](https://github.com/NathanNeurotic/RiptOPL/blob/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/FORK-GAP-STATUS-2026-10-28.md). The October 28 library and diagnostics batch is merged in both editions (RiptOPL #99 / legacy #1084), as are Grid/multi-view
 themes, the YAOPL hardening batch (#142 / #1114), and native OPL UDPBD/UDPFS IMG
 launch support (#153 / #1123). The exact current source baselines and pending PR heads
 are pinned in the audit; merged source does not establish console acceptance.
 
-[RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) release 121 and development build 124 are reviewed separately. LUNA must be
-followed through its wrapper gitlinks: frontend `luna@f640a4e8` is newer than the
+LUNA must be followed through its wrapper gitlinks: frontend `luna@f640a4e8` is newer than the
 unchanged tracked `main` branch. YAOPL task numbers differ between the two planning
 handoffs; match mechanisms and merged commits, not unchecked boxes or numbers alone.
 
@@ -56,10 +54,10 @@ are in the October 29 audit; do not revive a completed or declined item from thi
 
 | Candidate | Practical next work | Main regression risk |
 | --- | --- | --- |
-| [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) artwork aliases | Define precedence for existing names, OPL Manager aliases and PS1 IDs; keep exact directory names and bounded negative lookups | Extra network IO, ambiguous aliases, stale artwork index |
-| [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) external-Neutrino option detection | Reconcile known versions and explicit overrides with our existing argument preflight and ORBIT integration | Rejecting a working fork or sending unsupported options; its unknown/packed fallback remains permissive |
-| [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) MMCE busy/launch waiting | Compare firmware contracts and history/GameID ordering; define timeout and cancel behavior before implementation | Indefinite waits, controller starvation, writes to the wrong emulated card |
-| [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) library snapshots and recent page | Separate persistent cache, refresh policy, source identity and lazy launch | Stale lists and launching from a different replacement device |
+| Artwork aliases | Define precedence for existing names, OPL Manager aliases and PS1 IDs; keep exact directory names and bounded negative lookups | Extra network IO, ambiguous aliases, stale artwork index |
+| External-Neutrino option detection | Reconcile known versions and explicit overrides with our existing argument preflight and ORBIT integration | Rejecting a working fork or sending unsupported options; its unknown/packed fallback remains permissive |
+| MMCE busy/launch waiting | Compare firmware contracts and history/GameID ordering; define timeout and cancel behavior before implementation | Indefinite waits, controller starvation, writes to the wrong emulated card |
+| Library snapshots and recent page | Separate persistent cache, refresh policy, source identity and lazy launch | Stale lists and launching from a different replacement device |
 | YAOPL hardening/MMCE | Reconcile individual fixes and tests against current RiptOPL; identify already-shared fixes first | Duplicating fixes or changing active SIO2/IGR contracts |
 | OPL-volume proof of concept | Build and inspect SPU2 ownership, RPC reset/rebind and GS DMA scheduling first | Game audio writes, active-framebuffer races and rendering interference |
 
@@ -81,4 +79,4 @@ updates; its candidate list does not itself implement or validate any port.
 
 ---
 
-Source: [docs/FORK-COLLABORATION.md @ 44425e41ec95](https://github.com/NathanNeurotic/RiptOPL/blob/44425e41ec9598efc08c29563042485304e0c76a/docs/FORK-COLLABORATION.md).
+Source: [docs/FORK-COLLABORATION.md @ 73e9aa2e27ae](https://github.com/NathanNeurotic/RiptOPL/blob/73e9aa2e27ae496e3d13658a27865563e8a5c707/docs/FORK-COLLABORATION.md).
