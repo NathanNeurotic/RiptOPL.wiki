@@ -214,5 +214,5 @@ because the launch path proxies to the source device entry with all its settings
 
 ---
 
-Source: [favourites.html @ db3ab95b2663](https://github.com/NathanNeurotic/RiptOPL/blob/db3ab95b2663dc139d3e870bfaae728e0b91cdf4/favourites.html).
+Source: [favourites.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/favourites.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/favourites.html).
