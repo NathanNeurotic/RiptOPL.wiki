@@ -82,9 +82,20 @@ table in `src/core/settings.cpp` or through `src/app/settingsio.cpp`.
 **MMCE Settings** covers IGR Bootcard Slot(s) (`mmceigr_slot`), Send GameID on Launch
 (`mmce_gameid`), ACK wait cycles (`mmce_wait_cycles`), use alarms (`mmce_use_alarms`)
 and MMCE Prefix Path (`mmce_prefix`). Each detected MMCE has its own library page.
-Set **Send GameID on Launch** to **0** for the card in physical Slot 1, **1** for Slot 2,
-**Both** for both cards or **Off**. This setting selects the save-card targets independently
-of the game source.
+Choose **1** for Slot 1 (`mmce0:`), **2** for Slot 2 (`mmce1:`), **Both** or **Off** for each action.
+**Send GameID on Launch** selects the physical cards to notify when starting a game,
+including direct game launches from PSBBN. **IGR Bootcard Slot(s)** selects the cards
+to return to their boot card on an OPL-core reset. A Neutrino software VMC reserves
+its slot and suppresses the direct GameID command for that slot. This includes
+active `-mc0=` and `-mc1=` paths in Extra Args. A loader or working directory
+(`-cwd=`) on `mc0:` or `mc1:` also protects that slot.
+
+The Pixel FX GameID barcode controls display profiles. Some cards also detect games
+by watching the PS2 history file on the first formatted card. That can switch a card
+even when **Send GameID on Launch** is **Off**. RiptOPL skips the Neutrino history
+write when the loader, working directory or an active VMC argument points to
+a memory card or MMCE card. A VMC on a different physical card from its emulated
+slot can therefore affect both cards.
 
 ## General & System
 
@@ -153,7 +164,7 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/355fa5d11bc1cf03becf0bc3996265aaa38b1ce5/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/123b39eeda98a8bd1cdf205bf7a5b8c7c81651fd/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
 three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -366,4 +377,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ 355fa5d11bc1](https://github.com/NathanNeurotic/RiptOPL/blob/355fa5d11bc1cf03becf0bc3996265aaa38b1ce5/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 123b39eeda98](https://github.com/NathanNeurotic/RiptOPL/blob/123b39eeda98a8bd1cdf205bf7a5b8c7c81651fd/docs/SETTINGS.md).

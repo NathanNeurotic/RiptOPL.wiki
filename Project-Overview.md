@@ -226,5 +226,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/index.html).
+Source: [index.html @ e252d1d9c559](https://github.com/NathanNeurotic/RiptOPL/blob/e252d1d9c5593cb99f0d234e0741d44358504a63/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).
