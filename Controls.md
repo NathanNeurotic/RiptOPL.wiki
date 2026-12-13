@@ -115,7 +115,7 @@ one control state, not two different bindings.
 A row that cannot be changed right now is drawn at half strength, label included, and a row whose controls
 are all hidden takes no line. A page too long for the screen shows a scroll bar. The **right stick** slides
 the page to look further down without moving the cursor; the D-pad or the first confirm brings the cursor back
-into view. Backing out of a submenu lands on the button that opened it. From [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) by [akilluminati47](https://gitlab.com/akilluminati247);
+into view. Backing out of a submenu lands on the button that opened it. Credit: [akilluminati47](https://gitlab.com/akilluminati247);
 NOT TESTED on hardware.
 
 <a name="settings-screens"></a>
@@ -257,5 +257,5 @@ This is menu rumble only, and is independent of in-game vibration, which is the 
 
 ---
 
-Source: [controls.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/controls.html).
+Source: [controls.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/controls.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/controls.html).

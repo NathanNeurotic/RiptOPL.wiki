@@ -82,7 +82,7 @@ ELF, `neutrino/`, the xeRAbora shortcut, licences, manifest and a README saying 
 loader's settings file and leaves the device settings it has no drivers for unchanged; it cannot read settings from such a device, so keep them
 on its own device, a memory card or a USB stick. A Lite build with Networking has Check for Updates and updates to the same build;
 a build without Networking has no updater, so get a newer one here. The channel also carries `BUILD-MANIFEST.json`, `SHA256SUMS.txt`
-(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/59b265fe121dc0fe64ad3d33bf9ac4f6fab17df6/docs/RIPTOPLITE.md).
+(what the updater reads), `SHA256SUMS-ALL.txt` (every file) and `LICENSE-USMB2.txt`. See [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/44425e41ec9598efc08c29563042485304e0c76a/docs/RIPTOPLITE.md).
 
 <a name="rolling-assets"></a>
 
@@ -166,7 +166,6 @@ Build `riptopl` for the standard LLVM loader, `ra` for GCC [RetroAchievements](h
 **[PS2-Servers](https://github.com/NathanNeurotic/PS2-Servers)** by **[Ripto](https://github.com/NathanNeurotic)** — all-in-one PC server launcher for **SMB, NFS, UDPFS, UDPBD and HTTP**.\
 **[udpfs-server](https://github.com/YouKnow-sys/udpfs-server)** by **[YouKnow-sys](https://github.com/YouKnow-sys)** — the same idea from a phone: an **Android** app that shares folders and disk images to the PS2 over **UDPFS**, found by broadcast so there is no server address to type in on the console. Built on [udpfsd](https://github.com/pcm720/udpfsd) by [pcm720](https://github.com/pcm720); MIT licensed.\
 **[OrbitPS2 Manager](https://github.com/Luden02/OrbitPS2-Manager)** by **[Luden](https://github.com/Luden02)** — cross-platform PC library manager for importing discs, artwork/screenshots, ZSO compression, per-game settings and VMC management.\
-**[RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)** by **[Akilluminati47](https://gitlab.com/akilluminati247)** — a PS2 front end and loader affiliated with RiptOPL, with its own interface, game libraries, Memory Files browser and save tools. Built on the RiptOPL legacy C tree; see its [releases](https://gitlab.com/akilluminati247/RIPPS2/-/releases) for current PS2 builds.\
 **[OPL PS1 AIO Converter GUI](https://github.com/shaanhomebrew-cloud/OPL-PS1-AIO-Converter-GUI)** by **[shaan](https://github.com/shaanhomebrew-cloud)** — Windows all-in-one PS1/POPStarter preparation tool for BIN/CUE → VCD conversion and installation to USB, MX4SIO, MMCE, iLink, exFAT HDD, SMB and APA internal HDD.\
 **[xeRAbora](https://github.com/hacan359/xerabora)** by **[hacan359](https://github.com/hacan359)** — the PC client for **[RetroAchievements](https://retroachievements.org/)** on real PS2 hardware. Client: **[v2.5.0](https://github.com/hacan359/xerabora/releases/tag/v2.5.0)**; v2.4.0 and v1.0.1 (alpha.17 or later) also work. RiptOPL's RA build reads both clients' watch lists. After updating both the loader and client, run **RA: check game support** again for every game you play. xeRAbora runs rcheevos, talks to the [RetroAchievements](https://retroachievements.org/) servers, unlocks achievements and builds the per-game watch list. Shipped as a shortcut inside `RIPTOPL-RetroAchievements-<version>.zip`; MIT licensed. RiptOPL’s RA stabilization on real hardware was driven by **[oMrRexD](https://github.com/oMrRexD)**, whose PRs #702–#705 fixed the ee\_core stack squeeze, MMCE DEV9 path, cold-launch networking and settings placement.\
 **[OPL HTTP PC server](https://github.com/Docmine17/Open-PS2-Loader-HTTP)** by **[Docmine17](https://github.com/Docmine17)** — the PC side of RiptOPL’s **HTTP** protocol: a small static HTTP server with byte-range support that serves your `games.csv` catalog and streams the ISOs. RiptOPL works with it **unmodified** — no new API, no catalog conversion, no changed layout — with host conformance checks against the upstream server; PS2 hardware validation is still pending.\
@@ -200,5 +199,5 @@ Each channel includes a source snapshot, credits, licensing and the exact build 
 
 ---
 
-Source: [releases.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/releases.html).
+Source: [releases.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/releases.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/releases.html).

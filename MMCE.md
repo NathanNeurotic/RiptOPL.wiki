@@ -115,11 +115,11 @@ Useful when your SD card serves multiple purposes and you want to keep OPL files
 Choose **0** for physical Slot 1, **1** for physical Slot 2, **Both** for both cards, or **Off** (the default). For example, launch an ISO from Slot 2 and choose **0** to switch the save card in Slot 1 to the game's profile. The adapter must be configured to accept Game ID changes.
 
 sd2psXtd starts the card switch a moment after it is asked, so a launch could start the game while the card
-was still switching ([RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) reported a Burnout 3 hang). RiptOPL now waits up to 2 seconds to see the card go
+was still switching (reported as a Burnout 3 hang). RiptOPL now waits up to 2 seconds to see the card go
 busy, then shows *The MMCE is getting this game's memory card ready (N s)* until it is done, up to
 180 seconds. **START** launches at once. A failed busy query never counts as ready; three in a row end the
 wait and the launch goes ahead. The bundled mmceman also takes upstream fix `21dbc0a` ("don't block
-mc1"), pinned at `de28936f`. Both from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) by [akilluminati47](https://gitlab.com/akilluminati247); NOT TESTED on hardware.
+mc1"), pinned at `de28936f`. Credit: [akilluminati47](https://gitlab.com/akilluminati247); NOT TESTED on hardware.
 
 <a name="igr"></a>
 
@@ -261,5 +261,5 @@ save.
 
 ---
 
-Source: [mmce.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/mmce.html).
+Source: [mmce.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/mmce.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/mmce.html).

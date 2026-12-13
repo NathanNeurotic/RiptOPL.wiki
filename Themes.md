@@ -342,7 +342,7 @@ Colours are 8 bits per channel in hex; alpha is fixed internally (the parser set
 | `font1` … `font15` | font file path | Extra fonts; each defaults to `default_font` if not set. |
 | `default_font_size` | int (px) | Size for the default font (defaults to the system default if ≤ 0). |
 | `font1_size` … `font15_size` | int (px) | Per-font sizes. |
-| `default_font_weight` | 100–900 | Draws the default font heavier. A variable font follows its `wght` axis within its range. A static font, or a weight past a variable font's range, has its outlines grown in code (about 1 px at 18 px for every 300 units). Omit the key for the font's own weight. From [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) build 114\. |
+| `default_font_weight` | 100–900 | Draws the default font heavier. A variable font follows its `wght` axis within its range. A static font, or a weight past a variable font's range, has its outlines grown in code (about 1 px at 18 px for every 300 units). Omit the key for the font's own weight. Credit: [akilluminati47](https://gitlab.com/akilluminati247). |
 | `font1_weight` … `font15_weight` | 100–900 | The same, per font. |
 
 Reference a font from an element with `font=N` (0 \= default). `font1=builtin` is
@@ -368,12 +368,12 @@ all, since font loading is skipped for buffer-loaded built-in themes).
 
 ### Button hints and glyphs
 
-These keys come from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) ([akilluminati47](https://gitlab.com/akilluminati247), build 90). A theme that sets none of them draws the hint bar
+Credit: [akilluminati47](https://gitlab.com/akilluminati247). A theme that sets none of them draws the hint bar
 exactly as before. NOT TESTED on hardware.
 
 | Key | Value | Meaning |
 | --- | --- | --- |
-| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two sets built into the ELF, drawn from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s Adapt and Grunge themes. **Settings → Theme Settings → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
+| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two additional sets built into the ELF (credit: [akilluminati47](https://gitlab.com/akilluminati247)). **Settings → Theme Settings → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
 | `hints_hide` | hint list | Hints the theme leaves off the bar, e.g. `hints_hide=star,view`. |
 | `hints_order` | hint list | These hints come first, in this order. The rest follow in the order the page adds them. Example: `hints_order=run,info,menu`. |
 | `hints_labels` | 0 / 1 | `0` draws the glyphs alone, without the labels. `1` (the default) draws a glyph and its label. |
@@ -625,7 +625,7 @@ pixmap over the cover composite — it never takes corner coordinates.
 
 ## 7 · `attribute=` values
 
-Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in PCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
 [![Info page displaying matching SCR artwork](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/info-okami.png)
 
@@ -859,7 +859,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/59b265fe121dc0fe64ad3d33bf9ac4f6fab17df6/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/44425e41ec9598efc08c29563042485304e0c76a/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
@@ -880,8 +880,7 @@ device and returns to its covers; on the active device it only returns to the co
 over to its back cover (`COV2`), the way the stick leans; it stays turned until the stick turns it home.
 *Settings → Theme Settings → Layout Settings → Grid Layout* swaps the theme's shape for 4 × 2, 5 × 2, 3 × 2 Large or
 6 × 3 Compact (6 × 2, 7 × 2, 5 × 2 and 8 × 3 on a 16:9 picture), and *Dim Side Covers* there makes the vignette full
-strength. Idea: [KrahJohlito](https://github.com/KrahJohlito) (multi-view themes); the pages, slide, selection, vignette, case flip, sidebar, tiles and layouts
-follow [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s grid ([akilluminati47](https://gitlab.com/akilluminati247)).
+strength. Idea: [KrahJohlito](https://github.com/KrahJohlito) (multi-view themes); grid pages, slide, selection, vignette, case flip, sidebar, tiles and layouts: [akilluminati47](https://gitlab.com/akilluminati247).
 Added in [RiptOPL #121](https://github.com/NathanNeurotic/RiptOPL/pull/121); NOT TESTED on hardware. Sidebar, slide, flip, vignette, tiles and Grid Layout: [RiptOPL #196](https://github.com/NathanNeurotic/RiptOPL/pull/196); NOT TESTED on hardware.
 
 | Property | Grid behaviour |
@@ -1295,5 +1294,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/themes.html).
+Source: [themes.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

@@ -32,7 +32,7 @@ page was disabled or removed.
 **Settings** on the Start menu opens a screen titled **Settings** that lists nine pages, then
 **Save Changes**.
 
-Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in PCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
 [![Settings categories](https://nathanneurotic.github.io/RiptOPL/assets/ui/settings-overview.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/settings-overview.png)
 
@@ -374,7 +374,7 @@ Theme Settings
 | <a name="alt-background"></a>Alternate Background | Off / On | Shows the theme's second background (`alt=` in its `conf_theme.cfg`) instead of its default one, so one theme can ship two looks. A theme without `alt=` looks the same either way. Saved as `theme_alt_bg=`. See [alternate background](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#alt-background). Idea: [KrahJohlito](https://github.com/KrahJohlito). [RiptOPL #220](https://github.com/NathanNeurotic/RiptOPL/pull/220); NOT TESTED on hardware. |
 | User Wallpaper | Off / On | Uses `wallpaper.png` from the settings folder behind the library. See the [wallpaper requirements](https://github.com/NathanNeurotic/RiptOPL/wiki/Interface-Behaviors#theme-selection). |
 | Colors | \[sub-screen\] | See [Colors](#colors-settings). |
-| Button Glyphs | Theme / Built-in / Standard / White | The button pictures in the hint bar. *Theme* (the default) uses the theme's own glyphs, or the set its `glyph_set` key names; the others replace them on every theme. Standard and White come from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) by [akilluminati47](https://gitlab.com/akilluminati247). See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#hint-glyphs). |
+| Button Glyphs | Theme / Built-in / Standard / White | The button pictures in the hint bar. *Theme* (the default) uses the theme's own glyphs, or the set its `glyph_set` key names; the others replace them on every theme. Standard and White are additional built-in sets (credit: [akilluminati47](https://gitlab.com/akilluminati247)). See [Theme Engine](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#hint-glyphs). |
 | List Title and Description | Theme / On / Off | Controls the extra CFG title and description in supported list layouts. Theme uses the theme author’s default. |
 | Boot Theme Wait | 0–10 seconds | Time to wait at startup for the drive holding the saved theme. 0 opens the menu immediately. |
 
@@ -386,7 +386,7 @@ These options tune `Coverflow` elements, including custom themes, and can be edi
 
 | Option | Values | Description |
 | --- | --- | --- |
-| Grid Layout | Theme / 4 x 2 / 5 x 2 / 3 x 2 Large / 6 x 3 Compact | The covers per page in the Grid view. *Theme* keeps the theme's own layout; the others replace it, with wider twins on a 16:9 picture (up to 8 columns and 24 covers a page). From [akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) grid; [RiptOPL #196](https://github.com/NathanNeurotic/RiptOPL/pull/196). NOT TESTED on hardware. |
+| Grid Layout | Theme / 4 x 2 / 5 x 2 / 3 x 2 Large / 6 x 3 Compact | The covers per page in the Grid view. *Theme* keeps the theme's own layout; the others replace it, with wider twins on a 16:9 picture (up to 8 columns and 24 covers a page). Credit: [akilluminati47](https://gitlab.com/akilluminati247); [RiptOPL #196](https://github.com/NathanNeurotic/RiptOPL/pull/196). NOT TESTED on hardware. |
 | Center Scale | None / Small / Medium / Large | How much the center cover is enlarged relative to the side covers (stored as 0 / 15 / 30 / 45). *None* draws every cover the same size. |
 | Animation Speed | Off / Fast / Normal / Slow | Duration of the sliding animation when scrolling through the carousel: *Off* \= instant snap (0 ms), *Fast* \= 100 ms, *Normal* \= 200 ms, *Slow* \= 400 ms. |
 | Dim Side Covers | Off / On | Darkens the covers to the left and right of the centered selection. |
@@ -432,7 +432,7 @@ What happens as a game starts, and the global defaults per-game settings fall ba
 | Create VMC on First Launch | Off / On | Launching a PS2 game with nothing in VMC slot 1 creates an 8 MB card on the game's own device, named as the VMC screen suggests (every disc of a multi-disc game shares one), assigns it and saves it before the game starts. An existing card of that name is reused; Back during creation cancels the launch. Skips PS1 and app rows, HTTP, and the internal APA HDD under Neutrino. Off by default, because it moves those games' saves off the physical card. See [Virtual Memory Cards](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards#assigning). |
 | Default Loader Core | \<OPL\> / Neutrino | Global default only for sources that support both cores. *\<OPL\>* (the default) is the native core; *Neutrino* chains the external `neutrino.elf`. UDPBD and UDPFS (Files and IMG) use Neutrino unless the game says \<OPL\>; SMB / HTTP always use \<OPL\>. A per-game choice overrides the global default only where that source supports both. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). |
 | Neutrino Defaults | \[sub-screen\] | The global Neutrino settings. See [Neutrino Defaults](#neutrino-defaults). |
-| <a name="in-game-menu"></a>In-Game Menu (Beta) | Off / On | Off by default. With it on, the reset combination pauses an OPL-core game under a panel with Resume, Cheats, Achievements ([RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions), Exit Game and Power Off instead of leaving at once. From [akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2). See [In-Game Menu](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu). NOT TESTED on hardware. |
+| <a name="in-game-menu"></a>In-Game Menu (Beta) | Off / On | Off by default. With it on, the reset combination pauses an OPL-core game under a panel with Resume, Cheats, Achievements ([RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions), Exit Game and Power Off instead of leaving at once. Credit: [akilluminati47](https://gitlab.com/akilluminati247). See [In-Game Menu](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu). NOT TESTED on hardware. |
 | GSM Defaults (All Games) | \[sub-screen\] | The global GSM settings. See [GSM Video Modes](https://github.com/NathanNeurotic/RiptOPL/wiki/GSM). |
 
 <a name="neutrino-defaults"></a>
@@ -595,5 +595,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/settings.html).
+Source: [settings.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

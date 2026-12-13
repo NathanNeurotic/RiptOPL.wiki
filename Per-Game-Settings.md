@@ -10,7 +10,7 @@ and the loader core independently for each game — without touching any other t
 
 Highlight a game in any list and press the **Triangle** button. A small menu drops down with these entries:
 
-Captured in RIPPCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in PCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
 [![Per-game options](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-options.png)
 
@@ -381,5 +381,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/per-game-settings.html).
+Source: [per-game-settings.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

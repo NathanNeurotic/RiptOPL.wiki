@@ -121,7 +121,7 @@ Two different things are called "language" in RiptOPL:
 
 ## Arabic, Persian, CJK, Thai and Lao text
 
-Ported from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) build 104 by [akilluminati47](https://gitlab.com/akilluminati247). NOT TESTED on hardware.
+Credit: [akilluminati47](https://gitlab.com/akilluminati247). NOT TESTED on hardware.
 
 - **Arabic and Persian** letters are joined into their connected forms (lam-alef as one letter), and each
   line is laid out right to left. Latin words and numbers keep their own order, and brackets are turned round.
@@ -155,8 +155,8 @@ not proof that your installation is broken. The current build includes
 are present, including newly added Galician and Serbian support. Several recently
 added PS1, [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)), VMC, parental-lock and DVR messages remain
 English in many language packs. The number of selectable languages does
-not mean all menu strings have been translated. Recent translations were backfilled from
-[RIPPS2 by Akilluminati47](https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/elf/lang);
+not mean all menu strings have been translated. Recent translations were backfilled with contributions credited to
+[Akilluminati47](https://gitlab.com/akilluminati247);
 community corrections and on-console language checks are still welcome. For contributors, see
 [language maintenance and the coverage audit](https://github.com/NathanNeurotic/RiptOPL/wiki/Language-Maintenance).
 A language pack from an older build can also lack the newest entries.
@@ -171,5 +171,5 @@ download the language pack that goes with your build.
 
 ---
 
-Source: [languages.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/languages.html).
+Source: [languages.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/languages.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/languages.html).

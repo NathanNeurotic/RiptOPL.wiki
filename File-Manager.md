@@ -3,9 +3,7 @@
 # File Manager
 
 **Start → File Manager** browses every drive the loader has started and copies, moves, renames and deletes
-files on them, without booting a separate file manager. It is a port of the Memory Files browser from
-[akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)
-(builds 91 to 125), redrawn as an ordinary dialog.
+files on them, without booting a separate file manager. Credit: [akilluminati47](https://gitlab.com/akilluminati247), adapted as an ordinary dialog.
 
 *NOT TESTED on hardware yet.*
 
@@ -87,16 +85,16 @@ apply (a cut-short or badly named `.psu` is refused, a PSU is written whole befo
 - A file over 4 GB is refused before it starts on a FAT32 drive, and so is a file bigger than a BDM
   drive's free space.
 
-<a name="different-from-ripps2"></a>
+<a name="scope-and-limits"></a>
 
-## Different from [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)
+## Scope and limits
 
-[RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) draws its own screen with a grid of tiles, a search, a `.tar` browser, card-image (VMC) browsing and
-ISO/CUE launching. This port keeps the file manager itself and leaves those out: card images have their own
-[VMC Saves](https://github.com/NathanNeurotic/RiptOPL/wiki/VMC-Recovery#saves-on-a-card) page, and games start from their pages. [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) asks before replacing a
-name that is already there; here nothing is ever replaced.
+File Manager focuses on file operations in an ordinary dialog and leaves out tile grids, search, `.tar` browsing,
+card-image (VMC) browsing and ISO/CUE launching: card images have their own
+[VMC Saves](https://github.com/NathanNeurotic/RiptOPL/wiki/VMC-Recovery#saves-on-a-card) page, and games start from their own pages. Existing files at the destination are
+never overwritten.
 
 ---
 
-Source: [file-manager.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/file-manager.html).
+Source: [file-manager.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/file-manager.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/file-manager.html).

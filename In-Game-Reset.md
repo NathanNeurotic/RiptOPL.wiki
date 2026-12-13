@@ -212,10 +212,7 @@ Left To Hunt. See [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/
 - In the **[RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/))** editions the menu is a small program of its own, `igrovl.elf`, copied into the top 16 KB of the module area (0xCC000 to 0xD0000) only for a launch with the menu on. A game whose modules are moved elsewhere, or run past 0xCC000, gets the plain combination there.
 - Not in the IGS (`extras`), freeze-report and EE SIO debug builds: those keep the plain combination and have no *In-Game Menu* row.
 
-The menu is [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s, by [akilluminati47](https://gitlab.com/akilluminati247), itself built on the [Neutrino](https://github.com/ps2max32/neutrino) in-game menu of
-[danielnuld](https://github.com/danielnuld)'s [ps2-launcher](https://github.com/danielnuld/ps2-launcher) (ORBIT, AFL-3.0);
-the silent pause and the exact picture ([RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) build 108\) and Achievements with Left To Hunt (build 94\) are [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s too.
-The Cheats page is new here; [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)'s Screenshot page is not ported yet. [RiptOPL #184](https://github.com/NathanNeurotic/RiptOPL/pull/184), [#200](https://github.com/NathanNeurotic/RiptOPL/pull/200).
+Credit for the menu, silent pause, framebuffer restore and Achievements with Left To Hunt belongs to [akilluminati47](https://gitlab.com/akilluminati247), building on the [Neutrino](https://github.com/ps2max32/neutrino) in-game menu of [danielnuld](https://github.com/danielnuld)'s [ps2-launcher](https://github.com/danielnuld/ps2-launcher) (ORBIT, AFL-3.0). The Cheats page is new here. [RiptOPL #184](https://github.com/NathanNeurotic/RiptOPL/pull/184), [#200](https://github.com/NathanNeurotic/RiptOPL/pull/200).
 
 <a name="troubleshooting"></a>
 
@@ -258,5 +255,5 @@ normal play can trigger IGR by accident. Set **Mode 6 — Disable IGR** for that
 
 ---
 
-Source: [igr.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/igr.html).
+Source: [igr.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/igr.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/igr.html).

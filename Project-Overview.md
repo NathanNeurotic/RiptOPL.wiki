@@ -4,7 +4,7 @@
 
 A C\+\+/ps2build fork of Open PS2 Loader for PS2 games, PS1 games and homebrew, with flexible library views, multiple storage sources and per-game core selection.
 
-**RiptOPL is affiliated with the [RIPPS2 Project](https://gitlab.com/akilluminati247/RIPPS2) by [Akilluminati47](https://gitlab.com/akilluminati247).** The C\+\+/ps2build work is built in collaboration with [techwritescode](https://github.com/techwritescode).
+The C\+\+/ps2build work is built in collaboration with [techwritescode](https://github.com/techwritescode).
 
 LIST / COVERFLOW / PSBBN / GRID
 NEUTRINO CORE
@@ -49,7 +49,7 @@ Grid
 
 Grid (7×2)
 
-Captured in [RIPPCSX2](https://gitlab.com/akilluminati247/RIPPCSX2). See [menu screenshots, capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
+Captured in PCSX2. See [menu screenshots, capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
 <a name="first-boot"></a>
 
@@ -67,19 +67,13 @@ RiptOPL reads and writes `settings_riptopl.cfg`. Older RiptOPL `conf_riptopl.cfg
 
 The settings home follows boot-directory discovery or **Custom Settings Path**; it is not always `mc0:/OPL/`. Network settings in `conf_network.cfg`, app lists, per-game configuration and support files can still be shared. Favorites import from uOPL/wOPL is **one-way**: the next write saves RiptOPL's `OFAV` format to `favourites.bin`, which those loaders cannot read back. Keep an original copy if you use them too.
 
-<a name="ripps2"></a>
-
-**Affiliated project: [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)**
-
-[**RIPPS2**](https://gitlab.com/akilluminati247/RIPPS2) by [akilluminati47](https://gitlab.com/akilluminati247) is a PS2 front end and loader with its own interface, game libraries, Memory Files browser and save tools. It builds on the RiptOPL legacy C tree. Visit its [releases](https://gitlab.com/akilluminati247/RIPPS2/-/releases) for current PS2 builds.
-
 <a name="additions"></a>
 
 ## Explore RiptOPL
 
 - **Coverflow view (optional)** — a centered cover-art carousel with reflection, animated scrolling, three- or five-cover views, and aspect-correct covers in 4:3 and widescreen. Tunable live under **Layout Settings**.
 - **[Optional PSBBN Flow view](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow)** — [darkladark](https://github.com/dnunezx)'s Collection-style perspective fan, with a large focal cover on the right and a diminishing tail on the left. Pick it under Theme View or hold L3; sources, artwork and launch actions are shared, and R3 remains Favorite.
-- **[In-Game Menu (beta)](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu)** — from [akilluminati47](https://gitlab.com/akilluminati247)'s [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2): the reset combination pauses an OPL-core game under a panel with Resume, live Cheats, Achievements ([RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions), Exit Game and Power Off, with a silent pause and the exact picture back on Resume. Off by default under Settings → Game Launching. NOT TESTED on hardware.
+- **[In-Game Menu (beta)](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu)** — credit: [akilluminati47](https://gitlab.com/akilluminati247): the reset combination pauses an OPL-core game under a panel with Resume, live Cheats, Achievements ([RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions), Exit Game and Power Off, with a silent pause and the exact picture back on Resume. Off by default under Settings → Game Launching. NOT TESTED on hardware.
 - **[Multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views)** — one theme can offer List, Coverflow, PSBBN Flow and Grid views (Grid arranges covers in rows and columns). Pick one under **Settings → Theme Settings → Theme View**, or hold L3 for half a second on the main page. Idea and design: [KrahJohlito](https://github.com/KrahJohlito).
 - **Favorites tab** — press **R3** to star any game; a virtual Favorites page gathers starred games from
   every device, with its own PS2, PS1, ELF, All in One and Recent views. See the one-way migration note above.
@@ -205,7 +199,6 @@ Jump straight in, or use the search box up top to find any device, setting, or t
 **[PS2-Servers](https://github.com/NathanNeurotic/PS2-Servers)** by **[Ripto](https://github.com/NathanNeurotic)** — all-in-one PC server launcher for **SMB, NFS, UDPFS, UDPBD and HTTP**.\
 **[udpfs-server](https://github.com/YouKnow-sys/udpfs-server)** by **[YouKnow-sys](https://github.com/YouKnow-sys)** — the same idea from a phone: an **Android** app that shares folders and disk images to the PS2 over **UDPFS**, found by broadcast so there is no server address to type in on the console. Built on [udpfsd](https://github.com/pcm720/udpfsd) by [pcm720](https://github.com/pcm720); MIT licensed.\
 **[OrbitPS2 Manager](https://github.com/Luden02/OrbitPS2-Manager)** by **[Luden](https://github.com/Luden02)** — cross-platform PC library manager for importing discs, artwork/screenshots, ZSO compression, per-game settings and VMC management.\
-**[RIPPS2](https://gitlab.com/akilluminati247/RIPPS2)** by **[Akilluminati47](https://gitlab.com/akilluminati247)** — a PS2 front end and loader affiliated with RiptOPL, with its own interface, game libraries, Memory Files browser and save tools. Built on the RiptOPL legacy C tree; see its [releases](https://gitlab.com/akilluminati247/RIPPS2/-/releases) for current PS2 builds.\
 **[OPL PS1 AIO Converter GUI](https://github.com/shaanhomebrew-cloud/OPL-PS1-AIO-Converter-GUI)** by **[shaan](https://github.com/shaanhomebrew-cloud)** — Windows all-in-one PS1/POPStarter preparation tool for BIN/CUE → VCD conversion and installation to USB, MX4SIO, MMCE, iLink, exFAT HDD, SMB and APA internal HDD.\
 **[xeRAbora](https://github.com/hacan359/xerabora)** by **[hacan359](https://github.com/hacan359)** — the PC client for **[RetroAchievements](https://retroachievements.org/)** on real PS2 hardware. Client: **[v2.5.0](https://github.com/hacan359/xerabora/releases/tag/v2.5.0)**; v2.4.0 and v1.0.1 (alpha.17 or later) also work. RiptOPL's RA build reads both clients' watch lists. After updating both the loader and client, run **RA: check game support** again for every game you play. xeRAbora runs rcheevos, talks to the [RetroAchievements](https://retroachievements.org/) servers, unlocks achievements and builds the per-game watch list. Shipped as a shortcut inside `RIPTOPL-RetroAchievements-<version>.zip`; MIT licensed. RiptOPL’s RA stabilization on real hardware was driven by **[oMrRexD](https://github.com/oMrRexD)**, whose PRs #702–#705 fixed the ee\_core stack squeeze, MMCE DEV9 path, cold-launch networking and settings placement.\
 **[OPL HTTP PC server](https://github.com/Docmine17/Open-PS2-Loader-HTTP)** by **[Docmine17](https://github.com/Docmine17)** — the PC side of RiptOPL’s **HTTP** protocol: a small static HTTP server with byte-range support that serves your `games.csv` catalog and streams the ISOs. RiptOPL works with it **unmodified** — no new API, no catalog conversion, no changed layout — with host conformance checks against the upstream server; PS2 hardware validation is still pending.\
@@ -233,5 +226,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/index.html).
+Source: [index.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

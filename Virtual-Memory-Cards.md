@@ -184,7 +184,7 @@ A format failure after the erase pass can leave a full-size image without comple
 ## Saves on a card
 
 The per-game VMC dialog has a **Saves** button for a card that exists. It opens a page that treats the
-card like a folder. From [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) builds 51 and 98 to 115 by [akilluminati47](https://gitlab.com/akilluminati247); NOT TESTED on hardware. To copy saves between real memory cards and other drives, see [File Manager](https://github.com/NathanNeurotic/RiptOPL/wiki/File-Manager).
+card like a folder. Credit: [akilluminati47](https://gitlab.com/akilluminati247); NOT TESTED on hardware. To copy saves between real memory cards and other drives, see [File Manager](https://github.com/NathanNeurotic/RiptOPL/wiki/File-Manager).
 
 - **On the card** lists the saves by their titles, read from each save's `icon.sys`; **Free**
   shows the card's free space.
@@ -269,5 +269,5 @@ Yes. Because the Name field is free-form, you can type the same filename for mul
 
 ---
 
-Source: [vmc.html @ d1c4a059455b](https://github.com/NathanNeurotic/RiptOPL/blob/d1c4a059455bab21c1b3eff19c3c5b28a75e95c2/vmc.html).
+Source: [vmc.html @ 89a02698ba6a](https://github.com/NathanNeurotic/RiptOPL/blob/89a02698ba6ae734577847b9102d5dc146cce5eb/vmc.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/vmc.html).
