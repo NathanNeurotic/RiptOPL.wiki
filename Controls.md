@@ -257,5 +257,5 @@ This is menu rumble only, and is independent of in-game vibration, which is the 
 
 ---
 
-Source: [controls.html @ 6d17763cf6c7](https://github.com/NathanNeurotic/RiptOPL/blob/6d17763cf6c79b44050dbc0e1630f559b2b74bb5/controls.html).
+Source: [controls.html @ 71ce36f9f10d](https://github.com/NathanNeurotic/RiptOPL/blob/71ce36f9f10d8c463e58752bb5b487b8923dd48c/controls.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/controls.html).
