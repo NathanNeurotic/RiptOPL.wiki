@@ -254,5 +254,5 @@ is SBP-2 compliant.
 
 ---
 
-Source: [usb.html @ e252d1d9c559](https://github.com/NathanNeurotic/RiptOPL/blob/e252d1d9c5593cb99f0d234e0741d44358504a63/usb.html).
+Source: [usb.html @ d59380b381a1](https://github.com/NathanNeurotic/RiptOPL/blob/d59380b381a12aed88fd7acf72fa7ac037ef6c96/usb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/usb.html).
