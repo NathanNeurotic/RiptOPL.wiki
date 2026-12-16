@@ -51,6 +51,8 @@ table in `src/core/settings.cpp` or through `src/app/settingsio.cpp`.
     on the card. Equipping UDPFS also copies `IPCONFIG.DAT` and `UDPFSCONFIG.DAT` into `SYS-CONF`
     from the driver's POPS folder, each file on its own and only when the card lacks it and the
     folder has it; an existing file is left alone.
+  * starting a PS1 game over UDPFS in POPSTARTER, on **Yes** when RiptOPL asks to put its own network address
+    or its server's address in those two files (see [VCD.md](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference));
 * Each setting has one row in one place. A button marked *Modify* opens a sub-page and returns to
   the page that opened it.
 * Some rows exist only in some editions: RiptOPLite carries one game source, the
@@ -109,6 +111,15 @@ the same worldwide time whatever the zone, and the zone decides how it is shown.
 after a sync is hours off, the zone is wrong, not the sync. Internet sync is unavailable while UDPBD
 or UDPFS owns the adapter.
 
+**Set at Startup** (`clock_sync`, off by default) does the same once each time RiptOPL starts, for a
+console whose clock battery is dead. It runs in the background: the network drivers load after the
+boot device, which can make game lists appear a little later, and the update then waits up to a
+minute for the cable and an address. A failed update shows nothing and leaves the clock as it was,
+and a time before 2026 is never set. Nothing runs with Connectivity on UDPBD or UDPFS, or when a
+game is started without the menu. The network adapter stays on afterwards, so switching to UDPBD or
+UDPFS in the same session asks for a restart. If no DNS server answers, a game started in those
+first seconds can take several seconds longer to launch.
+
 | Row | What it does | Key |
 | --- | --- | --- |
 | Remember Last Played Game | Selects the last game you started when the menu opens. | `remember_last` |
@@ -164,9 +175,9 @@ HTTP and [RETROACHIEVEMENTS.md](https://github.com/NathanNeurotic/RiptOPL/wiki/R
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/f372e27bb29ba3a0bb18e77b7af5348ace4afbbb/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
-UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, but
-three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) lookup,
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/77d86d321fb237c3ec83ad49984b34f15105a712/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, unless
+**Set at Startup** is on in Date and Time. Three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
 protocol pick retain their previous SMB fallback.
 
@@ -377,4 +388,4 @@ No key changed: a configuration saved by an older build loads unchanged.
 
 ---
 
-Source: [docs/SETTINGS.md @ f372e27bb29b](https://github.com/NathanNeurotic/RiptOPL/blob/f372e27bb29ba3a0bb18e77b7af5348ace4afbbb/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 77d86d321fb2](https://github.com/NathanNeurotic/RiptOPL/blob/77d86d321fb237c3ec83ad49984b34f15105a712/docs/SETTINGS.md).
