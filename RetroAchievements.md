@@ -12,7 +12,7 @@ else — talking to the [RetroAchievements](https://retroachievements.org/) serv
 PC.
 
 Based on the [RetroAchievements](https://retroachievements.org/) implementation by **[hacan359 (yoba)](https://github.com/hacan359/Open-PS2-Loader/pull/1)**.
-Use **[xeRAbora v2.5.0](https://github.com/hacan359/xerabora/releases/tag/v2.5.0)** (v2.4.0 also works) with the matching RiptOPL RA build. Install both updates, then run **RA: check game support** again for the games you play. The client can compile Remember/Recall reads into RAN2 chains. The native PS2 runtime accepts up to 512 nodes, and USB POPStarter accepts up to 256\. The same snapshot byte limit applies.
+Use **[xeRAbora v2.5.0](https://github.com/hacan359/xerabora/releases/tag/v2.5.0)** (v2.4.0 and v1.0.1 (alpha.17 or later) also work) with the matching RiptOPL RA build. Install both updates, then run **RA: check game support** again for the games you play. The client can compile Remember/Recall reads into RAN2 chains. The native PS2 runtime accepts up to 512 nodes, and USB POPStarter accepts up to 256\. The same snapshot byte limit applies.
 
 RiptOPL's real-hardware stabilization was contributed by **[oMrRexD](https://github.com/oMrRexD)** through
 PRs **#702–#705**, covering the ee\_core stack squeeze, MMCE DEV9 dependency, cold-launch network
@@ -65,7 +65,7 @@ as finished.
 ### First tracked game
 
 1. Start **RIPTOPL-RA.ELF** from the [RetroAchievements](https://retroachievements.org/) kit (`rolling-ra`). The standard RiptOPL kit runs without achievement telemetry or a companion PC.
-2. Run **[xeRAbora](https://hacan359.github.io/xerabora/) v2.5.0** on the companion PC and sign in to your [RetroAchievements](https://retroachievements.org/)
+2. Run **[xeRAbora v2.5.0](https://github.com/hacan359/xerabora/releases/tag/v2.5.0)** on the companion PC and sign in to your [RetroAchievements](https://retroachievements.org/)
    account in its Settings page. Keep it running.
 3. In **Settings → [RetroAchievements](https://retroachievements.org/)**, leave **RA Mode** on **Xerabora**, turn **[RetroAchievements](https://retroachievements.org/)
    telemetry** on and save. Telemetry is Off on a fresh start. Give the PS2 working network
@@ -574,7 +574,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/77d86d321fb237c3ec83ad49984b34f15105a712/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/19f5f90ada55a8728d577eef145bc66a508a6c64/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -695,5 +695,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ d59380b381a1](https://github.com/NathanNeurotic/RiptOPL/blob/d59380b381a12aed88fd7acf72fa7ac037ef6c96/retroachievements.html).
+Source: [retroachievements.html @ 707f303d17dc](https://github.com/NathanNeurotic/RiptOPL/blob/707f303d17dc91dc82d73ea8f7716e952017f284/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
