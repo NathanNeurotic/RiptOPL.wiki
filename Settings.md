@@ -628,5 +628,5 @@ of core. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/
 
 ---
 
-Source: [settings.html @ 2b814ab5a7e2](https://github.com/NathanNeurotic/RiptOPL/blob/2b814ab5a7e26b7de19d6d0519a83db0705f1caf/settings.html).
+Source: [settings.html @ d3fc8878c356](https://github.com/NathanNeurotic/RiptOPL/blob/d3fc8878c3560d0a233877d3b7711e49be8be42d/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).
