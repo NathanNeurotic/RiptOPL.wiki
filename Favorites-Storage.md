@@ -56,4 +56,4 @@ See [Game library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-R
 
 ---
 
-Source: [docs/FAVORITES-STORAGE.md @ 918726efda72](https://github.com/NathanNeurotic/RiptOPL/blob/918726efda724c5e6ad5bfd0e0f9d4f41cf19131/docs/FAVORITES-STORAGE.md).
+Source: [docs/FAVORITES-STORAGE.md @ a5b9c2e73d51](https://github.com/NathanNeurotic/RiptOPL/blob/a5b9c2e73d51e730e5778fc118c37bda3054957c/docs/FAVORITES-STORAGE.md).
