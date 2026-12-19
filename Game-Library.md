@@ -177,7 +177,9 @@ HDD page offers no delete, because that would change the partition table.
 
 - RiptOPL loads PNG artwork only, including artwork in ART archives. Convert existing
   JPG/JPEG files to real PNG files; renaming their extension does not convert them.
-  JPEG files are not removed automatically.
+  Loading artwork does not automatically remove JPEG files. However, deleting a game can remove
+  matching JPG/JPEG artwork along with PNG artwork, unless another copy of the game shares it
+  (see the Delete section above).
 
 In Theme Settings, **PS1 Art Naming** defaults to **Both**. Both draws artwork
 named after the POPSTARTER VCD basename or Ember folder at once, and reads a
@@ -210,5 +212,5 @@ lookup rules.
 
 ---
 
-Source: [library.html @ f3bd16af342b](https://github.com/NathanNeurotic/RiptOPL/blob/f3bd16af342bec203bdbcfbd80045b9e9aeac315/library.html).
+Source: [library.html @ 87882473afa2](https://github.com/NathanNeurotic/RiptOPL/blob/87882473afa28b1b61d69a57df06174b061c1849/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).
