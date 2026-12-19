@@ -29,6 +29,7 @@ Settings row, the page it is on and the key it is saved under, see
 | Exit To (main menu's Exit) | OSDSYS (With Update) (the console's own exit) | Settings → General \& System |
 | Network Connectivity | Off (no network adapter or network games until you choose Manual or Auto) | Settings → Game Sources |
 | SMB Version | SMB2/3 (a settings file from before this row counts as SMBv1) | Settings → Network |
+| UDPFS server | 0.0.0.0 (the first server to answer) | Settings → Network, while Protocol is UDPFS |
 | NFS Export, NFS Writes | `/`, and Off (read only) | Settings → Network, while Protocol is NFS |
 | Ember Export | Empty (Ember games come from the NFS Export) | Settings → Network, while Protocol is NFS |
 | Ember Share | Empty (Ember games come from the Share) | Settings → Network, while Protocol is SMB |
@@ -68,10 +69,10 @@ Menu video settings do not force the same video mode in games. **Triangle \+ Cro
 at boot selects the explicit 480p menu-recovery override; **Triangle \+ Circle**
 selects Auto/interlaced recovery. Use the override suitable for the connected display.
 
-Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/dd573867e60b73d198cafc1f3e68500d932dd00c/src/core/settings.cpp),
-[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/dd573867e60b73d198cafc1f3e68500d932dd00c/src/app/settingsio.cpp),
-[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/dd573867e60b73d198cafc1f3e68500d932dd00c/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/dd573867e60b73d198cafc1f3e68500d932dd00c/include/themecatalog.h),
-and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/dd573867e60b73d198cafc1f3e68500d932dd00c/src/gfx/coverflow.cpp).
+Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/294355cda1fe1116c73b75cd2ed55ef21641d34d/src/core/settings.cpp),
+[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/294355cda1fe1116c73b75cd2ed55ef21641d34d/src/app/settingsio.cpp),
+[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/294355cda1fe1116c73b75cd2ed55ef21641d34d/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/294355cda1fe1116c73b75cd2ed55ef21641d34d/include/themecatalog.h),
+and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/294355cda1fe1116c73b75cd2ed55ef21641d34d/src/gfx/coverflow.cpp).
 
 These match the original Open-PS2-Loader's fresh-start defaults (4:3, audio and
 menu rumble off, center scale 45). Saved settings are untouched, so an existing
@@ -81,5 +82,5 @@ installation keeps its own choices.
 
 ---
 
-Source: [defaults.html @ d3fc8878c356](https://github.com/NathanNeurotic/RiptOPL/blob/d3fc8878c3560d0a233877d3b7711e49be8be42d/defaults.html).
+Source: [defaults.html @ f3bd16af342b](https://github.com/NathanNeurotic/RiptOPL/blob/f3bd16af342bec203bdbcfbd80045b9e9aeac315/defaults.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/defaults.html).
