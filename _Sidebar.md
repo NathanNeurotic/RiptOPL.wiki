@@ -3,6 +3,8 @@
 
 **[RiptOPL Wiki](https://github.com/NathanNeurotic/RiptOPL/wiki/Home)**
 
+[![Language Packs](https://img.shields.io/badge/Language%20Packs-986321?style=for-the-badge)](https://github.com/NathanNeurotic/RiptOPL/releases/latest)
+
 🎨 **[Theme Creator](https://nathanneurotic.github.io/RiptOPL/theme-creator.html)**: make your own theme
 
 **Start here**
