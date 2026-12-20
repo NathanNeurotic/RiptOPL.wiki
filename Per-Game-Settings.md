@@ -381,5 +381,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ 63f2269bdcab](https://github.com/NathanNeurotic/RiptOPL/blob/63f2269bdcab55bffecd75069083d0b1203fb0e1/per-game-settings.html).
+Source: [per-game-settings.html @ 1b383aedf2a5](https://github.com/NathanNeurotic/RiptOPL/blob/1b383aedf2a55882ffd41ae7c13a838e9f0de62e/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

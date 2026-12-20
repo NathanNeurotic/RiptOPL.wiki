@@ -139,4 +139,4 @@ for how candidates become small, credited changes with appropriate checks.
 
 ---
 
-Source: [docs/LAUNCH-DIAGNOSTICS.md @ 69a000885fc4](https://github.com/NathanNeurotic/RiptOPL/blob/69a000885fc40138d9a002149dbceb60df8486c3/docs/LAUNCH-DIAGNOSTICS.md).
+Source: [docs/LAUNCH-DIAGNOSTICS.md @ 84da28154458](https://github.com/NathanNeurotic/RiptOPL/blob/84da28154458566cc1aaaace0b7e01933d911473/docs/LAUNCH-DIAGNOSTICS.md).

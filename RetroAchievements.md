@@ -12,7 +12,7 @@ else — talking to the [RetroAchievements](https://retroachievements.org/) serv
 PC.
 
 Based on the [RetroAchievements](https://retroachievements.org/) implementation by **[hacan359 (yoba)](https://github.com/hacan359/Open-PS2-Loader/pull/1)**.
-Use **[xeRAbora v2.7.0](https://github.com/hacan359/xerabora/releases/tag/v2.7.0)** (v2.6.0, v2.5.0 and v2.4.0 also work) with the matching RiptOPL RA build. Hardcore needs v2.6.0 or later: v2.5.0 does not accept this build's proof and v2.4.0 has no hardcore, so both stay in softcore. Install both updates, then run **RA: check game support** again for the games you play. The client can compile Remember/Recall reads into RAN2 chains. The native PS2 runtime accepts up to 512 nodes, and USB POPStarter accepts up to 256\. The same snapshot byte limit applies.
+Use **[xeRAbora v2.8.0](https://github.com/hacan359/xerabora/releases/tag/v2.8.0)** (v2.7.0, v2.6.0, v2.5.0 and v2.4.0 also work) with the matching RiptOPL RA build. Hardcore needs v2.6.0 or later: v2.5.0 does not accept this build's proof and v2.4.0 has no hardcore, so both stay in softcore. Install both updates, then run **RA: check game support** again for the games you play. The client can compile Remember/Recall reads into RAN2 chains. The native PS2 runtime accepts up to 512 nodes, and USB POPStarter accepts up to 256\. The same snapshot byte limit applies.
 
 RiptOPL's real-hardware stabilization was contributed by **[oMrRexD](https://github.com/oMrRexD)** through
 PRs **#702–#705**, covering the ee\_core stack squeeze, MMCE DEV9 dependency, cold-launch network
@@ -65,7 +65,7 @@ as finished.
 ### First tracked game
 
 1. Start **RIPTOPL-RA.ELF** from the [RetroAchievements](https://retroachievements.org/) kit (`rolling-ra`). The standard RiptOPL kit runs without achievement telemetry or a companion PC.
-2. Run **[xeRAbora v2.7.0](https://github.com/hacan359/xerabora/releases/tag/v2.7.0)** on the companion PC and sign in to your [RetroAchievements](https://retroachievements.org/)
+2. Run **[xeRAbora v2.8.0](https://github.com/hacan359/xerabora/releases/tag/v2.8.0)** on the companion PC and sign in to your [RetroAchievements](https://retroachievements.org/)
    account in its Settings page. Keep it running.
 3. In **Settings → [RetroAchievements](https://retroachievements.org/)**, leave **RA Mode** on **Xerabora**, turn **[RetroAchievements](https://retroachievements.org/)
    telemetry** on and save. Telemetry is Off on a fresh start. Give the PS2 working network
@@ -597,7 +597,7 @@ PS2 save manager for a memory-card installation, then copy the other folders sep
 
 The channel also carries `RIPTOPL-RA-VARIANTS-<version>.zip` with a `pademu0` loader (pad emulation
 compiled out) and unpacked standard and `pademu0` loaders. The kit also carries **`xeRAbora.url`** (pointing directly to the paired
-[v2.7.0 release](https://github.com/hacan359/xerabora/releases/tag/v2.7.0)),
+[v2.8.0 release](https://github.com/hacan359/xerabora/releases/tag/v2.8.0)),
 because the loader does nothing without the PC client.
 
 The standard editions are unaffected: every RA source file and call site is behind
@@ -610,7 +610,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/69a000885fc40138d9a002149dbceb60df8486c3/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/84da28154458566cc1aaaace0b7e01933d911473/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -705,6 +705,16 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
   like the standard loader, so the RA kit is the shipping loader plus achievements, not a variant.
   Before #702, RA and `extras` together overflowed ram84 by roughly 6.5 KB; that pairing has not been
   re-measured since.
+- **The first IOP reset a game asks for takes a short way (xeRAbora 2.8.0).** The ELF load leaves the
+  IOP with RiptOPL's modules only, so that reset reboots from there, without the reboot to the base
+  state (`New_Reset_Iop` in `ee_core/src/iopmgr.c`). Only a reset that names an IOP image does; one without an
+  image, or with a bad packet, takes the full reset. It asks for IOP memory first, because UDNL stops
+  the IOP for good when it finds none, and falls back to the full reset. xeRAbora's own loader also
+  takes the short way when it leaves the menu. RiptOPL does not: those module-loader calls have no
+  timeout, and the full reset is what recovers an IOP with a stuck driver.
+- **`RAT1 <marks>` times the start.** `ee_core` stamps eight steps (`RA_MARK_*` in `ra_snap.h`) and
+  `raudp` sends them once a second beside `RAI1`; xeRAbora 2.8.0 logs them once a start. POPStarter
+  games and Caduceus send none. [Wire format](https://github.com/hacan359/xerabora/blob/v2.8.0/protocol/PROTOCOL.md#start-timing)
 - **PC integration uses [xeRAbora](https://github.com/hacan359/xerabora)**, maintained by [hacan359](https://github.com/hacan359).
 - **Physical discs use an EESYNC-only reset image.** ROM CDVDMAN/CDVDFSV remain in place;
   standalone DEV9 and SMSUTILS load before the telemetry network stack. Do not call OPL CDVDMAN's
@@ -731,5 +741,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 63f2269bdcab](https://github.com/NathanNeurotic/RiptOPL/blob/63f2269bdcab55bffecd75069083d0b1203fb0e1/retroachievements.html).
+Source: [retroachievements.html @ 1b383aedf2a5](https://github.com/NathanNeurotic/RiptOPL/blob/1b383aedf2a55882ffd41ae7c13a838e9f0de62e/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
