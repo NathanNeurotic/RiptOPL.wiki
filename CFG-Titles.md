@@ -43,4 +43,4 @@ packages and physical-console acceptance are separate validation boundaries.
 
 ---
 
-Source: [docs/CFG-TITLES.md @ 9845209cc61d](https://github.com/NathanNeurotic/RiptOPL/blob/9845209cc61db1c8fb4b709bc4629c155ca38a98/docs/CFG-TITLES.md).
+Source: [docs/CFG-TITLES.md @ 32eb453e16e5](https://github.com/NathanNeurotic/RiptOPL/blob/32eb453e16e52d5624e68f2a2e42a4c5749a9749/docs/CFG-TITLES.md).
