@@ -57,13 +57,14 @@ comparison is more useful than repeatedly recreating cards. For POPStarter and E
 
 ### When RiptOPL waits for the card
 
-A game and Neutrino both on the internal exFAT drive can start immediately after
-the GameID command. If Neutrino loads from the targeted card's own filesystem
-(`mmce0:` or `mmce1:`), RiptOPL watches for the switch for up to 3.5 seconds.
-It can then wait up to 180 seconds for a busy card and check that the filesystem
-is accessible again. An MX4SIO game has a separate settle check of about five
-seconds because it shares the bus with the card. **START** can shorten the
-interactive card wait. Direct game launches run without a controller prompt.
+RiptOPL sends the GameID and starts the game, on every device and for Ember games
+too. It does not wait for the card to switch, and apps start without asking the
+card at all.
+
+One kind of launch can still wait: a game on the MMCE card itself, with either core, if
+the card does not answer at that moment or a VMC set for the game cannot be opened.
+RiptOPL waits up to 7.5 seconds for a silent card and up to 180 seconds for one
+that says it is busy. The wait is shown on screen, and **START** ends it.
 
 [akilluminati47](https://gitlab.com/akilluminati247) added the busy wait after a
 Burnout 3 hang. The timing still needs verification on an SD2PSX with sd2psXtd.
@@ -157,5 +158,5 @@ for how candidates become small, credited changes with appropriate checks.
 
 ---
 
-Source: [launch-diagnostics.html @ 76ad4edaa022](https://github.com/NathanNeurotic/RiptOPL/blob/76ad4edaa022d30016791fb0656c977b7801421a/launch-diagnostics.html).
+Source: [launch-diagnostics.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/launch-diagnostics.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/launch-diagnostics.html).
