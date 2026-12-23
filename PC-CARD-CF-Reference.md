@@ -5,7 +5,7 @@ consoles with compatible CF/ATA adapters. RiptOPL hardware testing is outstandin
 PS2CF's own observations do not establish that this integration boots correctly.
 Expansion-bay PS2, Slim and DESR machines are excluded.
 
-Enable **PC CARD CF (experimental)** in Game Sources. It is off by default.
+Enable **PC CARD CF (experimental)** under Settings → Devices → Start modes. It is off by default.
 The CF toggle permits the BDM page to start without changing the saved BDM start
 mode. ROM versions 0100/0101/0120 with Japanese region are eligibility hints only:
 the IOP driver also checks controller revision 0x20, idle/present card, CF CIS,
@@ -62,4 +62,4 @@ PC CARD network adapter. An IOP reset alone does not release CF bus ownership.
 
 ---
 
-Source: [docs/PC-CARD-CF.md @ 784fda7b3434](https://github.com/NathanNeurotic/RiptOPL/blob/784fda7b34341f52274843509bef660fa14041d3/docs/PC-CARD-CF.md).
+Source: [docs/PC-CARD-CF.md @ 89f0747719dc](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/docs/PC-CARD-CF.md).

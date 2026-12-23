@@ -5,9 +5,9 @@ game, and at boot.
 
 **Two settings change what you read below**
 
-**Select Button** (*Settings → Controller Settings*) swaps which face button confirms. The tables use
+**Select Button** (*Settings → Controller*) swaps which face button confirms. The tables use
 **Cross \= confirm, Circle \= back**, which is the default everywhere except **Japanese consoles**, where RiptOPL starts with Circle as confirm to match the regional convention. Saved preferences override that. Swap the two in these tables when Circle is selected, including on Settings screens, and follow the on-screen hints.\
-**Coverflow and PSBBN Flow** (*Settings → Theme Settings → Theme View*) rotate the navigation axis on the game list. Both layouts
+**Coverflow and PSBBN Flow** (*Settings → Theme \& Artwork → Theme → Theme View*) rotate the navigation axis on the game list. Both layouts
 are given below.
 
 <a name="game-list"></a>
@@ -52,7 +52,7 @@ In Grid's device sidebar, **Up / Down** only moves the highlight. **Cross** acti
 
 Coverflow shows devices in a left vertical list. **Up / Down** switches the active device immediately; **Left / Right** stays with the covers. No focus change or Cross press is needed.
 
-Other controls include **R3 \= toggle Favorite**. Choose PSBBN Flow under Settings → Theme Settings → Theme View; R3 does not switch displays. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow).
+Other controls include **R3 \= toggle Favorite**. Choose PSBBN Flow under Settings → Theme \& Artwork → Theme → Theme View; R3 does not switch displays. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow).
 
 <a name="button-notes"></a>
 
@@ -72,9 +72,15 @@ size field is intentionally left blank rather than computed.
 stars or unstars the row in place, and on a Recent row it adds the game to Favorites; see
 [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library).
 
-**Start** opens the main menu, which also holds **Random Game** (moves the cursor to a random game on
-this page; Cross launches it) and **Drive Status** (free space on every started drive, and **Save
-Diagnostics**; see [Launch Diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics-Guide#drive-status-and-diagtxt)).
+**Start** opens the main menu:
+
+- **Settings** — see the [Settings Reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings).
+- **Launch PS2 Disc**, and **Random Game**, which moves the cursor to a random game on this page; Cross launches it.
+- The RetroAchievements browser and disc entries (RetroAchievements builds), and **Start NBD Server** (builds with NBD).
+- **Drive Status** — free space on every started drive, and **Save Diagnostics**; see [Launch Diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics-Guide#drive-status-and-diagtxt).
+- **Load MMCE BootCard** — while the MMCE page or **Send GameID on Launch** is on: switches the cards chosen under **IGR Bootcard Slot(s)**, or both when that is Off, back to their boot card.
+- [**File Manager**](https://github.com/NathanNeurotic/RiptOPL/wiki/File-Manager), **Check for Updates** (builds with the updater) and [**Date and Time**](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#date-and-time).
+- **About and Credits**, **Exit** and **Power Off**.
 
 **Select / Refresh** is also the retry for a device page that failed to populate — a network share that
 was not up when RiptOPL started, for example. A USB, MX4SIO, iLink, UDPBD or BDM HDD page whose `CD`
@@ -244,7 +250,7 @@ A hold can't happen by accident.
 ## Rumble
 
 RiptOPL can give a short vibration when you move the cursor, confirm, or go back. It is controlled by
-**Controller Vibration in Menus** in *Settings → Controller Settings*.
+**Controller Vibration in Menus** in *Settings → Controller*.
 
 It needs a **DualShock in analog mode** — with the analog light off the controller has no motors
 available and the setting does nothing. Third-party pads and most adapters vary in whether they report
@@ -257,5 +263,5 @@ This is menu rumble only, and is independent of in-game vibration, which is the 
 
 ---
 
-Source: [controls.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/controls.html).
+Source: [controls.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/controls.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/controls.html).

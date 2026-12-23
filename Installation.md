@@ -57,8 +57,8 @@ Each full install kit contains:
   `RIPTOPL.ELF`. Only `POPS.ELF`, Sony's PS1 emulator, is not distributed here.
 - `EMBER/`: the bundled Ember PS1 core, unmodified and ready for your own BIOS and games.
 - `neutrino/`: the official Neutrino release, extracted as a drag-and-drop folder (`neutrino.elf` \+
-  `config/` \+ `modules/`) with RiptOPL's UDPFS config added and its i.LINK pair replaced by RiptOPL's
-  builds (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) kit carries the [NULD (formerly ORBIT) Neutrino RA runtime v1.2.14](https://github.com/danielnuld/nuld/releases/tag/v1.2.14)
+  `config/` \+ `modules/`) with RiptOPL's UDPFS config added
+  (see [Credits](https://github.com/NathanNeurotic/RiptOPL/wiki/Credits)). The [RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) kit carries the [NULD (formerly ORBIT) Neutrino RA runtime v1.4](https://github.com/danielnuld/nuld/releases/tag/v1.4)
   instead (see [RetroAchievements](https://github.com/NathanNeurotic/RiptOPL/wiki/RetroAchievements)); an ELF-only update does not install it. It is used by per-game Neutrino launching and
   **network boot (UDPBD/UDPFS)**. Copy the **whole folder**; see step 3 below.
 - `BUILD-MANIFEST.json`, `LICENSE`, `CREDITS` and `README.md`.
@@ -97,7 +97,7 @@ The ELF filename itself does not matter to RiptOPL, only to your launcher's menu
 
 ### 3\. (Optional) Place the Neutrino folder
 
-Copy the bundled `neutrino/` folder (drag-and-drop: `neutrino.elf` \+ `config/` \+ `modules/`, with RiptOPL's UDPFS config added) to a location RiptOPL can keep available through the launch handoff. For ordinary non-MMCE setups, `mc0:/neutrino/` or `mc1:/neutrino/` is supported. **For MMCE games with GameID card switching, put the folder on the MMCE game device**: `mmce0:/neutrino/` / `mmce1:/neutrino/`, or under your configured MMCE Prefix Path. The automatic lookup probes the active game's prefix and device root before the memory cards. If Neutrino resolves from `mcN:` on the MMCE slot, RiptOPL deliberately skips that slot's GameID switch so the loader is not displaced, which means the per-game card switch is not applied for that launch. To use a copy anywhere else, set **Settings → Game Launching → Neutrino Defaults → Neutrino Path** to its full path. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
+Copy the bundled `neutrino/` folder (drag-and-drop: `neutrino.elf` \+ `config/` \+ `modules/`, with RiptOPL's UDPFS config added) to a location RiptOPL can keep available through the launch handoff. For ordinary non-MMCE setups, `mc0:/neutrino/` or `mc1:/neutrino/` is supported. **For MMCE games with GameID card switching, put the folder on the MMCE game device**: `mmce0:/neutrino/` / `mmce1:/neutrino/`, or under your configured MMCE Prefix Path. The automatic lookup probes the active game's prefix and device root before the memory cards. If Neutrino resolves from `mcN:` on the MMCE slot, RiptOPL shows a warning and sends the ID anyway, so the card switch can take the loader away before the handoff finishes. To use a copy anywhere else, set **Settings → PS2 Games → Neutrino → Neutrino Path** to its full path. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 
 ### 4\. Prepare your storage device
 
@@ -137,7 +137,7 @@ Boot through FMCB, FHDB, or your chosen launcher. On a fresh install you land on
 
 ### Enable your device
 
-Navigate to **Settings → Game Sources**. Enable the storage device(s) you want to use. Nothing is on by default: turn **USB** on and set the BDM tab's start mode to **Manual** or **Auto**, then save. Games in `DVD/` and `CD/` appear after the first scan. For SMB, HDD, MMCE, MX4SIO, iLink, or network boot, enable the corresponding toggle and fill in any required details (IP address for SMB/network boot, etc.).
+Navigate to **Settings → Devices → Start modes**. Enable the storage device(s) you want to use. Nothing is on by default: turn **USB** on and set the BDM tab's start mode to **Manual** or **Auto**, then save. Games in `DVD/` and `CD/` appear after the first scan. For SMB, HDD, MMCE, MX4SIO, iLink, or network boot, enable the corresponding toggle and fill in any required details (IP address for SMB/network boot, etc.).
 
 ### Save settings
 
@@ -156,26 +156,26 @@ These are the values RiptOPL uses when no saved settings are found. Existing sav
 
 | Setting | Default | Where to change |
 | --- | --- | --- |
-| Menu aspect ratio | 4:3 (Widescreen off) | Interface |
-| Theme | \<OPL\> (built-in) | Theme Settings |
-| Theme View | Default (List for \<OPL\>); Coverflow, PSBBN Flow and Grid are optional views | Theme Settings, or hold L3 |
-| Cover Art | On | Theme Settings |
-| Per-game background art | On | Theme Settings |
-| Notifications (popups) | On | Interface |
-| PS2 Logo | On | Game Launching |
-| Sound effects, boot sound, background music | Off (stored volume 90\) | Audio Settings |
-| Controller Vibration in Menus | Off | Controller Settings |
-| Confirm button | Cross; Circle on Japanese consoles | Controller Settings |
-| USB, iLink, MX4SIO, Internal HDD (exFAT) | Off | Game Sources |
-| Every start mode (HDD, MMCE, BDM devices, network, Apps, Favorites) | Off | Game Sources |
-| Video mode | Auto | Interface (menu only) |
-| Write Operations (rename, delete, VMC creation) | On | General \& System |
-| Show GameID Barcode (Pixel FX) | On (POPSTARTER only): PS1 half On, PS2 half Off | Interface |
-| Network Connectivity | Off | Game Sources |
+| Menu aspect ratio | 4:3 (Widescreen off) | Display → Screen |
+| Theme | \<OPL\> (built-in) | Theme \& Artwork → Theme |
+| Theme View | Default (List for \<OPL\>); Coverflow, PSBBN Flow and Grid are optional views | Theme \& Artwork → Theme, or hold L3 |
+| Cover Art | On | Theme \& Artwork → Artwork |
+| Per-game background art | On | Theme \& Artwork → Artwork |
+| Notifications (popups) | On | Display → Text |
+| PS2 Logo | On | PS2 Games → Starting |
+| Sound effects, boot sound, background music | Off (stored volume 90\) | Sound |
+| Controller Vibration in Menus | Off | Controller |
+| Confirm button | Cross; Circle on Japanese consoles | Controller |
+| USB, iLink, MX4SIO, Internal HDD (exFAT) | Off | Devices → Start modes |
+| Every start mode (HDD, MMCE, BDM devices, network, Apps, Favorites) | Off | Devices → Start modes |
+| Video mode | Auto | Display → Screen (menu only) |
+| Write Operations (rename, delete, VMC creation) | On | Devices → Drives |
+| Show GameID Barcode (Pixel FX) | On (POPSTARTER only): PS1 half On, PS2 half Off | Display → Screen |
+| Network Connectivity | Off | Devices → Start modes |
 
 **Start modes**
 
-A fresh install ships with every device **Off**, so no device tabs appear until you enable one in Game Sources. Once a device is enabled, pick its start mode: **Manual** keeps the tab visible and only populates the game list when you navigate to that tab and explicitly trigger a scan — no automatic background scanning on boot — while **Auto** scans that tab when OPL starts.
+A fresh install ships with every device **Off**, so no device tabs appear until you enable one under Settings → Devices. Once a device is enabled, pick its start mode: **Manual** keeps the tab visible and only populates the game list when you navigate to that tab and explicitly trigger a scan — no automatic background scanning on boot — while **Auto** scans that tab when OPL starts.
 
 <a name="config-file"></a>
 
@@ -234,7 +234,7 @@ given theme actually draws is up to that theme; see [Theme Engine](https://githu
 **Many small files can be slow to open**
 
 On a slow device a folder of loose images costs one file open per cover. **Cover Art .tar Archive**
-(*Settings → Interface*, off by default) is an opt-in loader that also reads art from a single
+(*Settings → Theme \& Artwork → Artwork*, off by default) is an opt-in loader that also reads art from a single
 `ART/art.tar` alongside the loose files. See the [Settings Reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings).
 
 <a name="next-steps"></a>
@@ -265,5 +265,5 @@ On a slow device a folder of loose images costs one file open per cover. **Cover
 
 ---
 
-Source: [install.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/install.html).
+Source: [install.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/install.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/install.html).

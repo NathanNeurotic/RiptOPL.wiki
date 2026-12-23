@@ -54,7 +54,7 @@ If you have a suitable Japanese font in the [language pack](https://github.com/N
 
 ## Show CFG Titles in Game Lists (optional)
 
-**Settings → Interface → Show CFG Titles in Game Lists** (off by default) makes each game row show the `Title=` line from that game's CFG, such as a Japanese title written by OPL Manager, instead of its file name. With **Sort Games Alphabetically** on (the default), lists sort by what they show.
+**Settings → Library → Lists → Show CFG Titles in Game Lists** (off by default) makes each game row show the `Title=` line from that game's CFG, such as a Japanese title written by OPL Manager, instead of its file name. With **Sort Games Alphabetically** on (the default), lists sort by what they show.
 
 - **Display only.** The file name stays the game's identity: renaming, Favorites, cover art, per-game settings and launching keep using it. Rows without a usable `Title` (missing, empty, not valid UTF-8, or containing control characters) show the file name. Titles are kept up to 127 bytes, cut on a character boundary.
 - **Japanese titles need a font**: the optional `font_CJK.ttf` above, or the Japanese interface language, exactly like a Japanese file name.
@@ -90,5 +90,5 @@ Source reference: [full documentation](https://github.com/NathanNeurotic/RiptOPL
 
 ---
 
-Source: [unicode-titles.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/unicode-titles.html).
+Source: [unicode-titles.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/unicode-titles.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/unicode-titles.html).

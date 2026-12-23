@@ -4,12 +4,12 @@
 
 Coverflow is RiptOPL's optional built-in centered carousel view — centered cover art with an alpha-faded
 reflection, animated scrolling between titles, and aspect-correct cover frames in both 4:3
-and widescreen. It is a **view of the built-in `<OPL>` theme**: no theme files to copy. Pick it under **Settings → Theme Settings → Theme View**, or hold **L3** for half a second on the main page; fresh settings use the List view.
+and widescreen. It is a **view of the built-in `<OPL>` theme**: no theme files to copy. Pick it under **Settings → Theme \& Artwork → Theme → Theme View**, or hold **L3** for half a second on the main page; fresh settings use the List view.
 For the Collection-style perspective fan, see [PSBBN Flow](#psbbn-flow) below.
 
 **A view of \<OPL\>, not a THM folder theme**
 
-List, Coverflow (3), Coverflow (5), PSBBN Flow, [Grid and Grid (7×2)](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#grid) are the six [views](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) of the built-in `<OPL>` theme. Pick one under **Settings → Theme Settings → Theme View**, apply and save, or hold **L3** for half a second on the main page to step to the next one. The theme list shows `<OPL>` and any custom `THM/` themes; a disk theme offers the views its author declared. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view. The **Layout Settings** button in **Theme Settings** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation. Fresh configurations start with `<OPL>` in the List view, a 4:3 menu and Auto video mode. Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence. Views arrived in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
+List, Coverflow (3), Coverflow (5), PSBBN Flow, [Grid and Grid (7×2)](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#grid) are the six [views](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) of the built-in `<OPL>` theme. Pick one under **Settings → Theme \& Artwork → Theme → Theme View**, apply and save, or hold **L3** for half a second on the main page to step to the next one. The theme list shows `<OPL>` and any custom `THM/` themes; a disk theme offers the views its author declared. A configuration that saved the former `<Coverflow>` or `<PSBBN Flow>` theme loads `<OPL>` with that view. The **Layout Settings** button under **Settings → Theme \& Artwork → Theme** tunes `Coverflow` elements; PSBBN Flow has its own fixed presentation. Fresh configurations start with `<OPL>` in the List view, a 4:3 menu and Auto video mode. Widescreen is a separate choice; Coverflow also works in 4:3. Existing saved settings take precedence. Views arrived in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
 
 <a name="how-it-works"></a>
 
@@ -62,7 +62,7 @@ share one baseline and their reflections start together. See
 
 ## PSBBN Flow
 
-Select **Settings → Theme Settings → Theme View → PSBBN Flow** (theme `<OPL>`), apply and save, or hold **L3** for half a second on the main page until it appears.
+Select **Settings → Theme \& Artwork → Theme → Theme View → PSBBN Flow** (theme `<OPL>`), apply and save, or hold **L3** for half a second on the main page until it appears.
 The view adapts **dnunezx / [darkladark](https://github.com/dnunezx)**'s [LUNA](https://github.com/dnunezx/LUNA) Collection display from
 [#733](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/733), as superseded by the original's
 [#977](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/977):
@@ -94,7 +94,7 @@ See [PSBBNFlow authoring](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#
 
 ## Layout Settings
 
-Open **Theme Settings** and select **Layout Settings**. These options affect `Coverflow` elements,
+Open **Settings → Theme \& Artwork → Theme → Layout Settings**. These options affect `Coverflow` elements,
 including those in custom themes. PSBBN Flow uses its fixed layout and animation. Four options are available:
 
 | Setting | Options | What it does |
@@ -177,5 +177,5 @@ not appear in the Layout Settings menu.
 
 ---
 
-Source: [coverflow.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/coverflow.html).
+Source: [coverflow.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/coverflow.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/coverflow.html).

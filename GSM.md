@@ -17,7 +17,7 @@ changes how that picture is scanned out. Expect a cleaner, more stable signal, n
 GSM lives in two places:
 
 - **Per game** — Triangle on a title → **Configure GSM**.
-- **Globally** — **GSM Defaults (All Games)** on *Settings → Game Launching* (also on Interface and General \& System). This is what every game with no GSM
+- **Globally** — **GSM Defaults (All Games)** on *Settings → PS2 Games → Starting*. This is what every game with no GSM
   settings of its own inherits.
 
 The per-game page's first row, **Settings Mode** (stored as `$GSMSource`), decides which of those wins:
@@ -112,7 +112,7 @@ it**. Which setting to undo depends on where you set it.
 lose the picture at once. That is the wider blast radius the 1080p confirmation warns about:
 
 1. Return to the browser.
-2. *Settings → Game Launching → **GSM Defaults (All Games)***.
+2. *Settings → PS2 Games → Starting → **GSM Defaults (All Games)***.
 3. Turn **GSM Selector** off there, or pick a conservative mode, and save.
 
 **Fixing the global default will not repair a game you broke individually**
@@ -143,7 +143,7 @@ tend to be poor GSM candidates; try a less aggressive mode or leave GSM off for 
 ## GSM and the other cores
 
 **Neutrino** does not use OPL's GSM. It has its own forced video mode handling, and the per-game
-**Neutrino GSM Compatibility** option is the equivalent field-flipping fix — "for games that shake or tear
+**Neutrino GSM Fix** option is the equivalent field-flipping fix — "for games that shake or tear
 under a forced Neutrino video mode". Set it there rather than on the GSM page when the Loader Core is
 Neutrino. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino).
 
@@ -157,9 +157,9 @@ above are named "PS1 NTSC/PAL" because of the raster they produce, not because t
 
 Two settings are easy to mistake for GSM options:
 
-- **Overscan** (*Settings → Interface*) trims the edges of the **RiptOPL menu**, not of games. It
+- **Overscan** (*Settings → Display → Screen*) trims the edges of the **RiptOPL menu**, not of games. It
   is a UI setting and is unrelated to the GSM H-POS/V-POS offsets.
-- **Video Mode** (*Settings → Interface*) sets the mode the **menu** runs in. GSM never affects
+- **Video Mode** (*Settings → Display → Screen*) sets the mode the **menu** runs in. GSM never affects
   it.
 
 **Notes for builders**
@@ -181,5 +181,5 @@ In-game screenshots (IGS) require GSM to be enabled — see [In-Game Reset](http
 
 ---
 
-Source: [gsm.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/gsm.html).
+Source: [gsm.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/gsm.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/gsm.html).

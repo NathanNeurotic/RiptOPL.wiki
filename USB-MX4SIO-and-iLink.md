@@ -2,14 +2,14 @@
 
 USB mass storage, MX4SIO SD cards (via memory-card slot adapter), and iLink (SBP2 over IEEE 1394\)
 are OPL's three **BDM mass-device transports**. They share the same filesystem rules, folder layout, and
-Game Sources controls — all three mount into the `massN:` namespace and are handled by the
+controls — all three mount into the `massN:` namespace and are handled by the
 Block Device Manager (BDM).
 
 **i All three ship off — you opt in**
 
 On a fresh install RiptOPL ships with **USB, iLink and MX4SIO all disabled** and **BDM Devices Start Mode** set to
-**Off** — every device in Game Sources starts off so you enable exactly the hardware your rig has. Turn
-on the transport you use, and set a start mode, in **Game Sources**. Until you do, a fresh install boots
+**Off** — every device starts off so you enable exactly the hardware your rig has. Turn
+on the transport you use, and set a start mode, under **Settings → Devices → Start modes**. Until you do, a fresh install boots
 to the start menu with no game-list tabs at all.
 
 <a name="hardware"></a>
@@ -23,7 +23,7 @@ USB 2.0/3.x drive falls back to the console's slower bus speed; actual compatibi
 depend on the drive/enclosure. USB is substantially slower than the PS2 DVD drive, which is why some
 streaming-heavy games stutter even when the files are contiguous.
 
-Enable toggle in Game Sources: **USB → On/Off**.
+Turn it on under Settings → Devices → Start modes: **USB → On**.
 
 ### MX4SIO
 
@@ -32,7 +32,7 @@ OPL registers it under the `sdc` / `mx4sio` BDM driver name. From OPL's perspect
 the card behaves identically to a USB drive — same folder layout, same filesystem requirements, same per-game
 settings — but it connects through the memory-card port rather than USB.
 
-Enable toggle in Game Sources: **MX4SIO → On/Off**.
+Turn it on under Settings → Devices → Start modes: **MX4SIO → On**.
 
 **i MX4SIO and MMCE are different**
 
@@ -47,7 +47,7 @@ devices are `sd` / `ilink`. Supported storage includes SBP-2 compliant hard driv
 enclosures. This interface is only present on fat PS2 models that include the iLink port; slim PS2
 models do not have an iLink port.
 
-Enable toggle in Game Sources: **iLink → On/Off**.
+Turn it on under Settings → Devices → Start modes: **iLink → On**.
 
 **Revision 2692 iLink launch status**
 
@@ -82,7 +82,7 @@ format tool. Choosing a non-default cluster size can cause compatibility issues.
 
 OPL expects the following directory structure at the root of the drive (or inside the optional
 [BDM Prefix](#prefix) subfolder). OPL creates most of these folders for you the first time it
-initialises the device *after you have enabled it in Game Sources* — not on first boot, and never
+initialises the device *after you have turned it on in Settings* — not on first boot, and never
 for a device you have not turned on. It never creates `EMBER/`: copy the release's `EMBER/`
 folder to the device root and add your own BIOS. `POPS/` and `EMBER/` are read from the
 **device root** even when you use a BDM Prefix.
@@ -161,20 +161,19 @@ all games regardless of size. If your drive is FAT32, use USBExtreme for any gam
 
 <a name="game-sources"></a>
 
-## Enabling devices in Game Sources
+## Turning devices on
 
-Open **Game Sources** from the Settings screen for the start mode and the per-transport toggles. The
-cache and prefix rows are *not* on that screen: they are on **General \& System**, so Game
-Sources is strictly device selection:
+The start mode and the switch of each device are under **Settings → Devices → Start modes**. The read buffer
+is on the **Drives** tab beside it and the prefix on the **Folders** tab:
 
 | Setting | What it does | Default |
 | --- | --- | --- |
-| **BDM Devices Start Mode** | Off / Manual / Auto — controls when OPL scans for mass devices (Game Sources) | Off |
-| **USB** | Enable/disable the USB mass storage driver (Game Sources) | Off |
-| **iLink** | Enable/disable the IEEE 1394 SBP-2 driver (Game Sources) | Off |
-| **MX4SIO** | Enable/disable the MX4SIO SD driver (Game Sources) | Off |
-| **BDM Cache** | Read-ahead cache size in sectors (0–32) — **General \& System** | 16 |
-| **BDM Prefix Path** | Optional subfolder inside the drive root where OPL looks for its folders — **General \& System** | (empty) |
+| **BDM Devices Start Mode** | Off / Manual / Auto — controls when OPL scans for mass devices | Off |
+| **USB** | Enable/disable the USB mass storage driver | Off |
+| **iLink** | Enable/disable the IEEE 1394 SBP-2 driver | Off |
+| **MX4SIO** | Enable/disable the MX4SIO SD driver | Off |
+| **In-Game Read Buffer**: USB, MX4SIO, iLink, UDPBD | Read-ahead size in sectors (0–32) while a game runs — **Drives** tab | 16 |
+| **BDM Prefix Path** | Optional subfolder inside the drive root where OPL looks for its folders — **Folders** tab | (empty) |
 
 **i Start Mode: Off, Manual, Auto**
 
@@ -186,7 +185,7 @@ the scan until you navigate to it — the device is scanned on demand. **Auto** 
 
 ## BDM Prefix
 
-The **BDM Prefix Path** setting, on **General \& System**, lets you store your OPL folder tree inside a subfolder of the drive rather
+The **BDM Prefix Path** setting, under **Settings → Devices → Folders**, lets you store your OPL folder tree inside a subfolder of the drive rather
 than at the drive root. For example, setting the prefix to `OPL` tells RiptOPL to look for
 `DVD/`, `CD/`, `CFG/`, etc. inside `mass0:/OPL/` rather than
 directly at `mass0:/`.
@@ -214,7 +213,7 @@ slots.
 
 **Drive is not detected / game list is empty**
 
-- Confirm the correct transport is enabled in **Game Sources** (USB / iLink / MX4SIO).
+- Confirm the correct transport is enabled under **Settings → Devices → Start modes** (USB / iLink / MX4SIO).
 - Check that **BDM Devices Start Mode** is not set to **Off**.
 - Make sure the drive uses an **MBR** partition table (not GPT) and is formatted FAT32 or exFAT.
 - Verify the folder structure — games must be in `DVD/` or `CD/` (case-sensitive).
@@ -239,7 +238,7 @@ OPLUtil / USBUtil) or reformat the drive as exFAT and use plain ISO files.
 
 **MX4SIO not detected**
 
-MX4SIO uses the memory-card port. Make sure **MX4SIO** is enabled in Game Sources. Note that
+MX4SIO uses the memory-card port. Make sure **MX4SIO** is enabled under Settings → Devices. Note that
 MX4SIO and a physical memory card (or MMCE device) cannot share the same slot simultaneously.
 
 
@@ -247,12 +246,12 @@ MX4SIO and a physical memory card (or MMCE device) cannot share the same slot si
 **iLink not detected**
 
 iLink is only available on larger PS2 models. Slim PS2 (PS2 Slim / 7000x and later) do not have the
-iLink port. If your model has the port, make sure **iLink** is enabled in Game Sources and the drive
+iLink port. If your model has the port, make sure **iLink** is enabled under Settings → Devices and the drive
 is SBP-2 compliant.
 
 **Detailed reference:** [MX4SIO launch reference](https://github.com/NathanNeurotic/RiptOPL/wiki/MX4SIO-Reference).
 
 ---
 
-Source: [usb.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/usb.html).
+Source: [usb.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/usb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/usb.html).

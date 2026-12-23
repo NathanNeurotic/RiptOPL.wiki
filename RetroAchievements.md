@@ -201,8 +201,9 @@ RA-Neutrino by **Daniel / [danielnuld](https://github.com/danielnuld)**, based o
 (`raagent.irx`) that speaks **[hacan359](https://github.com/hacan359) / [xeRAbora](https://github.com/hacan359/xerabora)**'s protocol. Its AFL-3.0 licence, source commit and
 archive SHA-256 ship beside it (`neutrino/ORBIT-RA.json`). Standard kits keep ordinary upstream Neutrino,
 and an ELF-only update does not install this runtime: copy the RA kit's whole `neutrino/` folder.
-`neutrino/RA-EDITION-NEUTRINO.txt` labels it. ORBIT is built on **Neutrino v1.8.0**, so every Neutrino
-launch in the RA edition lacks later upstream changes, Neutrino cheats included. RiptOPL keeps NULD's
+`neutrino/RA-EDITION-NEUTRINO.txt` labels it. ORBIT is built on Neutrino **7be8de2**, a development
+version between v1.8.0 and v1.9.0, so every Neutrino launch in the RA edition lacks later upstream changes. Cheats work, and
+its in-game reset is switched on by RiptOPL ([IGR.md](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference)). RiptOPL keeps NULD's
 i.LINK pair and builds a modified `raagent.irx` from the sources linked in `ORBIT-RA.txt`.
 
 For xeRAbora, RiptOPL passes the saved watch list's validated image hash to the agent as
@@ -620,7 +621,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/784fda7b34341f52274843509bef660fa14041d3/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -753,5 +754,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/retroachievements.html).
+Source: [retroachievements.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).

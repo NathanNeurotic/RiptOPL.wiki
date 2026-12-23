@@ -18,7 +18,7 @@ VMC images are stored in a `VMC/` subfolder on the *same device* as the game bei
 | SMB (network share) | `<share root>\VMC\` |
 | Internal HDD (APA/PFS) | `pfs0:VMC/` (default `+OPL` partition) or `pfs0:OPL/VMC/` (custom non-`+` partition). OPL reads `hdd0:__common/OPL/conf_hdd.cfg` to discover the working partition; the default is `hdd0:+OPL`. |
 
-The folder must exist before OPL can create a VMC image inside it. On most devices OPL creates it for you the first time it initialises that device *after you have enabled the device in Game Sources* — not on first boot, so a device you have never turned on will not have one yet. If the **Configure VMC** screen reports an error locating the file, check that the `VMC/` folder is present on the drive.
+The folder must exist before OPL can create a VMC image inside it. On most devices OPL creates it for you the first time it initialises that device *after you have turned the device on in Settings* — not on first boot, so a device you have never turned on will not have one yet. If the **Configure VMC** screen reports an error locating the file, check that the `VMC/` folder is present on the drive.
 
 **File naming**
 
@@ -69,7 +69,7 @@ Return to Game Settings and save. The VMC assignment is written to the per-game 
 
 **Or let the first launch do it**
 
-With [Settings → Game Launching → Create VMC on First Launch](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#game-launching) on (it is off
+With [Settings → PS2 Games → Starting → Create VMC on First Launch](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#game-launching) on (it is off
 by default), launching a PS2 game with nothing in VMC slot 1 does these steps for you: it creates an 8 MB card on the
 game's own device, named as the VMC screen would suggest (every disc of a multi-disc game shares one), assigns it to
 slot 1 and saves the game's config before the game starts. An existing card with that name is reused, and Back during
@@ -84,7 +84,7 @@ With the VMC safety follow-ups in [PR #34](https://github.com/NathanNeurotic/Rip
 
 Before automatic reuse, and again after creation reports success, the game source must contain a readable formatted image with a complete PS2 header and matching file length and geometry. Newly created cards must also be the expected 8 MB. A changed game row or device during the progress screen cancels continuation. PS2 Favorites resolve their owning source again after the wait.
 
-The actual loader governs existing-card handling: UDPBD and UDPFS (Files and IMG) use Neutrino unless the game's Loader Core is `<OPL>`, and SMB uses native OPL. Native OPL requires a supported card size; Neutrino can reuse an existing formatted odd-size card. Neither path automatically reformats or deletes an existing image. These checks validate the header and geometry, not every filesystem entry or save.
+The core that [runs the game](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#neutrino-only) governs existing-card handling. Native OPL requires a supported card size; Neutrino can reuse an existing formatted odd-size card. Neither path automatically reformats or deletes an existing image. These checks validate the header and geometry, not every filesystem entry or save.
 
 <a name="configure-vmc-screen"></a>
 
@@ -269,5 +269,5 @@ Yes. Because the Name field is free-form, you can type the same filename for mul
 
 ---
 
-Source: [vmc.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/vmc.html).
+Source: [vmc.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/vmc.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/vmc.html).

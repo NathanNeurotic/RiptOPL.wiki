@@ -30,7 +30,7 @@ Select that external `neutrino.elf` in RiptOPL's **Neutrino Path** setting. Refr
 
 **Explicit opt-in required**
 
-Enable **DESR DVR ISOs (experimental)** in Game Sources as well as the HDD source. The switch defaults to Off and cannot bypass the DESR hardware check.
+Enable **DESR DVR ISOs (experimental)** under Settings → Devices → Start modes as well as the HDD source. The switch defaults to Off and cannot bypass the DESR hardware check.
 
 <a name="limits"></a>
 
@@ -64,5 +64,5 @@ Report DESR model, firmware, RiptOPL SHA, Neutrino `bsd-dvr` revision, driver-st
 
 ---
 
-Source: [psx-dvr.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/psx-dvr.html).
+Source: [psx-dvr.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/psx-dvr.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/psx-dvr.html).

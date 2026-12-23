@@ -44,7 +44,7 @@ Choose a source that matches your hardware and game core:
 | **NFS** | An NFS version 4.0 export on a PC or NAS, read-only unless **NFS Writes** is On; PS2 needs a network adapter. New, not tested on hardware | [NFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#nfs) |
 | **Internal HDD (APA)** | Internal ATA HDD formatted with APA/PFS — classic PS2 HDD setup | [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) |
 | **Internal HDD (exFAT)** | Internal ATA HDD formatted exFAT — BDM path, same folder layout as USB | [Internal HDD](https://github.com/NathanNeurotic/RiptOPL/wiki/Internal-HDD) |
-| **Network boot (UDPBD / UDPFS)** | PS2 network adapter \+ a PC running the server; Neutrino by default (UDPBD and UDPFS can also use the OPL core) | [Network](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) |
+| **Network boot (UDPBD / UDPFS)** | PS2 network adapter \+ a PC running the server; games run on the OPL core or on Neutrino | [Network](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot) |
 
 **Simplest first-time choice**
 
@@ -88,9 +88,9 @@ These steps use USB as the example — the pattern is identical for every folder
 
 Captured in PCSX2 using a sample library. [Capture details and artwork credits](https://github.com/NathanNeurotic/RiptOPL/wiki/UI-Captures).
 
-[![Enable USB in Game Sources](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)
+[![Settings, Devices, Start modes with USB on](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)](https://nathanneurotic.github.io/RiptOPL/assets/ui/game-sources.png)
 
-Enable USB in Game Sources
+Turn USB on under Settings → Devices
 
 ### 1\. Prepare the drive
 
@@ -108,17 +108,17 @@ For games larger than 4 GB on a FAT32 drive, use USBExtreme / USBUtil to split t
 
 Connect the USB drive to the PS2's USB port, then launch `RIPTOPL.ELF` from your homebrew launcher (FMCB, FHDB, or equivalent). On a fresh install, RiptOPL boots to the main start menu (all storage backends ship off by default until enabled). The first boot also creates any missing OPL folders on the drive automatically.
 
-### 3\. Enable USB in Game Sources
+### 3\. Turn USB on
 
-On a fresh install, enable your storage options under **Game Sources**:
+On a fresh install, enable your storage options under **Settings → Devices → Start modes**:
 
-1. Press **Start**, choose **Settings**, then open **Game Sources**.
+1. Press **Start**, choose **Settings**, then **Devices**. The first tab is **Start modes**.
 2. Turn **USB** on, and set **BDM Devices Start Mode** to **Auto** (or **Manual**).
 3. Press **OK** to return to the Settings screen, then choose **Save Changes**. The confirm button is **Cross**, or **Circle** on Japanese consoles; it is configurable, so follow the on-screen prompt.
 
 The game list refreshes and your title should now appear in the active theme. Fresh settings use
 `<OPL>`, 4:3 and Auto menu video mode. For an optional cover-art view, choose
-**Coverflow**, **PSBBN Flow** or **Grid** under **Settings → Theme Settings → Theme View** (or hold L3 on the main page), apply and save.
+**Coverflow**, **PSBBN Flow** or **Grid** under **Settings → Theme \& Artwork → Theme → Theme View** (or hold L3 on the main page), apply and save.
 Enable Widescreen separately if you want 16:9. Existing saved settings override these defaults.
 
 ### 4\. Launch a test game
@@ -197,5 +197,5 @@ First confirm the game files are in the correct folder on the device: `DVD/` for
 
 ---
 
-Source: [getting-started.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/getting-started.html).
+Source: [getting-started.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/getting-started.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/getting-started.html).

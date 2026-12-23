@@ -6,7 +6,7 @@ shows you a selection menu before the game boots.
 
 **Cheats depend on the runtime**
 
-Native OPL runs PS2RD itself. Standard kits bundle a post-v1.8.0 Neutrino development runtime with text-cheat support; standalone Neutrino v1.8.0 and the RA kit's pinned NULD v1.2.14 (formerly ORBIT, based on Neutrino v1.8.0) do not provide that support. A valid `90xxxxxx` mastercode is required. See [Neutrino cheat setup](#neutrino).
+Native OPL runs PS2RD itself. The Neutrino in both kits reads text cheats too; standalone Neutrino v1.8.0 does not. A valid `90xxxxxx` mastercode is required. See [Neutrino cheat setup](#neutrino).
 
 <a name="cht-files"></a>
 
@@ -309,5 +309,5 @@ if the source is set to Global). The relevant config keys are:
 
 ---
 
-Source: [cheats.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/cheats.html).
+Source: [cheats.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/cheats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/cheats.html).

@@ -42,8 +42,8 @@ the List, the optional Coverflow carousel, the optional PSBBN Flow fan and the o
 Their sources are `misc/conf_theme_OPL.cfg`, `misc/theme_coverflow.cfg`,
 `misc/theme_psbbn_flow.cfg` and `misc/theme_grid.cfg` in the repository — the traditional layouts and PSBBN Flow authoring example are documented below.
 
-Fresh configurations use a 4:3 menu and Auto video mode. Pick the Coverflow, PSBBN Flow or Grid view under **Settings → Theme Settings → Theme View** (or hold L3 on the main page)
-and, if wanted, Widescreen under **Settings → Interface**, then apply and save.
+Fresh configurations use a 4:3 menu and Auto video mode. Pick the Coverflow, PSBBN Flow or Grid view under **Settings → Theme \& Artwork → Theme → Theme View** (or hold L3 on the main page)
+and, if wanted, Widescreen under **Settings → Display → Screen**, then apply and save.
 An ELF update retains saved theme and display choices. See [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Installation#opinionated-defaults).
 
 `conf_theme.cfg` is a plain key/value file with exactly two kinds of line:
@@ -159,7 +159,7 @@ sharing its cover cache. Give it a fourth and it gets its own.
 
 One `conf_theme.cfg` can describe several **views** of the main and info pages: `list`,
 `coverflow`, `psbbn` and `grid`. The user picks a view
-under **Settings → Theme Settings → [Theme View](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#theme-view)**, or holds **L3** for half a second on the
+under **Settings → Theme \& Artwork → Theme → [Theme View](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#theme-view)**, or holds **L3** for half a second on the
 main page to switch to the next view the theme offers (a tap on L3 still cycles the library view). Idea and design:
 [KrahJohlito](https://github.com/KrahJohlito). Added in [RiptOPL #102](https://github.com/NathanNeurotic/RiptOPL/pull/102); NOT TESTED on hardware.
 
@@ -241,7 +241,7 @@ One `conf_theme.cfg` can carry a 4:3 layout and a 16:9 layout, so a theme no lon
 HD/widescreen packages. Ideas: [KrahJohlito](https://github.com/KrahJohlito) (uOPL/wOPL's `wsX` key) and [Berion](https://www.psx-place.com/members/berion.1431) (`_sd`/`_hd`
 suffixes that fall back to the plain key). Added in [RiptOPL #181](https://github.com/NathanNeurotic/RiptOPL/pull/181); NOT TESTED on hardware.
 
-Add `_hd` to **any** key for the value used while **Settings → Interface → Widescreen** is on, or
+Add `_hd` to **any** key for the value used while **Settings → Display → Screen → Widescreen** is on, or
 `_sd` for the value used while it is off. A key without a variant for the current mode keeps its plain value, so a
 theme without these keys looks exactly as before:
 
@@ -291,7 +291,7 @@ Full reference: [THEME\_ENGINE.md, SD and HD layouts](https://github.com/NathanN
 ### Alternate background (`alt=`) — *this fork*
 
 A theme can ship a second background in the same `conf_theme.cfg`, and the user picks it with
-**Settings → Theme Settings → Alternate Background** (Off by default). Idea: [KrahJohlito](https://github.com/KrahJohlito) ("one theme, a toggle switch").
+**Settings → Theme \& Artwork → Background → Alternate Background** (Off by default). Idea: [KrahJohlito](https://github.com/KrahJohlito) ("one theme, a toggle switch").
 
 ```
 alt=bg_night              # top level: the alternate picture for every Background element
@@ -373,7 +373,7 @@ exactly as before. NOT TESTED on hardware.
 
 | Key | Value | Meaning |
 | --- | --- | --- |
-| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two additional sets built into the ELF (credit: [akilluminati47](https://gitlab.com/akilluminati247)). **Settings → Theme Settings → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
+| `glyph_set` | `theme` / `builtin` / `standard` / `white` | The button pictures every hint draws. `theme` (the default) uses the theme's own glyph PNGs, with the built-in ones filling gaps when `use_default=1`. `builtin` uses the built-in glyphs. `standard` and `white` are two additional sets built into the ELF (credit: [akilluminati47](https://gitlab.com/akilluminati247)). **Settings → Theme \& Artwork → Theme → Button Glyphs** overrides this on every theme; its **Theme** choice follows this key. |
 | `hints_hide` | hint list | Hints the theme leaves off the bar, e.g. `hints_hide=star,view`. |
 | `hints_order` | hint list | These hints come first, in this order. The rest follow in the order the page adds them. Example: `hints_order=run,info,menu`. |
 | `hints_labels` | 0 / 1 | `0` draws the glyphs alone, without the labels. `1` (the default) draws a glyph and its label. |
@@ -457,7 +457,7 @@ by art declared after it.
 
 Images keyed on the **`ICO`** suffix — an `ItemIcon`, a `GameImage` with
 `pattern=ICO`, or an `ItemsList` with `decorator=ICO` — are the theme's disc art.
-The user can hide them with **Disc Artwork** (*Settings → Theme Settings*, on by
+The user can hide them with **Disc Artwork** (*Settings → Theme \& Artwork → Artwork*, on by
 default), and that removes the element's `default=` image as well, so plan a layout that still
 reads without them. Art keyed on any other suffix, such as `COV` covers and `BG`
 backgrounds, is unaffected; a `Background` with `pattern=ICO` is hidden too.
@@ -792,7 +792,7 @@ vcdMain2:
 
 ### Global Coverflow tuning (NOT in the theme)
 
-These live in `settings_riptopl.cfg` and are exposed in **Settings → Theme Settings → Layout Settings**. They can be edited before selecting a theme and affect `Coverflow` elements. PSBBN Flow uses its fixed layout and animation. They apply to *any* Coverflow theme and are clamped on load:
+These live in `settings_riptopl.cfg` and are exposed in **Settings → Theme \& Artwork → Theme → Layout Settings**. They can be edited before selecting a theme and affect `Coverflow` elements. PSBBN Flow uses its fixed layout and animation. They apply to *any* Coverflow theme and are clamped on load:
 
 | Config key | Values | Effect |
 | --- | --- | --- |
@@ -859,7 +859,7 @@ main2:
 ```
 
 The built-in configuration adds device text, hints, a loading icon and an info-page layout.
-See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/784fda7b34341f52274843509bef660fa14041d3/misc/theme_psbbn_flow.cfg) for the full example.
+See [`misc/theme_psbbn_flow.cfg`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/misc/theme_psbbn_flow.cfg) for the full example.
 
 <a name="grid"></a>
 
@@ -878,7 +878,7 @@ The devices sit in a slim sidebar on the left, one glyph each, the page on scree
 opens it into a drawer with the devices' names; Up/Down there only moves the highlight. Cross activates an inactive highlighted
 device and returns to its covers; on the active device it only returns to the covers. Right or Circle also returns without activation. Hold the right stick to one side for half a second and the selected case turns
 over to its back cover (`COV2`), the way the stick leans; it stays turned until the stick turns it home.
-*Settings → Theme Settings → Layout Settings → Grid Layout* swaps the theme's shape for 4 × 2, 5 × 2, 3 × 2 Large or
+*Settings → Theme \& Artwork → Theme → Layout Settings → Grid Layout* swaps the theme's shape for 4 × 2, 5 × 2, 3 × 2 Large or
 6 × 3 Compact (6 × 2, 7 × 2, 5 × 2 and 8 × 3 on a 16:9 picture), and *Dim Side Covers* there makes the vignette full
 strength. Idea: [KrahJohlito](https://github.com/KrahJohlito) (multi-view themes); grid pages, slide, selection, vignette, case flip, sidebar, tiles and layouts: [akilluminati47](https://gitlab.com/akilluminati247).
 Added in [RiptOPL #121](https://github.com/NathanNeurotic/RiptOPL/pull/121); NOT TESTED on hardware. Sidebar, slide, flip, vignette, tiles and Grid Layout: [RiptOPL #196](https://github.com/NathanNeurotic/RiptOPL/pull/196); NOT TESTED on hardware.
@@ -948,7 +948,7 @@ browser shows — spinning, and moving too when the icon is animated. It comes f
 (64×64 by default) give the box the whole icon fits in, at every angle of its turn; `scaled=1` (the
 default) narrows it on a 16:9 screen like any image. Lighting comes from the save's own `icon.sys`.
 
-It draws **nothing** while the user's **3D Save Icons** setting is off (*Settings → Theme Settings*, off by default), on an app row, or when the game has no readable
+It draws **nothing** while the user's **3D Save Icons** setting is off (*Settings → Theme \& Artwork → Artwork*, off by default), on an app row, or when the game has no readable
 save. A theme can place it unconditionally, but should not put anything under it that depends on it being there. The
 cards are read only once the cursor has rested on a game for a quarter of a second, on the worker that also loads
 cover art.
@@ -1294,5 +1294,5 @@ This resolves the directory spelling, not every filename's case. Match the game 
 
 ---
 
-Source: [themes.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/themes.html).
+Source: [themes.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/themes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/themes.html).

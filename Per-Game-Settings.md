@@ -16,7 +16,7 @@ Captured in PCSX2 using a sample library. [Capture details and artwork credits](
 
 Per-game options
 
-- **Game Settings** — Loader Core, DMA Mode, Game ID, Custom ELF, compatibility modes, Neutrino args \& video
+- **Game Settings** — Loader Core, DMA Mode, DNAS ID, Custom ELF, compatibility modes and the Neutrino rows
 - **Cheat Settings** — enable/disable PS2RD cheats for this title
 - **Configure GSM** — per-game video-mode override (OPL core only)
 - **Configure VMC** — assign Virtual Memory Cards to slot 1 and slot 2
@@ -54,16 +54,17 @@ The **Loader Core** picker selects which engine launches this title:
 | --- | --- |
 | `<OPL>` | Pin this title to OPL's built-in EE core. |
 | `Neutrino` | Hand the game off to an external `neutrino.elf`. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). |
-| `Default` | Make no per-game choice — follow the global **Settings → Game Launching → Default Loader Core** value. This is what a title shows while it has no saved `$CoreLoader` key, so it is the state every game starts in. It reads **Default (Neutrino)** or **Default (\<OPL\>)**, naming the core it resolves to for that game; PS1 games keep plain **Default**. |
+| `retrOPLore 093`, `retrOPLore 093plus` | Hand the game off to an external `retrOPLore.elf`. See [retrOPLore external cores](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/docs/RETROPLORE.md). |
+| `Default` | Make no per-game choice — follow the global **Settings → PS2 Games → Starting → Default Loader Core** value. This is what a title shows while it has no saved `$CoreLoader` key, so it is the state every game starts in. It reads **Default (Neutrino)** or **Default (\<OPL\>)**, naming the core it resolves to for that game; PS1 games keep plain **Default**. |
 
 Config key: `$CoreLoader` — no key is written while the picker reads **Default**.
 The screen adapts immediately when you change this picker — see
 [Core-aware adaptation](#core-aware-adaptation) below.
 
-**i UDPBD / UDPFS games default to Neutrino**
+**i UDPFS games in RetroAchievements editions default to Neutrino**
 
-UDPBD and UDPFS games (**Files** and **IMG**) launch through Neutrino by default; set the
-Loader Core to `<OPL>` to use OPL's own core (on these games **Default** means Neutrino).
+There **Default** means Neutrino for UDPFS games (**Files** and **IMG**); set the Loader Core to
+`<OPL>` to use OPL's own core.
 
 <a name="neutrino-args-video"></a>
 
@@ -74,13 +75,13 @@ Neutrino — that is, Loader Core \= **Neutrino**, or **Default** while the glob
 Core is Neutrino. They are greyed under `<OPL>`.
 
 - **Neutrino Launch Args** — a button that opens the same **structured args sub-screen** as the
-  global setting: named fields (Quick Boot, Working Dir, Config, Boot ELF, ATA0 / ATA0 ID / ATA1 image, plus
+  global setting: named fields (Quick Boot, Working Dir, Config, Boot ELF, Virtual HDD Image / Virtual HDD ID / Virtual HDD 2 Image, plus
   a free-form Extra field) reassembled in a valid order with `--b` last. Stored in config key
-  `$NeutrinoArgs` as a single flat string (e.g. `-gsm=fp2`). Each text field opens a full-value keyboard; the row is a preview. The complete saved string is limited to 255 characters, and launch preflight also checks the combined 14-entry / 256-byte budget. A global default is set in **Settings → Game
-  Launching → Neutrino Advanced Arguments**; per-game args are appended after it.
+  `$NeutrinoArgs` as a single flat string (e.g. `-gsm=fp2`). Each text field opens a full-value keyboard; the row is a preview. The complete saved string is limited to 255 characters, and launch preflight also checks the combined 14-entry / 256-byte budget. A global default is set in **Settings → PS2 Games → Neutrino →
+  Neutrino Advanced Arguments**; per-game args are appended after it.
 - **Neutrino Video** — structured picker for Neutrino's `-gsm` video-mode flag.
   Config key: `$NeutrinoVideo`.
-- **Neutrino GSM Compatibility** — the `:c` field-flipping half of `-gsm`, for
+- **Neutrino GSM Fix** — the `:c` field-flipping half of `-gsm`, for
   games that shake or tear under a forced video mode. Values *Off / Type 1 (GSM/OPL) / Type 2 / Type 3 /
   Default*. The row is greyed while the **Neutrino Video** picker reads Off, and the value is only
   emitted when the effective video mode is not Off. Config key: `$NeutrinoGsmComp`.
@@ -92,6 +93,13 @@ Core is Neutrino. They are greyed under `<OPL>`.
   device number (see [Launch arguments](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#launch-args)). Leave *Auto* for a normal
   FAT/exFAT device with games in `DVD/`. Config key: `$NeutrinoBsdfs`.
 
+<a name="virtual-hard-drive"></a>
+
+- **Virtual Hard Drive** — *On* gives the game a PS2 hard drive that is really an image file,
+  `HDD/hdd0.img` on the game's device. For the few games that install data or save to a hard drive; see
+  [Virtual hard drive](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#virtual-hard-drive). It is a switch for the game's own `-ata0=` in
+  **Neutrino Launch Args**. When an image is set for every game, *Off* leaves this game without it.
+
 | Picker value | Neutrino flag emitted | Notes |
 | --- | --- | --- |
 | Off | *(nothing)* | No video override. Saved as an explicit per-game value, so it beats a non-Off global default |
@@ -100,7 +108,7 @@ Core is Neutrino. They are greyed under `<OPL>`.
 | 1080i x1 | `-gsm=1080ix1` | Force 1080i |
 | 1080i x2 | `-gsm=1080ix2` | Force 1080i |
 | 1080i x3 | `-gsm=1080ix3` | Force 1080i — interlaced output mapping; not 1080p |
-| Default | *(nothing per-game)* | Removes `$NeutrinoVideo` entirely, so the title follows the global **Settings → Game Launching → Neutrino Defaults → Neutrino Video** value |
+| Default | *(nothing per-game)* | Removes `$NeutrinoVideo` entirely, so the title follows the global **Settings → PS2 Games → Neutrino → Neutrino Video** value |
 
 See [Neutrino Core §5](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#neutrino-video) for the same table with the global
 default explained.
@@ -113,11 +121,10 @@ duplicate — so a manually typed value suppresses the picker's output entirely.
 
 <a name="compatibility-modes"></a>
 
-### Compatibility Modes 1–7
+### Compatibility Modes 1–10
 
-Seven toggle switches control low-level loading behavior. OPL stores them as a bitmask in
-`$Compatibility`; under the Neutrino core the set that maps to Neutrino's `-gc`
-flag is forwarded automatically.
+Ten switches control low-level loading behavior. RiptOPL stores them as a bitmask in
+`$Compatibility`. Modes the chosen core does not use are greyed.
 
 **Some games start with a mode already on**
 
@@ -128,19 +135,22 @@ audio plays correctly. The screen shows the default ticked. Untick it and save t
 
 | Mode | Label | What it does | Core |
 | --- | --- | --- | --- |
-| 1 | Accurate Reads | Use a slower but more accurate CD/DVD read path. Fixes some games that fail with the fast default reads. | OPL \+ Neutrino (`-gc`) |
-| 2 | Synchronous Mode | Forces synchronous (blocking) data reads instead of asynchronous ones. Helps games that are sensitive to read-ahead buffering. | OPL \+ Neutrino (`-gc`) |
-| 3 | Unhook Syscalls | Removes OPL's syscall hooks after the game boots. Required for a small number of titles that patch or inspect syscalls themselves. | OPL \+ Neutrino (`-gc`) |
-| 4 | Skip Videos | Applies a zero file size to PSS video files and also skips Bink (.BIK) videos, preventing hangs on games that stall waiting for FMV playback. | **OPL core only** — greyed under Neutrino |
-| 5 | Emulate DVD-DL | Emulates a dual-layer DVD. Necessary for a handful of titles that check the disc layer-break position. | OPL \+ Neutrino (`-gc`) |
-| 6 | Disable IGR | Disables the [In-Game Reset (IGR)](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset) hook. Use when IGR interferes with a game's own reset handling. | **OPL core only** — greyed under Neutrino |
-| 7 | Neutrino only — fix games that overrun an IOP buffer (`-gc=7`) | Passes `-gc=7` to Neutrino, which applies an IOP-side fix for games that overrun an IOP buffer. Has no effect at all under the OPL core. | **Neutrino only** — greyed under OPL |
+| 1 | Accurate Reads | Reads at the speed of a disc drive instead of as fast as the device allows. Fixes some games that fail with the fast default reads. | **OPL core only** |
+| 2 | Synchronous Mode | Finishes each read before the game goes on. | **OPL core only** |
+| 3 | Unhook Syscalls | Removes the loader's hooks from the game's system calls after it has started. Needed by a small number of titles that patch or inspect syscalls themselves. | OPL \+ Neutrino (`-gc=3`) |
+| 4 | Skip Videos | Gives PSS video files a size of zero and also skips Bink (.BIK) videos, for games that hang on a video. | **OPL core only** |
+| 5 | Emulate DVD-DL | Tells the game it runs from a dual-layer disc. Needed by a handful of titles that check the layer-break position. | **OPL core only** |
+| 6 | Disable IGR | Switches the [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset) off, for games it disturbs. | **OPL core only** |
+| 7 | Neutrino only — fix games that overrun an IOP buffer | An IOP-side fix for games that overrun an IOP buffer. | **Neutrino only** (`-gc=7`) |
+| 8 | Slow Reads | Accurate Reads at the speed of a CD (about 900 KB/s), for DVD games whose sound breaks under Mode 1\. | **OPL core only** |
+| 9 | Seek Delay | Waits as long as a disc drive seeks (about 60 to 400 ms, by distance) before a read that jumps, for games that crash or lose sound on fast devices. Always on for Tales of the Abyss (USA). | **OPL core only** |
+| 10 | Neutrino only — fast disc reads | Can help games that stutter or load slowly. | **Neutrino only** (`-gc=0`) |
 
 **i How -gc is built for Neutrino**
 
-When the Loader Core is Neutrino, OPL converts the compatibility bitmask to Neutrino's
-`-gc=<value>` format, forwarding modes 1, 2, 3, 5, and 7 (mode 4 and mode 6 have
-no Neutrino equivalent and are silently skipped).
+RiptOPL passes modes 3, 7 and 10 to Neutrino as `-gc=3`, `7` and `0`; the others do
+nothing there. Neutrino applies them from v1.9.0-beta5 on. The NULD Neutrino in the RetroAchievements kits is older and
+ignores them, but with it Mode 6 switches off the [in-game reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset).
 
 <a name="dma-mode"></a>
 
@@ -164,7 +174,7 @@ on-screen editor.
 
 ### Per-game parental lock
 
-Set a password under General \& System → Security, then enable **Parental Lock** in the game's Compatibility settings and save. The stored `$ParentalLock=1` prompts for each PS2 launch, including Favorites and Last Played. Unlocking settings does not authorize later game launches. Test Changes checks a stored lock before applying an unsaved unlock, and saving/removing a stored lock also needs authorization. With no configured password, the saved game lock warns but is not effective. See [parental-lock behavior](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#parental-lock).
+Set a password under Settings → System → General, then enable **Parental Lock** in the game's Compatibility settings and save. The stored `$ParentalLock=1` prompts for each PS2 launch, including Favorites and Last Played. Unlocking settings does not authorize later game launches. Test Changes checks a stored lock before applying an unsaved unlock, and saving/removing a stored lock also needs authorization. With no configured password, the saved game lock warns but is not effective. See [parental-lock behavior](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#parental-lock).
 
 <a name="vmc"></a>
 
@@ -280,15 +290,16 @@ will be silently ignored at launch.
 | --- | --- | --- |
 | Neutrino Launch Args | Greyed (never read) | **Active** |
 | Neutrino Video picker | Greyed (never read) | **Active** |
-| Mode 4 — Skip Videos | **Active** | Greyed (no Neutrino equivalent) |
-| Mode 6 — Disable IGR | **Active** | Greyed (no Neutrino equivalent) |
-| Mode 7 — Fix IOP buffer overrun | Greyed (no OPL effect) | **Active** |
+| Virtual Hard Drive | Greyed (never read) | **Active** |
+| Modes 1, 2, 4, 5, 6, 8 and 9 | **Active** | Greyed |
+| Mode 3 — Unhook Syscalls | **Active** | **Active** |
+| Modes 7 and 10 | Greyed | **Active** |
 | Cheats panel | **Active** | **Active** (PS2RD Cheat Image row greyed) |
 | GSM panel | **Active** | Shows "not used with Neutrino core" |
 | PADEMU / Pad Macro panels | **Active** | Shows "not used with Neutrino core" |
 | OSD Language panel | **Active** | Shows "not used with Neutrino core" |
 | VMC panel | **Active** | **Active** (via -mc0/-mc1) |
-| Loader Core selector | **Active** where supported | **Active** where supported; on UDPBD and UDPFS (Files and IMG), Default means Neutrino, and locked away from Neutrino for HTTP, PC Card CF and PS1 |
+| Loader Core selector | **Active** where supported | **Active** where supported; in RetroAchievements editions Default means Neutrino on UDPFS (Files and IMG); locked away from Neutrino for HTTP, PC Card CF and PS1 |
 
 **i PS1 games**
 
@@ -361,10 +372,9 @@ $AltStartup       override ELF path at boot
 
 Each mode maps to a power-of-two bit: Mode 1 \= `0x01`, Mode 2 \= `0x02`,
 Mode 3 \= `0x04`, Mode 4 \= `0x08`, Mode 5 \= `0x10`,
-Mode 6 \= `0x20`, Mode 7 \= `0x40`. They are OR'd together into a single integer.
-For example, enabling Mode 1 \+ Mode 3 gives `$Compatibility=5`. When the Loader Core is
-Neutrino, OPL converts this to a `-gc=` value by forwarding only modes 1, 2, 3, 5, and 7
-(modes 4 and 6 have no Neutrino equivalent).
+Mode 6 \= `0x20`, Mode 7 \= `0x40`, Mode 8 \= `0x80`, Mode 9 \= `0x100`,
+Mode 10 \= `0x200`. They are OR'd together into a single integer. For example, enabling Mode 1 \+ Mode 3
+gives `$Compatibility=5`.
 
 
 
@@ -381,5 +391,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/per-game-settings.html).
+Source: [per-game-settings.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

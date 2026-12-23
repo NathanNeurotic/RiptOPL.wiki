@@ -52,8 +52,8 @@ memory-card, BDM, MMCE, HDD and network filesystem acceptance remains separate.
 page or All Games is on, or Sort Games is **Last played**. It is saved the same way, one write in place. A `recents.bin` the device cannot read is never
 replaced; one that reads but is cut short or not understood is replaced by the next launch, as the
 list is rebuilt by playing.
-See [Game library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference) for what reads it. NOT TESTED on hardware.
+See [Game library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference) for what reads it.
 
 ---
 
-Source: [docs/FAVORITES-STORAGE.md @ 784fda7b3434](https://github.com/NathanNeurotic/RiptOPL/blob/784fda7b34341f52274843509bef660fa14041d3/docs/FAVORITES-STORAGE.md).
+Source: [docs/FAVORITES-STORAGE.md @ 89f0747719dc](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/docs/FAVORITES-STORAGE.md).

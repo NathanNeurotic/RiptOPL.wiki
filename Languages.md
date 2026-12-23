@@ -97,7 +97,7 @@ RiptOPL supports [Unicode/CJK glyph fallback](https://github.com/NathanNeurotic/
 
 ## Choosing a language
 
-**Settings → Language** contains the single menu-language picker and the **OSD Defaults** action. Select a language, then choose **Save Changes** on the Settings index. Earlier builds exposed the same menu-language picker under Interface and General \& System.
+**Settings → System → Language** contains the menu-language picker and the **OSD Defaults** action. Select a language, then press **Start** to save.
 
 **Discovery happens as devices become available**
 
@@ -114,8 +114,8 @@ Two different things are called "language" in RiptOPL:
 
 | Setting | What it changes |
 | --- | --- |
-| **Language** (*Settings → Language*) | The language of **RiptOPL's own menus**. This page. |
-| **OSD Settings** (Triangle on a game, or Settings → Language → OSD Defaults) | The language, TV aspect and video mode **handed to the game at launch** — it changes what the *game* sees, not what RiptOPL shows. It does not change the menu language or the console's saved OSDSYS settings. OPL core only; not available under Neutrino. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings). |
+| **Language** (*Settings → System → Language*) | The language of **RiptOPL's own menus**. This page. |
+| **OSD Settings** (Triangle on a game, or Settings → System → Language → OSD Defaults) | The language, TV aspect and video mode **handed to the game at launch** — it changes what the *game* sees, not what RiptOPL shows. It does not change the menu language or the console's saved OSDSYS settings. OPL core only; not available under Neutrino. See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings). |
 
 <a name="rtl-cjk"></a>
 
@@ -171,5 +171,5 @@ download the language pack that goes with your build.
 
 ---
 
-Source: [languages.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/languages.html).
+Source: [languages.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/languages.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/languages.html).

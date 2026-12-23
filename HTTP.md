@@ -56,7 +56,7 @@ On the PC, run an HTTP server meeting the profile above, with your ISOs under it
 and put a `games.csv` beside them. [Docmine17](https://github.com/Docmine17)'s `http_server.py` does exactly this and defaults to
 port **1100**.
 
-On the console, set **Network Connectivity** to **Manual** or **Auto** in **Game Sources** and the **Protocol** under it to **HTTP**, then open **Settings → Network**:
+On the console, set **Network Connectivity** to **Manual** or **Auto** under **Settings → Devices → Start modes**, then open **Settings → Network**:
 
 | Row | What it is |
 | --- | --- |
@@ -224,5 +224,5 @@ then reports a disc error. It will not sit there reconnecting forever.
 
 ---
 
-Source: [http.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/http.html).
+Source: [http.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/http.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/http.html).

@@ -18,7 +18,7 @@ Early Japanese PS2 with PC CARD and a compatible CF/ATA bridge. Eligible ROM ver
 
 1. Launch RiptOPL from a physical memory card or independent device. Avoid inheriting PC CARD ownership from another launcher.
 2. Use MBR FAT32 or exFAT, with a known-good ISO under `DVD/` or `CD/`. Standard `ART/` and `CFG/` folder naming also applies.
-3. Enable **PC CARD CF (experimental)** in Game Sources. It defaults to off. For initial testing leave HDD and network sources disabled; save settings and cold-restart.
+3. Enable **PC CARD CF (experimental)** under Settings → Devices → Start modes. It defaults to off. For initial testing leave HDD and network sources disabled; save settings and cold-restart.
 4. Use the distinct CF/BDM game source and the native PS2 core. Use a physical memory card; remove any assigned CF VMC.
 5. Record cold/repeat boot, game/FMVs, Mode 6, IGR exit/relaunch, refresh and any adapter errors separately on each model.
 
@@ -43,5 +43,5 @@ Read the [technical notes](https://github.com/NathanNeurotic/RiptOPL/wiki/PC-CAR
 
 ---
 
-Source: [pc-card-cf.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/pc-card-cf.html).
+Source: [pc-card-cf.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/pc-card-cf.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/pc-card-cf.html).

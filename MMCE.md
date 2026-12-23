@@ -30,9 +30,9 @@ preferred for reliability.
 Insert the SD2PSX or MemCard PRO2 (with the SD card loaded) into a memory-card slot. Boot the PS2 and launch
 RiptOPL. OPL will detect the MMCE device automatically when MMCE Start Mode is set to **Auto**.
 
-### Enable MMCE in Game Sources
+### Turn MMCE on
 
-Open **Game Sources** from RiptOPL's Settings screen. Find the **MMCE Start Mode** option and set it to
+Open **Settings → Devices → Start modes**. Find the **MMCE Start Mode** option and set it to
 **Auto** (detects and mounts on boot) or **Manual** (shows the MMCE tab but only mounts when you navigate
 to it). Save settings. The **MMCE Games** tab appears in the game list once the device is detected.
 
@@ -73,7 +73,7 @@ Physical Slot 1 is `mmce0:/` and physical Slot 2 is `mmce1:/`. In
 
 ## Where the MMCE settings live
 
-**MMCE Start Mode** is in **Settings → Game Sources**, alongside the other device start
+**MMCE Start Mode** is in **Settings → Devices → Start modes**, alongside the other device start
 modes. Everything else is on the **MMCE Settings** screen, opened from the **MMCE Settings** row just
 below it: **IGR Bootcard Slot(s)**, **Send GameID on Launch**,
 **Wait cycles after /ACK low**, **Use timeout alarms** and **MMCE Prefix Path**.
@@ -90,7 +90,7 @@ Controls when OPL loads the MMCE driver and shows a library page for each detect
 | **Manual** | Tab is shown; driver loads when you navigate to the MMCE tab for the first time. |
 | **Auto** | Driver loads at boot and the tab is shown immediately if a device is detected. |
 
-Every device in Game Sources ships **Off**: a fresh install boots to the start menu with no tabs, and
+Every device ships **Off**: a fresh install boots to the start menu with no tabs, and
 you enable exactly what your rig has. A saved config overrides the shipped default on load.
 
 <a name="slot"></a>
@@ -103,7 +103,7 @@ RiptOPL detects both MMCE cards automatically and shows their games on separate 
 
 ### MMCE Prefix Path
 
-*(On the **MMCE Settings** screen, opened from Game Sources.)* An optional sub-path appended after the device root before OPL looks for game folders.
+*(On the **MMCE Settings** screen.)* An optional sub-path appended after the device root before OPL looks for game folders.
 Useful when your SD card serves multiple purposes and you want to keep OPL files in a subdirectory — for example, setting the prefix to
 `OPL` causes OPL to look for games in `mmce0:/OPL/DVD/` instead of
 `mmce0:/DVD/`. Leave blank (the default) to use the root of the SD card.
@@ -112,14 +112,16 @@ Useful when your SD card serves multiple purposes and you want to keep OPL files
 
 ### Send GameID on Launch
 
-Choose **0** for physical Slot 1, **1** for physical Slot 2, **Both** for both cards, or **Off** (the default). For example, launch an ISO from Slot 2 and choose **0** to switch the save card in Slot 1 to the game's profile. The adapter must be configured to accept Game ID changes.
+Choose **1** for Slot 1, **2** for Slot 2, **Both** for both cards, or **Off** (the default). For example, launch an ISO from Slot 2 and choose **1** to switch the save card in Slot 1 to the game's profile. The adapter must be configured to accept Game ID changes.
 
-sd2psXtd starts the card switch a moment after it is asked, so a launch could start the game while the card
-was still switching (reported as a Burnout 3 hang). RiptOPL now waits up to 2 seconds to see the card go
-busy, then shows *The MMCE is getting this game's memory card ready (N s)* until it is done, up to
-180 seconds. **START** launches at once. A failed busy query never counts as ready; three in a row end the
-wait and the launch goes ahead. The bundled mmceman also takes upstream fix `21dbc0a` ("don't block
-mc1"), pinned at `de28936f`. Credit: [akilluminati47](https://gitlab.com/akilluminati247); NOT TESTED on hardware.
+RiptOPL sends the ID and starts the game, whichever device the game is on, on both PS2 cores and for Ember
+games. It does not wait for the card to switch, and apps start without asking the card at all. POPSTARTER
+games do not send the ID, because POPSTARTER loads its drivers from the memory card.
+
+One kind of launch can still wait: a PS2 game stored on the MMCE card itself, with either core, if the card does not
+answer at that moment or a VMC set for the game cannot be opened. The wait is shown on screen, and
+**START** ends it. See [Launch Diagnostics](https://github.com/NathanNeurotic/RiptOPL/wiki/Launch-Diagnostics-Guide). Credit for the busy
+wait: [akilluminati47](https://gitlab.com/akilluminati247).
 
 <a name="igr"></a>
 
@@ -133,23 +135,32 @@ The **IGR Bootcard Slot(s)** setting controls which slot receives the IGR comman
 
 | Value | Behaviour |
 | --- | --- |
-| **NONE** | No IGR command sent on reset (MMCE IGR disabled). |
-| **0** | Send the switch-to-bootcard command to slot 0 (memory-card slot 1\) on reset. |
-| **1** | Send the switch-to-bootcard command to slot 1 (memory-card slot 2\) on reset. |
-| **BOTH** | Send the command to both slots on reset. Default (3 internally). |
+| **Off** | No command is sent on reset. |
+| **1** | The card in memory-card Slot 1 goes back to its boot card on reset. |
+| **2** | The card in memory-card Slot 2 goes back to its boot card on reset. |
+| **Both** | Both cards do (default). |
 
 **IGR only works when MMCE mode is enabled**
 
 The MMCE IGR module (`mmceigr.irx`) is loaded alongside the MMCE driver on reset whenever IGR Bootcard
-Slot(s) is set to anything other than **NONE**. If MMCE Start Mode is Off but you still want IGR, set the
+Slot(s) is set to anything other than **Off**. If MMCE Start Mode is Off but you still want IGR, set the
 Slot(s) value — OPL will load the MMCE driver at launch specifically to support it.
+
+<a name="load-bootcard"></a>
+
+### Load MMCE BootCard
+
+**Load MMCE BootCard** in the Start menu does the same at once, without a reset. It switches the cards
+chosen under **IGR Bootcard Slot(s)**, or both while that is Off, and says *BootCard loaded*, or
+*No MMCE card answered* if there is none. Use it after leaving a game, before an app that should see
+your boot card's files. The row is there while the MMCE page or **Send GameID on Launch** is on.
 
 <a name="advanced-settings"></a>
 
 ## Advanced MMCE Settings
 
 These settings tune the low-level timing and locking behaviour of the MMCE driver. RiptOPL ships
-known-good defaults — **Wait Cycles \= 5** and **Use Timeout Alarms \= ON** — which run cleanly on the vast
+known-good defaults — **Wait cycles after /ACK low \= 5** and **Use timeout alarms \= On** — which run cleanly on the vast
 majority of SD2PSX and MemCard PRO2 hardware. The aggressive 0-cycles \+ alarms-OFF pairing is the perf extreme the
 in-app hints warn about (a slow late-slim SD2PSX can lose the very first SIO2 handshake and freeze at the first
 read), so the fork even has a one-time migration that lifts an existing 0/0 config back to 5/ON. Adjust these only
@@ -202,11 +213,10 @@ Per-game [Neutrino](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino) is 
 
 When **Send GameID on Launch** is enabled, the MMCE device switches the emulated memory-card
 view for the selected game. If the Neutrino install is on that same slot's `mcN:` view,
-the switch would replace the filesystem holding `neutrino.elf`, `config/` and
-`modules/` before the handoff finishes. RiptOPL detects this collision and protects the
-launch by **skipping that GameID switch** (and showing a warning), so the per-game card image is
-not applied for that launch. The MMCE mass-storage path `mmceN:` is not affected by the
-card switch; keeping Neutrino there allows both Neutrino and per-game GameID switching to work.
+the switch can take `neutrino.elf`, `config/` and `modules/` away before
+the handoff finishes. RiptOPL shows a warning and sends the ID anyway. The MMCE mass-storage path
+`mmceN:` is not affected by the card switch: keep Neutrino there, or on another device, and both
+Neutrino and the per-game card work.
 
 With **Neutrino Path** left at *\<not set\>*, RiptOPL checks the active game's
 prefix and bare device root, then `mc0:`/`mc1:`, so a copy on the MMCE game
@@ -236,7 +246,7 @@ See [ZSO Format](https://github.com/NathanNeurotic/RiptOPL/wiki/ZSO) for details
 - The config file (`settings_riptopl.cfg`) can be stored on the MMCE card. OPL probes MMCE before
   BDM devices during config discovery, so an MMCE-resident config is found reliably.
 - MMCE is **not** MX4SIO. If your adapter uses the MX4SIO driver (rather than the [bbsan2k](https://github.com/bbsan2k) MMCE protocol),
-  it mounts as `massN:` via BDM — enable it with the USB/MX4SIO toggle in Game Sources, not the
+  it mounts as `massN:` via BDM — enable it with the USB/MX4SIO toggle under Settings → Devices, not the
   MMCE Start Mode. See [USB / MX4SIO / iLink](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink).
 
 **What is the MMCE protocol and how does it differ from MX4SIO?**
@@ -261,5 +271,5 @@ save.
 
 ---
 
-Source: [mmce.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/mmce.html).
+Source: [mmce.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/mmce.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/mmce.html).

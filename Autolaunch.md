@@ -38,7 +38,7 @@ game starts sooner. Use it only when the game and the settings are on the intern
 
 The `ata`, `bdm` and `mini` launch modes use the same **Send GameID on Launch**
 and **IGR Bootcard Slot(s)** settings as the menu. GameID is off by default.
-Select the physical slot under **Game Sources -> MMCE Settings** and save before
+Select the physical slot under **Settings → Devices → Start modes → MMCE Settings** and save before
 launching from an external menu. An MMCE game library is not required.
 The barcode setting for Pixel FX is independent.
 
@@ -178,4 +178,4 @@ so nothing needs deleting; remove the file only to test a true first run.
 
 ---
 
-Source: [docs/AUTOLAUNCH-GLOBAL-SETTINGS.md @ 784fda7b3434](https://github.com/NathanNeurotic/RiptOPL/blob/784fda7b34341f52274843509bef660fa14041d3/docs/AUTOLAUNCH-GLOBAL-SETTINGS.md).
+Source: [docs/AUTOLAUNCH-GLOBAL-SETTINGS.md @ 89f0747719dc](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/docs/AUTOLAUNCH-GLOBAL-SETTINGS.md).

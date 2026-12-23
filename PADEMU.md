@@ -19,7 +19,7 @@ PADEMU is compiled in by default, so stock builds have it.
 ## Setting it up
 
 PADEMU is configured per game: Triangle on a title → **Controller Emulation**. The first row, **Settings
-Mode**, chooses between **Global** (follow the defaults set in *Settings → Controller Settings →
+Mode**, chooses between **Global** (follow the defaults set in *Settings → Controller →
 Controller Emulation*) and **Per Game**
 (this title's own settings). See [Per-game Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Per-Game-Settings).
 
@@ -98,5 +98,5 @@ Emulation itself is on.
 
 ---
 
-Source: [pademu.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/pademu.html).
+Source: [pademu.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/pademu.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/pademu.html).

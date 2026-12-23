@@ -5,7 +5,7 @@ title from every connected device into one list — no matter which drive it liv
 
 **Favorites Page Start Mode ships Off**
 
-The Favorites tab ships **Off** under **Settings → Game Sources → Favorites Page Start Mode** — set it to
+The Favorites tab ships **Off** under **Settings → Devices → Start modes → Favorites Page Start Mode** — set it to
 **Manual** or **Auto** before the tab appears and R3 does anything. Use **Manual** to show the tab and
 control it yourself, **Auto** to have OPL manage it the same way it manages other device tabs, or
 **Off** to hide the tab and disable R3 entirely.
@@ -16,7 +16,7 @@ control it yourself, **Auto** to have OPL manage it the same way it manages othe
 
 ### Enable the Favorites tab
 
-Open **Settings → Game Sources** and set **Favorites Page Start Mode** to **Manual** (or **Auto**).
+Open **Settings → Devices → Start modes** and set **Favorites Page Start Mode** to **Manual** (or **Auto**).
 Save settings. A **Favorites** tab now appears alongside your device pages.
 
 ### Star a game
@@ -110,9 +110,9 @@ for the precedence and recovery rules.
 
 <a name="game-sources"></a>
 
-## Game Sources option
+## The start mode
 
-Favorites has one enable/startup option in **Settings → Game Sources**:
+Favorites has one enable/startup option in **Settings → Devices → Start modes**:
 
 | Setting | Values | Notes |
 | --- | --- | --- |
@@ -141,7 +141,7 @@ an existing valid saved shelf is preserved. Press **L3** to cycle through:
 **All Games turns this page into every game**
 
 With
-**Settings → Game Sources → All Games List** on, this page lists every game of every started device,
+**Settings → Library → Lists → Library** set to **All Games List**, this page lists every game of every started device,
 not just the starred ones, and L3 cycles All, PS2, PS1, Apps, Favorites and Recent. R3 still stars and
 unstars rows in place. See [Game Library](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library) for All Games, Recent, Sort Games,
 Random Game, Hide Game and Delete. Credit: [akilluminati47](https://gitlab.com/akilluminati247); NOT TESTED on hardware.
@@ -214,5 +214,5 @@ because the launch path proxies to the source device entry with all its settings
 
 ---
 
-Source: [favourites.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/favourites.html).
+Source: [favourites.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/favourites.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/favourites.html).

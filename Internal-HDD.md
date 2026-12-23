@@ -112,7 +112,7 @@ HDL-Dump writes the game directly into a new APA partition on the PS2's HDD. Dis
 
 ### Enable HDD mode in RiptOPL
 
-In **Game Sources**, set **HDD (APA) Start Mode** to Manual or Auto. On the next boot the game list appears as the
+In **Settings → Devices → Start modes**, set **HDD (APA) Start Mode** to Manual or Auto. On the next boot the game list appears as the
 **HDD Games** tab.
 
 **Can I use the old HDL server instead of NBD?**
@@ -197,7 +197,7 @@ do not reformat an otherwise readable disk solely because its games are absent f
 
 ### Enable Internal HDD (exFAT)
 
-In **Settings → Game Sources**, turn **Internal HDD (exFAT)** on and set **BDM Devices Start Mode** to Manual or Auto. On the next boot (or scan) the exFAT HDD mounts into
+In **Settings → Devices → Start modes**, turn **Internal HDD (exFAT)** on and set **BDM Devices Start Mode** to Manual or Auto. On the next boot (or scan) the exFAT HDD mounts into
 the `massN:` namespace and an **HDD Games** tab appears in the game list.
 
 ### Copy your games
@@ -256,7 +256,7 @@ combined with PS2 rows, or pinned by itself.
 
 POPSTARTER's stock driver only reads FAT32, so booting a PS1 game from the exFAT HDD needs the
 **HDD (exFAT)** BDMA driver modules equipped. RiptOPL does this **automatically by default**: the
-**VCD BDMA Apply on Launch** toggle (in **Settings → PS Emulation Settings**) ships **On**, and each time you launch
+**VCD BDMA Apply on Launch** toggle (in **Settings → PS1 Games → Drivers**) ships **On**, and each time you launch
 a VCD it auto-equips that title's matching exFAT driver pair — copying the correct BDMAssault modules onto
 `mc?:/POPSTARTER/` for you — right before boot. You do not need to touch anything.
 
@@ -264,7 +264,7 @@ a VCD it auto-equips that title's matching exFAT driver pair — copying the cor
 
 The manual **BDMA Source** / **BDMA Mode** pickers are hidden while **VCD BDMA Apply on Launch** is On.
 If you turn that toggle **Off** to manage the equip yourself, they appear on the same
-**Settings → PS Emulation Settings** page — set **BDMA Mode** to **HDD (exFAT)** and
+**Settings → PS1 Games → Drivers** page — set **BDMA Mode** to **HDD (exFAT)** and
 **BDMA Source** to **Internal HDD** (the source identifies your drive by its `ata` driver and
 reads its `POPS/usbd.irx.ata` \+ `POPS/usbhdfsd.irx.ata`).
 
@@ -352,7 +352,7 @@ hardware power-cut test yet.
 | PS1 support | `__.POPS*` (POPSTARTER) and `__.EMBER*` (Ember) APA partitions | `POPS/` \+ BDMA equip, and/or `EMBER/` |
 | Fragmentation risk | HDLoader game partitions use their own layout; PFS support files and VMCs have separate mapping limits | Yes — add files one at a time |
 | Tool ecosystem | HDL-Dump, pfs-shell, uLaunchELF | Any PC file manager |
-| Enable in RiptOPL | Game Sources → HDD (APA) Start Mode | Game Sources → Internal HDD (exFAT) |
+| Enable in RiptOPL | Settings → Devices → Start modes → HDD (APA) Start Mode | Settings → Devices → Start modes → Internal HDD (exFAT) |
 
 <a name="notes"></a>
 
@@ -396,7 +396,7 @@ Use a disk exposing **512-byte logical sectors**. A 512e disk has 4 KiB physical
 
 1. Create an MBR or GPT partition table and an exFAT volume on your PC. Use the formatter's **Default** allocation-unit size.
 2. Create `DVD` and `CD` at the volume root. Put DVD game images in `DVD/` and CD game images in `CD/`. For example, `DVD/SLUS_203.12.Game Name.iso` follows the established OPL naming format. Keep the complete image rather than splitting it for FAT32's file-size limit.
-3. In **Settings → Game Sources**, enable **BDM Devices Start Mode** and **Internal HDD (exFAT)**. The separate **HDD (APA) Start Mode** controls APA game partitions; it is not required to enumerate a plain exFAT disk.
+3. In **Settings → Devices → Start modes**, enable **BDM Devices Start Mode** and **Internal HDD (exFAT)**. The separate **HDD (APA) Start Mode** controls APA game partitions; it is not required to enumerate a plain exFAT disk.
 4. Leave **BDM Prefix Path** empty when `CD/` and `DVD/` are at the root. A prefix of `OPL` instead searches `OPL/CD/` and `OPL/DVD/`. The prefix applies to BDM sources, so check its effect on other attached devices too.
 5. Open the HDD (exFAT) BDM game list. The default startup page only chooses which list opens first; it does not move games between the APA and BDM lists. Save settings when the setup is correct.
 
@@ -472,5 +472,5 @@ The fixes in [PR #894](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/89
 
 ---
 
-Source: [hdd.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/hdd.html).
+Source: [hdd.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/hdd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/hdd.html).

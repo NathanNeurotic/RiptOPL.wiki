@@ -65,7 +65,7 @@ A successful retry after several changes does not establish which change fixed i
 Hold `Triangle` \+ `Cross` while RiptOPL initializes to force **480p for the menu**.
 The display and connection must accept that signal. On a TV that only takes interlaced signals (a CRT,
 for example), hold `Triangle` \+ `Circle` instead: it forces **Auto**, the region's
-interlaced mode. Once visible, select a suitable mode under **Interface**, save, and retry. Holding
+interlaced mode. Once visible, select a suitable mode under **Settings → Display → Screen**, save, and retry. Holding
 `START` skips saved configuration and uses defaults.
 
 Changing the video mode can't strand you this way: keeping a new mode takes a **hold** of Accept
@@ -107,7 +107,7 @@ Work down this ladder; each step isolates a different stage:
 
 ### Does the device page appear at all?
 
-If not, it's the device enables, not VCD. Every device ships **OFF** on a fresh install, so check **Game Sources** first: USB/MX4SIO/iLink need their own toggles on *and* **BDM Devices Start Mode** set to Manual or Auto, and the **internal exFAT** page additionally needs **Internal HDD (exFAT)** ON. The two internal-HDD backends are **no longer mutually exclusive** — APA (HDD start mode) and exFAT/BDM-ATA may both be enabled at once, since one shared ATA stack serves both, so leaving APA on does not suppress the exFAT page.
+If not, it's the device enables, not VCD. Every device ships **OFF** on a fresh install, so check **Settings → Devices → Start modes** first: USB/MX4SIO/iLink need their own toggles on *and* **BDM Devices Start Mode** set to Manual or Auto, and the **internal exFAT** page additionally needs **Internal HDD (exFAT)** ON. The two internal-HDD backends are **no longer mutually exclusive** — APA (HDD start mode) and exFAT/BDM-ATA may both be enabled at once, since one shared ATA stack serves both, so leaving APA on does not suppress the exFAT page.
 
 ### Do PS2 ISOs list from the device?
 
@@ -222,7 +222,7 @@ RiptOPL resolves the **BDMA Source** by its block-device **driver**, not by scan
 
 ### Re-apply the equip
 
-With the files in place, open **Settings → PS Emulation Settings** — the BDMA rows are on that page, not on General \& System — set **BDMA Source** / **BDMA Mode**, and save. (The two manual pickers are hidden while **VCD BDMA Apply on Launch** is ON, because that option equips automatically; turn it off to set them by hand.) RiptOPL will copy the modules to `mc?:/POPSTARTER/` and record the equipped state in a marker file (compatible with POPSLoader).
+With the files in place, open **Settings → PS1 Games → Drivers** and set **BDMA Source** / **BDMA Mode**, and save. (The two manual pickers are hidden while **VCD BDMA Apply on Launch** is ON, because that option equips automatically; turn it off to set them by hand.) RiptOPL will copy the modules to `mc?:/POPSTARTER/` and record the equipped state in a marker file (compatible with POPSLoader).
 
 **What exactly does "equipping" BDMA do?**
 
@@ -238,10 +238,10 @@ POPSTARTER's built-in path handles ordinary USB FAT32; the other supported block
 
 **Fix:** First distinguish a pinned view from missing content:
 
-- If **PS2/PS1 Game Display** is **PS2** or **PS1**, L3 is completely disabled by design — no hint, sound, notification, pause, or response. Choose **Both (L3)** or **Mixed** on either **Interface** or **PS Emulation Settings** to enable an L3 ring.
+- If **PS2/PS1 Game Display** is **PS2** or **PS1**, L3 is completely disabled by design — no hint, sound, notification, pause, or response. Choose **Both (L3)** or **Mixed** under **Settings → Library → Lists** to enable an L3 ring.
 - Under **Both (L3)**, L3 switches PS2 / PS1. Under **Mixed**, it cycles Mixed / PS2 / PS1. A setting change queues the affected lists automatically; a separate restart is not required.
 - If the PS1 list still appears empty, confirm the `*.VCD` files are in a `POPS/` folder at the device root (USB / MMCE / MX4SIO / iLink), in the share's game folder on SMB (under the ETH prefix if one is set), or, for the internal APA HDD, inside the correct `__.POPS` / `__.POPS0`–`__.POPS9` partitions. Ember games belong in `EMBER/games/<Game Name>/` (on APA, inside a `__.EMBER` / `__.EMBER0`–`__.EMBER9` partition), and a game folder with no `.cue`, `.exe` or `.bin` at its top level is skipped. Files in any other location are not scanned.
-- For exFAT HDD, confirm **Internal HDD (exFAT)** is enabled in **Game Sources** and that the HDD has mounted — the game list should show an **HDD Games** entry. VCDs on the exFAT HDD live in `massN:/POPS/`, Ember games in `massN:/EMBER/games/`.
+- For exFAT HDD, confirm **Internal HDD (exFAT)** is enabled under **Settings → Devices → Start modes** and that the HDD has mounted — the game list should show an **HDD Games** entry. VCDs on the exFAT HDD live in `massN:/POPS/`, Ember games in `massN:/EMBER/games/`.
 
 **PS1 over UDPFS versus UDPBD**
 
@@ -397,5 +397,5 @@ Neutrino is a game-loading core; RiptOPL can launch it or use OPL's native core.
 
 ---
 
-Source: [troubleshooting.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/troubleshooting.html).
+Source: [troubleshooting.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/troubleshooting.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/troubleshooting.html).

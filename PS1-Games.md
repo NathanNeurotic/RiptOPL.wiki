@@ -49,7 +49,7 @@ covers, favorites, and per-game settings — rather than separate device tabs.
 
 ## PS2/PS1 Game Display
 
-The picker is on **Settings → Interface**. It is one global setting for every device
+The picker is on **Settings → Library → Lists**. It is one global setting for every device
 page:
 
 | Value | Behavior |
@@ -105,7 +105,7 @@ RiptOPL equip failure from a POPSTARTER/BDMA runtime failure after handoff.
 
 RiptOPL looks for `POPSTARTER.ELF` in a fixed order:
 
-1. **Settings → PS Emulation Settings → POPSTARTER.ELF Path**, when it is set. It is a full
+1. **Settings → PS1 Games → POPSTARTER → POPSTARTER.ELF Path**, when it is set. It is a full
    path on any device, for example `mmce0:/POPS/POPSTARTER.ELF` or
    `usb:/POPS/POPSTARTER.ELF`; the device aliases are the ones listed for the
    [Neutrino Path](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino#neutrino-device). The editor takes the whole path.
@@ -170,7 +170,7 @@ Ember games stay in the list even when `ember.elf` is missing or misnamed, so yo
 ### Ember settings
 
 Ember reads an optional `settings.txt`. RiptOPL can write it for you from five rows on
-**Settings → PS Emulation Settings**, and four more per game:
+**Settings → PS1 Games → Ember**, and four more per game:
 
 | Row | Values | Written to |
 | --- | --- | --- |
@@ -231,7 +231,7 @@ not reset the IOP, so it needs no BDMA equip and no memory-card driver pair on a
 | --- | --- |
 | `ember.elf` | Ember itself, shipped in the release's `EMBER/` folder |
 | `bios.bin` | **Your own** 512 KB PS1 BIOS; never shipped |
-| `settings.txt` | Ember's global settings; RiptOPL writes the PS Emulation Settings rows here |
+| `settings.txt` | Ember's global settings; RiptOPL writes the rows of Settings → PS1 Games → Ember here |
 | `games/<Game Name>/` | One folder per game holding its `*.cue`, `*.exe` or `*.bin` (top level only, no subfolders). The folder name is the title and the settings key; artwork tries the disc ID first, then the folder name |
 | `games/<Game Name>/discs.txt` | Optional: the CUE files of a multi-disc game, in disc order |
 | `games/<Game Name>/settings.txt` | Per-game Ember settings, written by **Ember Game Settings** |
@@ -314,8 +314,8 @@ configuration it uses PS2 `192.168.1.10/24` and server discovery. The server mus
 subnet: the driver does not route through the gateway. USB `mass:/POPS/` config files from the Alpha
 driver are no longer read.
 
-**RiptOPL setup:** open **POPSTARTER Network Settings** (on **Settings → PS Emulation
-Settings** or **Settings → Network**) and choose **POPS UDPFS Network Settings**. It edits the
+**RiptOPL setup:** open **POPSTARTER Network Settings** (on **Settings → PS1 Games →
+POPSTARTER**) and choose **POPS UDPFS Network Settings**. It edits the
 effective memory-card files, shows where they are, and asks before replacing them; server `0.0.0.0`
 selects discovery. A file on MC0 wins over its MC1 counterpart. Saving checks the original and the
 replacement and keeps a backup without relying on memory-card rename; if a restore fails, recover the
@@ -343,7 +343,7 @@ license notices and verified hashes accompany the drivers in `POPS/UDPFS-NOTICES
 
 POPSTARTER's stock driver handles ordinary USB FAT32. USB exFAT and the MX4SIO, MMCE, ATA and
 iLink transports need matching external block-device modules (the BDMAssault / "BDMA" drivers). RiptOPL
-*equips* them onto your memory card from **Settings → PS Emulation Settings** — you supply the module
+*equips* them onto your memory card from **Settings → PS1 Games → Drivers** — you supply the module
 files. RiptOPL uses `mc0:/POPSTARTER/` for BDMA whenever Slot 1 has a card, creating the folder there when needed. It uses `mc1:/POPSTARTER/` only when Slot 1 is empty. **VCD BDMA Apply on Launch**
 ships **On**, so by default the matching pair is equipped automatically immediately before each VCD
 launch and the manual **BDMA Source** / **BDMA Mode** pickers stay hidden; turn it **Off** to
@@ -385,7 +385,7 @@ POPSTARTER should use:
 | **USB (exFAT)** | Equips the USB exFAT BDMAssault modules. |
 | **MX4SIO (exFAT)** | Equips the MX4SIO exFAT BDMAssault modules. |
 | **MMCE (exFAT)** | Equips the MMCE exFAT BDMAssault modules. |
-| **HDD (exFAT)** | Equips the internal ATA HDD BDMAssault modules. Requires *Internal HDD (exFAT)* enabled in Game Sources. |
+| **HDD (exFAT)** | Equips the internal ATA HDD BDMAssault modules. Requires *Internal HDD (exFAT)* enabled under Settings → Devices. |
 | **iLink** | Equips the iLink / IEEE 1394 BDMAssault modules from the `.ilink` pair. |
 
 ### BDMA Source
@@ -412,12 +412,12 @@ device you will select as the Source (USB, MX4SIO, MMCE, iLink, or the internal 
 
 ### Turn VCD BDMA Apply on Launch off
 
-In **Settings → PS Emulation Settings**, set **VCD BDMA Apply on Launch** to **Off**. The
+In **Settings → PS1 Games → Drivers**, set **VCD BDMA Apply on Launch** to **Off**. The
 **BDMA Source** and **BDMA Mode** pickers are hidden while it is On (the default).
 
 ### Set BDMA Source
 
-In **Settings → PS Emulation Settings**, set **BDMA Source** to the device that holds the
+In **Settings → PS1 Games → Drivers**, set **BDMA Source** to the device that holds the
 module files.
 
 ### Set BDMA Mode
@@ -439,14 +439,14 @@ POPSTARTER will use the new modules on next launch.
 
 PS1 games on an SMB share need POPSTARTER's own network config
 (`IPCONFIG.DAT` \+ `SMBCONFIG.DAT`) on the memory card, plus its SMB
-modules. Edit those files from **POPSTARTER Network Settings**, on **Settings → PS Emulation
-Settings** or **Settings → Network**. The screen shows what the files on the memory card already
+modules. Edit those files from **POPSTARTER Network Settings**, on **Settings → PS1 Games →
+POPSTARTER**. The screen shows what the files on the memory card already
 contain, can import both from the connected share's `POPS` folder, and writes back only what you
 change. On a first setup, with neither file on the card, saving the SMB values writes `IPCONFIG.DAT` too, as DHCP unless a complete static IP is entered. See [POPSTARTER Network Settings](https://github.com/NathanNeurotic/RiptOPL/wiki/Settings#pops-network-settings).
 
-The SMB modules themselves ship in the release's `POPS/` folder — copy them to
-`mc?:/POPSTARTER/`. If they are missing, an SMB VCD launch warns you rather than
-hanging silently.
+The SMB modules themselves ship in the release's `POPS/` folder. An SMB launch copies the ones missing from
+`mc?:/POPSTARTER/` out of the share's `POPS` folder, and warns you rather than hanging silently if
+they are in neither place.
 
 **NFS:** POPSTARTER cannot launch over NFS, because it restarts the I/O processor and has no NFS
 driver (on the network it reaches SMB, and UDPFS Files through UDPFS Assault), so the NFS page lists Ember games
@@ -463,7 +463,7 @@ The internal HDD supports PS1 games through two paths that coexist:
   `__.POPS0` … `__.POPS9`). RiptOPL scans all of them and lists their
   `*.VCD` files in the HDD device's PS1 view. No BDMA equip is needed here because
   POPSTARTER reads PFS natively.
-- **exFAT HDD (BDM)** — enable *Internal HDD (exFAT)* in Game Sources. The exFAT volume
+- **exFAT HDD (BDM)** — enable *Internal HDD (exFAT)* under Settings → Devices. The exFAT volume
   mounts as a normal BDM block device (one of the `massN:` slots) and its
   `POPS/` folder appears in the same PS1 view as USB. Equip the
   **HDD (exFAT)** BDMA mode so POPSTARTER can read back off the exFAT volume at launch time.
@@ -482,7 +482,7 @@ Current builds skip loose files (the original's
 exFAT images). If you are on an older build, move loose files out of `EMBER/games/`; this does not
 require reformatting the disk or changing the PS2 BDM Prefix.
 
-- Ember does not provide IGR. POPSTARTER supplies its own reset behavior; neither uses
+- Ember opens its own menu, with Exit Game in it, on L1 \+ L2 \+ R1 \+ R2 \+ Select \+ Start. POPSTARTER supplies its own reset behavior; neither uses
   [RiptOPL's PS2 IGR hook](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset).
 - The PS1 view reuses the normal device pipeline, so covers, favorites, and the theme all work
   exactly as they do for disc games.
@@ -526,11 +526,11 @@ re-documented here:
 
 ## PS1 save icons
 
-**Theme Settings → 3D Save Icons** also displays PS1 save artwork, using the card's 2D icon. POPSTARTER cards are `SLOT0.VMC`/`SLOT1.VMC` in the VCD's accompanying save folder; Ember cards are `MC1.vmc`/`MC2.vmc` inside the listed game folder. Launch the game and create a save first. These emulator cards are separate from the PS2 `VMC/<name>.bin` assignments.
+**Settings → Theme \& Artwork → Artwork → 3D Save Icons** also displays PS1 save artwork, using the card's 2D icon. POPSTARTER cards are `SLOT0.VMC`/`SLOT1.VMC` in the VCD's accompanying save folder; Ember cards are `MC1.vmc`/`MC2.vmc` inside the listed game folder. Launch the game and create a save first. These emulator cards are separate from the PS2 `VMC/<name>.bin` assignments.
 
 **Detailed reference:** [PS1/VCD reference](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Reference).
 
 ---
 
-Source: [ps1-vcd.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/ps1-vcd.html).
+Source: [ps1-vcd.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/ps1-vcd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps1-vcd.html).

@@ -5,8 +5,6 @@
 **Start → File Manager** browses every drive the loader has started and copies, moves, renames and deletes
 files on them, without booting a separate file manager. Credit: [akilluminati47](https://gitlab.com/akilluminati247), adapted as an ordinary dialog.
 
-*NOT TESTED on hardware yet.*
-
 <a name="drives"></a>
 
 ## Drives
@@ -96,5 +94,5 @@ never overwritten.
 
 ---
 
-Source: [file-manager.html @ 0fd2580d93bd](https://github.com/NathanNeurotic/RiptOPL/blob/0fd2580d93bd4885280d202483e4091e80e35a15/file-manager.html).
+Source: [file-manager.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/file-manager.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/file-manager.html).
