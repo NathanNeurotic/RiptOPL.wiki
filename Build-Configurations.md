@@ -21,7 +21,7 @@ build, packed or unpacked; the debug, diagnostic and bug-report builds have none
 except `debugupdater` (`RIPTOPL-DEBUGUPDATER.ELF`, in the DEBUG zip), which updates to
 itself and is also published on its own beside the kit.
 
-Install the SDK described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/665dbcadc49fc232d0783135ef3e9059ddec39ef/docs/PS2BUILD-MIGRATION.md)
+Install the SDK described in [PS2BUILD-MIGRATION.md](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/docs/PS2BUILD-MIGRATION.md)
 and use the standard edition builder:
 
 ```sh
@@ -102,4 +102,4 @@ successful configuration build.
 
 ---
 
-Source: [docs/BUILD-CONFIGURATIONS.md @ 665dbcadc49f](https://github.com/NathanNeurotic/RiptOPL/blob/665dbcadc49fc232d0783135ef3e9059ddec39ef/docs/BUILD-CONFIGURATIONS.md).
+Source: [docs/BUILD-CONFIGURATIONS.md @ cb10d9b16e09](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/docs/BUILD-CONFIGURATIONS.md).

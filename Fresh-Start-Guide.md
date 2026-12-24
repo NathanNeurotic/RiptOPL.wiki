@@ -70,10 +70,10 @@ Menu video settings do not force the same video mode in games. **Triangle \+ Cro
 at boot selects the explicit 480p menu-recovery override; **Triangle \+ Circle**
 selects Auto/interlaced recovery. Use the override suitable for the connected display.
 
-Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/665dbcadc49fc232d0783135ef3e9059ddec39ef/src/core/settings.cpp),
-[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/665dbcadc49fc232d0783135ef3e9059ddec39ef/src/app/settingsio.cpp),
-[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/665dbcadc49fc232d0783135ef3e9059ddec39ef/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/665dbcadc49fc232d0783135ef3e9059ddec39ef/include/themecatalog.h),
-and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/665dbcadc49fc232d0783135ef3e9059ddec39ef/src/gfx/coverflow.cpp).
+Implementation references: [settings table](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/core/settings.cpp),
+[configuration loading](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/app/settingsio.cpp),
+[initial theme](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/gfx/themes.cpp), [theme catalog](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/include/themecatalog.h),
+and [carousel tuning](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/gfx/coverflow.cpp).
 
 These match the original Open-PS2-Loader's fresh-start defaults (4:3, audio and
 menu rumble off, center scale 45). Saved settings are untouched, so an existing
@@ -83,5 +83,5 @@ installation keeps its own choices.
 
 ---
 
-Source: [defaults.html @ 855790ef9453](https://github.com/NathanNeurotic/RiptOPL/blob/855790ef945356b10855513716002328fc7f17f8/defaults.html).
+Source: [defaults.html @ 46f3a99e1731](https://github.com/NathanNeurotic/RiptOPL/blob/46f3a99e17311685191805aa7d47f00ab263e51a/defaults.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/defaults.html).
