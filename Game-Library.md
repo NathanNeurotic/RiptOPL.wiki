@@ -72,12 +72,12 @@ Each source builds its own library; the limits of the PS1 cores are independent.
   library into supported browse folders or using separate mounted sources can reduce
   active list size. Do not format a disk or delete game files to diagnose a listing cap.
 
-Source references: [VCD scanner and cap](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/sources/vcdsupport.cpp),
-[VCD constants](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/include/vcdsupport.h), [Ember scanner](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/sources/cuesupport.cpp),
-[Ember constants](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/include/cuesupport.h), [PS2 filesystem scanner](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/sources/supportbase.cpp),
-[APA/HDL enumeration](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/platform/hdd.cpp), [APA PS1 and DVR scanners](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/sources/hddsupport.cpp),
-[HTTP limits](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/include/httpsupport.h), [application list](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/sources/appsupport.cpp),
-[SMB share picker](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/src/sources/ethsupport.cpp), [favourites/recents constants](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/include/favsupport.h).
+Source references: [VCD scanner and cap](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/src/sources/vcdsupport.cpp),
+[VCD constants](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/include/vcdsupport.h), [Ember scanner](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/src/sources/cuesupport.cpp),
+[Ember constants](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/include/cuesupport.h), [PS2 filesystem scanner](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/src/sources/supportbase.cpp),
+[APA/HDL enumeration](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/src/platform/hdd.cpp), [APA PS1 and DVR scanners](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/src/sources/hddsupport.cpp),
+[HTTP limits](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/include/httpsupport.h), [application list](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/src/sources/appsupport.cpp),
+[SMB share picker](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/src/sources/ethsupport.cpp), [favourites/recents constants](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/include/favsupport.h).
 These are source-code bounds, not hardware stress-test results.
 
 <a name="all-games-list"></a>
@@ -205,11 +205,11 @@ lookup rules.
 
 - [Favourites storage](https://github.com/NathanNeurotic/RiptOPL/wiki/Favorites-Storage) for how `favourites.bin` and `recents.bin` are saved.
 - [Fresh-start defaults](https://github.com/NathanNeurotic/RiptOPL/wiki/Fresh-Start-Defaults) for every setting's starting value.
-- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/cb10d9b16e0975549bf0839fdba6544fb91760b2/docs/FORK-GAP-STATUS-2026-10-28.md) for the dated October 28 status ledger.
+- [Fork-gap status](https://github.com/NathanNeurotic/RiptOPL/blob/859617108e953362ebe9d2d4e40ff4b2bd72d6da/docs/FORK-GAP-STATUS-2026-10-28.md) for the dated October 28 status ledger.
 
 **Detailed reference:** [Game library reference](https://github.com/NathanNeurotic/RiptOPL/wiki/Game-Library-Reference).
 
 ---
 
-Source: [library.html @ 46f3a99e1731](https://github.com/NathanNeurotic/RiptOPL/blob/46f3a99e17311685191805aa7d47f00ab263e51a/library.html).
+Source: [library.html @ bcb5d769a671](https://github.com/NathanNeurotic/RiptOPL/blob/bcb5d769a6715da7a2f79959f9c44a453cdb7b5b/library.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/library.html).

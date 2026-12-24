@@ -4,7 +4,7 @@
 
 A C\+\+/ps2build fork of Open PS2 Loader for PS2 games, PS1 games and homebrew, with flexible library views, multiple storage sources and per-game core selection.
 
-The C\+\+/ps2build work is built in collaboration with [techwritescode](https://github.com/techwritescode).
+Built with the [ps2build](https://github.com/ps2build) SDK and toolchain by [techwritescode](https://github.com/techwritescode).
 
 LIST / COVERFLOW / PSBBN / GRID
 NEUTRINO CORE
@@ -227,5 +227,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 46f3a99e1731](https://github.com/NathanNeurotic/RiptOPL/blob/46f3a99e17311685191805aa7d47f00ab263e51a/index.html).
+Source: [index.html @ bcb5d769a671](https://github.com/NathanNeurotic/RiptOPL/blob/bcb5d769a6715da7a2f79959f9c44a453cdb7b5b/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).
