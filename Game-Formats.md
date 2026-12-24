@@ -114,6 +114,10 @@ the debug log does. A `ul.cfg.new` left at the root holds the newer list
 when `ul.cfg` is missing or short: rename it to `ul.cfg` on a PC before you
 delete or rename another UL game, because that rewrites `ul.cfg.new`.
 
+A `ul.cfg` that ends in the middle of an entry is not changed at all. Its whole
+entries are listed, but those games cannot be renamed or deleted until the file
+is repaired on a PC.
+
 <a name="ps1-images-use-separate-cores"></a>
 
 ## PS1 images use separate cores
@@ -146,5 +150,5 @@ and [edition guide](https://github.com/NathanNeurotic/PS2-Servers/blob/main/docs
 
 ---
 
-Source: [game-formats.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/game-formats.html).
+Source: [game-formats.html @ 12c56d980321](https://github.com/NathanNeurotic/RiptOPL/blob/12c56d980321d36c98ff81abacbec691c60e929d/game-formats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/game-formats.html).

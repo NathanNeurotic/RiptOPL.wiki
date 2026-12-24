@@ -19,7 +19,7 @@ Each entry gives its evidence:
 
 - **Hardware**: seen on a real console. The entry says who saw it and when.
 - **Host test**: the ps2sdk or fork C code, compiled on a PC and run against simulated replies or disks.
-  Tests named here are in [`.github/scripts/`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts) and run in CI. "Review harness" means a
+  Tests named here are in [`.github/scripts/`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts) and run in CI. "Review harness" means a
   one-off test from the 2026-10-27 review that is not in the repository.
 - **Source**: found by reading the code only.
 
@@ -29,21 +29,21 @@ Each entry gives its evidence:
 
 | Module | ps2sdk source | Our copy | Still in master | Fixed in master since our copy | Our own choices |
 | --- | --- | --- | --- | --- | --- |
-| [smbman](#smbman) | `iop/network/smbman` | [`modules/network/smbman-ra`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/network/smbman-ra) | 5 | 0 | 2 |
-| [usbd (usbd\_mini)](#usbd-usbd_mini) | `iop/usb/usbd` | [`modules/usb/usbd-ra`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/usb/usbd-ra) | 2 | 1 | 0 |
-| [ps2ips](#ps2ips) | `iop/tcpip/tcpips` | [`modules/network/ps2ips`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/network/ps2ips) | 5 | 0 | 0 |
-| [atad (ata\_bd)](#atad-ata_bd) | `iop/dev9/atad` | [`modules/hdd/atad`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/hdd/atad) | 3 | 1 | 1 |
-| [APA (ps2hdd-osd)](#apa-ps2hdd-osd) | `iop/hdd/apa`, `iop/hdd/libapa` | [`modules/hdd/apa`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/hdd/apa) | 7 | 0 | 4 |
-| [BDM](#bdm) | `iop/fs/bdm`, `iop/fs/libbdm` | [`modules/bdm`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/bdm) | 9 | 2 | 1 |
-| [bdmfs\_fatfs](#bdmfs_fatfs) | `iop/fs/bdmfs_fatfs` | [`modules/bdm/bdmfs_fatfs`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/bdm/bdmfs_fatfs) | 4 | 0 | 1 |
-| [IEEE1394\_bd](#ieee1394_bd) | `iop/iLink/IEEE1394_bd` | [`modules/ilink/IEEE1394_bd`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/ilink/IEEE1394_bd) | 10 | 0 | 1 |
-| [iLinkman](#ilinkman) | `iop/iLink/iLinkman` | [`modules/ilink/iLinkman`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/ilink/iLinkman) | 11 | 0 | 0 |
+| [smbman](#smbman) | `iop/network/smbman` | [`modules/network/smbman-ra`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/network/smbman-ra) | 5 | 0 | 2 |
+| [usbd (usbd\_mini)](#usbd-usbd_mini) | `iop/usb/usbd` | [`modules/usb/usbd-ra`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/usb/usbd-ra) | 2 | 1 | 0 |
+| [ps2ips](#ps2ips) | `iop/tcpip/tcpips` | [`modules/network/ps2ips`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/network/ps2ips) | 5 | 0 | 0 |
+| [atad (ata\_bd)](#atad-ata_bd) | `iop/dev9/atad` | [`modules/hdd/atad`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/hdd/atad) | 3 | 1 | 1 |
+| [APA (ps2hdd-osd)](#apa-ps2hdd-osd) | `iop/hdd/apa`, `iop/hdd/libapa` | [`modules/hdd/apa`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/hdd/apa) | 7 | 0 | 4 |
+| [BDM](#bdm) | `iop/fs/bdm`, `iop/fs/libbdm` | [`modules/bdm`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/bdm) | 9 | 2 | 1 |
+| [bdmfs\_fatfs](#bdmfs_fatfs) | `iop/fs/bdmfs_fatfs` | [`modules/bdm/bdmfs_fatfs`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/bdm/bdmfs_fatfs) | 4 | 0 | 1 |
+| [IEEE1394\_bd](#ieee1394_bd) | `iop/iLink/IEEE1394_bd` | [`modules/ilink/IEEE1394_bd`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/ilink/IEEE1394_bd) | 10 | 0 | 1 |
+| [iLinkman](#ilinkman) | `iop/iLink/iLinkman` | [`modules/ilink/iLinkman`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/ilink/iLinkman) | 11 | 0 | 0 |
 
 ps2ips and IEEE1394\_bd each had one defect of our own, both fixed on 2026-10-27 and listed with the
 module. Defects we saw in modules we did not change are under [other ps2sdk modules](#other-ps2sdk-modules).
 
-The smbman [write-count](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/docs/ps2sdk-patches/0001-smbman-a-write-is-complete-only-for-the-bytes-the-se.patch)
-and [write ByteCount](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/docs/ps2sdk-patches/0002-smbman-send-at-most-65534-bytes-per-WRITE_ANDX-reque.patch)
+The smbman [write-count](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/docs/ps2sdk-patches/0001-smbman-a-write-is-complete-only-for-the-bytes-the-se.patch)
+and [write ByteCount](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/docs/ps2sdk-patches/0002-smbman-send-at-most-65534-bytes-per-WRITE_ANDX-reque.patch)
 fixes are ready as ps2sdk patches: they apply in that order to master `329e2bb` with `git am`. For the
 rest, our copies are the reference. smbman-ra, usbd-ra, ps2ips and iLinkman diff cleanly against ps2sdk. APA, BDM and IEEE1394\_bd
 were reformatted with clang-format in a baseline commit that each `ORIGIN.txt` describes, so diff them
@@ -79,7 +79,7 @@ edition did. Only the menu loads it; in-game SMB access uses RiptOPL's own drive
   earlier requests stored, instead of 0 or the error, so the caller's file position stays true; the next
   call gets the zero Count or the error.
 - **Evidence:** host test
-  [`test_smbman_ra_write_count.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_smbman_ra_write_count.py). It fails on master's
+  [`test_smbman_ra_write_count.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_smbman_ra_write_count.py). It fails on master's
   `smb.c` and passes with the patch. Not tested on hardware or against a live server that sends a short
   Count.
 
@@ -97,7 +97,7 @@ edition did. Only the menu loads it; in-game SMB access uses RiptOPL's own drive
   raising the RW buffer to at least that size. How servers treat a ByteCount of 0 was not checked.
 - **Our change:** send at most 65534 bytes per request (`CLIENT_MAX_WRITE_SIZE`). Reads keep 65535\.
 - **Evidence:** host test
-  [`test_smbman_ra_write_count.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_smbman_ra_write_count.py) now requires a
+  [`test_smbman_ra_write_count.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_smbman_ra_write_count.py) now requires a
   ByteCount of data plus one on every request and fails with the 65535-byte chunk. Not tested on
   hardware or against a live server.
 
@@ -141,7 +141,7 @@ closes it alone, and `SMB_DEVCTL_ECHO` on `smb1:` returns 0 while it is open, wi
 open file and directory keeps its unit, so every request carries its own share's TID. Closing or opening
 `smb0:`'s share, logging off, and the keepalive's logon again close `smb1:` with it; the keepalive opens
 both again. Units other than 1 are still `smb0:`. Marked "RiptOPL" in `smb_fio.c`. smb2man does the
-same over SMB2 ([`tests/smb2-live/twoshares.c`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/tests/smb2-live/twoshares.c)). Not tested on
+same over SMB2 ([`tests/smb2-live/twoshares.c`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/tests/smb2-live/twoshares.c)). Not tested on
 hardware.
 
 <a name="a-read-is-refused-while-any-other-handle-can-write"></a>
@@ -165,7 +165,7 @@ hardware.
   refuse it while it still held the console's own VMC handle from a session that ended mid-game.
   The game then reported no memory card at random ([RiptOPL #418](https://github.com/NathanNeurotic/RiptOPL/issues/418),
   reported after #420). That stale handle belongs to a dead session and can never write again.
-- **Evidence:** code reading and [`test_smb1_vmc_share.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_smb1_vmc_share.py),
+- **Evidence:** code reading and [`test_smb1_vmc_share.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_smb1_vmc_share.py),
   which checks the sources only. Not tested on PCSX2 or hardware.
 
 <a name="a-password-longer-than-256-characters-overruns-a-512-byte-buffer"></a>
@@ -354,7 +354,7 @@ address when that is under 16, and none when it is 0\. Our fix: `int fromlen = s
 
 `do_gethostbyname()` copies `&ret->h_addr_list[0]`, the pointer's own bytes, instead of
 `ret->h_addr_list[0]`, the address it points to. Every name resolves to an IOP memory address. This has
-been so since `e9c45741` (2015). Host test [`test_ps2ips_dns.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_ps2ips_dns.py)
+been so since `e9c45741` (2015). Host test [`test_ps2ips_dns.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_ps2ips_dns.py)
 fails on master's code and passes on ours.
 
 <a name="our-defect-fixed-a-receive-with-a-long-unaligned-tail-lost-data"></a>
@@ -393,7 +393,7 @@ not run.
 Our copy is ps2sdk's `iop/dev9/atad` at
 [`426de26c`](https://github.com/ps2dev/ps2sdk/commit/426de26cc7fe6d3d0e33d5704fa6815061ee9b27)
 (2026-07-20), built as ata\_bd. Our changes are marked `/* FORK */` and listed in its
-[`ORIGIN.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/hdd/atad/ORIGIN.txt). The menu loads it in every edition; in-game HDD access uses
+[`ORIGIN.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/hdd/atad/ORIGIN.txt). The menu loads it in every edition; in-game HDD access uses
 OPL's own ATA code. Since our copy, master has also gained DVRP workaround changes and vendor-specific
 ATA commands (`79bb3112`, `77abbe2e`, `873208c9`, `c9542e61`); those are not defects in our copy.
 
@@ -415,7 +415,7 @@ ATA commands (`79bb3112`, `77abbe2e`, `873208c9`, `c9542e61`); those are not def
   BSY never clears, and `sceAtaInit()` has no lock.
 - **Evidence:** the symptom ("40x: HardDisk Drive not detected") was reported on hardware on 2026-07-21;
   the console and drive are not recorded. No hardware result shows that the fix works. Host test
-  [`test_bdm_ata_readiness.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_bdm_ata_readiness.py) fails with master's
+  [`test_bdm_ata_readiness.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_bdm_ata_readiness.py) fails with master's
   `sceAtaInit()` and passes with ours.
 
 <a name="on-a-drive-without-lba48-a-request-past-228-sectors-goes-to-the-start-of-the-disk"></a>
@@ -424,12 +424,14 @@ ATA commands (`79bb3112`, `77abbe2e`, `873208c9`, `c9542e61`); those are not def
 
 **Still in master.**
 
-- **What goes wrong:** `ata_device_sector_io64()` never checks the request against the drive's capacity
-  or the device index, and the 28-bit encoding keeps only LBA bits 0–27. LBA `0x10000000` reaches the
-  drive as LBA 0, so a write lands on the partition table area instead of failing.
+- **What goes wrong:** `ata_device_sector_io64()` never checks the request against the device index or
+  what the command can address, and the 28-bit encoding keeps only LBA bits 0–27. LBA `0x10000000`
+  reaches the drive as LBA 0, so a write lands on the partition table area instead of failing.
 - **Who hits it:** only a corrupt partition table or a caller bug produces such a request, but the result
   is silent misdirected I/O rather than an error.
-- **Our change:** `ata_request_in_range()` refuses the request before any command is sent.
+- **Our change:** `ata_request_in_range()` refuses the request before any command is sent. Do not add the
+  drive's reported size to it, as we first did: an adapter can report less than its card holds, and then
+  everything past that point fails ([#870](https://github.com/NathanNeurotic/RiptOPL/issues/870)).
 - **Evidence:** review harness (master sends LBA 0); `test_apa_table_safety.py` checks our helper. Not
   tested on hardware.
 
@@ -441,9 +443,10 @@ ATA commands (`79bb3112`, `77abbe2e`, `873208c9`, `c9542e61`); those are not def
 
 atad never reads the drive's logical sector size (IDENTIFY words 106 and 117–118). It reports 512 to BDM
 and sizes every DMA at 512 bytes per sector, so on a 4Kn drive every LBA lands at eight times the intended
-offset. What a real 4Kn drive then does was not measured. Our copy reads the size and refuses any drive
-whose sectors are not 512 bytes; it does not add 4Kn support. `test_apa_table_safety.py` checks the
-parser. No 4Kn drive has been tested.
+offset. What a real 4Kn drive then does was not measured. Our copy reads the size and refuses a drive
+with 4096-byte sectors; it does not add 4Kn support. Anything else in those words is ignored, because
+some SD card adapters overwrite parts of the IDENTIFY data with text. `test_apa_table_safety.py` checks
+the parser. No 4Kn drive has been tested.
 
 <a name="fixed-in-master-an-lba48-transfer-of-65536-sectors-loops-forever"></a>
 
@@ -562,7 +565,7 @@ None of these is a ps2sdk defect; a game loader simply does not need these write
   callers expect to be a read.
 - Format, create, remove, rename, sub-partition edits, OSD MBR and raw sector writes return `-EACCES`.
 
-[`test_apa_table_safety.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_apa_table_safety.py) covers them on the host. None
+[`test_apa_table_safety.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_apa_table_safety.py) covers them on the host. None
 has been tested on hardware, including power-cut tests.
 
 <a name="seen-in-apa-not-changed-here"></a>
@@ -594,7 +597,7 @@ sectors always took that path. Master fixed it in
 [`e18d7cc1`](https://github.com/ps2dev/ps2sdk/commit/e18d7cc1b4fac672d71ecafcd8c220b73942ad2a) (PR #935,
 2026-10-06); ours dates from 2026-09-14. Master caches a partial block and turns a short read into -1;
 ours reads straight into the caller's buffer and returns the driver's result.
-[`test_bdm_cache.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_bdm_cache.py) fails on our pin's `bd_cache.c` and passes on
+[`test_bdm_cache.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_bdm_cache.py) fails on our pin's `bd_cache.c` and passes on
 master's.
 
 <a name="fixed-in-master-gpt-partitions-after-an-unused-entry-are-invisible"></a>
@@ -619,7 +622,7 @@ Master fixed it in
   past the count. Nothing is written, but mount runs for hours.
 - **Our change:** scan every entry only when the entry array fits in the 2048 sectors before `first_lba`;
   otherwise stop at the first unused entry as before. The index is unsigned and the inner loop is bounded.
-- **Evidence:** [`test_bdm_partitions.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_bdm_partitions.py) (a garbage count
+- **Evidence:** [`test_bdm_partitions.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_bdm_partitions.py) (a garbage count
   reads at most three sectors). Master's behaviour is source reading.
 
 <a name="gpt-partitions-are-one-sector-short"></a>
@@ -632,16 +635,17 @@ Master fixed it in
 `gpt_types.h` says. Our fix adds 1\. It matters once partition I/O is bounded (next entry).
 (`test_bdm_partitions.py`.)
 
-<a name="partition-reads-and-writes-are-not-bounded-by-the-partition"></a>
+<a name="partition-writes-are-not-bounded-by-the-partition"></a>
 
-### Partition reads and writes are not bounded by the partition
+### Partition writes are not bounded by the partition
 
 **Still in master.**
 
 `part_driver.c`, `part_read()` and `part_write()`, add the partition offset and pass the I/O on without
 checking it against the partition's size. FatFs trusts the boot sector's size, so a filesystem that claims
-more sectors than its partition holds writes into the next partition. Our copy refuses I/O past the end,
-written to be overflow-safe; it needs the previous fix. (`test_bdm_partitions.py`.)
+more sectors than its partition holds writes into the next partition. Our copy refuses writes past the
+end, written to be overflow-safe; it needs the previous fix. Reads go through: a partition table that
+gives less than the file system uses must not hide files. (`test_bdm_partitions.py`.)
 
 <a name="a-device-whose-sectors-are-not-512-bytes-overflows-the-block-cache"></a>
 
@@ -712,7 +716,24 @@ device. (Source.)
 **Still in master.**
 
 `part_connect_mbr()` returns without `FreeSysMemory(pMbrBlock)` when the read fails. BDM retries the mount
-on every mount event, so the 512-byte leak repeats. Our copy frees it. (Source.)
+on every mount event, so the 512-byte leak repeats. Our copy reads into the stack of BDM's thread, so there
+is nothing to free. The same goes for the GPT parser, where a failed allocation returns 0, which reads as
+success. (Source.)
+
+<a name="a-partition-table-sector-that-was-not-read"></a>
+
+### A partition table sector that was not read
+
+**Still in master.**
+
+- `part_connect_mbr()` and `part_connect_gpt()` take only a negative result as a failed read. The drivers
+  return the number of sectors they read. After a 0 the buffer still holds the sector before, and its
+  entries count again.
+- `part_connect_gpt()` returns -1 when a later entry sector fails, although it has connected the partitions
+  before it. BDM asks again on every mount event and connects them once more.
+
+Our copy stops at such a sector and keeps what it found up to there. (Source for master;
+`test_bdm_partitions.py` for ours.)
 
 <a name="our-choice-report-refused-devices"></a>
 
@@ -721,22 +742,12 @@ on every mount event, so the 512-byte leak repeats. Our copy frees it. (Source.)
 Our copy marks a refused device and fires the mount callback for it, so OPL can show code 500\. That
 changes what the callback means, so it is not meant for ps2sdk.
 
-<a name="seen-in-bdm-not-changed-here"></a>
-
-### Seen in BDM, not changed here
-
-- `part_connect_gpt()` returns -1 when a later entry sector cannot be read, after it has already
-  connected earlier partitions.
-- A failed allocation in the GPT parser returns 0, which reads as success.
-
-(Both source; the effects were not checked.)
-
 <a name="bdmfs_fatfs"></a>
 
 ## bdmfs\_fatfs
 
 Our copy is the SDK's driver at its pinned revision in
-[`modules/bdm/bdmfs_fatfs`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/bdm/bdmfs_fatfs) ([`ORIGIN.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/modules/bdm/bdmfs_fatfs/ORIGIN.txt)),
+[`modules/bdm/bdmfs_fatfs`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/bdm/bdmfs_fatfs) ([`ORIGIN.txt`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/modules/bdm/bdmfs_fatfs/ORIGIN.txt)),
 built as `bdmfs_fatfs_fork` in `ps2.yaml`. It replaces `get_frag_list()` in `src/fs_driver.c`, fixes
 `O_EXCL`, and adds our VMC reservation calls. Every edition embeds it; the Neutrino that RiptOPL
 bundles still carries the stock one. A
@@ -759,7 +770,7 @@ ps2sdk.
   card's range from the file's first sector, so it can overwrite sectors the file does not own.
 - **Our change:** walk exactly the clusters the file size needs. A read error, an early end, or a last
   link that is not an end marker returns `-EIO`, and CHECK\_CHAIN passes errors through.
-- **Evidence:** [`test_bdmfs_frag_walk.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_bdmfs_frag_walk.py) fails on the stock
+- **Evidence:** [`test_bdmfs_frag_walk.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_bdmfs_frag_walk.py) fails on the stock
   walker and passes on ours. Not tested on hardware.
 
 <a name="the-fragment-query-hangs-the-iop-on-an-empty-file-a-loop-or-a-free-entry"></a>
@@ -837,7 +848,7 @@ changes, plus ps2sdk's own SBP-2 direction fix (`5eb6bbc6`, `0123ebbc`).
 None of these changes is confirmed on hardware. Console reports so far are mixed. Before the changes,
 games listed and Ember booted, but native OPL, Neutrino and POPStarter did not. The latest report, after
 the first of the changes, has Ember working, native OPL intermittent, and Neutrino and POPStarter failing
-([i.LINK audit](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/docs/ILINK_CODE_AUDIT_2026-10-22.md)). Our host findings do not establish what caused the
+([i.LINK audit](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/docs/ILINK_CODE_AUDIT_2026-10-22.md)). Our host findings do not establish what caused the
 failures. Several of the `scsi.c` defects are also in `iop/usb/usbmass_bd/src/scsi.c`, and some
 `sbp2_driver.c` ones in `iop/iLink/IEEE1394_disk`.
 
@@ -1013,7 +1024,7 @@ The interrupt handler's cached register is always 0 by the time a waiter reads i
 timeout, missing ACK and bus reset raise nothing it waits for, so it hangs unless the transfer completes,
 and its DMA is not stopped on an error. A response sent by the receive thread also clears the event bits a
 client request may be waiting on. Our copy latches the errors, stops the DMA and keeps request events
-separate. Host test ([`test_ilink_manager_irq.py`](https://github.com/NathanNeurotic/RiptOPL/blob/89f0747719dccb69a15bdca996cb4de2c271ece2/.github/scripts/test_ilink_manager_irq.py)). The
+separate. Host test ([`test_ilink_manager_irq.py`](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/.github/scripts/test_ilink_manager_irq.py)). The
 controller behaviour it simulates has not been observed.
 
 <a name="block-reads-can-return-before-the-data-arrives"></a>
@@ -1095,5 +1106,5 @@ Defects we found in modules we embed unchanged. We worked around them, or left t
 
 ---
 
-Source: [ps2sdk-notes.html @ ce675ac1d161](https://github.com/NathanNeurotic/RiptOPL/blob/ce675ac1d1612d12cba74fc0ed889fd24f6773f5/ps2sdk-notes.html).
+Source: [ps2sdk-notes.html @ 12c56d980321](https://github.com/NathanNeurotic/RiptOPL/blob/12c56d980321d36c98ff81abacbec691c60e929d/ps2sdk-notes.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/ps2sdk-notes.html).
