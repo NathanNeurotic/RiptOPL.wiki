@@ -184,7 +184,7 @@ Protocol and Access are here too, so that the right rows can be brought up witho
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/fc3f7da0f98ffab8af444faaef6bfde9cf0c9672/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, unless
 **Set at Startup** is on in Date and Time. Three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -291,7 +291,7 @@ protocol pick retain their previous SMB fallback.
 | --- | --- | --- |
 | RA Mode | The PC client: Xerabora (the default) or Caduceus. | `ra_mode` |
 | RA companion IP | Optional: the PC client's own address. 0.0.0.0 (the default) uses the SMB or HTTP server's address, or xeRAbora discovery. | `ra_host_ip` |
-| [RetroAchievements](https://retroachievements.org/) telemetry | The master switch, Off by default. Off launches games as a standard edition does; only the [in-game reset](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference) in games on this kit's Neutrino stays. | `ra_telemetry` |
+| [RetroAchievements](https://retroachievements.org/) telemetry | The master switch, Off by default. Off launches games as a standard edition does, with two exceptions: the games in the UDPFS lists still default to Neutrino, and the [in-game reset](https://github.com/NathanNeurotic/RiptOPL/wiki/IGR-Reference) in games on this kit's Neutrino stays. | `ra_telemetry` |
 | [RetroAchievements](https://retroachievements.org/) badges | Marks games that have achievements in the list; nothing shows while telemetry is Off. | `ra_badges` |
 | RA mark in game list | Prefix puts "RA " before the name, Suffix puts " [RA]" after it. | `ra_badge_suffix` |
 | Experimental achievement cards | Off by default; needs telemetry. On: an unlock shows a small text card instead of the gold pulse. | `ra_experimental_cards` |
@@ -388,7 +388,7 @@ first seconds can take several seconds longer to launch.
 Opened from a game's Triangle menu, saved in the game's own CFG file. Most of them have a
 **Settings Mode** row that picks between the game's own values and the global ones above.
 
-* **Game settings**: Loader Core, retrOPLore settings ([RETROPLORE.md](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/docs/RETROPLORE.md)), DMA Mode,
+* **Game settings**: Loader Core, retrOPLore settings ([RETROPLORE.md](https://github.com/NathanNeurotic/RiptOPL/blob/fc3f7da0f98ffab8af444faaef6bfde9cf0c9672/docs/RETROPLORE.md)), DMA Mode,
   DNAS ID (**Load From Disc** reads it from the original disc), Console i.LINK ID
   ([CONSOLE-ILINK-ID.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Console-iLINK-ID)), Custom ELF, Parental Lock, RetroAchievements Off (RA
   editions), the compatibility modes below, Neutrino Launch Args, Neutrino Video, Neutrino GSM Fix,
@@ -472,4 +472,4 @@ category icons, and `.github/scripts/test_settings_tabs_cover.py` fails the buil
 
 ---
 
-Source: [docs/SETTINGS.md @ 1abbaec4cac9](https://github.com/NathanNeurotic/RiptOPL/blob/1abbaec4cac9f6fc30c5ab3c2bc7c070a7f2f089/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ fc3f7da0f98f](https://github.com/NathanNeurotic/RiptOPL/blob/fc3f7da0f98ffab8af444faaef6bfde9cf0c9672/docs/SETTINGS.md).
