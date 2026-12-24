@@ -621,7 +621,7 @@ records the RA flag.
 
 Both are ps2sdk sources vendored with a marked change, the way `modules/network/ps2ips` already is,
 built by `ps2.yaml` (`usbd_mini_fork`, `smbman_ra`). Both began in the RA edition; every edition now
-embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/fc74bcc7edd8bcc6f69631fccece843743e1210a/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
+embeds both. [Notes for ps2sdk](https://github.com/NathanNeurotic/RiptOPL/blob/665dbcadc49fc232d0783135ef3e9059ddec39ef/docs/PS2SDK-NOTES.md) lists the ps2sdk side of both, and of every other
 SDK module RiptOPL replaces.
 
 | Module | Why | Diff from ps2sdk |
@@ -754,5 +754,5 @@ Hand testers a **run-pinned nightly.link build**, never a bare artifact link.
 
 ---
 
-Source: [retroachievements.html @ feb31c9c90c9](https://github.com/NathanNeurotic/RiptOPL/blob/feb31c9c90c9eb6ac33a1ec5c2c896ac5629cb57/retroachievements.html).
+Source: [retroachievements.html @ 19392577b63c](https://github.com/NathanNeurotic/RiptOPL/blob/19392577b63c9cac3635349b785cf375ad8e7dad/retroachievements.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/retroachievements.html).
