@@ -397,7 +397,7 @@ Use a disk exposing **512-byte logical sectors**. A 512e disk has 4 KiB physical
 1. Create an MBR or GPT partition table and an exFAT volume on your PC. Use the formatter's **Default** allocation-unit size.
 2. Create `DVD` and `CD` at the volume root. Put DVD game images in `DVD/` and CD game images in `CD/`. For example, `DVD/SLUS_203.12.Game Name.iso` follows the established OPL naming format. Keep the complete image rather than splitting it for FAT32's file-size limit.
 3. In **Settings → Devices → Start modes**, enable **BDM Devices Start Mode** and **Internal HDD (exFAT)**. The separate **HDD (APA) Start Mode** controls APA game partitions; it is not required to enumerate a plain exFAT disk.
-4. Leave **BDM Prefix Path** empty when `CD/` and `DVD/` are at the root. A prefix of `OPL` instead searches `OPL/CD/` and `OPL/DVD/`. The prefix applies to BDM sources, so check its effect on other attached devices too.
+4. Leave **BDM Prefix Path** empty when `CD/` and `DVD/` are at the root. A prefix of `OPL` instead searches `OPL/CD/` and `OPL/DVD/`. A drive that has no PS2 game there but some at its root is used from its root, covers and per-game settings included ([what counts, and when](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink#prefix)). The prefix applies to BDM sources, so check its effect on other attached devices too.
 5. Open the HDD (exFAT) BDM game list. The default startup page only chooses which list opens first; it does not move games between the APA and BDM lists. Save settings when the setup is correct.
 
 The internal exFAT HDD mounts into the shared `massN:` namespace. `mass0:` does **not** always mean USB: numbers depend on mount order. For a Neutrino custom path, the typed `ata:/neutrino/neutrino.elf` alias identifies internal ATA storage more reliably than a fixed slot number.
@@ -461,7 +461,7 @@ For missing games, check the **exFAT BDM list**, its transport/start settings an
 Check the game list and path before changing the disk:
 
 1. Verify you are viewing the **BDM HDD (exFAT)** source, rather than the APA HDD source. Both use an HDD icon.
-2. Check BDM start mode, the internal-HDD transport toggle, and **BDM Prefix Path**. An old configuration can point at a subfolder even when your files are at the root.
+2. Check BDM start mode, the internal-HDD transport toggle, and **BDM Prefix Path**. An old configuration can point at a subfolder even when your files are at the root: PS2 games at the root are listed only while [the subfolder holds none](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink#prefix). A changed prefix is read as soon as the settings are applied.
 3. Check the actual `DVD/` and `CD/` contents, image names/extensions, and the selected PS2/PS1 view. A VCD in `POPS/` or an Ember game in `EMBER/games/` belongs in the PS1 view.
 4. Refresh the source after applying settings. If the disk does not mount at all, check its partition/filesystem and sector size separately from game enumeration.
 5. Record the exact build suffix, core, settings and unchanged disk layout when comparing builds. Back up your settings before trying a clean configuration; deleting all settings loses useful evidence and is not a required installation step.
@@ -472,5 +472,5 @@ The fixes in [PR #894](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/89
 
 ---
 
-Source: [hdd.html @ 1c33bcedc3ad](https://github.com/NathanNeurotic/RiptOPL/blob/1c33bcedc3ad522d8bda53bcda2d8a20a6ac7bcc/hdd.html).
+Source: [hdd.html @ feb31c9c90c9](https://github.com/NathanNeurotic/RiptOPL/blob/feb31c9c90c9eb6ac33a1ec5c2c896ac5629cb57/hdd.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/hdd.html).

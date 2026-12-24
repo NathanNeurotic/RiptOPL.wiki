@@ -189,7 +189,7 @@ Slot 1 (`mmce0:`) and **2** is Slot 2 (`mmce1:`).
 
 | Option | Values | Description |
 | --- | --- | --- |
-| BDM Prefix Path | text (path) | Subfolder that holds the OPL folder tree on BDM devices (USB, MX4SIO, iLink, exFAT HDD), instead of the drive root. See [BDM Prefix](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink#prefix). |
+| BDM Prefix Path | text (path) | Subfolder that holds the OPL folder tree on BDM devices (USB, MX4SIO, iLink, exFAT HDD), instead of the drive root. A drive that has no PS2 game there but some at its root is used from its root. [BDM Prefix](https://github.com/NathanNeurotic/RiptOPL/wiki/USB-MX4SIO-and-iLink#prefix) says what counts. |
 | ETH Prefix Path | text (path) | The same for an SMB share or an NFS export. See [SMB](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#smb) and [NFS](https://github.com/NathanNeurotic/RiptOPL/wiki/Network-Boot#nfs). |
 
 <a name="cache-storage"></a>
@@ -757,5 +757,5 @@ build loads unchanged.
 
 ---
 
-Source: [settings.html @ 1c33bcedc3ad](https://github.com/NathanNeurotic/RiptOPL/blob/1c33bcedc3ad522d8bda53bcda2d8a20a6ac7bcc/settings.html).
+Source: [settings.html @ feb31c9c90c9](https://github.com/NathanNeurotic/RiptOPL/blob/feb31c9c90c9eb6ac33a1ec5c2c896ac5629cb57/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

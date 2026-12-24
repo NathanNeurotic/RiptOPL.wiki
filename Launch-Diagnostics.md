@@ -47,9 +47,9 @@ comparison is more useful than repeatedly recreating cards. For POPStarter and E
 
 ### When RiptOPL waits for the card
 
-RiptOPL sends the GameID and starts the game, on every device and for Ember games
-too. It does not wait for the card to switch, and apps start without asking the
-card at all.
+RiptOPL sends the GameID and starts the game, on every device (for Ember games only
+with **Ember GameID to MMCE** on). It does not wait for the card to switch, and apps
+start without asking the card at all.
 
 One kind of launch can still wait: a game on the MMCE card itself, with either core, if
 the card does not answer at that moment or a VMC set for the game cannot be opened.
@@ -140,4 +140,4 @@ for how candidates become small, credited changes with appropriate checks.
 
 ---
 
-Source: [docs/LAUNCH-DIAGNOSTICS.md @ 48d7a95d99e9](https://github.com/NathanNeurotic/RiptOPL/blob/48d7a95d99e9ee1fe71406c577583e18ad88aad8/docs/LAUNCH-DIAGNOSTICS.md).
+Source: [docs/LAUNCH-DIAGNOSTICS.md @ fc74bcc7edd8](https://github.com/NathanNeurotic/RiptOPL/blob/fc74bcc7edd8bcc6f69631fccece843743e1210a/docs/LAUNCH-DIAGNOSTICS.md).

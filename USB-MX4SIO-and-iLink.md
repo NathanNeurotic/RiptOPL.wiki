@@ -194,8 +194,15 @@ The same prefix applies to all BDM mass devices (USB, MX4SIO, iLink, exFAT HDD).
 the drive root, which is the most common setup.
 
 With a prefix set, RiptOPL creates its folders **inside the prefix**, including every level of a
-nested one such as `PS2/OPL`, and leaves the drive root alone. Leading and trailing slashes
-are ignored, and backslashes are read as forward slashes.
+nested one such as `PS2/OPL`, and leaves the drive root alone, unless it uses the games there
+(below). Leading and trailing slashes are ignored, and backslashes are read as forward slashes.
+
+A drive that has no PS2 game under the prefix but some at its root is used from its root, covers and
+per-game settings included, and gets its missing folders there. Settings that PS1 games got under the prefix are not read then: copy them from
+its `CFG` folder to `CFG` at the root to use them there. What counts is a game in
+`CD`, `DVD` or `ul.cfg` under the prefix and, with **Browse Folders in Game List** on, any
+subfolder of those two folders. RiptOPL looks when it finds the drive and when the prefix was changed, as
+soon as the settings are applied; not after the last game under the prefix is deleted.
 
 <a name="multiple-devices"></a>
 
@@ -217,8 +224,8 @@ slots.
 - Check that **BDM Devices Start Mode** is not set to **Off**.
 - Make sure the drive uses an **MBR** partition table (not GPT) and is formatted FAT32 or exFAT.
 - Verify the folder structure — games must be in `DVD/` or `CD/` (case-sensitive).
-  If you set a BDM Prefix, games must be under that subfolder.
-- Try re-seating the drive or adapter, then return to the game list and press **Triangle → Refresh**.
+  If you set a [BDM Prefix](#prefix), PS2 games at the root are listed only while that subfolder holds none.
+- Try re-seating the drive or adapter, then return to the game list and press **Select** (Refresh).
 
 
 **Game freezes or fails to load (fragmentation)**
@@ -253,5 +260,5 @@ is SBP-2 compliant.
 
 ---
 
-Source: [usb.html @ 1c33bcedc3ad](https://github.com/NathanNeurotic/RiptOPL/blob/1c33bcedc3ad522d8bda53bcda2d8a20a6ac7bcc/usb.html).
+Source: [usb.html @ feb31c9c90c9](https://github.com/NathanNeurotic/RiptOPL/blob/feb31c9c90c9eb6ac33a1ec5c2c896ac5629cb57/usb.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/usb.html).

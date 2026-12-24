@@ -75,6 +75,7 @@ The settings home follows boot-directory discovery or **Custom Settings Path**; 
 - **[Optional PSBBN Flow view](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow#psbbn-flow)** — [darkladark](https://github.com/dnunezx)'s Collection-style perspective fan, with a large focal cover on the right and a diminishing tail on the left. Pick it under Theme View or hold L3; sources, artwork and launch actions are shared, and R3 remains Favorite.
 - **[In-Game Menu (beta)](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset#in-game-menu)** — credit: [akilluminati47](https://gitlab.com/akilluminati247): the reset combination pauses an OPL-core game under a panel with Resume, live Cheats, Achievements ([RetroAchievements](https://retroachievements.org/) ([XeRAbora](https://hacan359.github.io/xerabora/)) editions), Exit Game and Power Off, with a silent pause and the exact picture back on Resume. Off by default under Settings → PS2 Games → In-game reset. NOT TESTED on hardware.
 - **[Multi-view themes](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views)** — one theme can offer List, Coverflow, PSBBN Flow and Grid views (Grid arranges covers in rows and columns). Pick one under **Settings → Theme \& Artwork → Theme → Theme View**, or hold L3 for half a second on the main page. Idea and design: [KrahJohlito](https://github.com/KrahJohlito).
+- **[Letter menu](https://github.com/NathanNeurotic/RiptOPL/wiki/Controls#letter-menu)** — hold L1 or R1 in a list sorted by title, pick a letter and let go: the list jumps to its first title.
 - **Favorites tab** — press **R3** to star any game; a virtual Favorites page gathers starred games from
   every device, with its own PS2, PS1, ELF, All in One and Recent views. See the one-way migration note above.
 - **Neutrino external core (per-game)** — hand a game to an external `neutrino.elf` instead of OPL's
@@ -226,5 +227,5 @@ canonical project.
 
 ---
 
-Source: [index.html @ 1c33bcedc3ad](https://github.com/NathanNeurotic/RiptOPL/blob/1c33bcedc3ad522d8bda53bcda2d8a20a6ac7bcc/index.html).
+Source: [index.html @ feb31c9c90c9](https://github.com/NathanNeurotic/RiptOPL/blob/feb31c9c90c9eb6ac33a1ec5c2c896ac5629cb57/index.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/index.html).

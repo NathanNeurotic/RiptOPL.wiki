@@ -22,7 +22,7 @@ are given below.
 | **Circle** | Go up one folder level *(or launch, if Circle is your select button)* |
 | **Triangle** | Per-game settings for the selected title |
 | **Square** | Game info page — cover, screenshots, size, disc type |
-| **L1 / R1** | Previous / next page in List and Grid. Jump 15 titles in Coverflow and PSBBN Flow. Wraps at either end. |
+| **L1 / R1** | Back / on a whole page of the list (2 titles in Coverflow (3), 4 in Coverflow (5), 1 in PSBBN Flow). A jump past the first / last title stops on it, and the next press wraps around. When every game fits in one jump, they move one title, like the D-pad. Hold one for the [letter menu](#letter-menu). |
 | **L2** | Jump to the first page |
 | **R2** | Jump to the last page |
 | **L3** | **View/Filter**. Tap to cycle the library filters (such as PS2, PS1 and Mixed). On All Games the cycle also includes Apps, Favorites and Recent. Hold for half a second to switch to the next [theme view](https://github.com/NathanNeurotic/RiptOPL/wiki/Themes#views) when the theme offers more than one. In that case, a tap acts on release. The **Hold for Theme** and **Tap for Filter** tips show the L3 icon when the other action is available. |
@@ -45,7 +45,7 @@ every menu keep the standard layout.
 | --- | --- | --- | --- |
 | **Up / Down** | Move through the list | Switch device page; Coverflow uses its left vertical device list | Move one row, keeping the column. With the device sidebar, wrap between the first and last rows; with `<block>_devices=0`, switch device page from the top or bottom row |
 | **Left / Right** | Switch device page | Move through the carousel | Move one cover; Left on the first column opens the device sidebar, when the theme shows one |
-| **L1 / R1** | Page up / down the list | Jump 15 titles, wrapping at the ends | Turn a whole page of covers, keeping your place on it (or the last cover, on a short last page); wraps at either end, and does nothing when every cover fits on one page |
+| **L1 / R1** | Back / on a whole page; stops on the first / last title, then wraps | Move 2 titles in Coverflow (3), 4 in Coverflow (5), 1 in PSBBN Flow; stops on the first / last title, then wraps | Turn a whole page of covers, keeping your place on it (or the last cover, on a short last page); wraps at either end, and does nothing when every cover fits on one page |
 | **Right stick** | — | — | Hold to one side: turn the selected case over to its back cover, and back |
 
 In Grid's device sidebar, **Up / Down** only moves the highlight. **Cross** activates an inactive highlighted device and returns to its covers; on the active device it only returns to the covers. **Right** or **Circle** also returns without activating a different device. A theme can drop the sidebar (`<block>_devices=0`); Up/Down then switch device page from the top and bottom rows, and Left stops at the first column.
@@ -53,6 +53,19 @@ In Grid's device sidebar, **Up / Down** only moves the highlight. **Cross** acti
 Coverflow shows devices in a left vertical list. **Up / Down** switches the active device immediately; **Left / Right** stays with the covers. No focus change or Cross press is needed.
 
 Other controls include **R3 \= toggle Favorite**. Choose PSBBN Flow under Settings → Theme \& Artwork → Theme → Theme View; R3 does not switch displays. See [Coverflow](https://github.com/NathanNeurotic/RiptOPL/wiki/Coverflow).
+
+<a name="letter-menu"></a>
+
+### The letter menu
+
+Hold **L1** or **R1** in a list sorted by title and a row of letters comes up: only those your titles start with, **\#** for
+digits and signs, **/** for folders and **\*** for the games played last. The selection runs back (L1) or on (R1) while you
+hold the button; **Left / Right** stops it and picks a letter. Let go, and the list stands on the first title of that letter.
+A tag in front, such as the `[APP]` of an app, does not count. The list is sorted by tag first, so the letters start again
+with each tag.
+
+It works in every view, with **Sort Games** on A to Z or Last played. In a list without that order, or with a single
+letter, a held L1 or R1 keeps turning pages.
 
 <a name="button-notes"></a>
 
@@ -263,5 +276,5 @@ This is menu rumble only, and is independent of in-game vibration, which is the 
 
 ---
 
-Source: [controls.html @ 1c33bcedc3ad](https://github.com/NathanNeurotic/RiptOPL/blob/1c33bcedc3ad522d8bda53bcda2d8a20a6ac7bcc/controls.html).
+Source: [controls.html @ feb31c9c90c9](https://github.com/NathanNeurotic/RiptOPL/blob/feb31c9c90c9eb6ac33a1ec5c2c896ac5629cb57/controls.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/controls.html).

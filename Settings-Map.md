@@ -111,9 +111,10 @@ table in `src/core/settings.cpp` or through `src/app/settingsio.cpp`.
 (`mmce_gameid`), Wait cycles after /ACK low (`mmce_wait_cycles`), Use timeout alarms
 (`mmce_use_alarms`) and MMCE Prefix Path (`mmce_prefix`). Each detected MMCE has its own library page.
 Choose **1** for Slot 1 (`mmce0:`), **2** for Slot 2 (`mmce1:`), **Both** or **Off** for each action.
-**Send GameID on Launch** selects the physical cards to notify when starting a PS2 game
-or an Ember game, including direct game launches from PSBBN. POPSTARTER games do not
-send it, because POPSTARTER loads its drivers from the memory card.
+**Send GameID on Launch** selects the physical cards to notify when starting a PS2 game,
+including direct game launches from PSBBN. Ember games send it only with **Ember GameID to
+MMCE** on ([Ember](#ember)). POPSTARTER games do not send it, because POPSTARTER loads its
+drivers from the memory card.
 **IGR Bootcard Slot(s)** selects the cards to return to their boot card on an OPL-core
 reset. **Load MMCE BootCard** in the Start menu does that right away, for the same
 cards, or for both while **IGR Bootcard Slot(s)** is **Off**. A Neutrino software VMC reserves
@@ -184,7 +185,7 @@ Protocol and Access are here too, so that the right rows can be brought up witho
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/48d7a95d99e9ee1fe71406c577583e18ad88aad8/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/fc74bcc7edd8bcc6f69631fccece843743e1210a/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, unless
 **Set at Startup** is on in Date and Time. Three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -315,6 +316,7 @@ protocol pick retain their previous SMB fallback.
 | Row | What it does | Key |
 | --- | --- | --- |
 | Ember Display Mode, Ember Timing, Ember Dithering, Ember Shading, Ember Controller | Global Ember defaults. A game's own Ember settings can override Timing, Dithering, Shading and Controller; Display Mode is global only. | `ember_display_mode`, `ember_timing`, `ember_dither`, `ember_shading`, `ember_controller` |
+| Ember GameID to MMCE | Off by default. On: an Ember start also sends the GameID to the MMCE cards chosen under **Send GameID on Launch**, which then switch to that game's memory card. A game folder with only an EXE has no ID to send. Not needed while Ember saves to its own card files. | `ember_mmce_gameid` |
 
 ### Drivers
 
@@ -388,7 +390,7 @@ first seconds can take several seconds longer to launch.
 Opened from a game's Triangle menu, saved in the game's own CFG file. Most of them have a
 **Settings Mode** row that picks between the game's own values and the global ones above.
 
-* **Game settings**: Loader Core, retrOPLore settings ([RETROPLORE.md](https://github.com/NathanNeurotic/RiptOPL/blob/48d7a95d99e9ee1fe71406c577583e18ad88aad8/docs/RETROPLORE.md)), DMA Mode,
+* **Game settings**: Loader Core, retrOPLore settings ([RETROPLORE.md](https://github.com/NathanNeurotic/RiptOPL/blob/fc74bcc7edd8bcc6f69631fccece843743e1210a/docs/RETROPLORE.md)), DMA Mode,
   DNAS ID (**Load From Disc** reads it from the original disc), Console i.LINK ID
   ([CONSOLE-ILINK-ID.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Console-iLINK-ID)), Custom ELF, Parental Lock, RetroAchievements Off (RA
   editions), the compatibility modes below, Neutrino Launch Args, Neutrino Video, Neutrino GSM Fix,
@@ -472,4 +474,4 @@ category icons, and `.github/scripts/test_settings_tabs_cover.py` fails the buil
 
 ---
 
-Source: [docs/SETTINGS.md @ 48d7a95d99e9](https://github.com/NathanNeurotic/RiptOPL/blob/48d7a95d99e9ee1fe71406c577583e18ad88aad8/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ fc74bcc7edd8](https://github.com/NathanNeurotic/RiptOPL/blob/fc74bcc7edd8bcc6f69631fccece843743e1210a/docs/SETTINGS.md).
