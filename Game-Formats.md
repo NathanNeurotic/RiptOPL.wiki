@@ -150,5 +150,5 @@ and [edition guide](https://github.com/NathanNeurotic/PS2-Servers/blob/main/docs
 
 ---
 
-Source: [game-formats.html @ 19392577b63c](https://github.com/NathanNeurotic/RiptOPL/blob/19392577b63c9cac3635349b785cf375ad8e7dad/game-formats.html).
+Source: [game-formats.html @ 855790ef9453](https://github.com/NathanNeurotic/RiptOPL/blob/855790ef945356b10855513716002328fc7f17f8/game-formats.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/game-formats.html).

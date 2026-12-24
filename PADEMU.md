@@ -32,6 +32,7 @@ Controller Emulation*) and **Per Game**
 | **Multitap Emulation** | Present a multitap to the game, for titles that support more than two players. |
 | **Multitap Emulator On Port** | Which pad port the emulated multitap occupies. Only available with Multitap Emulation on. |
 | **Fake DS3 Workaround** | A compatibility shim for counterfeit DualShock 3 units. **Only shown in Bluetooth mode.** |
+| **Fake DS4 Workaround** | Starts a DualShock 4 the way a PC does, for counterfeit ones that stay silent otherwise. **Only shown in USB mode.** |
 
 The port rows are per-port: select the pad port first, then set Emulation and Vibration for it.
 
@@ -55,6 +56,18 @@ you cannot find the option, check the mode first.
 
 If a controller behaves erratically or will not connect at all, trying this toggle is cheap. It will not
 help a genuine DualShock 3, which does not need it.
+
+<a name="fake-ds4"></a>
+
+### Fake DS4 controllers
+
+Some counterfeit DualShock 4 units send nothing until they are started the way a PC starts them.
+**Fake DS4 Workaround** does that. It is off by default, appears **only when the mode is set to USB**,
+and a genuine DualShock 4 does not need it.
+
+Turned on under **Settings → Controller Settings → Controller Emulation** and saved, it also
+starts the pad for RiptOPL's own menus. If a game does not find the pad, plug it in again once the game runs:
+such a pad gives up about 8 seconds after it was plugged in if nothing has started it by then.
 
 <a name="dualsense"></a>
 
@@ -81,7 +94,8 @@ to the OPL core, or accept that PADEMU is unavailable for that title.
 
 **The controller does nothing in game.** Check three things in order: **Pad Emulator** is on;
 **Emulation** is on *for the port you plugged into*; and the **Mode** matches how you actually
-connected (USB vs BT).
+connected (USB vs BT). A counterfeit DualShock 4 on USB may also need
+[Fake DS4 Workaround](#fake-ds4).
 
 **No vibration.** Vibration is per port and only becomes available once that port's Emulation is on.
 Confirm the port is right, then that vibration is enabled on it. This is separate from the menu's own
@@ -98,5 +112,5 @@ Emulation itself is on.
 
 ---
 
-Source: [pademu.html @ 19392577b63c](https://github.com/NathanNeurotic/RiptOPL/blob/19392577b63c9cac3635349b785cf375ad8e7dad/pademu.html).
+Source: [pademu.html @ 855790ef9453](https://github.com/NathanNeurotic/RiptOPL/blob/855790ef945356b10855513716002328fc7f17f8/pademu.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/pademu.html).

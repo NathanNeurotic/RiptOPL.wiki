@@ -266,7 +266,7 @@ DualSense / DualShock 5 (USB) support is off in the default builds, but you do n
 yourself: the standard RiptOPL channel's `RIPTOPL-VARIANTS-<version>.zip` has `ds5` and `extras_ds5` loaders. See the [Releases](https://github.com/NathanNeurotic/RiptOPL/wiki/Releases) page.
 
 The PADEMU screen is covered in full on the [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU) page: USB and Bluetooth
-modes, per-port emulation and vibration, multitap, and the fake-DS3 workaround.
+modes, per-port emulation and vibration, multitap, and the workarounds for fake DS3 and DS4 controllers.
 
 <a name="osd-language"></a>
 
@@ -391,5 +391,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ 19392577b63c](https://github.com/NathanNeurotic/RiptOPL/blob/19392577b63c9cac3635349b785cf375ad8e7dad/per-game-settings.html).
+Source: [per-game-settings.html @ 855790ef9453](https://github.com/NathanNeurotic/RiptOPL/blob/855790ef945356b10855513716002328fc7f17f8/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).

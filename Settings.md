@@ -178,7 +178,7 @@ Slot 1 (`mmce0:`) and **2** is Slot 2 (`mmce1:`).
 | Option | Values | Description |
 | --- | --- | --- |
 | IGR Bootcard Slot(s) | Off / 1 / 2 / Both | The cards sent the "switch to bootcard" command when you leave an OPL-core game with the reset combo. **Load MMCE BootCard** on the Start menu does the same right away, for both cards while this row is Off. See [In-Game Reset](https://github.com/NathanNeurotic/RiptOPL/wiki/In-Game-Reset). |
-| Send GameID on Launch | Off / 1 / 2 / Both | The cards that get the Game ID when a PS2 game or an Ember game starts, whatever device holds the game. POPSTARTER games do not send it, because POPSTARTER loads its drivers from the memory card. See [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE#gameid-wait). |
+| Send GameID on Launch | Off / 1 / 2 / Both | The cards that get the Game ID when a PS2 game starts, whatever device holds the game. Ember games send it only with [Ember GameID to MMCE](#ps1-ember) on. POPSTARTER games do not send it, because POPSTARTER loads its drivers from the memory card. See [MMCE](https://github.com/NathanNeurotic/RiptOPL/wiki/MMCE#gameid-wait). |
 | Wait cycles after /ACK low | 0–5 | Extra wait cycles after the /ACK signal goes low. Lower values may improve performance but can make some adapters unstable. |
 | Use timeout alarms | OFF / ON | MMCE timeout alarms. Off may help performance, but a timeout then freezes instead of failing cleanly. |
 | MMCE Prefix Path | text (path) | Subfolder on the MMCE card that holds the OPL folder tree, instead of the card root. |
@@ -503,7 +503,8 @@ games over SMB need. They are not RiptOPL's settings.
 | Ember Timing | Default / Auto / NTSC / PAL | Ember's timing standard, written to the same `settings.txt`. |
 | Ember Dithering | Default / On / Off | Ember's dithering, written to the same `settings.txt`. |
 | Ember Shading | Default / 15-bit / 24-bit (experimental) | Ember's colour depth, written to the same `settings.txt`. 24-bit is experimental and can cause issues in some games. |
-| Ember Controller | Default / Auto / Analog / D2A | Ember's controller mode, written to the same `settings.txt`. Usually best set per game with **Triangle → Ember Game Settings**, which overrides this row. For all five Ember rows, *Default* leaves a hand-written value alone, and changing a row back to *Default* removes it. See [Ember](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#ember). |
+| Ember Controller | Default / Auto / Analog / D2A | Ember's controller mode, written to the same `settings.txt`. Usually best set per game with **Triangle → Ember Game Settings**, which overrides this row. For the five rows up to here, *Default* leaves a hand-written value alone, and changing a row back to *Default* removes it. See [Ember](https://github.com/NathanNeurotic/RiptOPL/wiki/PS1-Games#ember). |
+| Ember GameID to MMCE | Off / On | Off by default. On, an Ember start also sends the Game ID to the MMCE cards chosen under [Send GameID on Launch](#mmce-settings), which then switch to that game's memory card. A game folder with only an EXE has no ID to send. Not needed while Ember saves to its own card files. |
 
 <a name="ps1-drivers"></a>
 
@@ -527,7 +528,7 @@ games over SMB need. They are not RiptOPL's settings.
 | Analog X-Axis Sensitivity | Off / Low / Medium / High | How readily the left stick moves the cursor horizontally. *Off* stops the stick navigating on that axis. Default Low. |
 | Analog Y-Axis Sensitivity | Off / Low / Medium / High | The same for the vertical axis. |
 | Controller Vibration in Menus | Off / On | A short vibration when moving the cursor, confirming or going back. Needs a DualShock in analog mode. Off by default. |
-| Controller Emulation | \[sub-screen\] | The global **Pad Emulator Settings**: DualShock 3/4 over USB or Bluetooth, multitap emulation, per-port emulation and vibration, pairing, and the Fake DS3 workaround. See [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU). |
+| Controller Emulation | \[sub-screen\] | The global **Pad Emulator Settings**: DualShock 3/4 over USB or Bluetooth, multitap emulation, per-port emulation and vibration, pairing, and the workarounds for fake DS3 and DS4 controllers. See [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU). |
 | Controller Macros | \[sub-screen\] | The global **Pad Macro Settings**: analog slow-down per stick, axis invert, and turbo button speed. |
 
 <a name="audio-settings"></a>
@@ -757,5 +758,5 @@ build loads unchanged.
 
 ---
 
-Source: [settings.html @ 19392577b63c](https://github.com/NathanNeurotic/RiptOPL/blob/19392577b63c9cac3635349b785cf375ad8e7dad/settings.html).
+Source: [settings.html @ 855790ef9453](https://github.com/NathanNeurotic/RiptOPL/blob/855790ef945356b10855513716002328fc7f17f8/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).

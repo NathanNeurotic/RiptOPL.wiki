@@ -27,7 +27,7 @@ git clone --depth 1 --single-branch --branch gh-pages https://github.com/NathanN
 git clone https://github.com/NathanNeurotic/RiptOPL.wiki.git wiki
 git -C source fetch origin 665dbcadc49fc232d0783135ef3e9059ddec39ef
 git -C source checkout --detach FETCH_HEAD
-git -C site fetch origin 19392577b63c9cac3635349b785cf375ad8e7dad
+git -C site fetch origin 855790ef945356b10855513716002328fc7f17f8
 git -C site checkout --detach FETCH_HEAD
 cd wiki
 python -m venv .venv
@@ -57,7 +57,7 @@ publication job or additional credential configured by this setup.
 ## Coverage and source revisions
 
 - Source: [665dbcadc49f](https://github.com/NathanNeurotic/RiptOPL/commit/665dbcadc49fc232d0783135ef3e9059ddec39ef)
-- Website: [19392577b63c](https://github.com/NathanNeurotic/RiptOPL/commit/19392577b63c9cac3635349b785cf375ad8e7dad)
+- Website: [855790ef9453](https://github.com/NathanNeurotic/RiptOPL/commit/855790ef945356b10855513716002328fc7f17f8)
 - Every website HTML page is included, with explicit source-to-wiki mappings, except browser-only tools (theme-creator.html), which stay on the website.
 - Current user/developer references are included. Overlapping references keep their old URLs and anchors as short indexes pointing to the current guide and pinned source sections.
 - `_tools/manifest.json` records source revisions, per-page origins, output hashes and validation counts.
