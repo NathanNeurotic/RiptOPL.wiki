@@ -54,7 +54,7 @@ The **Loader Core** picker selects which engine launches this title:
 | --- | --- |
 | `<OPL>` | Pin this title to OPL's built-in EE core. |
 | `Neutrino` | Hand the game off to an external `neutrino.elf`. See [Neutrino Core](https://github.com/NathanNeurotic/RiptOPL/wiki/Neutrino). |
-| `retrOPLore 093`, `retrOPLore 093plus` | Hand the game off to an external `retrOPLore.elf`. See [retrOPLore external cores](https://github.com/NathanNeurotic/RiptOPL/blob/d930ab10680257e0b1708b88d8926f5cc0c9bb98/docs/RETROPLORE.md). |
+| `retrOPLore 093`, `retrOPLore 093plus` | Hand the game off to an external `retrOPLore.elf`. See [retrOPLore external cores](https://github.com/NathanNeurotic/RiptOPL/blob/7088fcf2e47790172ca0d35744a4dce8877b9517/docs/RETROPLORE.md). |
 | `Default` | Make no per-game choice — follow the global **Settings → PS2 Games → Starting → Default Loader Core** value. This is what a title shows while it has no saved `$CoreLoader` key, so it is the state every game starts in. It reads **Default (Neutrino)** or **Default (\<OPL\>)**, naming the core it resolves to for that game; PS1 games keep plain **Default**. |
 
 Config key: `$CoreLoader` — no key is written while the picker reads **Default**.
@@ -391,5 +391,5 @@ on the same drive.
 
 ---
 
-Source: [per-game-settings.html @ 76ecb8a14cb6](https://github.com/NathanNeurotic/RiptOPL/blob/76ecb8a14cb669ea0886a4d43ccf1d8ef02c932f/per-game-settings.html).
+Source: [per-game-settings.html @ 59662a3216cc](https://github.com/NathanNeurotic/RiptOPL/blob/59662a3216ccee54ffc960e18a96b8959b4e3fa0/per-game-settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/per-game-settings.html).
