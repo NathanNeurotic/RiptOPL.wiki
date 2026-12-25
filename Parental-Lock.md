@@ -14,4 +14,4 @@ Removing a stored game lock through Save Changes or Remove Settings requires fre
 
 ---
 
-Source: [docs/PARENTAL-LOCK.md @ 1f7a5da3591b](https://github.com/NathanNeurotic/RiptOPL/blob/1f7a5da3591b1d160080b04596025f9f308143b1/docs/PARENTAL-LOCK.md).
+Source: [docs/PARENTAL-LOCK.md @ 403b767b74c1](https://github.com/NathanNeurotic/RiptOPL/blob/403b767b74c1eb165c74076f2e7664caf3f94ed8/docs/PARENTAL-LOCK.md).
