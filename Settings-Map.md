@@ -185,7 +185,7 @@ Protocol and Access are here too, so that the right rows can be brought up witho
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/8cb296ec23be62c3502d9b3bc01a09b438402008/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/ba475488c778fc4a52847e0009a1f999df9f8930/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, unless
 **Set at Startup** is on in Date and Time. Three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -390,7 +390,7 @@ first seconds can take several seconds longer to launch.
 Opened from a game's Triangle menu, saved in the game's own CFG file. Most of them have a
 **Settings Mode** row that picks between the game's own values and the global ones above.
 
-* **Game settings**: Loader Core, retrOPLore settings ([RETROPLORE.md](https://github.com/NathanNeurotic/RiptOPL/blob/8cb296ec23be62c3502d9b3bc01a09b438402008/docs/RETROPLORE.md)), DMA Mode,
+* **Game settings**: Loader Core, retrOPLore settings ([RETROPLORE.md](https://github.com/NathanNeurotic/RiptOPL/blob/ba475488c778fc4a52847e0009a1f999df9f8930/docs/RETROPLORE.md)), DMA Mode,
   DNAS ID (**Load From Disc** reads it from the original disc), Console i.LINK ID
   ([CONSOLE-ILINK-ID.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Console-iLINK-ID)), Custom ELF, Parental Lock, RetroAchievements Off (RA
   editions), the compatibility modes below, Neutrino Launch Args, Neutrino Video, Neutrino GSM Fix,
@@ -474,4 +474,4 @@ category icons, and `.github/scripts/test_settings_tabs_cover.py` fails the buil
 
 ---
 
-Source: [docs/SETTINGS.md @ 8cb296ec23be](https://github.com/NathanNeurotic/RiptOPL/blob/8cb296ec23be62c3502d9b3bc01a09b438402008/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ ba475488c778](https://github.com/NathanNeurotic/RiptOPL/blob/ba475488c778fc4a52847e0009a1f999df9f8930/docs/SETTINGS.md).
