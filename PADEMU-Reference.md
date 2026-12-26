@@ -1,48 +1,48 @@
 # PADEMU reference
 
-Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md).
+Read [the current wiki guide](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU) or [the complete source reference](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md).
 
 This page keeps older wiki links working. Detailed source sections are indexed below instead of duplicating a guide that can drift from its website version.
 
 <a name="before-you-start"></a>
 
-- [before you start](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#before-you-start)
+- [before you start](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#before-you-start)
 
 <a name="dualsense-dualshock-5"></a>
 
-- [dualsense dualshock 5](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#dualsense-dualshock-5)
+- [dualsense dualshock 5](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#dualsense-dualshock-5)
 
 <a name="fake-ds3-controllers"></a>
 
-- [fake ds3 controllers](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#fake-ds3-controllers)
+- [fake ds3 controllers](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#fake-ds3-controllers)
 
 <a name="fake-ds4-controllers"></a>
 
-- [fake ds4 controllers](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#fake-ds4-controllers)
+- [fake ds4 controllers](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#fake-ds4-controllers)
 
 <a name="pademu--dualshock-3-and-4-emulation"></a>
 
-- [pademu  dualshock 3 and 4 emulation](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#pademu--dualshock-3-and-4-emulation)
+- [pademu  dualshock 3 and 4 emulation](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#pademu--dualshock-3-and-4-emulation)
 
 <a name="see-also"></a>
 
-- [see also](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#see-also)
+- [see also](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#see-also)
 
 <a name="setting-it-up"></a>
 
-- [setting it up](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#setting-it-up)
+- [setting it up](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#setting-it-up)
 
 <a name="troubleshooting"></a>
 
-- [troubleshooting](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#troubleshooting)
+- [troubleshooting](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#troubleshooting)
 
 <a name="usb-or-bluetooth"></a>
 
-- [usb or bluetooth](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md#usb-or-bluetooth)
+- [usb or bluetooth](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md#usb-or-bluetooth)
 
 
 **Related guide:** [PADEMU](https://github.com/NathanNeurotic/RiptOPL/wiki/PADEMU).
 
 ---
 
-Source: [docs/PADEMU.md @ 2f3f09dc2c84](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/PADEMU.md).
+Source: [docs/PADEMU.md @ 40a9195c2d94](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/PADEMU.md).

@@ -104,4 +104,4 @@ entry or existing save's health. Physical-device acceptance remains open.
 
 ---
 
-Source: [docs/AUTOMATIC-VMC.md @ 2f3f09dc2c84](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/AUTOMATIC-VMC.md).
+Source: [docs/AUTOMATIC-VMC.md @ 40a9195c2d94](https://github.com/NathanNeurotic/RiptOPL/blob/40a9195c2d9455147b3404c603f02d8165f229e1/docs/AUTOMATIC-VMC.md).
