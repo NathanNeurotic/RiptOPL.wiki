@@ -1,6 +1,6 @@
 # VMC creation and recovery
 
-Virtual memory cards are file-backed PS2 save cards. Per-game VMC settings select the card name and slot; an existing card should be preserved rather than recreated as a first diagnostic. See [the VMC guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards) for configuration and supported devices.
+Virtual memory cards are file-backed PS2 save cards. Per-game VMC settings select the card name and slot; an existing card should be preserved rather than recreated as a first diagnostic. On RiptOPL's own core, the same card chosen for both slots goes into slot 1 only; slot 2 then uses the real memory card. Names count as the same when they differ only in upper and lower case (except on a PFS partition of the internal drive) or only after their first 31 bytes. See [the VMC guide](https://github.com/NathanNeurotic/RiptOPL/wiki/Virtual-Memory-Cards) for configuration and supported devices.
 
 ## Failed creation versus layout warnings
 
@@ -20,7 +20,7 @@ Neutrino's BDM mapper supports multiple extents and shares a 64-fragment budget 
 
 Report card size/path, PS2 model, exact build, device, filesystem, VMC/PADEMU state, error text, and whether the same unchanged file works after restart. An already expanded Custom ELF path from older config save behavior must be re-entered after updating; repeated save/reload should preserve it after #885.
 
-For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/8c64283b404eb4ed8b0cea75874408998e667419/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
+For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/b5f281360ccfee1dc5ee8df5a3a644a7cba45eaa/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
 
 ## New native BDM cards: contiguous reservation
 
@@ -116,4 +116,4 @@ console validation remains pending.
 
 ---
 
-Source: [docs/VMC.md @ 8c64283b404e](https://github.com/NathanNeurotic/RiptOPL/blob/8c64283b404eb4ed8b0cea75874408998e667419/docs/VMC.md).
+Source: [docs/VMC.md @ b5f281360ccf](https://github.com/NathanNeurotic/RiptOPL/blob/b5f281360ccfee1dc5ee8df5a3a644a7cba45eaa/docs/VMC.md).
