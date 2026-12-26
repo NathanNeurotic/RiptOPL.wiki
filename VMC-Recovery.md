@@ -16,11 +16,11 @@ On FAT32/exFAT BDM storage the native core finds a card through the same fragmen
 
 Native launch warnings distinguish a card in too many pieces from a disk address the core cannot reach (past 128 GiB on an internal drive whose 48-bit support is not confirmed; no other limit), an unavailable layout query, and a PFS mapping that exceeds the native block-table limit. A read or mapping error is not proof of fragmentation. Rejected cards stay inactive; accepting the prompt uses the physical memory card in the named slot, and declining returns to the menu. Existing VMC files and saves are not modified by these checks.
 
-Neutrino's BDM mapper supports multiple extents and shares a 64-fragment budget across the game and cards in the bundled runtime. If that combined count exceeds the limit, the prompt reports the current count and asks whether to skip the named VMC and use the physical memory card in that slot. Even a contiguous VMC can exceed the budget when the game already uses all 64 entries. Declining returns to the menu. The native core has its own table (above). APA/PFS VMC backing is not available under bundled Neutrino. Record the selected core and exact failure stage.
+Neutrino emulates a VMC in slot 1 only; one set for slot 2 is left out with a message. Its BDM mapper supports multiple extents and shares a 64-fragment budget across the game and the card in the bundled runtime. If that combined count exceeds the limit, the prompt reports the current count and asks whether to skip the named VMC and use the physical memory card in that slot. Even a contiguous VMC can exceed the budget when the game already uses all 64 entries. Declining returns to the menu. The native core has its own table (above). APA/PFS VMC backing is not available under bundled Neutrino. Record the selected core and exact failure stage.
 
 Report card size/path, PS2 model, exact build, device, filesystem, VMC/PADEMU state, error text, and whether the same unchanged file works after restart. An already expanded Custom ELF path from older config save behavior must be re-entered after updating; repeated save/reload should preserve it after #885.
 
-For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/b5f281360ccfee1dc5ee8df5a3a644a7cba45eaa/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
+For historical source defects and validation limits, see the [creation/cancellation audit](https://github.com/NathanNeurotic/RiptOPL/blob/564b68df6b3aa9928addbc686e047078a65b686c/docs/VMC-AUDIT-2026-10-08.md). The Open-PS2-Loader fixes in [PR #889](https://github.com/NathanNeurotic/Open-PS2-Loader/pull/889) for a semaphore leak and core-aware creation warnings are merged. Console and device-specific validation remains separate from build and host-test results.
 
 ## New native BDM cards: contiguous reservation
 
@@ -116,4 +116,4 @@ console validation remains pending.
 
 ---
 
-Source: [docs/VMC.md @ b5f281360ccf](https://github.com/NathanNeurotic/RiptOPL/blob/b5f281360ccfee1dc5ee8df5a3a644a7cba45eaa/docs/VMC.md).
+Source: [docs/VMC.md @ 564b68df6b3a](https://github.com/NathanNeurotic/RiptOPL/blob/564b68df6b3aa9928addbc686e047078a65b686c/docs/VMC.md).
