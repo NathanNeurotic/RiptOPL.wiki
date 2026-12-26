@@ -758,5 +758,5 @@ build loads unchanged.
 
 ---
 
-Source: [settings.html @ 59662a3216cc](https://github.com/NathanNeurotic/RiptOPL/blob/59662a3216ccee54ffc960e18a96b8959b4e3fa0/settings.html).
+Source: [settings.html @ 0095e8192a4b](https://github.com/NathanNeurotic/RiptOPL/blob/0095e8192a4b4a2932e13a4b4dd495fd055cc015/settings.html).
 [Read on the documentation website](https://nathanneurotic.github.io/RiptOPL/settings.html).
