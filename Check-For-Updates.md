@@ -16,7 +16,7 @@ until you choose the entry: RiptOPL never checks or downloads on its own.
 
 Debug, diagnostic, bug-report and modular Lite builds without Networking have no Check for Updates: install them by hand.
 The one exception is `RIPTOPL-DEBUGUPDATER.ELF` (in the DEBUG bundle): it updates to itself, to catch an updater freeze.
-All retired single-device Lite installations require a one-time manual upgrade to a current modular build ([migration](https://github.com/NathanNeurotic/RiptOPL/blob/564b68df6b3aa9928addbc686e047078a65b686c/docs/RIPTOPLITE.md#migrating-legacy-single-device-installations)). Obsolete updater aliases are no longer published.
+All retired single-device Lite installations require a one-time manual upgrade to a current modular build ([migration](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/RIPTOPLITE.md#migrating-legacy-single-device-installations)). Obsolete updater aliases are no longer published.
 
 On **stable 1.0.3** and **standard rolling builds 4412 through 4418**, a compiler bug
 can freeze the updater during HTTPS setup. Copy a corrected ELF over by hand once.
@@ -100,4 +100,4 @@ install on a physical PS2, including PSBBN's APA launcher directory, still need 
 
 ---
 
-Source: [docs/CHECK-FOR-UPDATES.md @ 564b68df6b3a](https://github.com/NathanNeurotic/RiptOPL/blob/564b68df6b3aa9928addbc686e047078a65b686c/docs/CHECK-FOR-UPDATES.md).
+Source: [docs/CHECK-FOR-UPDATES.md @ 2f3f09dc2c84](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/CHECK-FOR-UPDATES.md).

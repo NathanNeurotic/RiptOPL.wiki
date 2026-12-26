@@ -185,7 +185,7 @@ Protocol and Access are here too, so that the right rows can be brought up witho
 
 On a fresh installation of **full RiptOPL**, Network Connectivity starts **Off**, but the
 remembered Protocol is **UDPFS Files**. RiptOPLite editions have their own source-specific
-startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/564b68df6b3aa9928addbc686e047078a65b686c/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
+startup policy; see [RIPTOPLITE.md](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/RIPTOPLITE.md). Enabling Connectivity selects UDPFS Files; the user must configure a reachable
 UDPFS server and static PS2 IP. Boot does not start the network while Connectivity is Off, unless
 **Set at Startup** is on in Date and Time. Three features can still bring the SMB stack up on their own: the [RetroAchievements](https://retroachievements.org/) lookup,
 **Set from Internet** and **Check for Updates**. Existing installations keep their saved protocol; legacy configurations with no saved
@@ -242,7 +242,7 @@ protocol pick retain their previous SMB fallback.
 | Logo Artwork | Shows LGO images. | `enable_logoart` |
 | Background Art | Uses per-game artwork for the background. | `enable_bgart` |
 | 3D Save Icons | Shows a game's save icon where the theme places one. | `enable_save_icons` |
-| Cover Art .tar Archive | Also reads artwork from `ART/art.tar`. | `enable_art_tar` |
+| Cover Art .tar Archive | Also reads artwork from `ART/art.tar`, on any drive, MMCE card or network share. | `enable_art_tar` |
 | Art Delay | Frames the cursor must rest on a game before its art starts loading. | `art_delay` |
 
 ### Background
@@ -390,7 +390,7 @@ first seconds can take several seconds longer to launch.
 Opened from a game's Triangle menu, saved in the game's own CFG file. Most of them have a
 **Settings Mode** row that picks between the game's own values and the global ones above.
 
-* **Game settings**: Loader Core, retrOPLore settings ([RETROPLORE.md](https://github.com/NathanNeurotic/RiptOPL/blob/564b68df6b3aa9928addbc686e047078a65b686c/docs/RETROPLORE.md)), DMA Mode,
+* **Game settings**: Loader Core, retrOPLore settings ([RETROPLORE.md](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/RETROPLORE.md)), DMA Mode,
   DNAS ID (**Load From Disc** reads it from the original disc), Console i.LINK ID
   ([CONSOLE-ILINK-ID.md](https://github.com/NathanNeurotic/RiptOPL/wiki/Console-iLINK-ID)), Custom ELF, Parental Lock, RetroAchievements Off (RA
   editions), the compatibility modes below, Neutrino Launch Args, Neutrino Video, Neutrino GSM Fix,
@@ -474,4 +474,4 @@ category icons, and `.github/scripts/test_settings_tabs_cover.py` fails the buil
 
 ---
 
-Source: [docs/SETTINGS.md @ 564b68df6b3a](https://github.com/NathanNeurotic/RiptOPL/blob/564b68df6b3aa9928addbc686e047078a65b686c/docs/SETTINGS.md).
+Source: [docs/SETTINGS.md @ 2f3f09dc2c84](https://github.com/NathanNeurotic/RiptOPL/blob/2f3f09dc2c847da87800ccdd9d3c7b4c641c59aa/docs/SETTINGS.md).
